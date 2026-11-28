@@ -1,0 +1,32 @@
+{
+  "definition": "First eligible London 16:00 bid snapshot of signal month to next monthly snapshot; subperiod indexed by forecast month, no costs. RMSE in log percentage points. Intercept benchmark is mean of latest 60 mature eligible log monthly returns. The most recent decision has no next observed monthly snapshot.",
+  "all": {
+    "n": 118,
+    "n_nonflat": 77,
+    "correct": 35,
+    "hit_rate_nonflat_pct": 45.45454545454545,
+    "rmse_ridge_log_pct": 4.556237951281138,
+    "rmse_zero_log_pct": 4.318252597694989,
+    "rmse_intercept_log_pct": 4.272996701587719
+  },
+  "2017-2021": {
+    "n": 60,
+    "n_nonflat": 35,
+    "correct": 13,
+    "hit_rate_nonflat_pct": 37.142857142857146,
+    "rmse_ridge_log_pct": 3.828423795083338,
+    "rmse_zero_log_pct": 3.5575817727091135,
+    "rmse_intercept_log_pct": 3.594568067161081
+  },
+  "2022-2026": {
+    "n": 58,
+    "n_nonflat": 42,
+    "correct": 22,
+    "hit_rate_nonflat_pct": 52.38095238095238,
+    "rmse_ridge_log_pct": 5.203096190996707,
+    "rmse_zero_log_pct": 4.984456468369715,
+    "rmse_intercept_log_pct": 4.876488137893156
+  },
+  "first_origin": "2017-01",
+  "last_origin": "2026-10"
+}

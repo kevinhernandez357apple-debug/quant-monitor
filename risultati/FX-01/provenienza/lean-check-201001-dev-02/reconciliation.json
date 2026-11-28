@@ -1,0 +1,33 @@
+{
+ "window": [
+  "2010-01-11",
+  "2010-01-29"
+ ],
+ "strategy": "FX-01 trend H1 costi base",
+ "lean_fills": 84,
+ "campaign_fills": 84,
+ "matching_time_pair_action": 84,
+ "unmatched": [],
+ "absolute_max_order_differences": {
+  "units": 0,
+  "bid": 0,
+  "ask": 0,
+  "fill": 1.4210854715202004e-14,
+  "fee_usd": 0
+ },
+ "realised_before_fees_by_currency": {
+  "USD": 20.540000000000894,
+  "JPY": -3325.0000000000164
+ },
+ "fees_usd": 5.853667499999997,
+ "campaign_fees_usd": 5.853667499999997,
+ "lean_final_usd": 9977.852389883406,
+ "reconciled_lean_final_usd": 9977.852389883406,
+ "campaign_final_usd": 9977.896321076994,
+ "campaign_profit_by_pair_usd": {
+  "EURUSD": 22.569341999993433,
+  "GBPUSD": -5.783009500002532,
+  "USDJPY": -38.89001142299482
+ },
+ "lean_yen_final_conversion": 0.011077877478675087
+}

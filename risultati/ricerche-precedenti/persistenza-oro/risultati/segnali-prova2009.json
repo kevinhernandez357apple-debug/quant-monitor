@@ -1,0 +1,59 @@
+{
+  "barre": 24872,
+  "target": {
+    "GEN": {
+      "segnali": 12,
+      "long": 1,
+      "short": 0,
+      "flat": 11
+    },
+    "GENAGO": {
+      "segnali": 12,
+      "long": 2,
+      "short": 0,
+      "flat": 10
+    },
+    "AUT": {
+      "segnali": 12,
+      "long": 3,
+      "short": 0,
+      "flat": 9
+    },
+    "VOTO": {
+      "segnali": 12,
+      "long": 10,
+      "short": 0,
+      "flat": 2
+    },
+    "UNANIME": {
+      "segnali": 12,
+      "long": 5,
+      "short": 0,
+      "flat": 7
+    },
+    "MISTO": {
+      "segnali": 12,
+      "long": 11,
+      "short": 0,
+      "flat": 1
+    },
+    "ASIA": {
+      "segnali": 518,
+      "long": 259,
+      "short": 0,
+      "flat": 259
+    },
+    "PASSIVO": {
+      "segnali": 1,
+      "long": 1,
+      "short": 0,
+      "flat": 0
+    },
+    "GEN_ritardo": {
+      "segnali": 12,
+      "long": 1,
+      "short": 0,
+      "flat": 11
+    }
+  }
+}

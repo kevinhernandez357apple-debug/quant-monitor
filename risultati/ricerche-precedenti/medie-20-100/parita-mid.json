@@ -1,0 +1,23 @@
+{
+  "source_sha": "4cf88cf09a9c1e21585d748e64961c09924a1602515532a29a6f8772620c66cb",
+  "pinets": "0.13.1",
+  "bars": 11900,
+  "matches_market_signal_timestamps": 26,
+  "alert_messages_matching_at_signal_bar": 26,
+  "simulated_one_ounce_roundtrips_matching": 13,
+  "open_trades": 0,
+  "max_fill_deviation_vs_input_open_usd": 0.0005000000001018634,
+  "validated_table": {
+    "Medie 20/100": "128942.44 USD",
+    "Primo versamento": "03/01/2017",
+    "Totale versato": "59500.00 USD",
+    "PAC oro": "126917.07 USD",
+    "Differenza": "2025.37 USD"
+  },
+  "expected_portfolios": {
+    "Strategia con versamenti (USD)": 128942.44248049991,
+    "PAC in oro (USD)": 126917.07127399996
+  },
+  "dated_market_quote_note": "OHLC midpoint from bid/ask is used as chart price with fixed spread 0.60 USD/oz and fee 0.05 USD/oz/side in this Pine parity test.",
+  "warnings": []
+}

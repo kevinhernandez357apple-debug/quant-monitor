@@ -1,0 +1,84 @@
+{
+  "configurazioni_originali": 96,
+  "digest_originali_distinti": 96,
+  "nuove": {
+    "G077": {
+      "order_digest": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+      "n": 205,
+      "nonzero": 137,
+      "matched": [],
+      "transition_digest": "7bb875a650277f77d728c9912ee67bb9cbe08ff183cd7e9f47678df3f2f14fa0",
+      "transitions": 29,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G078": {
+      "order_digest": "346179167c8dda55cd698592cc570adbb7972f41476e84ad99a951379cefe27e",
+      "n": 4478,
+      "nonzero": 1079,
+      "matched": [],
+      "transition_digest": "59cc309ed96ab073a3156dbc5e3361eecb362a804b4efc1c247e1348d2060d62",
+      "transitions": 74,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G079": {
+      "order_digest": "1205f371e81e6dec827186fb8fbfda1f8a66789f714122c5e30318a3de49d0ea",
+      "n": 2,
+      "nonzero": 1,
+      "matched": [],
+      "transition_digest": "b435ddf788aff525ba96b87b287c2537e85f543a4acdf93c237f97f0ebc78d79",
+      "transitions": 2,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G080": {
+      "order_digest": "5145951a242083c996060123d551fe19e86209ecf51e9efd6b3ea1098768973f",
+      "n": 2210,
+      "nonzero": 1105,
+      "matched": [],
+      "transition_digest": "5b22449400f2cdfe1d2bfc8e135a4fdbc3500372f1084d9040b2f79ad2f3e689",
+      "transitions": 1945,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G081": {
+      "order_digest": "8c0e678ccade0dda843417ed4cc9d21480fcd1762cd409657be772d054232c7a",
+      "n": 907,
+      "nonzero": 907,
+      "matched": [],
+      "transition_digest": "9c1e1a30b439bc225a96e0267cef40eb58a210d83e1953507263cf4a42b2a0b9",
+      "transitions": 29,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G082": {
+      "order_digest": "27becc85d02970ca6a195e06baeff56e6b5b121dde08394ecc29ef5e5a92821b",
+      "n": 1703,
+      "nonzero": 852,
+      "matched": [],
+      "transition_digest": "4cbded8ea809e4def866b41e90adf4617cf34ae4826872ff8eee9592ac720ef7",
+      "transitions": 1613,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    }
+  }
+}

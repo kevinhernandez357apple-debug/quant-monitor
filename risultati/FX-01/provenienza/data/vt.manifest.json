@@ -1,0 +1,72 @@
+{
+ "campaign_as_of": "2026-11-27",
+ "coverage_first": "2008-06-26",
+ "coverage_last": "2026-11-25",
+ "observations": 4634,
+ "ticker": "VT",
+ "exchange": "NYSE Arca",
+ "currency": "USD",
+ "fund_inception": "2008-06-24",
+ "fund_factsheet": "https://fund-docs.vanguard.com/F3141.pdf",
+ "benchmark_index": "FTSE All-World through 2011-12-18; FTSE Global All Cap thereafter",
+ "basis": "Adjusted_close is ETFIQ's 100-based USD total return INDEX. Fractional units in a PAC use ratios only. Not a share price, not an order fill. Dividends reinvested on ex-date, no investor-specific withholding; fund expenses embedded.",
+ "source": "https://etfiq.com/data/series/vt.json",
+ "source_attribution": {
+  "publisher": "ETFIQ",
+  "page": "https://etfiq.com/funds/vt",
+  "methodology": "https://etfiq.com/methodology/",
+  "as_of": "2026-11-25",
+  "class": "mixed",
+  "license": "https://etfiq.com/license/",
+  "license_text": "Only the numbers in etfiq_fields are ETFIQ's, free to use with attribution: ETFIQ (etfiq.com). Every other number stays under its owner's terms: issuer_fields as the issuer published them, vendor_fields from an end-of-day data vendor.",
+  "etfiq_fields": [
+   "tri",
+   "first",
+   "last",
+   "count",
+   "gaps",
+   "base",
+   "checks"
+  ],
+  "vendor_fields": [
+   "close"
+  ],
+  "fields_note": "close is the vendor's end-of-day close (Tiingo; Data powered by Tiingo.com), adjusted for splits to today's share basis; tri is ETFIQ's total return index, 100 on the first day, distributions reinvested on the ex-date. A day with no close is absent.",
+  "cite_as": "ETFIQ, Daily close and total return index of VT, data as of 2026-11-25, https://etfiq.com/funds/vt",
+  "source_note": "close from the end-of-day vendor and any issuer close named in source; tri, the changes and the volatility are computed by ETFIQ",
+  "attribution": "Data powered by Tiingo.com"
+ },
+ "source_as_of": "2026-11-25",
+ "calendar_sha256": "7d205c2c7024386d4ec80afcbb4d3ead74ecc89a9205378a3cc01547c119eaa2",
+ "calendar_entry": "Equity-usa-[*]",
+ "source_sha256": "435516d7d59ad3f1c23e9fe5adb69011f4af96b1d48dc8f6008a6df807253454",
+ "csv_sha256": "f248ffbb8200cf5c94b31eceec11fe5f01c1626fa3594b088a0ddca8122f5124",
+ "validation": {
+  "nyse_calendar_sessions": 4634,
+  "missing_sessions_inside_coverage": 0,
+  "early_closes": 39,
+  "later_calendar_sessions_through_as_of": [
+   "2026-11-27"
+  ],
+  "independently_checked_distribution_dates_abs_error_bps": {
+   "2016-03-15": 0.002014,
+   "2016-06-14": 0.002185,
+   "2016-09-13": 0.00349,
+   "2016-12-20": 0.000521
+  },
+  "distribution_crosscheck_source": "https://marilux.dev/en/data/VT/dividends",
+  "provider_reported_checks": {
+   "issuerCloses": {
+    "compared": 29,
+    "agree": 29
+   },
+   "vendorAdjusted": {
+    "dividends": 61,
+    "missing": 0,
+    "differs": 0
+   }
+  }
+ },
+ "availability": "Retrospective close-to-close benchmark valuation at regular New York session close on actual exchange dates. Data release at end of day, not an intraday trading signal.",
+ "limitations": "Source starts at first available exchange close, two days after fund inception. Actual second-market bid/ask, broker commissions, individual tax and reinvestment lag are outside this index; PAC execution friction is charged by the runner. Non-ETFIQ vendor closes stay in the private input snapshot."
+}

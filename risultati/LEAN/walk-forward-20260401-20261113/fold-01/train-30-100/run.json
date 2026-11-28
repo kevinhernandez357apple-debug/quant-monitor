@@ -1,0 +1,1 @@
+{"engine_commit":"c1c7ef32ed2cbcf65c7b81ad73d7f70bce97a3fb","algorithm_sha256":"ae62fb09ecee4a192b58adc905e0726375b63f582226c7263b67049482a11c83","algorithm":"QM_PROJECT/lean/strategies/medie_20_100/main.py","parameters":{"start":"2026-04-01","end":"2026-07-09","fast":"30","slow":"100"},"mode":"backtest"}

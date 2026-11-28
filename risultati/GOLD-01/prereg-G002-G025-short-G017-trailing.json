@@ -1,0 +1,19 @@
+{
+  "decision_time_utc": "2026-11-28T08:21:34.546958+00:00",
+  "parent_release": "c303f03137802a9c297b",
+  "hypotheses": [
+    {
+      "id": "G002-20x100-SO",
+      "rule": "Conservare esclusivamente il lato corto della G002 20/100 long-short; restare cash al segnale positivo."
+    },
+    {
+      "id": "G025-60M-SO",
+      "rule": "Conservare esclusivamente il lato corto del breakout Londra 60 minuti long-short; restare cash al segnale positivo."
+    },
+    {
+      "id": "G017-20Z2-TR-LF",
+      "rule": "Stessi ingressi, scadenze e stop fisso 2 ATR14 come G017-01-LF. Budget 0,5%. Ulteriore uscita su calo almeno pari alla distanza iniziale dalla maggiore chiusura bid H1 osservata dopo il primo ingresso eleggibile. Ordine successivo alla conferma, senza riapertura nello stesso episodio e senza assumere un percorso intrabar."
+    }
+  ],
+  "comparison": "Stesso PAC, stessi 15 anni e sei scenari. Diagnostica di direzione e uscita; nessuna modifica agli esiti precedenti."
+}

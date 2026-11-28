@@ -1,0 +1,23 @@
+{
+  "barre": 144490,
+  "target": {
+    "GEN": {
+      "segnali": 72,
+      "long": 6,
+      "short": 0,
+      "flat": 66
+    },
+    "PASSIVO": {
+      "segnali": 1,
+      "long": 1,
+      "short": 0,
+      "flat": 0
+    },
+    "GEN_ritardo": {
+      "segnali": 72,
+      "long": 6,
+      "short": 0,
+      "flat": 66
+    }
+  }
+}

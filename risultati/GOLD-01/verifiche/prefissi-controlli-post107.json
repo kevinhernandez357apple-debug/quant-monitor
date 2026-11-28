@@ -1,0 +1,70 @@
+{
+  "configurazioni_originali": 135,
+  "digest_originali_distinti": 135,
+  "nuove": {
+    "G096-CTRL-FULL-LF": {
+      "order_digest": "4e42f1ace67919c775874ad700d67a0362351928b9427a07b514b7ffc38bf810",
+      "n": 6225,
+      "nonzero": 6225,
+      "matched": [],
+      "transition_digest": "3b095ba3927d5ec116e9c2b470d08f31df6ce4174ac32d01e02cbee8ef15f001",
+      "transitions": 1,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G090-CTRL-NOSPREAD-LF": {
+      "order_digest": "cd31e00eeda828bb680588269faed3a41bcb14390ef582aa8209fbde9c12da4e",
+      "n": 4490,
+      "nonzero": 2245,
+      "matched": [],
+      "transition_digest": "20e7098d8986339c1b7a76f333db6ba094131376d1b499ea09649e3cdcdafe19",
+      "transitions": 3905,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G094-CTRL-WEEKDAY14-LF": {
+      "order_digest": "0d0fa67576561bf04a491c2e4e7ce873f23de00d31c3ec58a1bddec80e55d147",
+      "n": 8912,
+      "nonzero": 4456,
+      "matched": [],
+      "transition_digest": "b2bba6eb3a5b17bccf91ce7b18f76f7e083c9fb394574183aad777e802ab3883",
+      "transitions": 8408,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G089-CTRL-FIRST-LF": {
+      "order_digest": "d72ee4e393c99619b51d686d37c1964292cc4fe9793ee553a6c7435455da758b",
+      "n": 3440,
+      "nonzero": 1720,
+      "matched": [],
+      "transition_digest": "c0938381639a5c284833614aaca7e8a5165f5b0cf465826f5e04234ca19b5294",
+      "transitions": 3045,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    }
+  },
+  "skipped": [
+    {
+      "proposal": "G097 con soglia di chiusure azzerata",
+      "historical_control": "G009-01-LF",
+      "effective_transitions_sha256": "dc628b521ea02f50af6becb39919dd28eab67767ba08a84a5f70ec629a06fdb7",
+      "transitions": 128,
+      "planned_rebalances_only_in_proposal": 10,
+      "planned_rebalances_only_in_historical": 1,
+      "status": "skipped_economic_duplicate",
+      "reason": "Stesse transizioni di target, alcune ripetizioni agli stessi pesi hanno diverso calendario."
+    }
+  ]
+}

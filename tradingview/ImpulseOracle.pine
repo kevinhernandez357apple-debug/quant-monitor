@@ -1,0 +1,65 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}} | {{ticker}} | prezzo simulato {{strategy.order.price}}
+strategy("Quant Monitor · Impulse + Oracle", shorttitle = "QM I+O",
+     overlay = true, pyramiding = 0, initial_capital = 10000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.25,
+     margin_long = 100, margin_short = 100, slippage = 0,
+     calc_on_every_tick = false, calc_on_order_fills = false, process_orders_on_close = false)
+
+// Strategia originale basata su due formule pubbliche:
+// Zero Lag Trend Signals (MTF), AlgoAlpha: https://www.tradingview.com/script/tHK4O1Fi-Zero-Lag-Trend-Signals-MTF-AlgoAlpha/
+// Momentum Shift, BigBeluga: https://www.tradingview.com/script/frV6xCiE-Momentum-Shift-Bigbeluga/
+if barstate.isfirst and (ticker.standard(syminfo.tickerid) != "OANDA:XAUUSD" or not timeframe.isminutes or timeframe.multiplier != 15 or not chart.is_standard)
+    runtime.error("Seleziona OANDA:XAUUSD, intervallo 15 minuti e candele standard.")
+
+float basis = ta.ema(2.0 * close - close[34], 70)
+float atr = ta.atr(70)
+float width = 1.2 * ta.highest(atr, 210)
+bool breaksAbove = ta.crossover(close, basis + width)
+bool breaksBelow = ta.crossunder(close, basis - width)
+var int trend = 0
+if breaksAbove
+    trend := 1
+else if breaksBelow
+    trend := -1
+
+float momentum = ta.hma(close - close[50], 50)
+bool crossesUp = ta.crossover(momentum, momentum[2])
+bool crossesDown = ta.crossunder(momentum, momentum[2])
+bool bullishTurn = crossesUp and momentum < 0
+bool bearishTurn = crossesDown and momentum > 0
+
+// Il filtro a 960 chiusure si applica soltanto all'ingresso. Dopo uno stop,
+// per rientrare serve una nuova svolta dell'oscillatore.
+float priceFilter = ta.sma(close, 960)
+int riskTicks = na(atr) ? na : math.max(1, math.round(2.5 * atr / syminfo.mintick))
+bool ready = barstate.isconfirmed and not na(priceFilter) and not na(riskTicks)
+bool buy = ready and trend == 1 and bullishTurn and close > priceFilter and strategy.position_size <= 0
+bool sell = ready and trend == -1 and bearishTurn and close < priceFilter and strategy.position_size >= 0
+bool leaveLong = bearishTurn or trend == -1
+bool leaveShort = bullishTurn or trend == 1
+
+// Il segnale nasce alla chiusura. L'ordine a mercato viene simulato al tick
+// successivo. Lo stop relativo resta a distanza fissa dal prezzo eseguito.
+if buy
+    strategy.cancel("SL Short")
+    strategy.entry("Long", strategy.long, alert_message = "BUY | ingresso long")
+    strategy.exit("SL Long", from_entry = "Long", loss = riskTicks, alert_message = "STOP | uscita long")
+    alert("BUY | " + syminfo.tickerid + " M15 | segnale confermato", alert.freq_once_per_bar_close)
+else if sell
+    strategy.cancel("SL Long")
+    strategy.entry("Short", strategy.short, alert_message = "SELL | ingresso short")
+    strategy.exit("SL Short", from_entry = "Short", loss = riskTicks, alert_message = "STOP | uscita short")
+    alert("SELL | " + syminfo.tickerid + " M15 | segnale confermato", alert.freq_once_per_bar_close)
+else if barstate.isconfirmed and strategy.position_size > 0 and leaveLong
+    strategy.cancel("SL Long")
+    strategy.close("Long", alert_message = "USCITA | chiusura long")
+else if barstate.isconfirmed and strategy.position_size < 0 and leaveShort
+    strategy.cancel("SL Short")
+    strategy.close("Short", alert_message = "USCITA | chiusura short")
+
+plotshape(buy, title = "BUY confermato", style = shape.labelup, location = location.belowbar,
+     color = color.teal, text = "BUY", textcolor = color.white, size = size.small)
+plotshape(sell, title = "SELL confermato", style = shape.labeldown, location = location.abovebar,
+     color = color.maroon, text = "SELL", textcolor = color.white, size = size.small)

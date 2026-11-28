@@ -1,0 +1,83 @@
+{
+  "id": "6de0a04ff778dac8cd3ad038",
+  "config": {
+    "card": "G025",
+    "dependencies": [
+      "H1 XAUUSD sorgente congelata"
+    ],
+    "direction": "SO",
+    "extension": false,
+    "family": "D",
+    "family_title": "Intraday e sessioni",
+    "hypothesis": "Isolare la gamba ribassista del breakout della prima ora di Londra a parità di sessioni.",
+    "id": "G025-60M-SO",
+    "next_step": "Confrontare la variante con il controllo congelato e con il PAC oro negli stessi anni e scenari.",
+    "params": {
+      "range_hours": 1
+    },
+    "parent_config": "G025-03-LS",
+    "parent_direction": "LS",
+    "priority": 141,
+    "reason": "",
+    "rule": "Stessa prima rottura della strategia long/short G025 a 60 minuti. Conservare gli ingressi short e le relative uscite. Una prima rottura rialzista esaurisce il setup della seduta. Gli ingressi scadono alle 16 di Londra anche in presenza di un buco di dati; le uscite restano in attesa del primo prezzo eseguibile.",
+    "sizing": "Contratto oro intero, rischio massimo 1x all'ingresso; per G017 e G035 stop-close con 0,5% del NAV.",
+    "status": "pending",
+    "timeframe": "H1",
+    "title": "Opening range Londra",
+    "variant": "short_leg"
+  },
+  "freeze": {
+    "grid": "stato-locale/gold/data/XAUUSD.npz",
+    "inputs": {
+      "stato-locale/gold/data/XAUUSD.npz": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "stato-locale/gold/data/manifest.json": "15f4d19934a27b188691eb5daab592c250e935806a5f1f9b0042ef1f6c77ad59",
+      "stato-locale/forex/fx-h1/EURUSD.csv.gz": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0",
+      "stato-locale/forex/fx-h1/GBPUSD.csv.gz": "f45c5cd9af07e792881e9b91ddec0631e93e1e2d7730b50bd1d8401ed656569f",
+      "stato-locale/forex/fx-h1/USDJPY.csv.gz": "cad62012d0f672a40419afe903ed9b12cef5e9ed840912cfc8e3c23fcb62c994",
+      "stato-locale/forex/data/vt.csv": "f248ffbb8200cf5c94b31eceec11fe5f01c1626fa3594b088a0ddca8122f5124",
+      "stato-locale/gold/data-m15/XAUUSD.npz": "5f6bba46749ec0796393e33b35e2dcbbeb1b677645d4a6a97e1627065bbc2b45",
+      "stato-locale/gold/data-m15/manifest.json": "ae9c8a0bd0a13cc63fcad2316403f40cf7a3a2572bfd99e3a038043016ef9ec6",
+      "stato-locale/gold/external/xagusd/XAGUSD.csv.gz": "904cf0bdd1c7cd1c8c9168e83868ad087859af77dc3916fb4818c21d4333dac4",
+      "stato-locale/gold/external/xagusd/manifest.json": "2cb2b74840078ff358cb182388fc98abc83beec638fec4a9f8b48c08ceb42bb0",
+      "stato-locale/gold/independent-silver-check.json": "d43e6c689f013d18b4479d4387163cb4d9dae7e19d0f0521455b6e29e36f7c0a"
+    },
+    "warmup_epoch": 1243814400,
+    "start": "2010-05-21",
+    "end": "2026-11-13",
+    "full_years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "coverage_missing_years": [],
+    "prefix_cutoff_epoch": 1372636800,
+    "development_until": "2016-12-31",
+    "selection_from": "2017-01-01",
+    "independent_historical_test": null,
+    "forward": "Primo intero anno solare successivo a un congelamento prospettico",
+    "version": "5f0b40d5ff8ab6441866",
+    "source_sha256": {
+      "engine.py": "5f7d64be3772823ebec03c4fed6e8978e46fd9a8de1ec0228d5151cec8ac5eb3",
+      "signals.py": "e7a292d7e3bb7a061f72d96bde88789ea3f4fd9e7ea78625c5131649f348f6bd",
+      "catalog.py": "416b04af8fa6c2a7ef2e3c70571c0162199fe09a8e33fb79e5310850e5fcb97c",
+      "next_batch.py": "1ecd1716dcb517a17dc71069a068b21635890bd0d2dcc56ca2f7e302590b466f",
+      "variants.py": "0b17ba6f3ddb6d06e140d8c0a0a3e430cda4f635ea7aa12c753922bb6e449df8",
+      "run_job.py": "173a64a03776b8b5ba04761965226005a77a2cc633227ad2ba2e496349d16f46",
+      "protocollo.json": "0a9bfd4cc9acaa255266cdd0c5c20f93cc01ebb8c0fcb7f15a2a54bf5d190512"
+    },
+    "numpy": "2.2.4",
+    "python": "3.13.5"
+  }
+}

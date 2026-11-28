@@ -1,0 +1,161 @@
+{
+ "room": "APEX",
+ "observed": "2026-11-27T10:11:49.335034+00:00",
+ "messages": 977,
+ "first": "2026-10-20T19:51:02+00:00",
+ "latest": "2026-11-27T09:04:52+00:00",
+ "classifications": {
+  "reply_or_forward": 723,
+  "inconsistent_levels": 6,
+  "complete": 137,
+  "no_direction": 74,
+  "direction_ambiguous": 10,
+  "no_recognized_symbol": 20,
+  "result_or_update": 1,
+  "entry_missing_or_ambiguous": 3,
+  "stop_missing_or_ambiguous": 1,
+  "service_or_other": 2
+ },
+ "candidates": 137,
+ "edited": 137,
+ "edit_delays": {
+  "1m_to_under_15m": 68,
+  "15m_to_under_24h": 25,
+  "under_1m": 44
+ },
+ "by_symbol": {
+  "XAUUSD": 137
+ },
+ "market": {
+  "window_minutes": 240,
+  "cohorts": {
+   "unedited": {
+    "signals": 0,
+    "price_sources": {},
+    "outcomes": {},
+    "priced_exits": 0,
+    "sum_r_low": null,
+    "sum_r_high": null,
+    "mean_r_low": null,
+    "mean_r_high": null
+   },
+   "after_last_edit": {
+    "signals": 137,
+    "price_sources": {
+     "none": 28,
+     "dukascopy": 34,
+     "histdata": 75
+    },
+    "outcomes": {
+     "no_start_prices": 28,
+     "tp1_first": 52,
+     "sl_first": 31,
+     "entry_unconfirmed": 4,
+     "ambiguous_entry_bar": 12,
+     "no_entry": 5,
+     "gap_before_entry": 4,
+     "gap_after_entry": 1
+    },
+    "priced_exits": 83,
+    "sum_r_low": -13.8778,
+    "sum_r_high": -4.9863,
+    "mean_r_low": -0.1672,
+    "mean_r_high": -0.0601
+   }
+  },
+  "by_source": {
+   "unedited": {},
+   "after_last_edit": {
+    "none": {
+     "signals": 28,
+     "price_sources": {
+      "none": 28
+     },
+     "outcomes": {
+      "no_start_prices": 28
+     },
+     "priced_exits": 0,
+     "sum_r_low": null,
+     "sum_r_high": null,
+     "mean_r_low": null,
+     "mean_r_high": null
+    },
+    "dukascopy": {
+     "signals": 34,
+     "price_sources": {
+      "dukascopy": 34
+     },
+     "outcomes": {
+      "tp1_first": 13,
+      "sl_first": 10,
+      "entry_unconfirmed": 1,
+      "ambiguous_entry_bar": 5,
+      "no_entry": 2,
+      "gap_before_entry": 3
+     },
+     "priced_exits": 23,
+     "sum_r_low": -7.0069,
+     "sum_r_high": -4.8179,
+     "mean_r_low": -0.3046,
+     "mean_r_high": -0.2095
+    },
+    "histdata": {
+     "signals": 75,
+     "price_sources": {
+      "histdata": 75
+     },
+     "outcomes": {
+      "ambiguous_entry_bar": 7,
+      "tp1_first": 39,
+      "sl_first": 21,
+      "no_entry": 3,
+      "gap_after_entry": 1,
+      "entry_unconfirmed": 3,
+      "gap_before_entry": 1
+     },
+     "priced_exits": 60,
+     "sum_r_low": -6.8709,
+     "sum_r_high": -0.1685,
+     "mean_r_low": -0.1145,
+     "mean_r_high": -0.0028
+    }
+   }
+  }
+ },
+ "ticks": {
+  "source": "HistData ASCII paired ticks",
+  "window_minutes": 240,
+  "cohorts": {
+   "unedited": {
+    "signals": 0,
+    "price_sources": {},
+    "outcomes": {},
+    "priced_exits": 0,
+    "sum_r_low": null,
+    "sum_r_high": null,
+    "mean_r_low": null,
+    "mean_r_high": null
+   },
+   "after_last_edit": {
+    "signals": 137,
+    "price_sources": {
+     "histdata": 75,
+     "none": 62
+    },
+    "outcomes": {
+     "tp1_first": 45,
+     "sl_first": 23,
+     "no_entry": 5,
+     "gap_before_entry": 1,
+     "gap_after_entry": 1,
+     "no_start_prices": 62
+    },
+    "priced_exits": 68,
+    "sum_r_low": -8.1867,
+    "sum_r_high": -6.6947,
+    "mean_r_low": -0.1204,
+    "mean_r_high": -0.0985
+   }
+  }
+ }
+}

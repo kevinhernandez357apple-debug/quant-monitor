@@ -1,0 +1,225 @@
+{
+  "sampling": "One ALFRED vintage requested per year on June 15. Compare previous 183 calendar days through 5 calendar days before the vintage to the current FRED data. This is a partial revision diagnostic and does not recover all historical daily releases.",
+  "snapshots": [
+    {
+      "date": "2004-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2004-06-15&cosd=2003-12-10&coed=2004-06-10",
+      "status": 404
+    },
+    {
+      "date": "2005-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2005-06-15&cosd=2004-12-09&coed=2005-06-10",
+      "status": 404
+    },
+    {
+      "date": "2006-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2006-06-15&cosd=2005-12-09&coed=2006-06-10",
+      "status": 200,
+      "sha256": "eae2639f81e2d9e9f96d71172703e5528c008b7dba5d78e8c47afbb8cbb72b7e",
+      "common": 125,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2007-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2007-06-15&cosd=2006-12-09&coed=2007-06-10",
+      "status": 200,
+      "sha256": "560bef27f98b56411ac523eaa7c85a68c5576a5ceba7ee46ba8b4a39137112c9",
+      "common": 125,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2008-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2008-06-15&cosd=2007-12-10&coed=2008-06-10",
+      "status": 200,
+      "sha256": "68ae63ba9b7fb777281396a410a0468d4f89d0be75da45a88ffd315b0c9d9127",
+      "common": 126,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2009-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2009-06-15&cosd=2008-12-09&coed=2009-06-10",
+      "status": 200,
+      "sha256": "9d34f3db34276cec8c7ea4210c6fbd6285f1a50182a12455d5e62f4a6e168a38",
+      "common": 126,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2010-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2010-06-15&cosd=2009-12-09&coed=2010-06-10",
+      "status": 200,
+      "sha256": "1977aaaf7209867523d8a3df3a37ada9f92481f3983aaf6638990cf00b0ce75f",
+      "common": 127,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2011-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2011-06-15&cosd=2010-12-09&coed=2011-06-10",
+      "status": 200,
+      "sha256": "25f1c98fb42b5f0a303baa1078268236f941300392ba1c6a45948adc1eae989a",
+      "common": 127,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2012-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2012-06-15&cosd=2011-12-10&coed=2012-06-10",
+      "status": 200,
+      "sha256": "2307f88b12cd8fb133da82e4bc63b93b9619635a7b000d96219f36305da7363a",
+      "common": 125,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2013-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2013-06-15&cosd=2012-12-09&coed=2013-06-10",
+      "status": 200,
+      "sha256": "33c0bfc89dedbf14bf57e95c8fab2fbf726a7ecf5069084fbe24afd0b9943a76",
+      "common": 125,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2014-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2014-06-15&cosd=2013-12-09&coed=2014-06-10",
+      "status": 200,
+      "sha256": "c834436bd980c4a0c14a94834306e522a4a98b27849d3efba10fdd7a0dd3c04b",
+      "common": 126,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2015-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2015-06-15&cosd=2014-12-09&coed=2015-06-10",
+      "status": 200,
+      "sha256": "71dc41a8c588437a070df4fd2c8e7e6780f181e2fb50ae4ff145ec726a237d34",
+      "common": 127,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2016-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2016-06-15&cosd=2015-12-10&coed=2016-06-10",
+      "status": 200,
+      "sha256": "640571e9859d7c60296b746fb5437392a93745c1f44d42a28edfb4a1d5be8857",
+      "common": 126,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2017-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2017-06-15&cosd=2016-12-09&coed=2017-06-10",
+      "status": 200,
+      "sha256": "9b1e286395bafb2c4f655cc3141afeb7be5d19aef8734ddc0f48fcfdecbe60f5",
+      "common": 125,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2018-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2018-06-15&cosd=2017-12-09&coed=2018-06-10",
+      "status": 200,
+      "sha256": "f8c531345fdcf587a642b623d534f71212176136386470426692c0294d6946e7",
+      "common": 124,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2019-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2019-06-15&cosd=2018-12-09&coed=2019-06-10",
+      "status": 200,
+      "sha256": "72445765b749dc3366924b518f18db52c524ee03d7974a36e999092561e9bb53",
+      "common": 125,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2020-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2020-06-15&cosd=2019-12-10&coed=2020-06-10",
+      "status": 200,
+      "sha256": "e2e67c9385453e255035ca87cee1bd508478298e08c1c92e1c0d5ed96a26760c",
+      "common": 126,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2021-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2021-06-15&cosd=2020-12-09&coed=2021-06-10",
+      "status": 200,
+      "sha256": "e07766f737f5d0a48bc8a13122c06351585a6f082677965597bc0d979a9ec09a",
+      "common": 127,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2022-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2022-06-15&cosd=2021-12-09&coed=2022-06-10",
+      "status": 200,
+      "sha256": "5318e01de24822baa2d03ae1d8987147cbb03b546f4887a18b9b3fb64610163e",
+      "common": 127,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2023-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2023-06-15&cosd=2022-12-09&coed=2023-06-10",
+      "status": 200,
+      "sha256": "37f01d362918684e622113cadccd14348919c9edf8795791d22ab506ad75546e",
+      "common": 126,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2024-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2024-06-15&cosd=2023-12-10&coed=2024-06-10",
+      "status": 200,
+      "sha256": "6175a89cc2368f6d3faebb17fb1464fc05efca4ebd39a0b29967925d750174e2",
+      "common": 125,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2025-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2025-06-15&cosd=2024-12-09&coed=2025-06-10",
+      "status": 200,
+      "sha256": "cd90f8bc008b8d0301986c2e519a92f2d9c156098738fc47b98946a653fe3bc1",
+      "common": 126,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    },
+    {
+      "date": "2026-06-15",
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=DFII10&vintage_date=2026-06-15&cosd=2025-12-09&coed=2026-06-10",
+      "status": 200,
+      "sha256": "4eb2de6c68ff6c375fe2c46c9d3fc3d6bf29e685bda6d8a75692d4275b99219d",
+      "common": 127,
+      "missing_in_snapshot": [],
+      "missing_in_current": [],
+      "changed": []
+    }
+  ]
+}

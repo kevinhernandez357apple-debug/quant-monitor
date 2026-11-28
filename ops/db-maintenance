@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+set -eu -o pipefail
+umask 077
+export PGHOST="/run/user/$(id -u)/quant-monitor-pg" PGPORT=55432
+pgbin="$HOME/.local/opt/quant-monitor-pg/usr/lib/postgresql/17/bin"
+backupdir="$HOME/.local/state/quant-monitor/backups"
+mkdir -p "$backupdir"
+case "${1:-}" in
+  backup)
+    database=${2:-quant_monitor}
+    case "$database" in quant_monitor|qm_titan|qm_aurum|qm_sniper|qm_apex|qm_ninja) ;; *) exit 2;; esac
+    temp=$(mktemp "$backupdir/.dump-XXXXXXXX")
+    trap 'rm -f "$temp"' EXIT
+    "$pgbin/pg_dump" --format=custom --file="$temp" "$database"
+    "$pgbin/pg_restore" --list "$temp" >/dev/null
+    target="$backupdir/${database}_$(date -u +%Y%m%dT%H%M%S%NZ).dump"
+    mv "$temp" "$target"
+    echo "$target"
+    ;;
+  verify)
+    test -r "$2"
+    scratch="qm_restore_$(date +%s)_$$"
+    "$pgbin/createdb" "$scratch"
+    trap '"$pgbin/dropdb" "$scratch"' EXIT
+    "$pgbin/pg_restore" --exit-on-error --single-transaction --dbname="$scratch" "$2"
+    if test "$("$pgbin/psql" -X -d "$scratch" -Atc "SELECT to_regclass('market_minutes') IS NOT NULL")" = t; then
+        "$pgbin/psql" -X -v ON_ERROR_STOP=1 -d "$scratch" -Atc "SELECT name FROM room; SELECT 'barre_dukascopy='||count(*) FROM market_minutes; SELECT 'barre_histdata='||count(*) FROM histdata_bid; SELECT 'file='||(SELECT count(*) FROM market_files)+count(*) FROM histdata_files"
+    else
+        "$pgbin/psql" -X -v ON_ERROR_STOP=1 -d "$scratch" -Atc "SELECT 'strategie='||count(*) FROM strategies; SELECT 'messaggi='||count(*) FROM messages; SELECT 'revisioni='||count(*) FROM revisions; SELECT 'notifiche='||count(*) FROM notifications; SELECT 'latenze='||count(*) FROM latency"
+    fi
+    ;;
+  scheduled)
+    for database in quant_monitor qm_titan qm_aurum qm_sniper qm_apex qm_ninja; do
+        if test "$("$pgbin/psql" -X -d postgres -Atc "SELECT EXISTS(SELECT 1 FROM pg_database WHERE datname='$database')")" = t; then
+            file=$("$0" backup "$database")
+            "$0" verify "$file"
+            find "$backupdir" -type f -name "${database}_*.dump" -mtime +14 -delete
+        fi
+    done
+    ;;
+  *) echo "Uso: db-maintenance backup | verify FILE | scheduled" >&2; exit 2;;
+esac

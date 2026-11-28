@@ -1,0 +1,17 @@
+{
+  "holdout": "riservato",
+  "completed": [
+    "trend-H1",
+    "trend-H4",
+    "breakout-H1",
+    "breakout-H4",
+    "reversion-H1",
+    "reversion-H4",
+    "relative_strength-H4"
+  ],
+  "configurations": 7,
+  "run_count": 56,
+  "prefix_checked": true,
+  "candidate": null,
+  "finished": true
+}

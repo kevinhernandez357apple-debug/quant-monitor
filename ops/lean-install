@@ -1,0 +1,60 @@
+#!/bin/bash
+# Native, unprivileged installation of the official LEAN launcher on Debian x86_64.
+set -euo pipefail
+script_dir="$(cd "$(dirname "$0")" && pwd)"
+umask 077
+[[ "$(uname -m)" == x86_64 && "$(uname -s)" == Linux ]] || { echo 'This bootstrap targets Linux x86_64.' >&2; exit 1; }
+runtime="${QM_LEAN_ROOT:-$HOME/.local/opt/quant-monitor-lean}"
+mkdir -p "$runtime"
+runtime="$(cd "$runtime" && pwd)"
+exec 9>"$runtime/install.lock"
+flock 9
+work="$(mktemp -d "$runtime/.install.XXXXXXXX")"
+trap 'rm -rf -- "$work"' EXIT
+
+revision=c1c7ef32ed2cbcf65c7b81ad73d7f70bce97a3fb
+if [[ ! -e "$runtime/source" ]]; then
+    git init -q "$work/source"
+    git -C "$work/source" remote add origin https://github.com/QuantConnect/Lean.git
+    git -C "$work/source" fetch --depth=1 origin "$revision"
+    git -C "$work/source" checkout -q --detach FETCH_HEAD
+    mv "$work/source" "$runtime/source"
+fi
+[[ "$(git -C "$runtime/source" rev-parse HEAD)" == "$revision" ]] || { echo 'Existing LEAN source differs from pinned revision.' >&2; exit 1; }
+# The pinned launcher leaves the GIL wrapper eligible for finalization during
+# PythonEngine.Shutdown. Apply only the audited teardown change, never trade logic.
+if git -C "$runtime/source" diff --quiet HEAD --; then
+    git -C "$runtime/source" apply "$script_dir/lean-python-shutdown.patch"
+elif ! git -C "$runtime/source" diff HEAD -- | cmp -s - "$script_dir/lean-python-shutdown.patch"; then
+    echo 'LEAN checkout has other tracked changes; keep it and select a fresh QM_LEAN_ROOT.' >&2; exit 1
+fi
+
+if [[ ! -e "$runtime/dotnet" ]]; then
+    curl --fail --location --silent --show-error --retry 3 -o "$work/sdk.tgz" \
+        https://dotnetcli.blob.core.windows.net/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-linux-x64.tar.gz
+    (cd "$work" && echo '577d0eb17fec33d029104c5c63a1ab0accc3e28776274abef2218dbac5af18d2109b5406d26b31d76f5c245215e3ba0926a94c20246c672c41847c9e1eb1dc50  sdk.tgz' | sha512sum -c -)
+    mkdir "$work/sdk"
+    tar -xzf "$work/sdk.tgz" -C "$work/sdk"
+    mv "$work/sdk" "$runtime/dotnet"
+fi
+export DOTNET_ROOT="$runtime/dotnet" DOTNET_NOLOGO=1 DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_PROCESSOR_COUNT=4
+[[ "$("$DOTNET_ROOT/dotnet" --version)" == 10.0.404 ]] || { echo 'Expected .NET SDK 10.0.404.' >&2; exit 1; }
+
+# Match the CPython 3.11 ABI in the upstream LEAN image; leave Debian Python intact.
+if [[ ! -e "$runtime/python311" ]]; then
+    curl --fail --location --silent --show-error --retry 3 -o "$work/python.tgz" \
+        'https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.11.18%2B20261124-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz'
+    (cd "$work" && echo 'd873f435e58d396a18858d4f52a335f1abe8cea385cb9d411ec511f958249d54  python.tgz' | sha256sum -c -)
+    mkdir "$work/python"
+    tar -xzf "$work/python.tgz" -C "$work/python" --strip-components=1
+    mv "$work/python" "$runtime/python311"
+fi
+[[ "$("$runtime/python311/bin/python3" -V)" == 'Python 3.11.18' ]] || { echo 'Expected Python 3.11.18.' >&2; exit 1; }
+"$runtime/python311/bin/python3" -m pip install --disable-pip-version-check --no-input \
+    numpy==1.26.4 pandas==2.2.3 pytz==2025.2 python-dateutil==4.0.0 tzdata==2026.6
+"$DOTNET_ROOT/dotnet" build "$runtime/source/Launcher/QuantConnect.Lean.Launcher.csproj" -c Release \
+    --nologo -m:3 -p:RunAnalyzers=false -p:UseSharedCompilation=false \
+    --source https://api.nuget.org/v3/index.json --source "$runtime/source/LocalPackages" >"$runtime/build.log" 2>&1 || {
+    tail -25 "$runtime/build.log" >&2; exit 1;
+}
+echo "Installed LEAN $revision at $runtime"

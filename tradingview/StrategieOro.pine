@@ -1,0 +1,128 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}} | {{ticker}} | quantità {{strategy.order.contracts}} | prezzo simulato {{strategy.order.price}}
+strategy("Quant Monitor · Quattro strategie XAU/USD", shorttitle = "QM Oro", overlay = true,
+     initial_capital = 10000, currency = currency.USD, pyramiding = 0,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.25,
+     margin_long = 100, margin_short = 100, slippage = 0,
+     process_orders_on_close = false, calc_on_order_fills = false, calc_on_every_tick = false)
+
+const string MOM = "Momentum a 126 sedute"
+const string MA = "Medie a 20 e 100 sedute"
+const string ORB = "Rottura della prima ora di Londra"
+const string MR = "Rientro nelle bande intraday"
+const string LONDON = "Europe/London"
+string mode = input.string(MOM, "Regola", options = [MOM, MA, ORB, MR])
+int start = input.time(timestamp("01 Jan 2017 00:00 +0000"), "Inizio ordini")
+if barstate.isfirst and (ticker.standard(syminfo.tickerid) != "OANDA:XAUUSD" or not timeframe.isminutes or timeframe.multiplier != 15 or not chart.is_standard)
+    runtime.error("Seleziona OANDA:XAUUSD, 15 minuti e candele standard.")
+if barstate.isfirst and syminfo.pointvalue != 1
+    runtime.error("Il modello richiede un contratto del simulatore pari a un'oncia.")
+
+// Prezzi e commissione del grafico. Lo spread storico bid/ask e il finanziamento
+// overnight sono modellati nel simulatore Python che accompagna lo studio.
+int weekday = dayofweek(time, LONDON)
+int clockMinute = 60 * hour(time, LONDON) + minute(time, LONDON)
+int monthKey = year(time, LONDON) * 100 + month(time, LONDON)
+int dayKey = monthKey * 100 + dayofmonth(time, LONDON)
+bool live = time >= start
+bool entryWindow = clockMinute >= 540 and clockMinute <= 705
+var array<float> daily = array.new<float>()
+var array<float> recent = array.new<float>()
+var int lastMonth = na
+var int lastDay = na
+var int openingBars = 0
+var float openingHigh = na
+var float openingLow = na
+var bool orbUsed = false
+var bool mrUsed = false
+var int mrSide = 0
+var int previousZone = na
+int target = na
+float distance = na
+
+if barstate.isconfirmed and weekday >= dayofweek.monday and weekday <= dayofweek.friday
+    if na(lastDay) or dayKey != lastDay
+        if (mode == ORB and orbUsed) or (mode == MR and mrSide != 0)
+            target := 0
+        lastDay := dayKey
+        openingBars := 0
+        openingHigh := na
+        openingLow := na
+        orbUsed := false
+        mrUsed := false
+        mrSide := 0
+
+    // Le rilevazioni delle 16:00 vengono accumulate anche prima della data d'inizio.
+    if clockMinute == 945 and (mode == MOM or mode == MA)
+        array.push(daily, close)
+        if array.size(daily) > 127
+            array.shift(daily)
+        int n = array.size(daily)
+        if live and mode == MOM and n == 127 and (na(lastMonth) or monthKey != lastMonth)
+            target := close > array.first(daily) ? 1 : 0
+            lastMonth := monthKey
+        if live and mode == MA and n >= 100
+            float fast = array.avg(array.slice(daily, n - 20, n))
+            float slow = array.avg(array.slice(daily, n - 100, n))
+            target := fast > slow ? 1 : fast < slow ? -1 : 0
+
+    if mode == ORB
+        if clockMinute == 480 or clockMinute == 495 or clockMinute == 510 or clockMinute == 525
+            openingBars += 1
+            openingHigh := na(openingHigh) ? high : math.max(openingHigh, high)
+            openingLow := na(openingLow) ? low : math.min(openingLow, low)
+        if live and entryWindow and not orbUsed and openingBars == 4 and openingHigh > openingLow
+            int direction = close > openingHigh ? 1 : close < openingLow ? -1 : 0
+            if direction != 0
+                target := direction
+                distance := openingHigh - openingLow
+                orbUsed := true
+
+    if mode == MR
+        if array.size(recent) == 20
+            float mean = array.avg(recent)
+            float width = 2 * array.stdev(recent, true)
+            int zone = close > mean + width ? 1 : close < mean - width ? -1 : 0
+            if live and mrSide != 0 and mrSide * (close - mean) >= 0
+                target := 0
+                mrSide := 0
+            else if live and entryWindow and not mrUsed and na(target) and not na(previousZone) and previousZone != 0 and zone == 0 and width > 0
+                mrSide := -previousZone
+                target := mrSide
+                distance := width
+                mrUsed := true
+            previousZone := zone
+            array.shift(recent)
+        array.push(recent, close)
+
+    if live and clockMinute >= 945 and (mode == ORB or mode == MR)
+        target := 0
+        orbUsed := false
+        mrSide := 0
+
+float equity = strategy.equity - math.abs(strategy.position_size) * 0.25
+if strategy.position_size < 0 and math.abs(strategy.position_size) * close >= equity
+    target := 0
+int directionHeld = int(math.sign(strategy.position_size))
+int riskTicks = na(distance) ? na : math.max(1, math.round(distance / syminfo.mintick))
+float budgetQty = math.floor(0.85 * equity / close)
+float ounces = na(distance) ? budgetQty : math.min(budgetQty, math.floor(0.0075 * equity / distance))
+float qty = math.floor(ounces / syminfo.mincontract) * syminfo.mincontract
+
+if not na(target) and target != directionHeld
+    if target == 1 and qty > 0
+        strategy.cancel("SL Short")
+        strategy.entry("Long", strategy.long, qty = qty, alert_message = "BUY | ingresso long")
+        if not na(riskTicks)
+            strategy.exit("SL Long", "Long", loss = riskTicks, alert_message = "STOP | uscita long")
+    else if target == -1 and qty > 0
+        strategy.cancel("SL Long")
+        strategy.entry("Short", strategy.short, qty = qty, alert_message = "SELL | ingresso short")
+        if not na(riskTicks)
+            strategy.exit("SL Short", "Short", loss = riskTicks, alert_message = "STOP | uscita short")
+    else if directionHeld == 1
+        strategy.cancel("SL Long")
+        strategy.close("Long", alert_message = "USCITA | chiusura long")
+    else if directionHeld == -1
+        strategy.cancel("SL Short")
+        strategy.close("Short", alert_message = "USCITA | chiusura short")

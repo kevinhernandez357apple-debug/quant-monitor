@@ -1,0 +1,167 @@
+{
+  "n": 118,
+  "first": "2017-01",
+  "last": "2026-10",
+  "block": 6,
+  "reps": 5000,
+  "seed": 20261127,
+  "selected": "NUCLEO",
+  "models": {
+    "NUCLEO": {
+      "relative_annual_pct": -1.5990684500302506,
+      "lower_pct": -3.365121191109026,
+      "upper_pct": 0.26678660488808004,
+      "p_adjusted": 0.9982003599280144
+    },
+    "MOM126": {
+      "relative_annual_pct": -2.991783204355492,
+      "lower_pct": -6.686095078136584,
+      "upper_pct": 0.6700180260358167,
+      "p_adjusted": 1.0
+    },
+    "X50_200": {
+      "relative_annual_pct": -2.846065373491818,
+      "lower_pct": -6.252159522402288,
+      "upper_pct": 0.4335006446292577,
+      "p_adjusted": 1.0
+    },
+    "MISTO": {
+      "relative_annual_pct": -2.6903637753859,
+      "lower_pct": -5.951334351950903,
+      "upper_pct": 0.7236614969050099,
+      "p_adjusted": 1.0
+    },
+    "SMA200": {
+      "relative_annual_pct": -2.8815784608365194,
+      "lower_pct": -6.71591165741666,
+      "upper_pct": 1.0936519486591365,
+      "p_adjusted": 1.0
+    },
+    "VOTO": {
+      "relative_annual_pct": -3.2880182203229102,
+      "lower_pct": -6.74902167027701,
+      "upper_pct": 0.442351491917714,
+      "p_adjusted": 1.0
+    },
+    "MOM252": {
+      "relative_annual_pct": -2.9018525884987527,
+      "lower_pct": -6.116974850084827,
+      "upper_pct": -0.19225037493991604,
+      "p_adjusted": 1.0
+    },
+    "SEMIVOTO": {
+      "relative_annual_pct": -3.447631486007325,
+      "lower_pct": -6.998609748569012,
+      "upper_pct": 0.42257802157479096,
+      "p_adjusted": 1.0
+    },
+    "MOM63": {
+      "relative_annual_pct": -1.7319123173411104,
+      "lower_pct": -5.414448974324443,
+      "upper_pct": 2.3670035264953064,
+      "p_adjusted": 0.9986002799440112
+    },
+    "DON120_60": {
+      "relative_annual_pct": -3.6309317319494454,
+      "lower_pct": -7.4294177773112855,
+      "upper_pct": 0.41028695827348677,
+      "p_adjusted": 1.0
+    },
+    "X20_100": {
+      "relative_annual_pct": -1.5652449482482074,
+      "lower_pct": -5.72956319690387,
+      "upper_pct": 3.1853013947585476,
+      "p_adjusted": 0.9982003599280144
+    },
+    "DON55_20": {
+      "relative_annual_pct": -5.567951398547664,
+      "lower_pct": -10.794501540489575,
+      "upper_pct": 0.3906739803205792,
+      "p_adjusted": 1.0
+    },
+    "SMA100": {
+      "relative_annual_pct": -2.110771514129931,
+      "lower_pct": -5.66449153995493,
+      "upper_pct": 1.8850849044787858,
+      "p_adjusted": 0.9994001199760048
+    },
+    "SMA50": {
+      "relative_annual_pct": -3.1366128181765514,
+      "lower_pct": -7.742736813504317,
+      "upper_pct": 2.535556872751669,
+      "p_adjusted": 1.0
+    },
+    "DON20_10": {
+      "relative_annual_pct": -5.62056096270909,
+      "lower_pct": -12.454060982222073,
+      "upper_pct": 1.8617808399668023,
+      "p_adjusted": 1.0
+    },
+    "BANDA15": {
+      "relative_annual_pct": -7.979764911101205,
+      "lower_pct": -15.729807131859458,
+      "upper_pct": 0.03447388095603296,
+      "p_adjusted": 1.0
+    },
+    "VOL_REG": {
+      "relative_annual_pct": -6.952739593910389,
+      "lower_pct": -11.549333295194046,
+      "upper_pct": -2.273254993618583,
+      "p_adjusted": 1.0
+    },
+    "BANDA20_REG": {
+      "relative_annual_pct": -8.776892928298071,
+      "lower_pct": -17.208327758228645,
+      "upper_pct": 0.38755296376545456,
+      "p_adjusted": 1.0
+    },
+    "SPRING20": {
+      "relative_annual_pct": -10.886591892026864,
+      "lower_pct": -18.75462234694632,
+      "upper_pct": -2.551823091894222,
+      "p_adjusted": 1.0
+    },
+    "RSI2_REG": {
+      "relative_annual_pct": -9.249509948191426,
+      "lower_pct": -15.720920151354516,
+      "upper_pct": -2.175448187546985,
+      "p_adjusted": 1.0
+    },
+    "RSI2": {
+      "relative_annual_pct": -8.913663213962822,
+      "lower_pct": -14.610490274801542,
+      "upper_pct": -2.9259052827097314,
+      "p_adjusted": 1.0
+    },
+    "GENAGO": {
+      "relative_annual_pct": -7.582475148847714,
+      "lower_pct": -15.23064563534469,
+      "upper_pct": 1.3244844031029277,
+      "p_adjusted": 1.0
+    },
+    "ORB60": {
+      "relative_annual_pct": -13.748106925932563,
+      "lower_pct": -22.453386585261562,
+      "upper_pct": -3.5406132640657013,
+      "p_adjusted": 1.0
+    },
+    "ORB60_REG": {
+      "relative_annual_pct": -14.916070834231974,
+      "lower_pct": -23.198933981454772,
+      "upper_pct": -5.700384934947615,
+      "p_adjusted": 1.0
+    },
+    "NOTTE": {
+      "relative_annual_pct": -5.845516845614564,
+      "lower_pct": -12.564712960980104,
+      "upper_pct": 1.9023528153468232,
+      "p_adjusted": 1.0
+    },
+    "ORB30": {
+      "relative_annual_pct": -13.1276880002239,
+      "lower_pct": -21.298827394067878,
+      "upper_pct": -3.666622790904701,
+      "p_adjusted": 1.0
+    }
+  }
+}

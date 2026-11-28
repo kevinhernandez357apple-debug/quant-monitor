@@ -1,0 +1,232 @@
+{
+  "source": "https://www.oanda.com/bvi-en/cfds/financing-costs/",
+  "source_sha256": "d15d5b5078aac4d4c1e30fa66498d0e8742b1974db9272f0b9dc024739f2032b",
+  "methodology": "Sulle stesse posizioni archiviate nello scenario base con versamenti, si applicano gli importi definitivi OANDA BVI per 10 once al rollover. Segno positivo = credito. Le cifre pubblicate incorporano i giorni di regolamento e l’arrotondamento del widget. Il confronto conta solo i rollover osservabili prima dell’ultimo tick e misura l’effetto diretto sulle quantità congelate, senza risimulare margine o riallocazioni.",
+  "results": [
+    {
+      "config": "G074-01-LF",
+      "job": "c8d29f68a4126b3a501121f5",
+      "ledger_sha256": "23f791ecf24c53f7c67b9d52f01a971b2c4c4eaae8b797c56749dadaf7475982",
+      "strategy": {
+        "first": "2025-11-28",
+        "last": "2026-11-12",
+        "by_year": {
+          "2025": {
+            "official_cashflow": -1139.9259999999997,
+            "modeled_cashflow": -924.2802275342466,
+            "calendar_days": 34,
+            "days_position_held": 34,
+            "dates_with_financing": 21
+          },
+          "2026": {
+            "official_cashflow": -9325.207999999997,
+            "modeled_cashflow": -8710.777017328768,
+            "calendar_days": 316,
+            "days_position_held": 316,
+            "dates_with_financing": 215
+          }
+        }
+      },
+      "pac": {
+        "first": "2025-11-28",
+        "last": "2026-11-12",
+        "by_year": {
+          "2025": {
+            "official_cashflow": -1090.364,
+            "modeled_cashflow": -884.0941306849315,
+            "calendar_days": 34,
+            "days_position_held": 34,
+            "dates_with_financing": 21
+          },
+          "2026": {
+            "official_cashflow": -9136.291999999998,
+            "modeled_cashflow": -8537.089358630137,
+            "calendar_days": 316,
+            "days_position_held": 316,
+            "dates_with_financing": 215
+          }
+        }
+      }
+    },
+    {
+      "config": "G077-01-LF",
+      "job": "bc45815a61da06e2bc0bca63",
+      "ledger_sha256": "51f49e66448aac5bd37789483b4b0c5b7ef002b4815187972826e024fe5e5bbe",
+      "strategy": {
+        "first": "2025-11-28",
+        "last": "2026-11-12",
+        "by_year": {
+          "2025": {
+            "official_cashflow": -1065.5829999999999,
+            "modeled_cashflow": -864.0010822602738,
+            "calendar_days": 34,
+            "days_position_held": 34,
+            "dates_with_financing": 21
+          },
+          "2026": {
+            "official_cashflow": -5224.994999999998,
+            "modeled_cashflow": -4854.2137533561645,
+            "calendar_days": 316,
+            "days_position_held": 181,
+            "dates_with_financing": 215
+          }
+        }
+      },
+      "pac": {
+        "first": "2025-11-28",
+        "last": "2026-11-12",
+        "by_year": {
+          "2025": {
+            "official_cashflow": -1090.364,
+            "modeled_cashflow": -884.0941306849315,
+            "calendar_days": 34,
+            "days_position_held": 34,
+            "dates_with_financing": 21
+          },
+          "2026": {
+            "official_cashflow": -9136.291999999998,
+            "modeled_cashflow": -8537.089358630137,
+            "calendar_days": 316,
+            "days_position_held": 316,
+            "dates_with_financing": 215
+          }
+        }
+      }
+    },
+    {
+      "config": "G002-01-LF",
+      "job": "f50d1ecf36e5207f1826b37a",
+      "ledger_sha256": "9c90d9aa628bf880ea709bcf25bd51b66f054df506588a599f1c1a9832042d6c",
+      "strategy": {
+        "first": "2025-11-28",
+        "last": "2026-11-12",
+        "by_year": {
+          "2025": {
+            "official_cashflow": -1075.454,
+            "modeled_cashflow": -872.1052199315068,
+            "calendar_days": 34,
+            "days_position_held": 34,
+            "dates_with_financing": 21
+          },
+          "2026": {
+            "official_cashflow": -4223.717999999999,
+            "modeled_cashflow": -3876.0502787671244,
+            "calendar_days": 316,
+            "days_position_held": 142,
+            "dates_with_financing": 215
+          }
+        }
+      },
+      "pac": {
+        "first": "2025-11-28",
+        "last": "2026-11-12",
+        "by_year": {
+          "2025": {
+            "official_cashflow": -1090.364,
+            "modeled_cashflow": -884.0941306849315,
+            "calendar_days": 34,
+            "days_position_held": 34,
+            "dates_with_financing": 21
+          },
+          "2026": {
+            "official_cashflow": -9136.291999999998,
+            "modeled_cashflow": -8537.089358630137,
+            "calendar_days": 316,
+            "days_position_held": 316,
+            "dates_with_financing": 215
+          }
+        }
+      }
+    },
+    {
+      "config": "G088-01-LF",
+      "job": "1e958480a509f0503781bb25",
+      "ledger_sha256": "249281a771588ee8bf45e9be56af87407a1895d1d5df4634aa66eac2cf67dcda",
+      "strategy": {
+        "first": "2025-11-28",
+        "last": "2026-11-12",
+        "by_year": {
+          "2025": {
+            "official_cashflow": -1135.4129999999998,
+            "modeled_cashflow": -920.6963417123288,
+            "calendar_days": 34,
+            "days_position_held": 34,
+            "dates_with_financing": 21
+          },
+          "2026": {
+            "official_cashflow": -5924.881,
+            "modeled_cashflow": -5517.5031780137,
+            "calendar_days": 316,
+            "days_position_held": 194,
+            "dates_with_financing": 215
+          }
+        }
+      },
+      "pac": {
+        "first": "2025-11-28",
+        "last": "2026-11-12",
+        "by_year": {
+          "2025": {
+            "official_cashflow": -1090.364,
+            "modeled_cashflow": -884.0941306849315,
+            "calendar_days": 34,
+            "days_position_held": 34,
+            "dates_with_financing": 21
+          },
+          "2026": {
+            "official_cashflow": -9136.291999999998,
+            "modeled_cashflow": -8537.089358630137,
+            "calendar_days": 316,
+            "days_position_held": 316,
+            "dates_with_financing": 215
+          }
+        }
+      }
+    },
+    {
+      "config": "G096-01-LF",
+      "job": "5e07636c6dc7d91a3d2f1591",
+      "ledger_sha256": "54e1e6e822f4760f43743129f8ab21f796d6fc28352e5da2b768f4bf46177a40",
+      "strategy": {
+        "first": "2025-11-28",
+        "last": "2026-11-12",
+        "by_year": {
+          "2025": {
+            "official_cashflow": -1056.473,
+            "modeled_cashflow": -856.7396060273971,
+            "calendar_days": 34,
+            "days_position_held": 34,
+            "dates_with_financing": 21
+          },
+          "2026": {
+            "official_cashflow": -8772.441000000003,
+            "modeled_cashflow": -8195.88052760274,
+            "calendar_days": 316,
+            "days_position_held": 316,
+            "dates_with_financing": 215
+          }
+        }
+      },
+      "pac": {
+        "first": "2025-11-28",
+        "last": "2026-11-12",
+        "by_year": {
+          "2025": {
+            "official_cashflow": -1090.364,
+            "modeled_cashflow": -884.0941306849315,
+            "calendar_days": 34,
+            "days_position_held": 34,
+            "dates_with_financing": 21
+          },
+          "2026": {
+            "official_cashflow": -9136.291999999998,
+            "modeled_cashflow": -8537.089358630137,
+            "calendar_days": 316,
+            "days_position_held": 316,
+            "dates_with_financing": 215
+          }
+        }
+      }
+    }
+  ]
+}

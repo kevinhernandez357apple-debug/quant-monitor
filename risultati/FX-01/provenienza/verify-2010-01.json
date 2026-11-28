@@ -1,0 +1,29 @@
+{
+ "EURUSD": {
+  "source_zip_sha256": "7a523f7539b72ef5262f4521f5fca82b0e0e963f0d648b54730fcc6d3f7616ef",
+  "source_csv_sha256": "a393b07a1783552985ea782d86c0de8aac9566eb893042d19c40fa16df0f7811",
+  "ticks": 257305,
+  "minutes": 27612,
+  "hours": 488,
+  "minute_rejections": 0,
+  "checked_price_fields": 3904
+ },
+ "GBPUSD": {
+  "source_zip_sha256": "20824703d973d476f3a23d9960170d0a734fa687d480fff8412c2c12bb220f8c",
+  "source_csv_sha256": "1443d35bab1b5e98b0ef2640c5b4e98f0c96c9ae087f1e296f9ecde287903bc8",
+  "ticks": 538516,
+  "minutes": 28147,
+  "hours": 489,
+  "minute_rejections": 0,
+  "checked_price_fields": 3912
+ },
+ "USDJPY": {
+  "source_zip_sha256": "cc12d83d722eca83208cbd286381b7fac5c04707ecd2d640c14cb01bba650cd0",
+  "source_csv_sha256": "4a459fd21f80fad5143d434b2b982771b3207d0d220038f8be4d0c857db5a1ea",
+  "ticks": 197224,
+  "minutes": 26412,
+  "hours": 487,
+  "minute_rejections": 0,
+  "checked_price_fields": 3896
+ }
+}

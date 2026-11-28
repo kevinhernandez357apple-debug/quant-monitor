@@ -1,0 +1,22 @@
+[Unit]
+Description=Quant Monitor ricerca GOLD-01 su XAU/USD
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Documenti/ChatGPT/Trade X
+ExecStart=/usr/bin/python3 -m lean.gold.coordinator serve
+Restart=on-failure
+RestartSec=12
+KillMode=control-group
+TimeoutStopSec=25
+Nice=10
+CPUQuota=100%
+MemoryHigh=2G
+MemoryMax=3G
+TasksMax=32
+UMask=0077
+NoNewPrivileges=true
+Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

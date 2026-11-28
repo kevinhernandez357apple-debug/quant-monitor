@@ -1,0 +1,70 @@
+{
+  "NUCLEO": {
+    "spot": {
+      "saldo": 35996.942839999996,
+      "rollover": 0.0,
+      "twr": 6.72282302474676,
+      "dd": 20.348107621245493,
+      "eventi_verificati": 60,
+      "mesi_verificati": 60
+    },
+    "spot_caro": {
+      "saldo": 35975.37796299999,
+      "rollover": 0.0,
+      "twr": 6.685325762036998,
+      "dd": 20.36914468879072,
+      "eventi_verificati": 60,
+      "mesi_verificati": 60
+    },
+    "rolling": {
+      "saldo": 33701.97733771722,
+      "rollover": 2087.9091172827902,
+      "twr": 4.166629201508876,
+      "dd": 22.231668697341167,
+      "eventi_verificati": 842,
+      "mesi_verificati": 60
+    },
+    "rolling_caro": {
+      "saldo": 31576.079057962135,
+      "rollover": 3995.5412720378636,
+      "twr": 1.6341402569869379,
+      "dd": 24.091073543470888,
+      "eventi_verificati": 960,
+      "mesi_verificati": 60
+    }
+  },
+  "NOTTE": {
+    "spot": {
+      "saldo": 31837.660645000065,
+      "rollover": 0.0,
+      "twr": -0.2534829934722316,
+      "dd": 15.940167074352896,
+      "eventi_verificati": 2082,
+      "mesi_verificati": 60
+    },
+    "spot_caro": {
+      "saldo": 28007.78433600008,
+      "rollover": 0.0,
+      "twr": -5.775686918777745,
+      "dd": 33.057997265671034,
+      "eventi_verificati": 2082,
+      "mesi_verificati": 60
+    },
+    "rolling": {
+      "saldo": 30468.79200432495,
+      "rollover": 1280.3611366752334,
+      "twr": -1.9805849676784004,
+      "dd": 19.914310128325717,
+      "eventi_verificati": 2812,
+      "mesi_verificati": 60
+    },
+    "rolling_caro": {
+      "saldo": 25770.609251877217,
+      "rollover": 2273.2540391227426,
+      "twr": -9.008598489249653,
+      "dd": 42.633567656534964,
+      "eventi_verificati": 3002,
+      "mesi_verificati": 60
+    }
+  }
+}

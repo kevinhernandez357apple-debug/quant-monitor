@@ -1,0 +1,573 @@
+{
+  "A": {
+    "PAC": {
+      "rolling": {
+        "saldo": 64372.13272651798,
+        "twr": 18.464970123830838,
+        "dd": 34.662770984654564
+      },
+      "rolling_caro": {
+        "saldo": 57962.00683794581,
+        "twr": 14.894063220985517,
+        "dd": 35.84956959382824
+      }
+    },
+    "MOM126_LS": {
+      "rolling": {
+        "ordini": 1692,
+        "rollover_verificati": 1801,
+        "margin_calls": 1,
+        "saldo": 52659.914489653405,
+        "dd": 34.13148924678463,
+        "twr": 11.986199167555577,
+        "inventario_finale_millesimi": 37115
+      },
+      "rolling_caro": {
+        "ordini": 1730,
+        "rollover_verificati": 1801,
+        "margin_calls": 1,
+        "saldo": 48031.14735830511,
+        "dd": 35.60834375036714,
+        "twr": 8.740515114672915,
+        "inventario_finale_millesimi": 33857
+      }
+    },
+    "MA200_LS": {
+      "rolling": {
+        "ordini": 1731,
+        "rollover_verificati": 1893,
+        "margin_calls": 2,
+        "saldo": 49161.14972485839,
+        "dd": 36.769999838880416,
+        "twr": 7.284622601682102,
+        "inventario_finale_millesimi": 34649
+      },
+      "rolling_caro": {
+        "ordini": 1780,
+        "rollover_verificati": 1893,
+        "margin_calls": 2,
+        "saldo": 44440.38390870389,
+        "dd": 39.15840307429276,
+        "twr": 3.652076730015921,
+        "inventario_finale_millesimi": 31326
+      }
+    },
+    "UNANIME_LS": {
+      "rolling": {
+        "ordini": 1253,
+        "rollover_verificati": 1250,
+        "margin_calls": 1,
+        "saldo": 45641.71501132631,
+        "dd": 41.90182355775796,
+        "twr": 9.299744264333617,
+        "inventario_finale_millesimi": 32168
+      },
+      "rolling_caro": {
+        "ordini": 1270,
+        "rollover_verificati": 1250,
+        "margin_calls": 1,
+        "saldo": 42658.23473235068,
+        "dd": 42.84078647415755,
+        "twr": 7.06866674540948,
+        "inventario_finale_millesimi": 30070
+      }
+    },
+    "CAN55_20_LS": {
+      "rolling": {
+        "ordini": 919,
+        "rollover_verificati": 1088,
+        "margin_calls": 0,
+        "saldo": 35433.47758181308,
+        "dd": 37.62818850254747,
+        "twr": -1.0267804368662152,
+        "inventario_finale_millesimi": 24973
+      },
+      "rolling_caro": {
+        "ordini": 941,
+        "rollover_verificati": 1088,
+        "margin_calls": 0,
+        "saldo": 33455.12344922708,
+        "dd": 38.78180352899388,
+        "twr": -2.944936991578775,
+        "inventario_finale_millesimi": 23582
+      }
+    },
+    "Z20_LS": {
+      "rolling": {
+        "ordini": 467,
+        "rollover_verificati": 904,
+        "margin_calls": 0,
+        "saldo": 37155.29741650157,
+        "dd": 30.142952154807258,
+        "twr": -1.2870046603973657,
+        "inventario_finale_millesimi": 0
+      },
+      "rolling_caro": {
+        "ordini": 482,
+        "rollover_verificati": 904,
+        "margin_calls": 0,
+        "saldo": 34897.95957841322,
+        "dd": 34.54882234890684,
+        "twr": -3.4619644573165576,
+        "inventario_finale_millesimi": 0
+      }
+    }
+  },
+  "B": {
+    "PAC": {
+      "rolling": {
+        "saldo": 27999.21494243614,
+        "twr": -6.318338962781896,
+        "dd": 51.998060972691285
+      },
+      "rolling_caro": {
+        "saldo": 25799.872385251012,
+        "twr": -9.112709344931037,
+        "dd": 57.79761125882858
+      }
+    },
+    "MOM126_LS": {
+      "rolling": {
+        "ordini": 650,
+        "rollover_verificati": 1971,
+        "margin_calls": 0,
+        "saldo": 38714.367458029905,
+        "dd": 30.821206593671803,
+        "twr": 3.453073190846794,
+        "inventario_finale_millesimi": -32756
+      },
+      "rolling_caro": {
+        "ordini": 802,
+        "rollover_verificati": 1971,
+        "margin_calls": 0,
+        "saldo": 35200.26142204505,
+        "dd": 34.05248934184777,
+        "twr": 0.3195729208661439,
+        "inventario_finale_millesimi": -29847
+      }
+    },
+    "MA200_LS": {
+      "rolling": {
+        "ordini": 698,
+        "rollover_verificati": 1971,
+        "margin_calls": 0,
+        "saldo": 32397.801738752238,
+        "dd": 44.735791728974114,
+        "twr": -3.0196817786716283,
+        "inventario_finale_millesimi": -27411
+      },
+      "rolling_caro": {
+        "ordini": 839,
+        "rollover_verificati": 1971,
+        "margin_calls": 0,
+        "saldo": 29519.538313457946,
+        "dd": 52.27714273922448,
+        "twr": -6.157801193530689,
+        "inventario_finale_millesimi": -25030
+      }
+    },
+    "UNANIME_LS": {
+      "rolling": {
+        "ordini": 349,
+        "rollover_verificati": 1190,
+        "margin_calls": 0,
+        "saldo": 30748.082074291822,
+        "dd": 32.23646770897174,
+        "twr": -2.7970157102405167,
+        "inventario_finale_millesimi": 0
+      },
+      "rolling_caro": {
+        "ordini": 450,
+        "rollover_verificati": 1190,
+        "margin_calls": 0,
+        "saldo": 29143.895525602908,
+        "dd": 38.22717049915566,
+        "twr": -4.626946346685798,
+        "inventario_finale_millesimi": 0
+      }
+    },
+    "CAN55_20_LS": {
+      "rolling": {
+        "ordini": 438,
+        "rollover_verificati": 1189,
+        "margin_calls": 0,
+        "saldo": 28662.544115925444,
+        "dd": 48.3571386939874,
+        "twr": -6.10670512017542,
+        "inventario_finale_millesimi": -24251
+      },
+      "rolling_caro": {
+        "ordini": 490,
+        "rollover_verificati": 1189,
+        "margin_calls": 0,
+        "saldo": 27061.255953122698,
+        "dd": 51.6783740527013,
+        "twr": -7.942342498026121,
+        "inventario_finale_millesimi": -22945
+      }
+    },
+    "Z20_LS": {
+      "rolling": {
+        "ordini": 537,
+        "rollover_verificati": 861,
+        "margin_calls": 0,
+        "saldo": 32727.573668968867,
+        "dd": 39.50537595097522,
+        "twr": -6.9286547081931245,
+        "inventario_finale_millesimi": 0
+      },
+      "rolling_caro": {
+        "ordini": 593,
+        "rollover_verificati": 861,
+        "margin_calls": 0,
+        "saldo": 31067.351790458324,
+        "dd": 44.71022022713092,
+        "twr": -8.531187576850982,
+        "inventario_finale_millesimi": 0
+      }
+    }
+  },
+  "C": {
+    "PAC": {
+      "rolling": {
+        "saldo": 34826.7233031811,
+        "twr": 6.379006937790825,
+        "dd": 21.18082350044006
+      },
+      "rolling_caro": {
+        "saldo": 32145.207293632386,
+        "twr": 3.2036908551656293,
+        "dd": 23.528638848069715
+      }
+    },
+    "MOM126_LS": {
+      "rolling": {
+        "ordini": 902,
+        "rollover_verificati": 1547,
+        "margin_calls": 0,
+        "saldo": 28684.982736397036,
+        "dd": 28.652095693984414,
+        "twr": -3.6385844584357305,
+        "inventario_finale_millesimi": -16501
+      },
+      "rolling_caro": {
+        "ordini": 1031,
+        "rollover_verificati": 1547,
+        "margin_calls": 0,
+        "saldo": 26512.89869770806,
+        "dd": 33.77122595438262,
+        "twr": -6.594508754056047,
+        "inventario_finale_millesimi": -15288
+      }
+    },
+    "MA200_LS": {
+      "rolling": {
+        "ordini": 943,
+        "rollover_verificati": 1547,
+        "margin_calls": 0,
+        "saldo": 25249.42276299294,
+        "dd": 38.046672126615356,
+        "twr": -5.228327842664453,
+        "inventario_finale_millesimi": 13804
+      },
+      "rolling_caro": {
+        "ordini": 1055,
+        "rollover_verificati": 1547,
+        "margin_calls": 0,
+        "saldo": 23211.48152259749,
+        "dd": 40.971659622688286,
+        "twr": -8.264137050585644,
+        "inventario_finale_millesimi": 12692
+      }
+    },
+    "UNANIME_LS": {
+      "rolling": {
+        "ordini": 563,
+        "rollover_verificati": 721,
+        "margin_calls": 0,
+        "saldo": 30701.636761899157,
+        "dd": 23.029718872553673,
+        "twr": 1.2692382015208603,
+        "inventario_finale_millesimi": -17661
+      },
+      "rolling_caro": {
+        "ordini": 613,
+        "rollover_verificati": 721,
+        "margin_calls": 0,
+        "saldo": 29405.523977212742,
+        "dd": 24.099405593542823,
+        "twr": -0.18721524804564965,
+        "inventario_finale_millesimi": -16957
+      }
+    },
+    "CAN55_20_LS": {
+      "rolling": {
+        "ordini": 516,
+        "rollover_verificati": 873,
+        "margin_calls": 0,
+        "saldo": 24525.12069710006,
+        "dd": 33.266774985291626,
+        "twr": -6.731260571336592,
+        "inventario_finale_millesimi": 13408
+      },
+      "rolling_caro": {
+        "ordini": 575,
+        "rollover_verificati": 873,
+        "margin_calls": 0,
+        "saldo": 23439.1506996022,
+        "dd": 38.88680843402892,
+        "twr": -8.420681330790561,
+        "inventario_finale_millesimi": 12816
+      }
+    },
+    "Z20_LS": {
+      "rolling": {
+        "ordini": 384,
+        "rollover_verificati": 678,
+        "margin_calls": 0,
+        "saldo": 28417.515044441974,
+        "dd": 17.469627631934827,
+        "twr": 0.04615025984565556,
+        "inventario_finale_millesimi": -15953
+      },
+      "rolling_caro": {
+        "ordini": 428,
+        "rollover_verificati": 678,
+        "margin_calls": 0,
+        "saldo": 27279.005281996822,
+        "dd": 20.300596155356764,
+        "twr": -1.66668552968932,
+        "inventario_finale_millesimi": -15322
+      }
+    }
+  },
+  "D": {
+    "PAC": {
+      "rolling": {
+        "saldo": 42986.93860229331,
+        "twr": 13.589894967785602,
+        "dd": 32.59873649782368
+      },
+      "rolling_caro": {
+        "saldo": 39522.189549448936,
+        "twr": 10.21086630995769,
+        "dd": 34.172412930008974
+      }
+    },
+    "MOM126_LS": {
+      "rolling": {
+        "ordini": 717,
+        "rollover_verificati": 1433,
+        "margin_calls": 1,
+        "saldo": 36401.55004469585,
+        "dd": 35.09640491792779,
+        "twr": 6.171720789401301,
+        "inventario_finale_millesimi": 0
+      },
+      "rolling_caro": {
+        "ordini": 1045,
+        "rollover_verificati": 1433,
+        "margin_calls": 1,
+        "saldo": 33849.74862507776,
+        "dd": 36.18801306004512,
+        "twr": 3.126080641090576,
+        "inventario_finale_millesimi": 0
+      }
+    },
+    "MA200_LS": {
+      "rolling": {
+        "ordini": 798,
+        "rollover_verificati": 1506,
+        "margin_calls": 1,
+        "saldo": 47726.73036505397,
+        "dd": 29.084304340502044,
+        "twr": 12.357399954691294,
+        "inventario_finale_millesimi": -11828
+      },
+      "rolling_caro": {
+        "ordini": 1110,
+        "rollover_verificati": 1506,
+        "margin_calls": 1,
+        "saldo": 43942.98876606613,
+        "dd": 30.356667910046696,
+        "twr": 8.884470223051524,
+        "inventario_finale_millesimi": -10900
+      }
+    },
+    "UNANIME_LS": {
+      "rolling": {
+        "ordini": 634,
+        "rollover_verificati": 1063,
+        "margin_calls": 0,
+        "saldo": 46091.25621656752,
+        "dd": 26.386972886555217,
+        "twr": 11.635943784879203,
+        "inventario_finale_millesimi": -11423
+      },
+      "rolling_caro": {
+        "ordini": 891,
+        "rollover_verificati": 1063,
+        "margin_calls": 0,
+        "saldo": 43396.62393786811,
+        "dd": 26.7080370202158,
+        "twr": 9.247380262545152,
+        "inventario_finale_millesimi": -10764
+      }
+    },
+    "CAN55_20_LS": {
+      "rolling": {
+        "ordini": 464,
+        "rollover_verificati": 963,
+        "margin_calls": 0,
+        "saldo": 39379.27781756656,
+        "dd": 27.127160623729786,
+        "twr": 8.4782998890177,
+        "inventario_finale_millesimi": -9759
+      },
+      "rolling_caro": {
+        "ordini": 684,
+        "rollover_verificati": 963,
+        "margin_calls": 0,
+        "saldo": 37461.12890871187,
+        "dd": 28.028774835935867,
+        "twr": 6.345263058509058,
+        "inventario_finale_millesimi": -9292
+      }
+    },
+    "Z20_LS": {
+      "rolling": {
+        "ordini": 273,
+        "rollover_verificati": 697,
+        "margin_calls": 0,
+        "saldo": 27289.529715716082,
+        "dd": 39.83670734397512,
+        "twr": -3.97131872953599,
+        "inventario_finale_millesimi": 7038
+      },
+      "rolling_caro": {
+        "ordini": 356,
+        "rollover_verificati": 697,
+        "margin_calls": 0,
+        "saldo": 26291.558166204155,
+        "dd": 43.33117122534643,
+        "twr": -5.538169312924499,
+        "inventario_finale_millesimi": 6781
+      }
+    }
+  },
+  "E": {
+    "PAC": {
+      "rolling": {
+        "saldo": 106773.59051784371,
+        "twr": 9.71012768372407,
+        "dd": 32.59949838612843
+      },
+      "rolling_caro": {
+        "saldo": 90392.89542142658,
+        "twr": 6.449116415562489,
+        "dd": 34.172948472686
+      }
+    },
+    "MOM126_LS": {
+      "rolling": {
+        "ordini": 2147,
+        "rollover_verificati": 2982,
+        "margin_calls": 1,
+        "saldo": 75412.40620478643,
+        "dd": 41.54095217926756,
+        "twr": 1.248302091030218,
+        "inventario_finale_millesimi": 0
+      },
+      "rolling_caro": {
+        "ordini": 2276,
+        "rollover_verificati": 2982,
+        "margin_calls": 1,
+        "saldo": 65161.44370578053,
+        "dd": 47.5337521173944,
+        "twr": -1.7533864760944893,
+        "inventario_finale_millesimi": 0
+      }
+    },
+    "MA200_LS": {
+      "rolling": {
+        "ordini": 2235,
+        "rollover_verificati": 3055,
+        "margin_calls": 1,
+        "saldo": 91582.8313100644,
+        "dd": 50.217745466139995,
+        "twr": 2.920909271946845,
+        "inventario_finale_millesimi": -22698
+      },
+      "rolling_caro": {
+        "ordini": 2347,
+        "rollover_verificati": 3055,
+        "margin_calls": 1,
+        "saldo": 78574.61618589323,
+        "dd": 55.427785282616604,
+        "twr": -0.31165829683380114,
+        "inventario_finale_millesimi": -19490
+      }
+    },
+    "UNANIME_LS": {
+      "rolling": {
+        "ordini": 1562,
+        "rollover_verificati": 1786,
+        "margin_calls": 0,
+        "saldo": 99355.73587762742,
+        "dd": 33.76304842123837,
+        "twr": 6.4234880673740165,
+        "inventario_finale_millesimi": -24624
+      },
+      "rolling_caro": {
+        "ordini": 1612,
+        "rollover_verificati": 1786,
+        "margin_calls": 0,
+        "saldo": 89325.03870927509,
+        "dd": 37.26964600920706,
+        "twr": 4.5254186410853405,
+        "inventario_finale_millesimi": -22157
+      }
+    },
+    "CAN55_20_LS": {
+      "rolling": {
+        "ordini": 1351,
+        "rollover_verificati": 1874,
+        "margin_calls": 0,
+        "saldo": 76523.05599018348,
+        "dd": 37.740758089701046,
+        "twr": 0.6692139920891232,
+        "inventario_finale_millesimi": -18965
+      },
+      "rolling_caro": {
+        "ordini": 1410,
+        "rollover_verificati": 1874,
+        "margin_calls": 0,
+        "saldo": 69595.72892118046,
+        "dd": 45.39464989142231,
+        "twr": -1.2609532536264976,
+        "inventario_finale_millesimi": -17263
+      }
+    },
+    "Z20_LS": {
+      "rolling": {
+        "ordini": 810,
+        "rollover_verificati": 1380,
+        "margin_calls": 0,
+        "saldo": 51137.81272752054,
+        "dd": 42.65638076223489,
+        "twr": -1.740734684645011,
+        "inventario_finale_millesimi": 13189
+      },
+      "rolling_caro": {
+        "ordini": 862,
+        "rollover_verificati": 1380,
+        "margin_calls": 0,
+        "saldo": 47417.65097344707,
+        "dd": 48.60574587488817,
+        "twr": -3.3863730843256965,
+        "inventario_finale_millesimi": 12230
+      }
+    }
+  },
+  "scelta": "MOM126_LS"
+}

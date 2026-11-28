@@ -1,0 +1,93 @@
+{
+  "id": "654429cb338f602652c43e20",
+  "config": {
+    "card": "G091",
+    "controls": [
+      "G068-01-LF",
+      "G081-01-LF",
+      "G069-01-LF"
+    ],
+    "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+    "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+    "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+    "dependencies": [
+      "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+    ],
+    "difference": "G068 e G081 usano deviazioni standard, G069 la distanza dal massimo. Qui il denominatore è una perdita empirica unilaterale e il limite di rientro è isolato fra le due varianti.",
+    "direction": "LF",
+    "entry": "Alla prima H1 feriale di ogni settimana ISO, sulle ultime 100 variazioni percentuali semplici D1 concluse, calcolare la media delle cinque perdite peggiori (perdita minima zero). Peso desiderato min(1, 0,01/perdita), con peso 1 se la perdita è nulla. Dopo il primo target, in fase di rientro acquistare la frazione prefissata della differenza positiva fra il peso richiesto e il precedente peso obiettivo.",
+    "exit": "Una riduzione di peso scatta integralmente al ribilanciamento. Nuovi acquisti al successivo calo del rischio con velocità piena o dimezzata. Nessun reset annuale.",
+    "extension": true,
+    "family": "I",
+    "family_title": "PAC e allocazione",
+    "hypothesis": "La media delle perdite peggiori può guidare la dimensione della posizione e un rientro graduale può limitare il riacquisto immediato dopo uno shock.",
+    "id": "G091-02-LF",
+    "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+    "params": {
+      "reentry_fraction": 0.5
+    },
+    "priority": 312,
+    "reason": "",
+    "rule": "Alla prima H1 feriale di ogni settimana ISO, sulle ultime 100 variazioni percentuali semplici D1 concluse, calcolare la media delle cinque perdite peggiori (perdita minima zero). Peso desiderato min(1, 0,01/perdita), con peso 1 se la perdita è nulla. Dopo il primo target, in fase di rientro acquistare la frazione prefissata della differenza positiva fra il peso richiesto e il precedente peso obiettivo. Una riduzione di peso scatta integralmente al ribilanciamento. Nuovi acquisti al successivo calo del rischio con velocità piena o dimezzata. Nessun reset annuale.",
+    "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+    "status": "pending",
+    "timeframe": "D1",
+    "title": "Rischio di coda con velocità di rientro"
+  },
+  "freeze": {
+    "grid": "stato-locale/gold/data/XAUUSD.npz",
+    "inputs": {
+      "stato-locale/gold/data/XAUUSD.npz": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "stato-locale/gold/data/manifest.json": "15f4d19934a27b188691eb5daab592c250e935806a5f1f9b0042ef1f6c77ad59",
+      "stato-locale/forex/fx-h1/EURUSD.csv.gz": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0",
+      "stato-locale/forex/fx-h1/GBPUSD.csv.gz": "f45c5cd9af07e792881e9b91ddec0631e93e1e2d7730b50bd1d8401ed656569f",
+      "stato-locale/forex/fx-h1/USDJPY.csv.gz": "cad62012d0f672a40419afe903ed9b12cef5e9ed840912cfc8e3c23fcb62c994",
+      "stato-locale/forex/data/vt.csv": "f248ffbb8200cf5c94b31eceec11fe5f01c1626fa3594b088a0ddca8122f5124",
+      "stato-locale/gold/data-m15/XAUUSD.npz": "5f6bba46749ec0796393e33b35e2dcbbeb1b677645d4a6a97e1627065bbc2b45",
+      "stato-locale/gold/data-m15/manifest.json": "ae9c8a0bd0a13cc63fcad2316403f40cf7a3a2572bfd99e3a038043016ef9ec6",
+      "stato-locale/gold/external/xagusd/XAGUSD.csv.gz": "904cf0bdd1c7cd1c8c9168e83868ad087859af77dc3916fb4818c21d4333dac4",
+      "stato-locale/gold/external/xagusd/manifest.json": "2cb2b74840078ff358cb182388fc98abc83beec638fec4a9f8b48c08ceb42bb0",
+      "stato-locale/gold/independent-silver-check.json": "d43e6c689f013d18b4479d4387163cb4d9dae7e19d0f0521455b6e29e36f7c0a"
+    },
+    "warmup_epoch": 1243814400,
+    "start": "2010-05-21",
+    "end": "2026-11-13",
+    "full_years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "coverage_missing_years": [],
+    "prefix_cutoff_epoch": 1372636800,
+    "development_until": "2016-12-31",
+    "selection_from": "2017-01-01",
+    "independent_historical_test": null,
+    "forward": "Primo intero anno solare successivo a un congelamento prospettico",
+    "version": "0eaa9393bb1c3ac5d13d",
+    "source_sha256": {
+      "engine.py": "5f7d64be3772823ebec03c4fed6e8978e46fd9a8de1ec0228d5151cec8ac5eb3",
+      "signals.py": "1467044130b33d3c9c54eadcdf728a7a6acd4b9786feed71636ff261f0cc9457",
+      "catalog.py": "fe15bdd5dfc598e9450cc4f8848226cdc73e16720ebbdcdab95bc3550ddd8fc4",
+      "next_batch.py": "1ecd1716dcb517a17dc71069a068b21635890bd0d2dcc56ca2f7e302590b466f",
+      "variants.py": "0b17ba6f3ddb6d06e140d8c0a0a3e430cda4f635ea7aa12c753922bb6e449df8",
+      "wave_trend.py": "c7e2d0ea3aac006f0bdac9cba9d8b3e3840ae2d835420f9445e02e97872d198a",
+      "wave_alloc.py": "57dcc61d0d7de740aa63f5c59bf229d75aefd1612210fbe6d17e8a0a52a0faac",
+      "run_job.py": "173a64a03776b8b5ba04761965226005a77a2cc633227ad2ba2e496349d16f46",
+      "protocollo.json": "0a9bfd4cc9acaa255266cdd0c5c20f93cc01ebb8c0fcb7f15a2a54bf5d190512"
+    },
+    "numpy": "2.2.4",
+    "python": "3.13.5"
+  }
+}

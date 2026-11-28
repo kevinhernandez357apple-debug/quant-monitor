@@ -1,0 +1,81 @@
+{
+  "id": "b6322ae998fcc6adc7a04954",
+  "config": {
+    "card": "G079",
+    "dependencies": [
+      "H1 XAUUSD sorgente congelata"
+    ],
+    "direction": "LF",
+    "extension": true,
+    "family": "C",
+    "family_title": "Ritorno alla media",
+    "hypothesis": "Un vuoto negativo al cambio di seduta può essere parzialmente riassorbito nelle ore successive.",
+    "id": "G079-01-LF",
+    "next_step": "Confronto con PAC oro su tutti gli anni e gli stessi sei scenari.",
+    "params": {
+      "gap_min": 0.001,
+      "max_hold_hours": 4,
+      "recovery": 0.5
+    },
+    "priority": 102,
+    "reason": "",
+    "rule": "Lunedì–giovedì di New York, richiedi ore H1 consecutive osservate nell’archivio con aperture 16 e 18 locali della stessa data e assenza di un’ora osservata intermedia. La prima quotazione delle 18 deve essere entro il minuto 10; le ultime quotazioni delle due ore devono arrivare negli ultimi 120 secondi. Gap di apertura rispetto al close delle 16 almeno −0,10%. Entra long solo se il close delle 18 recupera almeno metà del gap senza aver raggiunto il vecchio close. Ordine dalle 19 alla prima quotazione, con scadenza dopo un’ora. Uscita al primo close H1 che raggiunge il vecchio close o dopo quattro ore dalla conferma. G032 studia riaperture dopo almeno 30 ore, G023 tratta distanze fra chiusure D1.",
+    "sizing": "Un conto USD, once intere su XAU/USD, esposizione all’ingresso fino a 1×.",
+    "status": "pending",
+    "timeframe": "H1",
+    "title": "Riassorbimento del gap di manutenzione feriale"
+  },
+  "freeze": {
+    "grid": "stato-locale/gold/data/XAUUSD.npz",
+    "inputs": {
+      "stato-locale/gold/data/XAUUSD.npz": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "stato-locale/gold/data/manifest.json": "15f4d19934a27b188691eb5daab592c250e935806a5f1f9b0042ef1f6c77ad59",
+      "stato-locale/forex/fx-h1/EURUSD.csv.gz": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0",
+      "stato-locale/forex/fx-h1/GBPUSD.csv.gz": "f45c5cd9af07e792881e9b91ddec0631e93e1e2d7730b50bd1d8401ed656569f",
+      "stato-locale/forex/fx-h1/USDJPY.csv.gz": "cad62012d0f672a40419afe903ed9b12cef5e9ed840912cfc8e3c23fcb62c994",
+      "stato-locale/forex/data/vt.csv": "f248ffbb8200cf5c94b31eceec11fe5f01c1626fa3594b088a0ddca8122f5124",
+      "stato-locale/gold/data-m15/XAUUSD.npz": "5f6bba46749ec0796393e33b35e2dcbbeb1b677645d4a6a97e1627065bbc2b45",
+      "stato-locale/gold/data-m15/manifest.json": "ae9c8a0bd0a13cc63fcad2316403f40cf7a3a2572bfd99e3a038043016ef9ec6",
+      "stato-locale/gold/external/xagusd/XAGUSD.csv.gz": "904cf0bdd1c7cd1c8c9168e83868ad087859af77dc3916fb4818c21d4333dac4",
+      "stato-locale/gold/external/xagusd/manifest.json": "2cb2b74840078ff358cb182388fc98abc83beec638fec4a9f8b48c08ceb42bb0",
+      "stato-locale/gold/independent-silver-check.json": "d43e6c689f013d18b4479d4387163cb4d9dae7e19d0f0521455b6e29e36f7c0a"
+    },
+    "warmup_epoch": 1243814400,
+    "start": "2010-05-21",
+    "end": "2026-11-13",
+    "full_years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "coverage_missing_years": [],
+    "prefix_cutoff_epoch": 1372636800,
+    "development_until": "2016-12-31",
+    "selection_from": "2017-01-01",
+    "independent_historical_test": null,
+    "forward": "Primo intero anno solare successivo a un congelamento prospettico",
+    "version": "c303f03137802a9c297b",
+    "source_sha256": {
+      "engine.py": "5f7d64be3772823ebec03c4fed6e8978e46fd9a8de1ec0228d5151cec8ac5eb3",
+      "signals.py": "aad0cdc9ccd9ff3b089865e066567fe53f34861914e2811b4234fac4e220514e",
+      "catalog.py": "9ba24b7a2b50b1a787de94cc4bff596fc8c597b4d29ee39841c6f856775b8a28",
+      "next_batch.py": "1ecd1716dcb517a17dc71069a068b21635890bd0d2dcc56ca2f7e302590b466f",
+      "run_job.py": "173a64a03776b8b5ba04761965226005a77a2cc633227ad2ba2e496349d16f46",
+      "protocollo.json": "0a9bfd4cc9acaa255266cdd0c5c20f93cc01ebb8c0fcb7f15a2a54bf5d190512"
+    },
+    "numpy": "2.2.4",
+    "python": "3.13.5"
+  }
+}

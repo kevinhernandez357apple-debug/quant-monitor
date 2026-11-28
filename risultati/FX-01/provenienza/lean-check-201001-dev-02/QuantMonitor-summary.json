@@ -1,0 +1,180 @@
+{
+ "rollingWindow": {},
+ "charts": {
+  "Strategy Equity": {
+   "name": "Strategy Equity",
+   "chartType": 0,
+   "series": {
+    "Equity": {
+     "name": "Equity",
+     "unit": "$",
+     "index": 0,
+     "seriesType": 2,
+     "values": [
+      [
+       1262476800,
+       10000.0,
+       10000.0,
+       10000.0,
+       10000.0
+      ],
+      [
+       1262822400,
+       10000.0,
+       10000.0,
+       10000.0,
+       10000.0
+      ],
+      [
+       1263168000,
+       10000.0,
+       10000.0,
+       10000.0,
+       10000.0
+      ],
+      [
+       1263513600,
+       10000.0,
+       10047.0,
+       9994.0,
+       10009.4957
+      ],
+      [
+       1263859200,
+       10009.0,
+       10023.0,
+       10007.0,
+       10013.8889
+      ],
+      [
+       1264204800,
+       10013.0,
+       10014.0,
+       9962.0,
+       10001.8448
+      ],
+      [
+       1264550400,
+       10001.0,
+       10005.0,
+       9970.0,
+       9980.5872
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "statistics": {
+  "Total Orders": "84",
+  "Average Win": "0.08%",
+  "Average Loss": "-0.09%",
+  "Compounding Annual Return": "-2.962%",
+  "Drawdown": "0.900%",
+  "Expectancy": "-0.057",
+  "Start Equity": "10000",
+  "End Equity": "9977.85",
+  "Net Profit": "-0.221%",
+  "Sharpe Ratio": "-0.977",
+  "Sortino Ratio": "-0.91",
+  "Probabilistic Sharpe Ratio": "26.348%",
+  "Loss Rate": "50%",
+  "Win Rate": "50%",
+  "Profit-Loss Ratio": "0.89",
+  "Alpha": "0",
+  "Beta": "0",
+  "Annual Standard Deviation": "0.027",
+  "Annual Variance": "0.001",
+  "Information Ratio": "-0.788",
+  "Tracking Error": "0.027",
+  "Treynor Ratio": "0",
+  "Total Fees": "$5.85",
+  "Estimated Strategy Capacity": "$3400000.00",
+  "Lowest Capacity Asset": "USDJPY 8G",
+  "Portfolio Turnover": "72.28%",
+  "Drawdown Recovery": "0"
+ },
+ "runtimeStatistics": {
+  "Equity": "$9,977.85",
+  "Fees": "-$5.85",
+  "Holdings": "$0.00",
+  "Net Profit": "$-22.09",
+  "Probabilistic Sharpe Ratio": "26.348%",
+  "Return": "-0.22 %",
+  "Unrealized": "$0.00",
+  "Volume": "$195,122.28"
+ },
+ "totalPerformance": {
+  "tradeStatistics": {
+   "startDateTime": "2010-01-12T08:00:01Z",
+   "endDateTime": "2010-01-29T16:00:06Z",
+   "totalNumberOfTrades": 42,
+   "numberOfWinningTrades": 21,
+   "numberOfLosingTrades": 21,
+   "totalProfitLoss": "-16.2334",
+   "totalProfit": "172.2381",
+   "totalLoss": "-188.4715",
+   "largestProfit": "30.9139",
+   "largestLoss": "-25.26",
+   "averageProfitLoss": "-0.3865",
+   "averageProfit": "8.2018",
+   "averageLoss": "-8.9748",
+   "averageTradeDuration": "08:00:00.3809529",
+   "averageWinningTradeDuration": "07:59:59.7142856",
+   "averageLosingTradeDuration": "08:00:01.0476193",
+   "medianTradeDuration": "08:00:00",
+   "medianWinningTradeDuration": "08:00:00",
+   "medianLosingTradeDuration": "08:00:00",
+   "maxConsecutiveWinningTrades": 3,
+   "maxConsecutiveLosingTrades": 4,
+   "profitLossRatio": "0.9139",
+   "winLossRatio": "1",
+   "winRate": "0.5",
+   "lossRate": "0.5",
+   "averageMAE": "-6.6066",
+   "averageMFE": "5.7891",
+   "largestMAE": "-26.83",
+   "largestMFE": "31.6232",
+   "maximumClosedTradeDrawdown": "-81.3050",
+   "maximumIntraTradeDrawdown": "-85.9076",
+   "profitLossStandardDeviation": "11.1006",
+   "profitLossDownsideDeviation": "7.2870",
+   "profitFactor": "0.9139",
+   "sharpeRatio": "-0.0348",
+   "sortinoRatio": "-0.0530",
+   "profitToMaxDrawdownRatio": "-0.1997",
+   "maximumEndTradeDrawdown": "28.6961",
+   "averageEndTradeDrawdown": "-6.1756",
+   "maximumDrawdownDuration": "2.00:00:02",
+   "totalFees": "5.8537"
+  },
+  "portfolioStatistics": {
+   "averageWinRate": "0.0008",
+   "averageLossRate": "-0.0009",
+   "profitLossRatio": "0.8857",
+   "winRate": "0.5",
+   "lossRate": "0.5",
+   "expectancy": "-0.0572",
+   "startEquity": "10000",
+   "endEquity": "9977.8524",
+   "compoundingAnnualReturn": "-0.0296",
+   "drawdown": "0.009",
+   "totalNetProfit": "-0.0022",
+   "sharpeRatio": "-0.9768",
+   "probabilisticSharpeRatio": "0.2635",
+   "sortinoRatio": "-0.9097",
+   "alpha": "0",
+   "beta": "0",
+   "annualStandardDeviation": "0.0265",
+   "annualVariance": "0.0007",
+   "informationRatio": "-0.7884",
+   "trackingError": "0.0265",
+   "treynorRatio": "0",
+   "portfolioTurnover": "0.7228",
+   "valueAtRisk99": "-0.004",
+   "valueAtRisk95": "-0.003",
+   "drawdownRecovery": "0"
+  },
+  "closedTrades": []
+ }
+}

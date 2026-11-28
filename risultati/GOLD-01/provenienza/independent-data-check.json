@@ -1,0 +1,18 @@
+[
+  {
+    "lean_source": "stato-locale/lean/data/cfd/oanda/hour/xauusd.zip",
+    "matched_hours": 6632,
+    "matched_price_fields": 53056,
+    "terminal_hours_reconciled_through_raw_ticks": [
+      "2026-11-13T21:00"
+    ],
+    "hours_not_in_frozen_grid": []
+  },
+  {
+    "lean_source": "stato-locale/lean/data-cloud-period/cfd/oanda/hour/xauusd.zip",
+    "matched_hours": 14562,
+    "matched_price_fields": 116496,
+    "terminal_hours_reconciled_through_raw_ticks": [],
+    "hours_not_in_frozen_grid": []
+  }
+]

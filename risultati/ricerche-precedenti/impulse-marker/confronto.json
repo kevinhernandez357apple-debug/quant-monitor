@@ -1,0 +1,66 @@
+[
+  {
+    "direzione": "verde",
+    "ora_modello": "2026-11-16T01:00:00+01:00",
+    "x_modello": 328.0,
+    "x_screenshot": 326.0,
+    "differenza_px": 2.0,
+    "stesso_colore": true
+  },
+  {
+    "direzione": "rossa",
+    "ora_modello": "2026-11-16T06:45:00+01:00",
+    "x_modello": 345.25,
+    "x_screenshot": 345.5,
+    "differenza_px": 0.25,
+    "stesso_colore": true
+  },
+  {
+    "direzione": "verde",
+    "ora_modello": "2026-11-16T11:30:00+01:00",
+    "x_modello": 359.5,
+    "x_screenshot": 359.0,
+    "differenza_px": 0.5,
+    "stesso_colore": true
+  },
+  {
+    "direzione": "rossa",
+    "ora_modello": "2026-11-16T19:00:00+01:00",
+    "x_modello": 382.0,
+    "x_screenshot": 381.5,
+    "differenza_px": 0.5,
+    "stesso_colore": true
+  },
+  {
+    "direzione": "verde",
+    "ora_modello": "2026-11-17T02:30:00+01:00",
+    "x_modello": 401.5,
+    "x_screenshot": 401.0,
+    "differenza_px": 0.5,
+    "stesso_colore": true
+  },
+  {
+    "direzione": "rossa",
+    "ora_modello": "2026-11-17T11:00:00+01:00",
+    "x_modello": 427.0,
+    "x_screenshot": 426.5,
+    "differenza_px": 0.5,
+    "stesso_colore": true
+  },
+  {
+    "direzione": "verde",
+    "ora_modello": "2026-11-17T16:30:00+01:00",
+    "x_modello": 443.5,
+    "x_screenshot": 443.0,
+    "differenza_px": 0.5,
+    "stesso_colore": true
+  },
+  {
+    "direzione": "rossa",
+    "ora_modello": "2026-11-17T20:30:00+01:00",
+    "x_modello": 455.5,
+    "x_screenshot": 455.0,
+    "differenza_px": 0.5,
+    "stesso_colore": true
+  }
+]

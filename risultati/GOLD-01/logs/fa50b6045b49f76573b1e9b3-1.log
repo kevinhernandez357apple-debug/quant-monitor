@@ -1,0 +1,3 @@
+{"at":"2026-11-28T09:00:08+00:00","attempt":1,"batch":19,"config":"G095-01-LF","config_sha256":"bf872308c9987d0e9270f4bd265fab726a12119bb46f3507e1d36844ca031fa0","data_sha256":"e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e","dates":["2010-05-21","2026-11-13"],"event":"start","job":"fa50b6045b49f76573b1e9b3","seed":28112026,"version":"af074386d7025b422670"}
+{"at":"2026-11-28T09:00:08+00:00","event":"worker","pid":3827997}
+{"artifact":"jobs/fa50b6045b49f76573b1e9b3/result.json","at":"2026-11-28T09:00:12+00:00","event":"finish","reason":"Anni non superati: [2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -46590.64. Vincolo rischio fallito.","status":"rejected"}

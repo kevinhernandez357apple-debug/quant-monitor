@@ -1,0 +1,102 @@
+{
+  "primario": {
+    "2017\u201326": {
+      "PAC": {
+        "fine": 126917.07127399997,
+        "mensilita_verificate": 119,
+        "scarto_massimo_usd": 5.820766091346741e-11,
+        "versamenti": 119,
+        "movimenti": 119
+      },
+      "X20_100": {
+        "fine": 128942.44248049997,
+        "mensilita_verificate": 119,
+        "scarto_massimo_usd": 5.820766091346741e-11,
+        "versamenti": 119,
+        "movimenti": 144
+      }
+    },
+    "ultime_5000": {
+      "PAC": {
+        "fine": 1837.5893089999995,
+        "mensilita_verificate": 4,
+        "scarto_massimo_usd": 2.2737367544323206e-13,
+        "versamenti": 4,
+        "movimenti": 4
+      },
+      "X20_100": {
+        "fine": 1941.3977849999997,
+        "mensilita_verificate": 4,
+        "scarto_massimo_usd": 0.0,
+        "versamenti": 4,
+        "movimenti": 5
+      }
+    },
+    "ultime_13000": {
+      "PAC": {
+        "fine": 3626.655360999999,
+        "mensilita_verificate": 8,
+        "scarto_massimo_usd": 9.094947017729282e-13,
+        "versamenti": 8,
+        "movimenti": 8
+      },
+      "X20_100": {
+        "fine": 3731.390904999999,
+        "mensilita_verificate": 8,
+        "scarto_massimo_usd": 0.0,
+        "versamenti": 8,
+        "movimenti": 10
+      }
+    }
+  },
+  "secondario": {
+    "2017\u201326": {
+      "PAC": {
+        "fine": 127154.74519899998,
+        "mensilita_verificate": 119,
+        "scarto_massimo_usd": 5.820766091346741e-11,
+        "versamenti": 119,
+        "movimenti": 119
+      },
+      "X20_100": {
+        "fine": 128955.41880000003,
+        "mensilita_verificate": 119,
+        "scarto_massimo_usd": 5.820766091346741e-11,
+        "versamenti": 119,
+        "movimenti": 144
+      }
+    },
+    "ultime_5000": {
+      "PAC": {
+        "fine": 1841.0680049999992,
+        "mensilita_verificate": 4,
+        "scarto_massimo_usd": 4.547473508864641e-13,
+        "versamenti": 4,
+        "movimenti": 4
+      },
+      "X20_100": {
+        "fine": 1941.4405599999996,
+        "mensilita_verificate": 4,
+        "scarto_massimo_usd": 0.0,
+        "versamenti": 4,
+        "movimenti": 5
+      }
+    },
+    "ultime_13000": {
+      "PAC": {
+        "fine": 3633.5017799999996,
+        "mensilita_verificate": 8,
+        "scarto_massimo_usd": 4.547473508864641e-13,
+        "versamenti": 8,
+        "movimenti": 8
+      },
+      "X20_100": {
+        "fine": 3731.36832,
+        "mensilita_verificate": 8,
+        "scarto_massimo_usd": 0.0,
+        "versamenti": 8,
+        "movimenti": 10
+      }
+    }
+  }
+}

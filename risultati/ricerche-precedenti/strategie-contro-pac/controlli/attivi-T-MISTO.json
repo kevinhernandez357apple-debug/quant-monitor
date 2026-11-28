@@ -1,0 +1,36 @@
+{
+  "MISTO": {
+    "spot": {
+      "saldo": 437936.26170500007,
+      "rollover": 0.0,
+      "twr": 10.592380835518078,
+      "dd": 29.152514796564198,
+      "eventi_verificati": 263,
+      "mesi_verificati": 263
+    },
+    "spot_caro": {
+      "saldo": 435352.3825210001,
+      "rollover": 0.0,
+      "twr": 10.529372126985193,
+      "dd": 29.153618929094392,
+      "eventi_verificati": 263,
+      "mesi_verificati": 263
+    },
+    "rolling": {
+      "saldo": 326820.3277439095,
+      "rollover": 52252.14796809042,
+      "twr": 8.203130272284366,
+      "dd": 30.03267007537359,
+      "eventi_verificati": 5227,
+      "mesi_verificati": 263
+    },
+    "rolling_caro": {
+      "saldo": 246609.83959192503,
+      "rollover": 86381.48760507522,
+      "twr": 5.803668787102234,
+      "dd": 30.903299871745904,
+      "eventi_verificati": 5281,
+      "mesi_verificati": 263
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "massima_taglia_short": true,
+  "trigger_intrabar_al_prossimo_open": true,
+  "fill_sul_gap_ask": true,
+  "blocco_e_riapertura": true,
+  "roll_su_ask_precedente_03_e_06": true,
+  "copertura_virtuale_ask_piu_fee": true
+}

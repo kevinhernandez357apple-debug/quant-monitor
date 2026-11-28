@@ -1,0 +1,13 @@
+{
+  "end": "2009-11-27",
+  "sessions": 120,
+  "matching_fills": {
+    "trend-1": 732,
+    "breakout-1": 162,
+    "reversion-1": 292,
+    "trend-4": 732,
+    "breakout-4": 66,
+    "reversion-4": 218,
+    "relative_strength-4": 488
+  }
+}

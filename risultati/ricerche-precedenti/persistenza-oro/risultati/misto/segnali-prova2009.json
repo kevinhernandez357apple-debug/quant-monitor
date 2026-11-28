@@ -1,0 +1,23 @@
+{
+  "barre": 24872,
+  "target": {
+    "MISTO": {
+      "segnali": 12,
+      "long": 11,
+      "short": 0,
+      "flat": 1
+    },
+    "PASSIVO": {
+      "segnali": 1,
+      "long": 1,
+      "short": 0,
+      "flat": 0
+    },
+    "MISTO_ritardo": {
+      "segnali": 12,
+      "long": 11,
+      "short": 0,
+      "flat": 1
+    }
+  }
+}

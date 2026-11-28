@@ -1,0 +1,76 @@
+{
+  "method": "Confronto post-selezione 0/3/5% long annuale. Short 0/2/2%. Identici attriti in USD e flussi. La riga differenziale sottrae ciascuna misura del PAC alla stessa misura della strategia; TWR, DD ed esposizione sono frazioni. La somma delle differenze di profitto annuale dà la differenza di saldo finale. L'anno iniziale/finale è parziale. Misure monetarie in USD salvo once, conteggi e prezzi USD/oncia. Costi positivi = addebiti; contributi direct_funding_fixed_zero_oz e sizing_total sono firmati. La riserva di liquidazione è distinta dagli addebiti realizzati.",
+  "rows": 765,
+  "sensitivity_runs": 15,
+  "promotion": false,
+  "configurations": [
+    {
+      "alias": "G074-01-LF",
+      "job": "c8d29f68a4126b3a501121f5",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "dates": [
+        "2010-05-21",
+        "2026-11-13"
+      ],
+      "spec_sha256": "8398f1441a542eb01c00e11bbaccd36e3c0460febe53517ba6a13185c1573e64",
+      "result_sha256": "d0008c6d9fbb990fa8da5b79d6a74a416c4b5a59af6b2cac55a917707e38ca40",
+      "signal_sha256": "0b6dd449c2d8649f97ebf85e90e8a05c3ac2d3aa35f5191fc9b9e30e3eb767a9",
+      "source_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e"
+    },
+    {
+      "alias": "G077-01-LF",
+      "job": "bc45815a61da06e2bc0bca63",
+      "release": "c303f03137802a9c297b",
+      "dates": [
+        "2010-05-21",
+        "2026-11-13"
+      ],
+      "spec_sha256": "83f9b28b58de7ac86d3f1251c1b80d0c7cd9c49ef721bf8989f2fb3079d88e0e",
+      "result_sha256": "2420c2743489f4e0bd9f3c82b9238680a5d29c34b9bb90009e0c9515a46106ad",
+      "signal_sha256": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+      "source_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e"
+    },
+    {
+      "alias": "G002-01-LF",
+      "job": "f50d1ecf36e5207f1826b37a",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "dates": [
+        "2010-05-21",
+        "2026-11-13"
+      ],
+      "spec_sha256": "c0cfd279412e6ee42f38bfc8e887d2a1e52ad5aa16e312a28a324806dea34850",
+      "result_sha256": "b65867175baee4f2154d71963daaf66f41430f68eaa1e8ab3a90dfec6d47fbd4",
+      "signal_sha256": "60f48322f22126a322d87225b52536b2fba6e8676b3478137e0bdb46d95197cd",
+      "source_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e"
+    },
+    {
+      "alias": "G088-01-LF",
+      "job": "1e958480a509f0503781bb25",
+      "release": "0eaa9393bb1c3ac5d13d",
+      "dates": [
+        "2010-05-21",
+        "2026-11-13"
+      ],
+      "spec_sha256": "1aa760487d8e6c8f41391105ed1cabf3650566a329c6ae6bd3443a27785ec407",
+      "result_sha256": "54f400e33a8ca369afd7153cf2c7a1b500f884c2cbc8d6e4c79c71b0bd9c8397",
+      "signal_sha256": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+      "source_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e"
+    },
+    {
+      "alias": "G096-01-LF",
+      "job": "5e07636c6dc7d91a3d2f1591",
+      "release": "af074386d7025b422670",
+      "dates": [
+        "2010-05-21",
+        "2026-11-13"
+      ],
+      "spec_sha256": "77ae00de2f957d6fa68da5e756b392b4fce954dae442493630df3fa03c0b9245",
+      "result_sha256": "2cf179530ba67dd2930c0a75aa81ac4a9e650e9e681c05e694bc62dd1b29ce59",
+      "signal_sha256": "49d64fc6d9fc26abe0ff4aeb94505ba37b907f9e2e9601f8be04b7d14fb80329",
+      "source_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e"
+    }
+  ],
+  "source_code_sha256": "1fa26a1a1b475a27738989dbef90769ea16dde47ad31b35ef3ab238875d6f726",
+  "csv_sha256": "6445d3d12ece00a829727f98f73712ed200abb2ca5ee6b21bc221febf459d96a",
+  "rates_are_historical": false
+}

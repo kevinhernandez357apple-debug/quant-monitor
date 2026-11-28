@@ -1,0 +1,637 @@
+{
+  "start_utc": "2014-01-01",
+  "requested_end_exclusive": "2018-01-01",
+  "last_bar_end_utc": "2017-12-29T22:00:00+00:00",
+  "models": {
+    "I": {
+      "base": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 8524.827,
+            "return_pct": -14.751729999996988,
+            "dd_pct": 17.023214974996403,
+            "closed_trades": 559
+          },
+          "2015": {
+            "start_nav": 8524.827,
+            "end_nav": 6460.587,
+            "return_pct": -24.214450334298775,
+            "dd_pct": 25.44248513874229,
+            "closed_trades": 573
+          },
+          "2016": {
+            "start_nav": 6460.587,
+            "end_nav": 5663.369,
+            "return_pct": -12.339714642024791,
+            "dd_pct": 15.889502700879166,
+            "closed_trades": 565
+          },
+          "2017": {
+            "start_nav": 5663.369,
+            "end_nav": 5479.863,
+            "return_pct": -3.240226797861323,
+            "dd_pct": 5.653880921498722,
+            "closed_trades": 545
+          }
+        },
+        "trades": 2242,
+        "max_dd_pct": 46.475516776110126,
+        "end_equity": 5479.863000000756,
+        "max_exposure_pct": 85.544972227928,
+        "refused": 0,
+        "ledger_sha256": "64f0e53816afffac41b07810e81778528a6aa53dddca58577c92659595eaf6ac",
+        "long": 1121,
+        "short": 1121,
+        "last_exit_utc": "2017-12-29T22:00:00+00:00",
+        "wins": 643,
+        "losses": 1599,
+        "flat": 0,
+        "profit_factor": 0.8010500191307497,
+        "cagr_pct": -13.979787922020947
+      },
+      "stress": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 7976.9931,
+            "return_pct": -20.230068758355767,
+            "dd_pct": 21.953880457241226,
+            "closed_trades": 559
+          },
+          "2015": {
+            "start_nav": 7976.9931,
+            "end_nav": 5501.5666,
+            "return_pct": -31.03207588137401,
+            "dd_pct": 31.391746892342432,
+            "closed_trades": 573
+          },
+          "2016": {
+            "start_nav": 5501.5666,
+            "end_nav": 4379.6702,
+            "return_pct": -20.39230675830751,
+            "dd_pct": 22.61611924376732,
+            "closed_trades": 565
+          },
+          "2017": {
+            "start_nav": 4379.6702,
+            "end_nav": 3928.4107,
+            "return_pct": -10.303504629741965,
+            "dd_pct": 10.504920177173084,
+            "closed_trades": 545
+          }
+        },
+        "trades": 2242,
+        "max_dd_pct": 61.10304437786369,
+        "end_equity": 3928.4107090408556,
+        "max_exposure_pct": 85.48790778216828,
+        "refused": 0,
+        "ledger_sha256": "9c09b031c7e24b1d916aab3015b7c7067784a9e5b17f4290b8fd1d0a41fd440d",
+        "long": 1121,
+        "short": 1121,
+        "last_exit_utc": "2017-12-29T22:00:00+00:00",
+        "cagr_pct": -20.857194190149997
+      }
+    },
+    "Z": {
+      "base": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 11218.072,
+            "return_pct": 12.18072000000221,
+            "dd_pct": 4.8003582848924475,
+            "closed_trades": 448
+          },
+          "2015": {
+            "start_nav": 11218.072,
+            "end_nav": 9935.619,
+            "return_pct": -11.43202682243507,
+            "dd_pct": 13.480096940988872,
+            "closed_trades": 450
+          },
+          "2016": {
+            "start_nav": 9935.619,
+            "end_nav": 10091.056,
+            "return_pct": 1.564442034260427,
+            "dd_pct": 12.555696276854144,
+            "closed_trades": 446
+          },
+          "2017": {
+            "start_nav": 10091.056,
+            "end_nav": 10645.394,
+            "return_pct": 5.49335966424338,
+            "dd_pct": 5.090907772405229,
+            "closed_trades": 390
+          }
+        },
+        "trades": 1734,
+        "max_dd_pct": 16.083286349073454,
+        "end_equity": 10645.394000000302,
+        "max_exposure_pct": 85.4581010506496,
+        "refused": 0,
+        "ledger_sha256": "935ffcee0066ed1251b505c424576b93becc637875da1f29c5f5c284f81bee6d",
+        "long": 867,
+        "short": 867,
+        "last_exit_utc": "2017-12-27T12:45:00+00:00",
+        "wins": 496,
+        "losses": 1238,
+        "flat": 0,
+        "profit_factor": 1.0259103816043733,
+        "cagr_pct": 1.5780782271948457
+      },
+      "stress": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 10338.629,
+            "return_pct": 3.3862904668517935,
+            "dd_pct": 6.482434311262308,
+            "closed_trades": 448
+          },
+          "2015": {
+            "start_nav": 10338.629,
+            "end_nav": 8399.4435,
+            "return_pct": -18.7566987577923,
+            "dd_pct": 20.144385842868708,
+            "closed_trades": 450
+          },
+          "2016": {
+            "start_nav": 8399.4435,
+            "end_nav": 7914.0865,
+            "return_pct": -5.778442963441199,
+            "dd_pct": 14.12820086390959,
+            "closed_trades": 446
+          },
+          "2017": {
+            "start_nav": 7914.0865,
+            "end_nav": 7736.69,
+            "return_pct": -2.2415277273289735,
+            "dd_pct": 7.092935590791849,
+            "closed_trades": 390
+          }
+        },
+        "trades": 1734,
+        "max_dd_pct": 30.738866313022008,
+        "end_equity": 7736.690043507352,
+        "max_exposure_pct": 85.65313955720885,
+        "refused": 0,
+        "ledger_sha256": "5ba9d4f4c295c4c67a2dec7f53a460bbdc9d6d7bb315bc2a88bd1a1477fedba1",
+        "long": 867,
+        "short": 867,
+        "last_exit_utc": "2017-12-27T12:45:00+00:00",
+        "cagr_pct": -6.222297922457254
+      }
+    },
+    "T": {
+      "base": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 8701.85,
+            "return_pct": -12.981499999998391,
+            "dd_pct": 17.32149225766776,
+            "closed_trades": 668
+          },
+          "2015": {
+            "start_nav": 8701.85,
+            "end_nav": 8537.346,
+            "return_pct": -1.8904485827677342,
+            "dd_pct": 9.096343685955466,
+            "closed_trades": 653
+          },
+          "2016": {
+            "start_nav": 8537.346,
+            "end_nav": 7270.177,
+            "return_pct": -14.842657191119823,
+            "dd_pct": 16.51516207818634,
+            "closed_trades": 663
+          },
+          "2017": {
+            "start_nav": 7270.177,
+            "end_nav": 6292.733,
+            "return_pct": -13.444569506350568,
+            "dd_pct": 14.132818827606709,
+            "closed_trades": 633
+          }
+        },
+        "trades": 2617,
+        "max_dd_pct": 37.523338257447456,
+        "end_equity": 6292.733000000908,
+        "max_exposure_pct": 85.53654681725918,
+        "refused": 0,
+        "ledger_sha256": "232278b3d2e000781c602a10b42a2878cb52fa50287bd5fda82a1f7dbb45c3d8",
+        "long": 1312,
+        "short": 1305,
+        "last_exit_utc": "2017-12-29T22:00:00+00:00",
+        "wins": 908,
+        "losses": 1709,
+        "flat": 0,
+        "profit_factor": 0.8628948262334648,
+        "cagr_pct": -10.94894970808532
+      },
+      "stress": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 7770.6671,
+            "return_pct": -22.293328542465574,
+            "dd_pct": 25.2543510982593,
+            "closed_trades": 668
+          },
+          "2015": {
+            "start_nav": 7770.6671,
+            "end_nav": 6918.0352,
+            "return_pct": -10.972441914782372,
+            "dd_pct": 15.906552323134305,
+            "closed_trades": 653
+          },
+          "2016": {
+            "start_nav": 6918.0352,
+            "end_nav": 5310.7094,
+            "return_pct": -23.233847963781116,
+            "dd_pct": 24.236592451556906,
+            "closed_trades": 663
+          },
+          "2017": {
+            "start_nav": 5310.7094,
+            "end_nav": 4214.3912,
+            "return_pct": -20.64353686646314,
+            "dd_pct": 21.022081291698836,
+            "closed_trades": 633
+          }
+        },
+        "trades": 2617,
+        "max_dd_pct": 58.13821769381191,
+        "end_equity": 4214.391166794546,
+        "max_exposure_pct": 85.60763816170284,
+        "refused": 0,
+        "ledger_sha256": "22f35490ae0958ea80cd2dfa558157097ed654644e617a592f875aa37669f4e9",
+        "long": 1312,
+        "short": 1305,
+        "last_exit_utc": "2017-12-29T22:00:00+00:00",
+        "cagr_pct": -19.45257331089596
+      }
+    },
+    "IZ": {
+      "base": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 9917.106,
+            "return_pct": -0.828939999999112,
+            "dd_pct": 3.851611659663945,
+            "closed_trades": 151
+          },
+          "2015": {
+            "start_nav": 9917.106,
+            "end_nav": 9488.01,
+            "return_pct": -4.3268267980599795,
+            "dd_pct": 5.997266101785947,
+            "closed_trades": 129
+          },
+          "2016": {
+            "start_nav": 9488.01,
+            "end_nav": 9472.302,
+            "return_pct": -0.16555631792054548,
+            "dd_pct": 5.758023634176679,
+            "closed_trades": 130
+          },
+          "2017": {
+            "start_nav": 9472.302,
+            "end_nav": 9823.266,
+            "return_pct": 3.7051605829300005,
+            "dd_pct": 2.0305704783828538,
+            "closed_trades": 119
+          }
+        },
+        "trades": 529,
+        "max_dd_pct": 7.337529612706161,
+        "end_equity": 9823.266000000232,
+        "max_exposure_pct": 85.56974059132104,
+        "refused": 0,
+        "ledger_sha256": "ca2fbf31a81aa1f73b757748c76f759969de797a8c8ce75e3289b6aa431ba861",
+        "long": 263,
+        "short": 266,
+        "last_exit_utc": "2017-12-29T19:15:00+00:00",
+        "wins": 175,
+        "losses": 354,
+        "flat": 0,
+        "profit_factor": 0.9748486835242469,
+        "cagr_pct": -0.4454184562590613
+      },
+      "stress": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 9692.7743,
+            "return_pct": -3.0722572854785857,
+            "dd_pct": 5.575695726187535,
+            "closed_trades": 151
+          },
+          "2015": {
+            "start_nav": 9692.7743,
+            "end_nav": 9086.002,
+            "return_pct": -6.260047807157976,
+            "dd_pct": 7.147449063926592,
+            "closed_trades": 129
+          },
+          "2016": {
+            "start_nav": 9086.002,
+            "end_nav": 8867.6982,
+            "return_pct": -2.402638212617758,
+            "dd_pct": 7.182805384454571,
+            "closed_trades": 130
+          },
+          "2017": {
+            "start_nav": 8867.6982,
+            "end_nav": 8977.2579,
+            "return_pct": 1.235491346503781,
+            "dd_pct": 2.63153238883429,
+            "closed_trades": 119
+          }
+        },
+        "trades": 529,
+        "max_dd_pct": 13.711792831944535,
+        "end_equity": 8977.25785698653,
+        "max_exposure_pct": 85.47017160601074,
+        "refused": 0,
+        "ledger_sha256": "bc696a7a054476c25a2063fcecd37bf31850ab728b638a6fe1314fc54a5eb036",
+        "long": 263,
+        "short": 266,
+        "last_exit_utc": "2017-12-29T19:15:00+00:00",
+        "cagr_pct": -2.6649092524244744
+      }
+    },
+    "ZI": {
+      "base": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 10843.556,
+            "return_pct": 8.435560000001496,
+            "dd_pct": 4.916795631739424,
+            "closed_trades": 356
+          },
+          "2015": {
+            "start_nav": 10843.556,
+            "end_nav": 9435.687,
+            "return_pct": -12.983462251682976,
+            "dd_pct": 14.757483615154499,
+            "closed_trades": 388
+          },
+          "2016": {
+            "start_nav": 9435.687,
+            "end_nav": 9806.704,
+            "return_pct": 3.932061332684844,
+            "dd_pct": 11.749789273583676,
+            "closed_trades": 378
+          },
+          "2017": {
+            "start_nav": 9806.704,
+            "end_nav": 10364.734,
+            "return_pct": 5.690291049880325,
+            "dd_pct": 4.272210160655021,
+            "closed_trades": 349
+          }
+        },
+        "trades": 1471,
+        "max_dd_pct": 17.389782677319488,
+        "end_equity": 10364.734000000462,
+        "max_exposure_pct": 85.72602245497036,
+        "refused": 0,
+        "ledger_sha256": "8ab7f98c84e3d02d4d61c16c6624621aa1e90a9e20669b943202ebfc189be820",
+        "long": 742,
+        "short": 729,
+        "last_exit_utc": "2017-12-27T12:45:00+00:00",
+        "wins": 425,
+        "losses": 1046,
+        "flat": 0,
+        "profit_factor": 1.0174938968922282,
+        "cagr_pct": 0.9008940737536886
+      },
+      "stress": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 10174.0825,
+            "return_pct": 1.740825175892291,
+            "dd_pct": 6.687900434154304,
+            "closed_trades": 356
+          },
+          "2015": {
+            "start_nav": 10174.0825,
+            "end_nav": 8243.2273,
+            "return_pct": -18.978175669336206,
+            "dd_pct": 20.38830596665563,
+            "closed_trades": 388
+          },
+          "2016": {
+            "start_nav": 8243.2273,
+            "end_nav": 7994.3483,
+            "return_pct": -3.0191931854487986,
+            "dd_pct": 13.542772204928543,
+            "closed_trades": 378
+          },
+          "2017": {
+            "start_nav": 7994.3483,
+            "end_nav": 7918.1309,
+            "return_pct": -0.9533912190241356,
+            "dd_pct": 5.913850676540589,
+            "closed_trades": 349
+          }
+        },
+        "trades": 1471,
+        "max_dd_pct": 28.72784543116469,
+        "end_equity": 7918.130894027797,
+        "max_exposure_pct": 85.49352443084402,
+        "refused": 0,
+        "ledger_sha256": "19a2df3a4a96df9b91d8e20298de7e0433107a5b7a2c250870ef92da900eb769",
+        "long": 742,
+        "short": 729,
+        "last_exit_utc": "2017-12-27T12:45:00+00:00",
+        "cagr_pct": -5.676480197604484
+      }
+    },
+    "TI": {
+      "base": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 9146.594,
+            "return_pct": -8.534059999998478,
+            "dd_pct": 12.374594966659448,
+            "closed_trades": 291
+          },
+          "2015": {
+            "start_nav": 9146.594,
+            "end_nav": 8807.267,
+            "return_pct": -3.709872767937572,
+            "dd_pct": 5.361123666724133,
+            "closed_trades": 274
+          },
+          "2016": {
+            "start_nav": 8807.267,
+            "end_nav": 8400.976,
+            "return_pct": -4.613133676995829,
+            "dd_pct": 8.527217236896211,
+            "closed_trades": 312
+          },
+          "2017": {
+            "start_nav": 8400.976,
+            "end_nav": 8182.02,
+            "return_pct": -2.6063162184963407,
+            "dd_pct": 4.822736023063612,
+            "closed_trades": 297
+          }
+        },
+        "trades": 1174,
+        "max_dd_pct": 19.800502479033877,
+        "end_equity": 8182.020000000384,
+        "max_exposure_pct": 85.52479939405522,
+        "refused": 0,
+        "ledger_sha256": "0807f4a507ae84d40deea4b7acb1c22d4cb5072283d8cf0c4089ee53b5c8acf9",
+        "long": 603,
+        "short": 571,
+        "last_exit_utc": "2017-12-29T22:00:00+00:00",
+        "wins": 420,
+        "losses": 753,
+        "flat": 1,
+        "profit_factor": 0.8543211016202429,
+        "cagr_pct": -4.899133635124564
+      },
+      "stress": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 8794.7774,
+            "return_pct": -12.052226266300803,
+            "dd_pct": 14.853136751881502,
+            "closed_trades": 291
+          },
+          "2015": {
+            "start_nav": 8794.7774,
+            "end_nav": 8034.1781,
+            "return_pct": -8.64830589430895,
+            "dd_pct": 9.401437091287711,
+            "closed_trades": 274
+          },
+          "2016": {
+            "start_nav": 8034.1781,
+            "end_nav": 7241.0583,
+            "return_pct": -9.871822617935566,
+            "dd_pct": 12.924093216011856,
+            "closed_trades": 312
+          },
+          "2017": {
+            "start_nav": 7241.0583,
+            "end_nav": 6753.8124,
+            "return_pct": -6.728932175238311,
+            "dd_pct": 7.1217521046486265,
+            "closed_trades": 297
+          }
+        },
+        "trades": 1174,
+        "max_dd_pct": 32.57754930621486,
+        "end_equity": 6753.812407780688,
+        "max_exposure_pct": 85.47104249732989,
+        "refused": 0,
+        "ledger_sha256": "3ad18808738ecf6659c34a7c21fbb87f243da6b8d41b558e1b8094d5e10c8a18",
+        "long": 603,
+        "short": 571,
+        "last_exit_utc": "2017-12-29T22:00:00+00:00",
+        "cagr_pct": -9.358460405728186
+      }
+    },
+    "ATT": {
+      "base": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 10250.19,
+            "return_pct": 2.5019000000024327,
+            "dd_pct": 5.029868325576603,
+            "closed_trades": 454
+          },
+          "2015": {
+            "start_nav": 10250.19,
+            "end_nav": 8581.168,
+            "return_pct": -16.28283963516619,
+            "dd_pct": 17.963267415460106,
+            "closed_trades": 479
+          },
+          "2016": {
+            "start_nav": 8581.168,
+            "end_nav": 7968.248,
+            "return_pct": -7.142617415250607,
+            "dd_pct": 13.568426274741263,
+            "closed_trades": 462
+          },
+          "2017": {
+            "start_nav": 7968.248,
+            "end_nav": 8394.223,
+            "return_pct": 5.3459053985266625,
+            "dd_pct": 4.43145160178624,
+            "closed_trades": 448
+          }
+        },
+        "trades": 1843,
+        "max_dd_pct": 27.6737834657099,
+        "end_equity": 8394.22300000044,
+        "max_exposure_pct": 85.36564207148331,
+        "refused": 0,
+        "ledger_sha256": "6398e9f642b4b1f1ea4ab49a4bb33549e6f18c84f8b422962f76d3f93286c408",
+        "long": 930,
+        "short": 913,
+        "last_exit_utc": "2017-12-29T19:15:00+00:00",
+        "wins": 561,
+        "losses": 1282,
+        "flat": 0,
+        "profit_factor": 0.9266384299613346,
+        "cagr_pct": -4.2875622929885004
+      },
+      "stress": {
+        "annual": {
+          "2014": {
+            "start_nav": 10000.0,
+            "end_nav": 9518.2663,
+            "return_pct": -4.817336769312808,
+            "dd_pct": 8.424874273336357,
+            "closed_trades": 454
+          },
+          "2015": {
+            "start_nav": 9518.2663,
+            "end_nav": 7402.185,
+            "return_pct": -22.231794079431786,
+            "dd_pct": 23.234765403365643,
+            "closed_trades": 479
+          },
+          "2016": {
+            "start_nav": 7402.185,
+            "end_nav": 6402.4358,
+            "return_pct": -13.506136087614461,
+            "dd_pct": 18.183834085821292,
+            "closed_trades": 462
+          },
+          "2017": {
+            "start_nav": 6402.4358,
+            "end_nav": 6197.839,
+            "return_pct": -3.1956079780738667,
+            "dd_pct": 7.337784421018068,
+            "closed_trades": 448
+          }
+        },
+        "trades": 1843,
+        "max_dd_pct": 41.13245767357972,
+        "end_equity": 6197.839032219054,
+        "max_exposure_pct": 86.13044229620435,
+        "refused": 0,
+        "ledger_sha256": "0fca7446402a18b96e19fd7e8bbd79a76fb71f62b0831d762e3178016be98066",
+        "long": 930,
+        "short": 913,
+        "last_exit_utc": "2017-12-29T19:15:00+00:00",
+        "cagr_pct": -11.28706025691426
+      }
+    }
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "I": {
+    "base": {
+      "end_equity": 8327.947999999957,
+      "trades": 196,
+      "max_dd_pct": 18.904746868959407,
+      "wins": 48,
+      "losses": 148,
+      "flat": 0,
+      "net_profit_fills": 1845.8899999999978,
+      "net_loss_fills": -3517.942000000002,
+      "fees": 144.79999999999976,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 8327.948,
+          "return_pct": -16.720520000000437,
+          "dd_pct": 18.904746868959407,
+          "closed_trades": 196
+        }
+      },
+      "ledger_sha256": "930b535b0dde9053d706819e04ae07c9bd747fd2ffda15ec0c1418e4207e936d"
+    },
+    "stress": {
+      "end_equity": 7981.238343561673,
+      "trades": 196,
+      "max_dd_pct": 22.266394892542635,
+      "wins": 45,
+      "losses": 151,
+      "flat": 0,
+      "net_profit_fills": 1731.571605479449,
+      "net_loss_fills": -3750.3332619178095,
+      "fees": 431.70000000000186,
+      "financing": 55.380656438356155,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 7981.2383,
+          "return_pct": -20.18761656438327,
+          "dd_pct": 22.266394892542635,
+          "closed_trades": 196
+        }
+      },
+      "ledger_sha256": "98666af347823e74d6f4d2c01d5175e0ab7bdab99bddd18f25fd45b13c37a3bb"
+    }
+  },
+  "Z": {
+    "base": {
+      "end_equity": 8916.151999999973,
+      "trades": 164,
+      "max_dd_pct": 13.304202961009981,
+      "wins": 35,
+      "losses": 129,
+      "flat": 0,
+      "net_profit_fills": 2004.0100000000011,
+      "net_loss_fills": -3087.8579999999984,
+      "fees": 126.20000000000006,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 8916.152,
+          "return_pct": -10.838480000000272,
+          "dd_pct": 13.304202961009981,
+          "closed_trades": 164
+        }
+      },
+      "ledger_sha256": "778fb73dbe2d5bd8df564b871cfbc4a2e2f9811fc99e84ba5d407089412d3276"
+    },
+    "stress": {
+      "end_equity": 8615.693192876724,
+      "trades": 164,
+      "max_dd_pct": 16.194939206543907,
+      "wins": 33,
+      "losses": 131,
+      "flat": 0,
+      "net_profit_fills": 1872.6594038356172,
+      "net_loss_fills": -3256.9662109589017,
+      "fees": 372.90000000000146,
+      "financing": 62.00980712328768,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 8615.6932,
+          "return_pct": -13.843068071232755,
+          "dd_pct": 16.194939206543907,
+          "closed_trades": 164
+        }
+      },
+      "ledger_sha256": "cad497380d647a391b194c57dad05c72ffa11b4ab6b4324f7d8e47bdc2dfb550"
+    }
+  },
+  "T": {
+    "base": {
+      "end_equity": 8459.513999999996,
+      "trades": 247,
+      "max_dd_pct": 16.78233676028254,
+      "wins": 72,
+      "losses": 175,
+      "flat": 0,
+      "net_profit_fills": 2244.2799999999993,
+      "net_loss_fills": -3784.766000000002,
+      "fees": 185.99999999999898,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 8459.514,
+          "return_pct": -15.404860000000042,
+          "dd_pct": 16.78233676028254,
+          "closed_trades": 247
+        }
+      },
+      "ledger_sha256": "3bdff031eab99a62384c84c17cfab0498d4721173049e93baf9f3ad483f95e00"
+    },
+    "stress": {
+      "end_equity": 8064.340350684997,
+      "trades": 247,
+      "max_dd_pct": 20.496901704779333,
+      "wins": 68,
+      "losses": 179,
+      "flat": 0,
+      "net_profit_fills": 2080.9233095890413,
+      "net_loss_fills": -4016.5829589041123,
+      "fees": 547.8000000000009,
+      "financing": 81.0436493150685,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 8064.3404,
+          "return_pct": -19.356596493150025,
+          "dd_pct": 20.496901704779333,
+          "closed_trades": 247
+        }
+      },
+      "ledger_sha256": "3001f59977d03be79c7bef67d919a138652d3ec1dd58908346559f3892f485ac"
+    }
+  },
+  "IZ": {
+    "base": {
+      "end_equity": 9765.402000000007,
+      "trades": 40,
+      "max_dd_pct": 4.16792745658797,
+      "wins": 12,
+      "losses": 28,
+      "flat": 0,
+      "net_profit_fills": 540.2299999999982,
+      "net_loss_fills": -774.8280000000013,
+      "fees": 32.30000000000001,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 9765.402,
+          "return_pct": -2.3459799999999253,
+          "dd_pct": 4.16792745658797,
+          "closed_trades": 40
+        }
+      },
+      "ledger_sha256": "09eaa8a00cc964ef7ec1f210b1e9d2a2d6f928af7e47c40af0a9b39d0561e444"
+    },
+    "stress": {
+      "end_equity": 9681.951863013695,
+      "trades": 40,
+      "max_dd_pct": 4.619630364760304,
+      "wins": 11,
+      "losses": 29,
+      "flat": 0,
+      "net_profit_fills": 503.42188712328596,
+      "net_loss_fills": -821.4700241095903,
+      "fees": 95.99999999999997,
+      "financing": 10.90613698630137,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 9681.9519,
+          "return_pct": -3.180481369863042,
+          "dd_pct": 4.619630364760304,
+          "closed_trades": 40
+        }
+      },
+      "ledger_sha256": "ffd543c26d0957c18f758827ead7289e4027b114b4631140feef0b128f452687"
+    }
+  },
+  "ZI": {
+    "base": {
+      "end_equity": 9169.608000000018,
+      "trades": 142,
+      "max_dd_pct": 10.816020199501287,
+      "wins": 31,
+      "losses": 111,
+      "flat": 0,
+      "net_profit_fills": 1907.3100000000004,
+      "net_loss_fills": -2737.7019999999966,
+      "fees": 110.39999999999999,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 9169.608,
+          "return_pct": -8.30391999999982,
+          "dd_pct": 10.816020199501287,
+          "closed_trades": 142
+        }
+      },
+      "ledger_sha256": "ccfdab662cb8ee2a39b196246518837809e5aa901936eec4d3085ddb5ac694d8"
+    },
+    "stress": {
+      "end_equity": 8929.848851506844,
+      "trades": 142,
+      "max_dd_pct": 13.109495105162065,
+      "wins": 30,
+      "losses": 112,
+      "flat": 0,
+      "net_profit_fills": 1799.7400942465752,
+      "net_loss_fills": -2869.891242739722,
+      "fees": 326.1000000000009,
+      "financing": 60.01714849315068,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 8929.8489,
+          "return_pct": -10.701511484931558,
+          "dd_pct": 13.109495105162065,
+          "closed_trades": 142
+        }
+      },
+      "ledger_sha256": "321e74bd0589b6d6befa4159c14179196716d2fe57390c80bc331a00494c07e4"
+    }
+  },
+  "TI": {
+    "base": {
+      "end_equity": 9012.358999999997,
+      "trades": 114,
+      "max_dd_pct": 10.534930977932046,
+      "wins": 33,
+      "losses": 80,
+      "flat": 1,
+      "net_profit_fills": 865.2899999999998,
+      "net_loss_fills": -1852.9310000000028,
+      "fees": 87.80000000000007,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 9012.359,
+          "return_pct": -9.876410000000035,
+          "dd_pct": 10.534930977932046,
+          "closed_trades": 114
+        }
+      },
+      "ledger_sha256": "84e1c36835d14913db5b7dd00a6915a3a402dc9eaaac5cbfd39b17a250a4dc48"
+    },
+    "stress": {
+      "end_equity": 8825.128113424664,
+      "trades": 114,
+      "max_dd_pct": 12.3050148063265,
+      "wins": 31,
+      "losses": 83,
+      "flat": 0,
+      "net_profit_fills": 804.561162739726,
+      "net_loss_fills": -1979.4330493150712,
+      "fees": 260.99999999999994,
+      "financing": 27.426886575342472,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 8825.1281,
+          "return_pct": -11.74871886575336,
+          "dd_pct": 12.3050148063265,
+          "closed_trades": 114
+        }
+      },
+      "ledger_sha256": "6d2cbee1077ecff17de64bec9ca8e979c6a2599eb713b4dfcea002c762c37051"
+    }
+  },
+  "ATT": {
+    "base": {
+      "end_equity": 8563.180999999968,
+      "trades": 164,
+      "max_dd_pct": 16.971216804372055,
+      "wins": 37,
+      "losses": 127,
+      "flat": 0,
+      "net_profit_fills": 1527.8899999999999,
+      "net_loss_fills": -2964.7089999999994,
+      "fees": 122.4999999999999,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 8563.181,
+          "return_pct": -14.368190000000325,
+          "dd_pct": 16.971216804372055,
+          "closed_trades": 164
+        }
+      },
+      "ledger_sha256": "acc6d49221391a59f85d2f8c355eb661dfa8fa9b5e5dcc588fd930236a662c58"
+    },
+    "stress": {
+      "end_equity": 8317.754905753438,
+      "trades": 164,
+      "max_dd_pct": 19.338400220653522,
+      "wins": 35,
+      "losses": 129,
+      "flat": 0,
+      "net_profit_fills": 1450.749667945205,
+      "net_loss_fills": -3132.9947621917804,
+      "fees": 363.90000000000106,
+      "financing": 33.64209424657534,
+      "refused": 0,
+      "annual": {
+        "2009": {
+          "start_nav": 10000.0,
+          "end_nav": 8317.7549,
+          "return_pct": -16.822450942465615,
+          "dd_pct": 19.338400220653522,
+          "closed_trades": 164
+        }
+      },
+      "ledger_sha256": "a09d4992c6d86f1098a8d863e78c2de4372e2b043411e9487a169dced988020b"
+    }
+  }
+}

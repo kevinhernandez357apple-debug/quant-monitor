@@ -1,0 +1,217 @@
+{
+  "initial": 10000.0,
+  "fee_per_oz_side_usd": 0.05,
+  "buy_hold_allocation_pct": 85,
+  "buy_hold_lot_step": 1,
+  "max_drawdown_method": "NAV on 15-minute closes, with liquidating bid/ask and fees; calendar-year peak reinitialised to prior final NAV.",
+  "v1": "E, 1 oz fixed, with historical bid/ask, ledger marks, cutoff liquidation; warmup from 2013.",
+  "sources": {
+    "xauusd-2013-2021.json.gz": "49382733edba58ce140d82fa5d840ad653172cf12261cf7ae5fce845f44dfce4",
+    "aligned-2022-2026.json.gz": "beeeeeb73de07fc0298e6a5ba53d56dbc8fc2a8d7543d58dbc67045b1c4c721d"
+  },
+  "windows": {
+    "2018-2021": {
+      "start": "2018-01-01T23:00:00+00:00",
+      "end": "2021-12-31T22:00:00+00:00",
+      "buy_hold": {
+        "initial": 10000.0,
+        "final": 13153.18,
+        "total_return_pct": 31.531799999999997,
+        "mdd_pct": 16.106331680320018,
+        "years": {
+          "2018": {
+            "initial": 10000.0,
+            "mdd_pct": 11.788662484268775,
+            "first_mark_utc": "2018-01-01T23:15:00+00:00",
+            "final": 9871.942,
+            "return_pct": -1.280580000000009,
+            "last_mark_utc": "2018-12-31T22:00:00+00:00"
+          },
+          "2019": {
+            "initial": 9871.942,
+            "mdd_pct": 5.6930842291195045,
+            "first_mark_utc": "2019-01-01T23:15:00+00:00",
+            "final": 11280.322,
+            "return_pct": 14.266493867164144,
+            "last_mark_utc": "2019-12-31T22:00:00+00:00"
+          },
+          "2020": {
+            "initial": 11280.322,
+            "mdd_pct": 12.47993095701252,
+            "first_mark_utc": "2020-01-01T23:15:00+00:00",
+            "final": 13565.421999999999,
+            "return_pct": 20.25740045363953,
+            "last_mark_utc": "2020-12-31T22:00:00+00:00"
+          },
+          "2021": {
+            "initial": 13565.421999999999,
+            "mdd_pct": 12.04171622402449,
+            "first_mark_utc": "2021-01-03T23:15:00+00:00",
+            "final": 13153.18,
+            "return_pct": -3.0389176245309457,
+            "last_mark_utc": "2021-12-31T22:00:00+00:00"
+          }
+        },
+        "quantity_oz": 6,
+        "entry_ask": 1303.428,
+        "exit_bid": 1829.058
+      },
+      "v1": {
+        "initial": 10000.0,
+        "final": 9587.161999999982,
+        "total_return_pct": -4.128380000000176,
+        "mdd_pct": 4.528715747966816,
+        "years": {
+          "2018": {
+            "initial": 10000.0,
+            "mdd_pct": 1.03561947839379,
+            "first_mark_utc": "2018-01-01T23:15:00+00:00",
+            "final": 9920.157999999985,
+            "return_pct": -0.7984200000001551,
+            "last_mark_utc": "2018-12-31T22:00:00+00:00",
+            "open_side_at_final_mark": 0
+          },
+          "2019": {
+            "initial": 9920.157999999985,
+            "mdd_pct": 0.5852283994659757,
+            "first_mark_utc": "2019-01-01T23:15:00+00:00",
+            "final": 9922.832999999977,
+            "return_pct": 0.02696529631878164,
+            "last_mark_utc": "2019-12-31T22:00:00+00:00",
+            "open_side_at_final_mark": 0
+          },
+          "2020": {
+            "initial": 9922.832999999977,
+            "mdd_pct": 2.483065659909467,
+            "first_mark_utc": "2020-01-01T23:15:00+00:00",
+            "final": 9687.145999999982,
+            "return_pct": -2.3751986957756377,
+            "last_mark_utc": "2020-12-31T22:00:00+00:00",
+            "open_side_at_final_mark": 0
+          },
+          "2021": {
+            "initial": 9687.145999999982,
+            "mdd_pct": 1.880397614820084,
+            "first_mark_utc": "2021-01-03T23:15:00+00:00",
+            "final": 9587.161999999982,
+            "return_pct": -1.0321306192763169,
+            "last_mark_utc": "2021-12-31T22:00:00+00:00",
+            "open_side_at_final_mark": 0
+          }
+        },
+        "trades": 541,
+        "profit_factor": 0.692
+      }
+    },
+    "2022-2026": {
+      "start": "2022-01-02T23:00:00+00:00",
+      "end": "2026-11-13T21:45:00+00:00",
+      "buy_hold": {
+        "initial": 10000.0,
+        "final": 18189.576,
+        "total_return_pct": 81.89576000000001,
+        "mdd_pct": 27.669686957653216,
+        "years": {
+          "2022": {
+            "initial": 10000.0,
+            "mdd_pct": 16.52743719708193,
+            "first_mark_utc": "2022-01-02T23:15:00+00:00",
+            "final": 9974.828,
+            "return_pct": -0.2517199999999997,
+            "last_mark_utc": "2022-12-30T22:00:00+00:00"
+          },
+          "2023": {
+            "initial": 9974.828,
+            "mdd_pct": 9.036315648497917,
+            "first_mark_utc": "2023-01-02T23:15:00+00:00",
+            "final": 10931.728000000001,
+            "return_pct": 9.593147871822971,
+            "last_mark_utc": "2023-12-29T22:00:00+00:00"
+          },
+          "2024": {
+            "initial": 10931.728000000001,
+            "mdd_pct": 7.099615831478112,
+            "first_mark_utc": "2024-01-01T23:15:00+00:00",
+            "final": 13177.996000000001,
+            "return_pct": 20.548151216349318,
+            "last_mark_utc": "2024-12-31T22:00:00+00:00"
+          },
+          "2025": {
+            "initial": 13177.996000000001,
+            "mdd_pct": 9.526371547903656,
+            "first_mark_utc": "2025-01-01T23:15:00+00:00",
+            "final": 19955.692000000003,
+            "return_pct": 51.43191726572083,
+            "last_mark_utc": "2025-12-31T22:00:00+00:00"
+          },
+          "2026": {
+            "initial": 19955.692000000003,
+            "mdd_pct": 27.669686957653216,
+            "first_mark_utc": "2026-01-01T23:15:00+00:00",
+            "final": 18189.576,
+            "return_pct": -8.85018670362322,
+            "last_mark_utc": "2026-11-13T21:45:00+00:00"
+          }
+        },
+        "quantity_oz": 4,
+        "entry_ask": 1829.656,
+        "exit_bid": 3877.15
+      },
+      "v1": {
+        "initial": 10000.0,
+        "final": 10080.346999999987,
+        "total_return_pct": 0.8034699999998729,
+        "mdd_pct": 4.974713884639382,
+        "years": {
+          "2022": {
+            "initial": 10000.0,
+            "mdd_pct": 0.4860507801188185,
+            "first_mark_utc": "2022-01-02T23:15:00+00:00",
+            "final": 10119.363,
+            "return_pct": 1.19362999999999,
+            "last_mark_utc": "2022-12-30T22:00:00+00:00",
+            "open_side_at_final_mark": 0
+          },
+          "2023": {
+            "initial": 10119.363,
+            "mdd_pct": 1.6088802749074205,
+            "first_mark_utc": "2023-01-02T23:15:00+00:00",
+            "final": 10084.796999999995,
+            "return_pct": -0.341582765634596,
+            "last_mark_utc": "2023-12-29T22:00:00+00:00",
+            "open_side_at_final_mark": 0
+          },
+          "2024": {
+            "initial": 10084.796999999995,
+            "mdd_pct": 1.9921912157449873,
+            "first_mark_utc": "2024-01-01T23:15:00+00:00",
+            "final": 9970.447999999993,
+            "return_pct": -1.1338750794884778,
+            "last_mark_utc": "2024-12-31T22:00:00+00:00",
+            "open_side_at_final_mark": 0
+          },
+          "2025": {
+            "initial": 9970.447999999993,
+            "mdd_pct": 2.034479351490759,
+            "first_mark_utc": "2025-01-01T23:15:00+00:00",
+            "final": 10122.520999999979,
+            "return_pct": 1.525237381509692,
+            "last_mark_utc": "2025-12-31T22:00:00+00:00",
+            "open_side_at_final_mark": 0
+          },
+          "2026": {
+            "initial": 10122.520999999979,
+            "mdd_pct": 4.974713884639382,
+            "first_mark_utc": "2026-01-01T23:15:00+00:00",
+            "final": 10080.346999999987,
+            "return_pct": -0.41663534212467157,
+            "last_mark_utc": "2026-11-13T21:45:00+00:00",
+            "open_side_at_final_mark": 0
+          }
+        },
+        "trades": 587,
+        "profit_factor": 1.025
+      }
+    }
+  }
+}

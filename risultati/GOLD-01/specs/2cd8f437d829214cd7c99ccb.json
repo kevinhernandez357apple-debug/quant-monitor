@@ -1,0 +1,72 @@
+{
+  "id": "2cd8f437d829214cd7c99ccb",
+  "config": {
+    "card": "G053",
+    "dependencies": [
+      "H1 XAUUSD sorgente congelata",
+      "stato-locale/forex/data/vt.csv"
+    ],
+    "direction": "LF",
+    "extension": false,
+    "family": "G",
+    "family_title": "Informazioni esterne",
+    "hypothesis": "Rischio azionario",
+    "id": "G053-01-LF",
+    "next_step": "Confronto annuale con PAC e controllo dei costi.",
+    "params": {},
+    "priority": 44,
+    "reason": "",
+    "rule": "VT come termometro del mercato globale: long oro se il rendimento azionario USD a 60 sedute è negativo. Serie TRI elaborata, ritardo conservativo due giorni dalla chiusura nota.",
+    "sizing": "Contratto oro intero, rischio massimo 1x all'ingresso; per G017 e G035 stop-close con 0,5% del NAV.",
+    "status": "pending",
+    "timeframe": "D1",
+    "title": "Rischio azionario"
+  },
+  "freeze": {
+    "grid": "stato-locale/gold/data/XAUUSD.npz",
+    "inputs": {
+      "stato-locale/gold/data/XAUUSD.npz": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "stato-locale/gold/data/manifest.json": "15f4d19934a27b188691eb5daab592c250e935806a5f1f9b0042ef1f6c77ad59",
+      "stato-locale/forex/fx-h1/EURUSD.csv.gz": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0",
+      "stato-locale/forex/fx-h1/GBPUSD.csv.gz": "f45c5cd9af07e792881e9b91ddec0631e93e1e2d7730b50bd1d8401ed656569f",
+      "stato-locale/forex/fx-h1/USDJPY.csv.gz": "cad62012d0f672a40419afe903ed9b12cef5e9ed840912cfc8e3c23fcb62c994",
+      "stato-locale/forex/data/vt.csv": "f248ffbb8200cf5c94b31eceec11fe5f01c1626fa3594b088a0ddca8122f5124"
+    },
+    "warmup_epoch": 1243814400,
+    "start": "2010-05-21",
+    "end": "2026-11-13",
+    "full_years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "coverage_missing_years": [],
+    "prefix_cutoff_epoch": 1372636800,
+    "development_until": "2016-12-31",
+    "selection_from": "2017-01-01",
+    "independent_historical_test": null,
+    "forward": "Primo intero anno solare successivo a un congelamento prospettico",
+    "version": "08a5dd0eccd6b5b1f43a",
+    "source_sha256": {
+      "engine.py": "5f7d64be3772823ebec03c4fed6e8978e46fd9a8de1ec0228d5151cec8ac5eb3",
+      "signals.py": "ab6eb67caffdcfb25324b7c419b762817701c988cff83a1bfcd7f64108f9a8b4",
+      "catalog.py": "f6cefd314d490e6c6b78c0d2feb54af7726aee1f108d3fc9de1f8d6ff4faf8f1",
+      "run_job.py": "3a01915c978f2f86914cbbc2e2f4c79b1f8aeef10fbdf5ba4bad017fa3d911e2",
+      "protocollo.json": "0a9bfd4cc9acaa255266cdd0c5c20f93cc01ebb8c0fcb7f15a2a54bf5d190512"
+    },
+    "numpy": "2.2.4",
+    "python": "3.13.5"
+  }
+}

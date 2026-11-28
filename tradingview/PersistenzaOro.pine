@@ -1,0 +1,96 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}} | {{ticker}} | quantità {{strategy.order.contracts}} | prezzo simulato {{strategy.order.price}}
+strategy("Quant Monitor · Stagionalità e trend dell'oro", shorttitle = "QM Stag", overlay = true,
+     initial_capital = 10000, currency = currency.USD, pyramiding = 0,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.25,
+     margin_long = 100, margin_short = 100, slippage = 0,
+     process_orders_on_close = false, calc_on_order_fills = false, calc_on_every_tick = false)
+
+const string GEN = "GEN · Gennaio"
+const string GENAGO = "GENAGO · Gennaio e agosto"
+const string AUT = "AUT · Settembre–novembre"
+const string VOTO = "VOTO · Maggioranza dei tre orizzonti"
+const string UNANIME = "UNANIME · Tre orizzonti concordi, long o short"
+const string MISTO = "MISTO · Maggioranza oppure gennaio/agosto"
+const string ASIA = "ASIA · Dalle 00:15 alle 08:00 UTC"
+const string LONDON = "Europe/London"
+string mode = input.string(GEN, "Regola", options = [GEN, GENAGO, AUT, VOTO, UNANIME, MISTO, ASIA])
+int start = input.time(timestamp("01 Jan 2017 00:00 +0000"), "Inizio ordini")
+float exposure = input.float(85, "Budget d'ingresso (%)", minval = 0, maxval = 100) / 100
+if barstate.isfirst and (ticker.standard(syminfo.tickerid) != "OANDA:XAUUSD" or not timeframe.isminutes or timeframe.multiplier != 15 or not chart.is_standard)
+    runtime.error("Seleziona OANDA:XAUUSD a 15 minuti con candele standard.")
+if barstate.isfirst and syminfo.pointvalue != 1
+    runtime.error("Il modello richiede un contratto del simulatore pari a un'oncia.")
+
+// Il simulatore Python usa quotazioni bid/ask e finanziamento overnight.
+// Pine usa il prezzo del grafico e la commissione fissa indicata sopra.
+bool live = time >= start
+int utcMonth = month(time, "UTC")
+int utcMonthDay = dayofmonth(time, "UTC")
+bool excludedDay = (utcMonth == 1 and utcMonthDay == 1) or (utcMonth == 12 and utcMonthDay == 25)
+var array<float> snapshots = array.new<float>()
+var int lastSnapshotDay = na
+var int decisionMonth = na
+var int asiaEntryDay = na
+int target = na
+
+if barstate.isconfirmed and mode == ASIA and live and not excludedDay
+    int utcMinute = hour(time, "UTC") * 60 + minute(time, "UTC")
+    int utcDay = int(math.floor(time / 86400000.0))
+    int weekday = dayofweek(time, "UTC")
+    if not na(asiaEntryDay) and (utcDay != asiaEntryDay or utcMinute >= 465)
+        target := 0
+        asiaEntryDay := na
+    else if na(asiaEntryDay) and utcMinute == 0 and weekday >= dayofweek.monday and weekday <= dayofweek.friday
+        target := 1
+        asiaEntryDay := utcDay
+
+if barstate.isconfirmed and mode != ASIA and not excludedDay
+    int weekday = dayofweek(time, LONDON)
+    if weekday >= dayofweek.monday and weekday <= dayofweek.friday and hour(time, LONDON) == 15 and minute(time, LONDON) == 45
+        int y = year(time, LONDON)
+        int m = month(time, LONDON)
+        int localDate = timestamp("UTC", y, m, dayofmonth(time, LONDON), 0, 0)
+        if not na(lastSnapshotDay) and localDate - lastSnapshotDay > 10 * 86400000
+            array.clear(snapshots)
+        lastSnapshotDay := localDate
+        array.push(snapshots, close)
+        if array.size(snapshots) > 253
+            array.shift(snapshots)
+        int ym = y * 12 + m
+        if live and (na(decisionMonth) or ym != decisionMonth)
+            decisionMonth := ym
+            bool seasonal = m == 1 or m == 8
+            if mode == GEN
+                target := m == 1 ? 1 : 0
+            else if mode == GENAGO
+                target := seasonal ? 1 : 0
+            else if mode == AUT
+                target := m >= 9 and m <= 11 ? 1 : 0
+            else if array.size(snapshots) < 253
+                target := 0
+            else
+                int q = int(math.sign(close - array.get(snapshots, 252 - 63)))
+                int h = int(math.sign(close - array.get(snapshots, 252 - 126)))
+                int a = int(math.sign(close - array.first(snapshots)))
+                int positive = (q > 0 ? 1 : 0) + (h > 0 ? 1 : 0) + (a > 0 ? 1 : 0)
+                if mode == UNANIME
+                    target := positive == 3 ? 1 : q + h + a == -3 ? -1 : 0
+                else
+                    target := positive >= 2 or (mode == MISTO and seasonal) ? 1 : 0
+
+float equity = strategy.equity - 0.25 * math.abs(strategy.position_size)
+if not excludedDay and strategy.position_size < 0 and math.abs(strategy.position_size) * close >= equity
+    target := 0
+int held = int(math.sign(strategy.position_size))
+float ounces = math.floor(exposure * equity / close)
+float qty = math.floor(ounces / syminfo.mincontract) * syminfo.mincontract
+if not na(target) and target != held
+    if target == 1 and qty > 0
+        strategy.entry("Long", strategy.long, qty = qty, alert_message = "BUY | ingresso long")
+    else if target == -1 and qty > 0
+        strategy.entry("Short", strategy.short, qty = qty, alert_message = "SELL | ingresso short")
+    else if held == 1
+        strategy.close("Long", alert_message = "USCITA | chiusura long")
+    else if held == -1
+        strategy.close("Short", alert_message = "USCITA | chiusura short")

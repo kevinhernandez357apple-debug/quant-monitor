@@ -1,0 +1,162 @@
+{
+  "utc": "2026-11-28T08:59:57+00:00",
+  "checkpoint": 131,
+  "configurations": [
+    {
+      "id": "G095-01-LF",
+      "card": "G095",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "title": "Rendimento notturno per ora contro seduta londinese",
+      "hypothesis": "Se l'apprezzamento si concentra fuori dall'orario di Londra, l'esposizione selettiva può conservarne il contributo.",
+      "difference": "G029 e G080 trasferiscono il segnale alla sessione successiva. Qui si confrontano medie di due segmenti su 20 giorni e si negozia il solo overnight.",
+      "entry": "Lun–gio alle 16 Londra, considera le ultime 20 coppie entro 45 giorni. Ciascuna confronta il prezzo alle 08 con la chiusura delle 16 del giorno civile precedente e con la chiusura delle 16 di oggi. Richiede le otto H1 08–16 odierne e le due quote di confine entro due minuti. Se il log rendimento medio overnight è positivo e, diviso per 16, maggiore del log rendimento medio diurno diviso per 8, long entro le 17.",
+      "exit": "Ordine di uscita previsto alle 08 locali del giorno seguente, prima quotazione disponibile; nessun weekend intenzionale.",
+      "rule": "Lun–gio alle 16 Londra, considera le ultime 20 coppie entro 45 giorni. Ciascuna confronta il prezzo alle 08 con la chiusura delle 16 del giorno civile precedente e con la chiusura delle 16 di oggi. Richiede le otto H1 08–16 odierne e le due quote di confine entro due minuti. Se il log rendimento medio overnight è positivo e, diviso per 16, maggiore del log rendimento medio diurno diviso per 8, long entro le 17. Ordine di uscita previsto alle 08 locali del giorno seguente, prima quotazione disponibile; nessun weekend intenzionale.",
+      "direction": "LF",
+      "timeframe": "H1",
+      "controls": [
+        "G029-01-LF",
+        "G031-01-LF",
+        "G080-01-LF"
+      ],
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "data": "H1 bid/ask HistData XAU/USD congelato; midpoint per le decisioni, primo lato osservabile per le esecuzioni.",
+      "sizing": "Un conto USD, once intere e esposizione massima all'ingresso di 1×; nessuno stop di prezzo.",
+      "costs": "Commissioni, spread, slippage e finanziamento nei tre scenari GOLD-01, con 500 e zero USD mensili.",
+      "criterion": "Superare il PAC oro in ciascuno degli anni completi 2011–2025, saldo finale e drawdown massimo 35% come da protocollo.",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare con i controlli ed esaminare anni, costi ed esposizione.",
+      "params": {
+        "pairs": 20,
+        "max_days": 45
+      },
+      "priority": 410
+    },
+    {
+      "id": "G096-01-LF",
+      "card": "G096",
+      "family": "E",
+      "family_title": "Regimi",
+      "title": "Riduzione prima della chiusura settimanale secondo il rischio del gap",
+      "hypothesis": "Il rischio di repricing durante la chiusura può richiedere una frazione di rischio diversa da quella mantenuta durante la settimana.",
+      "difference": "G082 prende una posizione weekend a calendario fisso e G068 riduce il rischio per tutta la settimana. Qui solo la frazione detenuta nel weekend risponde ai gap storici osservati.",
+      "entry": "Alla prima apertura feriale di ogni data locale target 100%. Venerdì alle 15 New York, usa le ultime 13 coppie verificate in 140 giorni. Ogni coppia contiene il gap log effettivo tra l'ultima quotazione H1 venerdì 16 e la prima domenica 18, e la media dei rendimenti log open–close H1 al quadrato nelle ore 09–15 lun–ven della stessa settimana (almeno 15 ore). Peso = min(1,radice(media dei quadrati orari / media dei gap settimanali quadratici)). Se storia insufficiente o denominatore nullo, target 100%. Ultimo tick venerdì e primo domenica richiesti entro due e quindici minuti dal confine locale. Le H1 ordinarie devono avere entrambi gli estremi entro due minuti.",
+      "exit": "L'ordine del venerdì scade alle 16 New York. Target di ripristino 100% dalle 18 locali della domenica seguente, alla prima quotazione; commissioni e finanziamento maturano secondo il protocollo.",
+      "rule": "Alla prima apertura feriale di ogni data locale target 100%. Venerdì alle 15 New York, usa le ultime 13 coppie verificate in 140 giorni. Ogni coppia contiene il gap log effettivo tra l'ultima quotazione H1 venerdì 16 e la prima domenica 18, e la media dei rendimenti log open–close H1 al quadrato nelle ore 09–15 lun–ven della stessa settimana (almeno 15 ore). Peso = min(1,radice(media dei quadrati orari / media dei gap settimanali quadratici)). Se storia insufficiente o denominatore nullo, target 100%. Ultimo tick venerdì e primo domenica richiesti entro due e quindici minuti dal confine locale. Le H1 ordinarie devono avere entrambi gli estremi entro due minuti. L'ordine del venerdì scade alle 16 New York. Target di ripristino 100% dalle 18 locali della domenica seguente, alla prima quotazione; commissioni e finanziamento maturano secondo il protocollo.",
+      "direction": "LF",
+      "timeframe": "H1",
+      "controls": [
+        "G082-01-LF",
+        "G068-01-LF",
+        "G067-04-LF"
+      ],
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "data": "H1 bid/ask HistData XAU/USD congelato; midpoint per le decisioni, primo lato osservabile per le esecuzioni.",
+      "sizing": "Un conto USD, once intere e esposizione massima all'ingresso di 1×; nessuno stop di prezzo.",
+      "costs": "Commissioni, spread, slippage e finanziamento nei tre scenari GOLD-01, con 500 e zero USD mensili.",
+      "criterion": "Superare il PAC oro in ciascuno degli anni completi 2011–2025, saldo finale e drawdown massimo 35% come da protocollo.",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare con i controlli ed esaminare anni, costi ed esposizione.",
+      "params": {
+        "weeks": 13,
+        "max_days": 140,
+        "min_hours": 15
+      },
+      "priority": 411
+    },
+    {
+      "id": "G097-01-LF",
+      "card": "G097",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "title": "Partecipazione oraria alla rottura giornaliera",
+      "hypothesis": "Una rottura sostenuta per più chiusure orarie della stessa seduta può contenere più informazione di un singolo superamento.",
+      "difference": "G009 usa un solo close D1 e G078 attende una seconda seduta. Qui si conta quante chiusure H1 hanno superato lo stesso livello fissato prima della seduta.",
+      "entry": "Prima di una D1 feriale UTC con almeno 12 ore osservate, fissa il massimo H20 delle 20 D1 precedenti. Alla chiusura della seduta richiedi close D1 > H20 e almeno quattro H1 distinte con close midpoint > H20 e ultimo tick entro due minuti dal confine dell'ora. Target 100% alla prossima apertura feriale.",
+      "exit": "Dopo una chiusura D1 sotto il minimo L10 fissato la seduta precedente, target zero.",
+      "rule": "Prima di una D1 feriale UTC con almeno 12 ore osservate, fissa il massimo H20 delle 20 D1 precedenti. Alla chiusura della seduta richiedi close D1 > H20 e almeno quattro H1 distinte con close midpoint > H20 e ultimo tick entro due minuti dal confine dell'ora. Target 100% alla prossima apertura feriale. Dopo una chiusura D1 sotto il minimo L10 fissato la seduta precedente, target zero.",
+      "direction": "LF",
+      "timeframe": "D1/H1",
+      "controls": [
+        "G009-01-LF",
+        "G078-01-LF",
+        "G076-01-LF"
+      ],
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "data": "H1 bid/ask HistData XAU/USD congelato; midpoint per le decisioni, primo lato osservabile per le esecuzioni.",
+      "sizing": "Un conto USD, once intere e esposizione massima all'ingresso di 1×; nessuno stop di prezzo.",
+      "costs": "Commissioni, spread, slippage e finanziamento nei tre scenari GOLD-01, con 500 e zero USD mensili.",
+      "criterion": "Superare il PAC oro in ciascuno degli anni completi 2011–2025, saldo finale e drawdown massimo 35% come da protocollo.",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare con i controlli ed esaminare anni, costi ed esposizione.",
+      "params": {
+        "lookback": 20,
+        "exit_days": 10,
+        "hours": 4
+      },
+      "priority": 412
+    },
+    {
+      "id": "G098-01-LF",
+      "card": "G098",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "title": "Riassorbimento di tre corpi giornalieri negativi contenuti",
+      "hypothesis": "Una serie di flussi ribassisti modesti può esaurirsi diversamente da un unico shock.",
+      "difference": "G020 usa una singola perdita estrema e G036 una seduta shock. Qui contano tre corpi negativi moderati consecutivi, con uscita su riferimento fissato.",
+      "entry": "Tre D1 feriali consecutive nell'insieme ammesso, massimo sette giorni civili fra la prima e la terza: ogni close deve essere inferiore al proprio open e ogni corpo assoluto inferiore a un ATR14, calcolato sempre prima della singola seduta. Alla terza chiusura long soltanto se il close è sotto l'open della prima. Un ingresso per terna e nessun nuovo ingresso mentre long.",
+      "exit": "Cash dopo una chiusura che recupera l'open della prima delle tre sedute oppure dopo tre ulteriori sedute ammissibili, prima eventualità.",
+      "rule": "Tre D1 feriali consecutive nell'insieme ammesso, massimo sette giorni civili fra la prima e la terza: ogni close deve essere inferiore al proprio open e ogni corpo assoluto inferiore a un ATR14, calcolato sempre prima della singola seduta. Alla terza chiusura long soltanto se il close è sotto l'open della prima. Un ingresso per terna e nessun nuovo ingresso mentre long. Cash dopo una chiusura che recupera l'open della prima delle tre sedute oppure dopo tre ulteriori sedute ammissibili, prima eventualità.",
+      "direction": "LF",
+      "timeframe": "D1",
+      "controls": [
+        "G020-01-LF",
+        "G036-01-LF",
+        "G023-01-LF"
+      ],
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "data": "H1 bid/ask HistData XAU/USD congelato; midpoint per le decisioni, primo lato osservabile per le esecuzioni.",
+      "sizing": "Un conto USD, once intere e esposizione massima all'ingresso di 1×; nessuno stop di prezzo.",
+      "costs": "Commissioni, spread, slippage e finanziamento nei tre scenari GOLD-01, con 500 e zero USD mensili.",
+      "criterion": "Superare il PAC oro in ciascuno degli anni completi 2011–2025, saldo finale e drawdown massimo 35% come da protocollo.",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare con i controlli ed esaminare anni, costi ed esposizione.",
+      "params": {
+        "atr": 14,
+        "run": 3,
+        "holding": 3
+      },
+      "priority": 413
+    }
+  ],
+  "source_sha256": {
+    "engine.py": "5f7d64be3772823ebec03c4fed6e8978e46fd9a8de1ec0228d5151cec8ac5eb3",
+    "signals.py": "ee75dc06c024dd020d994f7f44d4acefd5538b6783a84b24962706545507902f",
+    "catalog.py": "1cfa9496451f688ea5b224a7d12b2f0ebcda82110432ef6cf7df038bd90398c8",
+    "next_batch.py": "1ecd1716dcb517a17dc71069a068b21635890bd0d2dcc56ca2f7e302590b466f",
+    "variants.py": "0b17ba6f3ddb6d06e140d8c0a0a3e430cda4f635ea7aa12c753922bb6e449df8",
+    "wave_trend.py": "c7e2d0ea3aac006f0bdac9cba9d8b3e3840ae2d835420f9445e02e97872d198a",
+    "wave_alloc.py": "57dcc61d0d7de740aa63f5c59bf229d75aefd1612210fbe6d17e8a0a52a0faac",
+    "after_wave.py": "87674cb9d5554945664d65ff207f6ca5ef9e928f687c0175ad0171641b7068fc",
+    "run_job.py": "173a64a03776b8b5ba04761965226005a77a2cc633227ad2ba2e496349d16f46",
+    "protocollo.json": "0a9bfd4cc9acaa255266cdd0c5c20f93cc01ebb8c0fcb7f15a2a54bf5d190512"
+  },
+  "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e"
+}

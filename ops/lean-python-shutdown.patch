@@ -1,0 +1,14 @@
+diff --git a/Common/Python/PythonInitializer.cs b/Common/Python/PythonInitializer.cs
+index a5272fa..30b3a96 100644
+--- a/Common/Python/PythonInitializer.cs
++++ b/Common/Python/PythonInitializer.cs
+@@ -83,6 +83,9 @@ namespace QuantConnect.Python
+                 try
+                 {
+                     var pyLock = Py.GIL();
++                    // PythonEngine.Shutdown releases the GIL. Its wrapper must not
++                    // run a finalizer on another thread during runtime teardown.
++                    GC.SuppressFinalize(pyLock);
+                     Log.Trace($"PythonInitializer.Shutdown(): calling engine shutdown...");
+                     PythonEngine.Shutdown();
+                 }

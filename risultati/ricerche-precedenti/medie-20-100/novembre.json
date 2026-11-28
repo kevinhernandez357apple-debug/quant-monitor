@@ -1,0 +1,61 @@
+{
+  "raw_through_close_utc": "2026-11-27T08:45:00+00:00",
+  "origin": "Archivio M5 etichettato OANDA, stesso identificatore immutabile documentato nello studio PAC. Si usa la chiusura delle 16:00 di Londra.",
+  "additional_daily_samples": [
+    {
+      "date": "2026-11-16",
+      "fast": 4011.5067499999996,
+      "slow": 4199.0027,
+      "target": "liquidità"
+    },
+    {
+      "date": "2026-11-17",
+      "fast": 3998.13925,
+      "slow": 4197.3867,
+      "target": "liquidità"
+    },
+    {
+      "date": "2026-11-18",
+      "fast": 3979.3107499999996,
+      "slow": 4193.9891,
+      "target": "liquidità"
+    },
+    {
+      "date": "2026-11-19",
+      "fast": 3959.9717499999997,
+      "slow": 4189.431,
+      "target": "liquidità"
+    },
+    {
+      "date": "2026-11-20",
+      "fast": 3937.5080000000003,
+      "slow": 4183.2437,
+      "target": "liquidità"
+    },
+    {
+      "date": "2026-11-23",
+      "fast": 3920.1800000000003,
+      "slow": 4178.5529,
+      "target": "liquidità"
+    },
+    {
+      "date": "2026-11-24",
+      "fast": 3895.4629999999997,
+      "slow": 4172.70165,
+      "target": "liquidità"
+    },
+    {
+      "date": "2026-11-25",
+      "fast": 3865.6497499999996,
+      "slow": 4166.74895,
+      "target": "liquidità"
+    },
+    {
+      "date": "2026-11-26",
+      "fast": 3843.14225,
+      "slow": 4161.2062,
+      "target": "liquidità"
+    }
+  ],
+  "additional_changes": []
+}

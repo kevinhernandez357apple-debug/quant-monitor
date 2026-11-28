@@ -1,0 +1,19 @@
+# Quant Monitor
+
+Archivio privato della ricerca sull'oro, dei backtest e del codice di Quant Monitor. Lo snapshot GOLD-01 del 28 novembre 2026 comprende **139 configurazioni** e **834 confronti strategia/PAC**. I risultati sono simulazioni storiche su XAU/USD.
+
+| Cosa vuoi vedere | Dove aprire |
+|---|---|
+| Le 21 configurazioni che finiscono sopra il PAC | [Classifica sopra il PAC](risultati/GOLD-01/sopra.md) |
+| Le 118 configurazioni che finiscono sotto il PAC | [Classifica sotto il PAC](risultati/GOLD-01/sotto.md) |
+| Anni vinti e persi, saldo, drawdown e costi di ciascuna | [Indice di tutte le strategie GOLD-01](risultati/GOLD-01/README.md) |
+| I file numerici di ciascuna prova | [Esiti, curve, operazioni e finanziamento](risultati/GOLD-01/jobs/) |
+| Registro dei tentativi e verifiche | [Registro](risultati/GOLD-01/registro-esecuzioni.jsonl) · [Verifiche](risultati/GOLD-01/verifiche/) |
+| Strategie precedenti e altri mercati | [Confronti storici](risultati/ricerche-precedenti/) · [FX-01](risultati/FX-01/) · [Controlli LEAN](risultati/LEAN/) |
+| Regole ed esecuzione | [Ricerca GOLD](lean/gold/README.md) · [LEAN](lean/README.md) · [Script TradingView](tradingview/) · [Progetto e bot](PROGETTO.md) |
+
+La classifica principale confronta il saldo finale di due conti con 10.000 USD iniziali e gli stessi 500 USD mensili, nello scenario base di finanziamento del CFD. I saldi includono il periodo dal 21 maggio 2010 al 13 novembre 2026. Il requisito annuale usa i 15 anni civili completi dal 2011 al 2025. Nessuna configurazione supera il PAC in ciascuno di questi anni rispettando anche il limite di drawdown del 35%. Per la sensibilità ai costi apri la scheda della strategia. [Metodo](lean/gold/Contabilita.md) · [Fonti e limiti sul finanziamento](lean/gold/Finanziamento.md)
+
+I file Markdown si leggono direttamente su GitHub. Per usare le dashboard HTML interattive, scarica o clona il repository e apri i file nel browser. Ogni archivio di esecuzione GOLD contiene gli esiti originali e i sei registri compressi. Il database di ricerca e i documenti operativi descrivono uno snapshot del Debian al momento dell'esportazione.
+
+Questo archivio pubblica codice, risultati derivati, verifiche e provenienza. Le credenziali e le sessioni, i backup PostgreSQL operativi, le conversazioni e i media personali, i libri e le serie di quotazioni o di tassi prive di una licenza di ridistribuzione verificata restano sul computer di origine.

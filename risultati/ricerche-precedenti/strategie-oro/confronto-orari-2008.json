@@ -1,0 +1,57 @@
+{
+  "method": "Independent distributor of OHLC labelled OANDA, used solely to cross-check time alignment and order of magnitude; price side unspecified. M5 close stamped at :10,:25,:40,:55 compared with corresponding M15 midpoint close.",
+  "months": {
+    "01": {
+      "source": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/71613e4b14b01dc7827151571ad12e606be11c80/5/OANDA_XAUUSD_Gold_5_2008-01-01_to_2008-01-31.parquet",
+      "sha256": "bd8f8848916e4ed5e478d10eef1e29f5abcde9f991e277d069d8261b11395df0",
+      "tested_offsets_sec": {
+        "-3600": {
+          "common_bars": 2082,
+          "median_abs_close_diff": 1.4244999999999095
+        },
+        "-900": {
+          "common_bars": 2083,
+          "median_abs_close_diff": 0.72199999999998
+        },
+        "0": {
+          "common_bars": 2083,
+          "median_abs_close_diff": 0.26700000000005275
+        },
+        "900": {
+          "common_bars": 2079,
+          "median_abs_close_diff": 0.7229999999999563
+        },
+        "3600": {
+          "common_bars": 2067,
+          "median_abs_close_diff": 1.428000000000111
+        }
+      }
+    },
+    "07": {
+      "source": "https://huggingface.co/datasets/bunqi/OANDA_XAUUSD_Gold/resolve/71613e4b14b01dc7827151571ad12e606be11c80/5/OANDA_XAUUSD_Gold_5_2008-07-01_to_2008-07-31.parquet",
+      "sha256": "ef8327b5160f470d2f2e42ad66594494f1e1c73fad5f23b64ad9d7f3b9d352bb",
+      "tested_offsets_sec": {
+        "-3600": {
+          "common_bars": 2126,
+          "median_abs_close_diff": 1.2290000000000418
+        },
+        "-900": {
+          "common_bars": 2126,
+          "median_abs_close_diff": 0.7055000000000291
+        },
+        "0": {
+          "common_bars": 2126,
+          "median_abs_close_diff": 0.36400000000003274
+        },
+        "900": {
+          "common_bars": 2123,
+          "median_abs_close_diff": 0.67999999999995
+        },
+        "3600": {
+          "common_bars": 2114,
+          "median_abs_close_diff": 1.1149999999999523
+        }
+      }
+    }
+  }
+}

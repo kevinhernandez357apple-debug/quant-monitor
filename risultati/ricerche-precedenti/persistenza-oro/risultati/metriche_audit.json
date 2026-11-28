@@ -1,0 +1,1292 @@
+{
+  "prima": {
+    "GEN": {
+      "base": {
+        "final": 11348.463897972604,
+        "dd_m15": 5.842380657857349,
+        "dd_month": 1.8426444449315071,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -1.8426444449315071
+      },
+      "stress": {
+        "final": 11252.116795945207,
+        "dd_m15": 5.922062470899925,
+        "dd_month": 2.0723788898630136,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -2.0723788898630136
+      }
+    },
+    "GENAGO": {
+      "base": {
+        "final": 10404.969606219178,
+        "dd_m15": 14.104836723438074,
+        "dd_month": 9.994048066526606,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -4.047339205750234
+      },
+      "stress": {
+        "final": 10194.710187890405,
+        "dd_m15": 14.438174154761985,
+        "dd_month": 10.369449942646014,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -4.551737097434316
+      }
+    },
+    "AUT": {
+      "base": {
+        "final": 12158.132903972602,
+        "dd_m15": 22.195829299293855,
+        "dd_month": 14.333897378965299,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -5.290699833755164
+      },
+      "stress": {
+        "final": 11838.62665726027,
+        "dd_m15": 22.721989131268273,
+        "dd_month": 14.826376827496956,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -6.027971432902158
+      }
+    },
+    "VOTO": {
+      "base": {
+        "final": 14757.593029342468,
+        "dd_m15": 23.323321892664083,
+        "dd_month": 15.554665369412124,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -3.5700285903162543
+      },
+      "stress": {
+        "final": 13354.191079452048,
+        "dd_m15": 24.371409438540482,
+        "dd_month": 17.102061477752972,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -5.555759914758795
+      }
+    },
+    "UNANIME": {
+      "base": {
+        "final": 11856.549575890398,
+        "dd_m15": 38.75942472427014,
+        "dd_month": 35.5359141054146,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 2,
+        "lowest_year": -26.28713409812875
+      },
+      "stress": {
+        "final": 11108.051543287671,
+        "dd_m15": 39.23910233204292,
+        "dd_month": 36.13289114438296,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -27.359024326146695
+      }
+    },
+    "MISTO": {
+      "base": {
+        "final": 14757.593029342468,
+        "dd_m15": 23.323321892664083,
+        "dd_month": 15.554665369412124,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -3.5700285903162543
+      },
+      "stress": {
+        "final": 13354.191079452048,
+        "dd_m15": 24.371409438540482,
+        "dd_month": 17.102061477752972,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -5.555759914758795
+      }
+    },
+    "ASIA": {
+      "base": {
+        "final": 6375.7939999998625,
+        "dd_m15": 38.057870000001174,
+        "dd_month": 36.24206000000137,
+        "above_10000": false,
+        "years_full": 4,
+        "years_above_zero": 0,
+        "years_ge_15": 0,
+        "lowest_year": -19.497580998392817
+      },
+      "stress": {
+        "final": 4875.752000000041,
+        "dd_m15": 51.91503999999962,
+        "dd_month": 51.24247999999958,
+        "above_10000": false,
+        "years_full": 4,
+        "years_above_zero": 0,
+        "years_ge_15": 0,
+        "lowest_year": -23.107255694626026
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 16921.6230999726,
+        "dd_m15": 33.98569072789316,
+        "dd_month": 26.60171512296644,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 4,
+        "years_ge_15": 2,
+        "lowest_year": 2.3699256859814444
+      },
+      "stress": {
+        "final": 15427.139199945203,
+        "dd_m15": 37.55359744357839,
+        "dd_month": 30.073112062294626,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -0.6854066822891358
+      }
+    }
+  },
+  "seconda": {
+    "GEN": {
+      "base": {
+        "final": 11291.122209506848,
+        "dd_m15": 5.800363720104573,
+        "dd_month": 4.631961953424668,
+        "above_10000": true,
+        "years_full": 6,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -4.631961953424668
+      },
+      "stress": {
+        "final": 11129.352852383563,
+        "dd_m15": 5.940737010526087,
+        "dd_month": 4.803923906849327,
+        "above_10000": true,
+        "years_full": 6,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -4.803923906849327
+      }
+    },
+    "GENAGO": {
+      "base": {
+        "final": 13195.542374082193,
+        "dd_m15": 7.656687222479874,
+        "dd_month": 4.631961953424668,
+        "above_10000": true,
+        "years_full": 6,
+        "years_above_zero": 6,
+        "years_ge_15": 0,
+        "lowest_year": 1.0242408529029357
+      },
+      "stress": {
+        "final": 12906.154748164387,
+        "dd_m15": 7.695329344933166,
+        "dd_month": 4.803923906849327,
+        "above_10000": true,
+        "years_full": 6,
+        "years_above_zero": 6,
+        "years_ge_15": 0,
+        "lowest_year": 0.6051494267156565
+      }
+    },
+    "AUT": {
+      "base": {
+        "final": 7067.920175123291,
+        "dd_m15": 32.23377734730004,
+        "dd_month": 29.320798248767087,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -9.895737689193563
+      },
+      "stress": {
+        "final": 6930.900247013697,
+        "dd_m15": 33.46800418269558,
+        "dd_month": 30.69099752986303,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 0,
+        "years_ge_15": 0,
+        "lowest_year": -9.58185287883887
+      }
+    },
+    "VOTO": {
+      "base": {
+        "final": 9476.816225534241,
+        "dd_m15": 23.575799857177792,
+        "dd_month": 20.309440571641346,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -5.690455707695108
+      },
+      "stress": {
+        "final": 8904.935677205478,
+        "dd_m15": 27.299662090916687,
+        "dd_month": 24.16579528822671,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -7.736756886798535
+      }
+    },
+    "UNANIME": {
+      "base": {
+        "final": 9031.970451315086,
+        "dd_m15": 24.269427531230157,
+        "dd_month": 21.037311255397995,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 2,
+        "years_ge_15": 1,
+        "lowest_year": -11.127235825261073
+      },
+      "stress": {
+        "final": 8246.346991616432,
+        "dd_m15": 29.91198005288499,
+        "dd_month": 27.038069741968528,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -12.265171090678573
+      }
+    },
+    "MISTO": {
+      "base": {
+        "final": 11781.887652904103,
+        "dd_m15": 16.675092297774885,
+        "dd_month": 11.747829217696781,
+        "above_10000": true,
+        "years_full": 6,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -2.9349160999013635
+      },
+      "stress": {
+        "final": 10708.758061698627,
+        "dd_m15": 17.53991900432319,
+        "dd_month": 13.381444241162255,
+        "above_10000": true,
+        "years_full": 6,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -5.775784043229981
+      }
+    },
+    "ASIA": {
+      "base": {
+        "final": 8562.366999999915,
+        "dd_m15": 24.86905719996092,
+        "dd_month": 23.67835167497063,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -9.621047850348363
+      },
+      "stress": {
+        "final": 7029.594999999749,
+        "dd_m15": 35.95590461991197,
+        "dd_month": 34.65909505991584,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -13.00539845074331
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 6908.706196657534,
+        "dd_m15": 49.145267625458764,
+        "dd_month": 46.32001546173511,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -27.994799829147766
+      },
+      "stress": {
+        "final": 5409.842393315067,
+        "dd_m15": 58.405976462432264,
+        "dd_month": 56.0474658928344,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -32.01200969002218
+      }
+    }
+  },
+  "controllo1": {
+    "GEN": {
+      "base": {
+        "final": 11348.463897972604,
+        "dd_m15": 5.842380657857349,
+        "dd_month": 1.8426444449315071,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -1.8426444449315071
+      },
+      "stress": {
+        "final": 11252.116795945207,
+        "dd_m15": 5.922062470899925,
+        "dd_month": 2.0723788898630136,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -2.0723788898630136
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 16921.6230999726,
+        "dd_m15": 33.98569072789316,
+        "dd_month": 26.60171512296644,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 4,
+        "years_ge_15": 2,
+        "lowest_year": 2.3699256859814444
+      },
+      "stress": {
+        "final": 15427.139199945203,
+        "dd_m15": 37.55359744357839,
+        "dd_month": 30.073112062294626,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -0.6854066822891358
+      }
+    },
+    "GEN_ritardo": {
+      "stress": {
+        "final": 10820.068899945205,
+        "dd_m15": 5.666281913424154,
+        "dd_month": 2.5413576956116457,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -1.4547920328767172
+      }
+    }
+  },
+  "controllo2": {
+    "GEN": {
+      "base": {
+        "final": 11291.122209506848,
+        "dd_m15": 5.800363720104573,
+        "dd_month": 4.631961953424668,
+        "above_10000": true,
+        "years_full": 6,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -4.631961953424668
+      },
+      "stress": {
+        "final": 11129.352852383563,
+        "dd_m15": 5.940737010526087,
+        "dd_month": 4.803923906849327,
+        "above_10000": true,
+        "years_full": 6,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -4.803923906849327
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 6908.706196657534,
+        "dd_m15": 49.145267625458764,
+        "dd_month": 46.32001546173511,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -27.994799829147766
+      },
+      "stress": {
+        "final": 5409.842393315067,
+        "dd_m15": 58.405976462432264,
+        "dd_month": 56.0474658928344,
+        "above_10000": false,
+        "years_full": 6,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -32.01200969002218
+      }
+    },
+    "GEN_ritardo": {
+      "stress": {
+        "final": 11058.18327978083,
+        "dd_m15": 5.188239355683999,
+        "dd_month": 3.435211232876678,
+        "above_10000": true,
+        "years_full": 6,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -3.435211232876678
+      }
+    }
+  },
+  "prova2009": {
+    "GEN": {
+      "base": {
+        "final": 10318.37961958904,
+        "dd_m15": 7.155366745684965,
+        "dd_month": 1.0451574174739964,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 3.183796195890398
+      },
+      "stress": {
+        "final": 10296.712239178081,
+        "dd_m15": 7.226010767689173,
+        "dd_month": 1.066856103685554,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 2.9671223917808076
+      }
+    },
+    "GENAGO": {
+      "base": {
+        "final": 10239.640107671232,
+        "dd_m15": 7.155366745684965,
+        "dd_month": 1.9834153935139764,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 2.396401076712329
+      },
+      "stress": {
+        "final": 10195.780215342464,
+        "dd_m15": 7.226010767689173,
+        "dd_month": 2.213349191816605,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 1.957802153424626
+      }
+    },
+    "AUT": {
+      "base": {
+        "final": 11869.564085479453,
+        "dd_m15": 3.2744560327265138,
+        "dd_month": 0.0,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 1,
+        "lowest_year": 18.695640854794537
+      },
+      "stress": {
+        "final": 11804.736170958904,
+        "dd_m15": 3.3356913189481863,
+        "dd_month": 0.0,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 1,
+        "lowest_year": 18.047361709589048
+      }
+    },
+    "VOTO": {
+      "base": {
+        "final": 10481.710722821917,
+        "dd_m15": 15.846152012470583,
+        "dd_month": 9.380961319905424,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 4.817107228219175
+      },
+      "stress": {
+        "final": 10275.938445643833,
+        "dd_m15": 16.535760583046688,
+        "dd_month": 10.006666386617269,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 2.7593844564383296
+      }
+    },
+    "UNANIME": {
+      "base": {
+        "final": 10267.240492493154,
+        "dd_m15": 10.698046091765468,
+        "dd_month": 6.278188789139549,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 2.6724049249315485
+      },
+      "stress": {
+        "final": 10159.912984986302,
+        "dd_m15": 10.90638725244938,
+        "dd_month": 6.538543316149081,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 1.5991298498630124
+      }
+    },
+    "MISTO": {
+      "base": {
+        "final": 10805.994342410959,
+        "dd_m15": 15.383426180044268,
+        "dd_month": 9.092619297855354,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 8.059943424109584
+      },
+      "stress": {
+        "final": 10580.354684821916,
+        "dd_m15": 16.08108672756431,
+        "dd_month": 9.716862203705867,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 5.803546848219154
+      }
+    },
+    "ASIA": {
+      "base": {
+        "final": 9616.82000000008,
+        "dd_m15": 9.56283999999954,
+        "dd_month": 7.80691999999955,
+        "above_10000": false,
+        "years_full": 1,
+        "years_above_zero": 0,
+        "years_ge_15": 0,
+        "lowest_year": -3.831799999999208
+      },
+      "stress": {
+        "final": 9234.250000000042,
+        "dd_m15": 10.676839999999943,
+        "dd_month": 9.721979999999675,
+        "above_10000": false,
+        "years_full": 1,
+        "years_above_zero": 0,
+        "years_ge_15": 0,
+        "lowest_year": -7.657499999999584
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 11641.755538246578,
+        "dd_m15": 11.579420401761842,
+        "dd_month": 6.232116904464702,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 1,
+        "lowest_year": 16.417555382465785
+      },
+      "stress": {
+        "final": 11378.55307649315,
+        "dd_m15": 11.98057685100623,
+        "dd_month": 6.566112927261203,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 13.785530764931497
+      }
+    },
+    "GEN_ritardo": {
+      "stress": {
+        "final": 10425.8147300274,
+        "dd_m15": 5.627320490819976,
+        "dd_month": 1.9704883196024259,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 4.2581473002739845
+      }
+    }
+  },
+  "prova2017": {
+    "GEN": {
+      "base": {
+        "final": 10507.936840383562,
+        "dd_m15": 6.5967396932955396,
+        "dd_month": 4.001097840898138,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -3.2261682142800896
+      },
+      "stress": {
+        "final": 10405.892680767123,
+        "dd_m15": 6.869719836017585,
+        "dd_month": 4.209024466262967,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -3.4176570799293815
+      }
+    },
+    "GENAGO": {
+      "base": {
+        "final": 11220.777556630133,
+        "dd_m15": 13.093427538511659,
+        "dd_month": 4.9349422377738765,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -4.157703496731657
+      },
+      "stress": {
+        "final": 10970.621788383563,
+        "dd_m15": 12.963530436081228,
+        "dd_month": 5.574993717299592,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -4.6263575474490555
+      }
+    },
+    "AUT": {
+      "base": {
+        "final": 8535.73810112329,
+        "dd_m15": 18.460091801260393,
+        "dd_month": 15.592365102739713,
+        "above_10000": false,
+        "years_full": 5,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -7.709817601908975
+      },
+      "stress": {
+        "final": 8447.999635671236,
+        "dd_m15": 18.90919808717563,
+        "dd_month": 16.10341587123285,
+        "above_10000": false,
+        "years_full": 5,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -6.357031067270524
+      }
+    },
+    "VOTO": {
+      "base": {
+        "final": 10645.940738191775,
+        "dd_m15": 19.902794632450117,
+        "dd_month": 11.622733225909998,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 2,
+        "years_ge_15": 1,
+        "lowest_year": -7.725030417439083
+      },
+      "stress": {
+        "final": 10059.209714684934,
+        "dd_m15": 19.995266323137727,
+        "dd_month": 12.568615830878294,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -7.515358428529706
+      }
+    },
+    "UNANIME": {
+      "base": {
+        "final": 10480.067098027399,
+        "dd_m15": 19.334945988394992,
+        "dd_month": 14.616736171213972,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 2,
+        "years_ge_15": 1,
+        "lowest_year": -11.013029978596467
+      },
+      "stress": {
+        "final": 10058.746440657516,
+        "dd_m15": 18.683770749014627,
+        "dd_month": 14.329999037879904,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -9.945232190687337
+      }
+    },
+    "MISTO": {
+      "base": {
+        "final": 10848.534822273967,
+        "dd_m15": 19.585711185868682,
+        "dd_month": 11.4304912695115,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 2,
+        "years_ge_15": 1,
+        "lowest_year": -7.591719179643574
+      },
+      "stress": {
+        "final": 10189.876360602739,
+        "dd_m15": 19.77931962991861,
+        "dd_month": 13.981626349476628,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -7.774286882528569
+      }
+    },
+    "ASIA": {
+      "base": {
+        "final": 8085.108000000278,
+        "dd_m15": 26.547902997244233,
+        "dd_month": 24.43143999999974,
+        "above_10000": false,
+        "years_full": 5,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -9.262900138271723
+      },
+      "stress": {
+        "final": 7175.82300000026,
+        "dd_m15": 33.257946230706146,
+        "dd_month": 31.58628999999874,
+        "above_10000": false,
+        "years_full": 5,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -11.286340992057708
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 13174.653337205478,
+        "dd_m15": 20.18295418317323,
+        "dd_month": 14.501223153367071,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -6.119385619980799
+      },
+      "stress": {
+        "final": 11600.667674410954,
+        "dd_m15": 24.347709054654054,
+        "dd_month": 17.927254073775735,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -9.632667007497131
+      }
+    },
+    "GEN_ritardo": {
+      "stress": {
+        "final": 9966.411126630139,
+        "dd_m15": 7.981065678808108,
+        "dd_month": 6.162243371854592,
+        "above_10000": false,
+        "years_full": 5,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -4.581352001116135
+      }
+    }
+  },
+  "prova2022": {
+    "GEN": {
+      "base": {
+        "final": 11323.665762493143,
+        "dd_m15": 17.130567333039803,
+        "dd_month": 4.665458743058792,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -0.49603773577963084
+      },
+      "stress": {
+        "final": 11219.2415249863,
+        "dd_m15": 17.287188010548714,
+        "dd_month": 4.726170101657379,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -0.6997115253720265
+      }
+    },
+    "GENAGO": {
+      "base": {
+        "final": 11959.03671610958,
+        "dd_m15": 17.118710345285525,
+        "dd_month": 4.661854157851685,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -3.3299789501369914
+      },
+      "stress": {
+        "final": 11756.298432219177,
+        "dd_m15": 17.376506580916395,
+        "dd_month": 4.753472768259304,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -3.6986779002739945
+      }
+    },
+    "AUT": {
+      "base": {
+        "final": 11628.078289123287,
+        "dd_m15": 10.65848494831524,
+        "dd_month": 8.050565491610817,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": 3.325995590223063
+      },
+      "stress": {
+        "final": 11335.152578246576,
+        "dd_m15": 11.455599153765217,
+        "dd_month": 8.615472051275097,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": 2.8048422082002755
+      }
+    },
+    "VOTO": {
+      "base": {
+        "final": 16791.022635068493,
+        "dd_m15": 30.08638932689516,
+        "dd_month": 26.027665466000816,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 4,
+        "years_ge_15": 2,
+        "lowest_year": 1.3809340297671557
+      },
+      "stress": {
+        "final": 15450.910270136981,
+        "dd_m15": 32.691729452598274,
+        "dd_month": 28.42472734469279,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 2,
+        "lowest_year": -0.7361094586437633
+      }
+    },
+    "UNANIME": {
+      "base": {
+        "final": 15404.45425646576,
+        "dd_m15": 23.70569968675442,
+        "dd_month": 14.463517618580557,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": -7.516997447671169
+      },
+      "stress": {
+        "final": 13633.411730191783,
+        "dd_m15": 18.97136962963345,
+        "dd_month": 12.836819056986283,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 1,
+        "lowest_year": -8.803834895342444
+      }
+    },
+    "MISTO": {
+      "base": {
+        "final": 17406.58062473973,
+        "dd_m15": 28.931499173911035,
+        "dd_month": 23.92791197753229,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 2,
+        "lowest_year": -1.624973339178104
+      },
+      "stress": {
+        "final": 16015.458249479443,
+        "dd_m15": 31.404770374421187,
+        "dd_month": 26.123379537827883,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": -2.923066678356212
+      }
+    },
+    "ASIA": {
+      "base": {
+        "final": 9933.441000000115,
+        "dd_m15": 12.267912270112369,
+        "dd_month": 9.95424999999852,
+        "above_10000": false,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -7.815119999999165
+      },
+      "stress": {
+        "final": 9141.162999999951,
+        "dd_m15": 13.724288459089252,
+        "dd_month": 12.961300000001174,
+        "above_10000": false,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -9.871120000001943
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 16581.917680876715,
+        "dd_m15": 30.812405085304405,
+        "dd_month": 26.491063514803926,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 2,
+        "lowest_year": -2.3177057227397158
+      },
+      "stress": {
+        "final": 14966.119361753425,
+        "dd_m15": 34.296286175220416,
+        "dd_month": 29.79120298573219,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 2,
+        "lowest_year": -4.465091445479485
+      }
+    },
+    "GEN_ritardo": {
+      "stress": {
+        "final": 11597.641763835614,
+        "dd_m15": 17.624845771180574,
+        "dd_month": 1.0188671254794612,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -0.6142473512328994
+      }
+    }
+  },
+  "continuo": {
+    "GEN": {
+      "base": {
+        "final": 15077.487661616447,
+        "dd_m15": 13.35089604450095,
+        "dd_month": 7.927070814180559,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 14,
+        "years_ge_15": 0,
+        "lowest_year": -4.839401156335832
+      },
+      "stress": {
+        "final": 14577.502872547939,
+        "dd_m15": 13.772268809074728,
+        "dd_month": 8.320839235898546,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 14,
+        "years_ge_15": 0,
+        "lowest_year": -5.0980506086717785
+      }
+    },
+    "GENAGO": {
+      "base": {
+        "final": 19305.381744849306,
+        "dd_m15": 17.117744624359165,
+        "dd_month": 11.215859366574776,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 18,
+        "years_ge_15": 0,
+        "lowest_year": -4.049558297454969
+      },
+      "stress": {
+        "final": 17531.075557479446,
+        "dd_m15": 17.468466866319375,
+        "dd_month": 12.580014713898368,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 16,
+        "years_ge_15": 0,
+        "lowest_year": -4.551737097434316
+      }
+    },
+    "AUT": {
+      "base": {
+        "final": 10990.773951726022,
+        "dd_m15": 44.184752151193976,
+        "dd_month": 41.386678412286905,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 11,
+        "years_ge_15": 1,
+        "lowest_year": -10.33829586956675
+      },
+      "stress": {
+        "final": 9581.001740438362,
+        "dd_m15": 49.28335055473577,
+        "dd_month": 46.632222211337705,
+        "above_10000": false,
+        "years_full": 21,
+        "years_above_zero": 10,
+        "years_ge_15": 2,
+        "lowest_year": -10.214816341198496
+      }
+    },
+    "VOTO": {
+      "base": {
+        "final": 33137.714334082186,
+        "dd_m15": 33.70399104079647,
+        "dd_month": 30.00122800393935,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 13,
+        "years_ge_15": 5,
+        "lowest_year": -7.689516443146549
+      },
+      "stress": {
+        "final": 23322.529351287667,
+        "dd_m15": 38.87806911717833,
+        "dd_month": 35.35855075677902,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 12,
+        "years_ge_15": 5,
+        "lowest_year": -8.455064241782084
+      }
+    },
+    "UNANIME": {
+      "base": {
+        "final": 22002.80727986307,
+        "dd_m15": 42.4096294520798,
+        "dd_month": 38.36394817155252,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 11,
+        "years_ge_15": 7,
+        "lowest_year": -26.28713409812875
+      },
+      "stress": {
+        "final": 14870.758268876749,
+        "dd_m15": 51.069211485039,
+        "dd_month": 47.68726855371599,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 11,
+        "years_ge_15": 3,
+        "lowest_year": -27.359024326146695
+      }
+    },
+    "MISTO": {
+      "base": {
+        "final": 44380.22614523288,
+        "dd_m15": 28.57908280371053,
+        "dd_month": 23.619732753546597,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 14,
+        "years_ge_15": 5,
+        "lowest_year": -7.779723751147227
+      },
+      "stress": {
+        "final": 29444.55081490409,
+        "dd_m15": 30.343052087652534,
+        "dd_month": 25.18611377524076,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 13,
+        "years_ge_15": 5,
+        "lowest_year": -8.52078098138559
+      }
+    },
+    "ASIA": {
+      "base": {
+        "final": 4161.360000000163,
+        "dd_m15": 60.82000999999701,
+        "dd_month": 60.74566999999702,
+        "above_10000": false,
+        "years_full": 21,
+        "years_above_zero": 4,
+        "years_ge_15": 0,
+        "lowest_year": -19.497580998392817
+      },
+      "stress": {
+        "final": 2279.9949999992177,
+        "dd_m15": 78.39385000000756,
+        "dd_month": 78.34516000000758,
+        "above_10000": false,
+        "years_full": 21,
+        "years_above_zero": 3,
+        "years_ge_15": 0,
+        "lowest_year": -23.107255694626026
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 55913.88702427397,
+        "dd_m15": 57.35501225028023,
+        "dd_month": 54.46555418309673,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 15,
+        "years_ge_15": 8,
+        "lowest_year": -33.627400718999354
+      },
+      "stress": {
+        "final": 36463.68904854789,
+        "dd_m15": 79.63286448028757,
+        "dd_month": 77.16482511772838,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 14,
+        "years_ge_15": 9,
+        "lowest_year": -43.2886421116242
+      }
+    },
+    "GEN_ritardo": {
+      "stress": {
+        "final": 13876.546923726022,
+        "dd_m15": 14.979823761476474,
+        "dd_month": 7.425397597472216,
+        "above_10000": true,
+        "years_full": 21,
+        "years_above_zero": 13,
+        "years_ge_15": 0,
+        "lowest_year": -4.657763872748166
+      }
+    }
+  },
+  "pubblicazione": {
+    "GEN": {
+      "base": {
+        "final": 10958.257524356164,
+        "dd_m15": 17.61603056537919,
+        "dd_month": 4.813542134148941,
+        "above_10000": true,
+        "years_full": 2,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -0.5141633632876785
+      },
+      "stress": {
+        "final": 10890.88904871233,
+        "dd_m15": 17.729608055241897,
+        "dd_month": 4.86173321861969,
+        "above_10000": true,
+        "years_full": 2,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -0.722686726575339
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 16084.974554082191,
+        "dd_m15": 31.468415661431614,
+        "dd_month": 27.087804517352907,
+        "above_10000": true,
+        "years_full": 2,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": 19.532055153972607
+      },
+      "stress": {
+        "final": 14918.289108164383,
+        "dd_m15": 34.36888009845913,
+        "dd_month": 29.858198946255854,
+        "above_10000": true,
+        "years_full": 2,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": 16.66331030794519
+      }
+    },
+    "GEN_ritardo": {
+      "stress": {
+        "final": 11424.33571189041,
+        "dd_m15": 17.86473270084049,
+        "dd_month": 0.3298157567123372,
+        "above_10000": true,
+        "years_full": 2,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": -0.3298157567123372
+      }
+    }
+  }
+}

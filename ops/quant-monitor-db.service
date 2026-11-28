@@ -1,0 +1,17 @@
+[Unit]
+Description=Quant Monitor PostgreSQL privato
+
+[Service]
+Type=notify
+Environment=PGDATA=%h/.local/share/quant-monitor/pgdata
+RuntimeDirectory=quant-monitor-pg
+RuntimeDirectoryMode=0700
+ExecStart=%h/.local/opt/quant-monitor-pg/usr/lib/postgresql/17/bin/postgres -c listen_addresses= -c port=55432 -c unix_socket_directories=%t/quant-monitor-pg -c unix_socket_permissions=0700 -c timezone=UTC
+KillSignal=SIGINT
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=90
+UMask=0077
+NoNewPrivileges=yes
+[Install]
+WantedBy=default.target

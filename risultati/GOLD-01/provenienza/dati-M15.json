@@ -1,0 +1,32 @@
+{
+  "version": "GOLD-M15-1",
+  "source_h1_manifest_sha256": "15f4d19934a27b188691eb5daab592c250e935806a5f1f9b0042ef1f6c77ad59",
+  "utc_epoch_units": "Unix seconds, first_tick_utc / last_tick_utc have millisecond precision",
+  "names": [
+    "time",
+    "bid_open",
+    "bid_high",
+    "bid_low",
+    "bid_close",
+    "ask_open",
+    "ask_high",
+    "ask_low",
+    "ask_close",
+    "first_tick_utc",
+    "last_tick_utc",
+    "ticks",
+    "minutes_present",
+    "minutes_rejected"
+  ],
+  "rows": 412245,
+  "checked_h1": 103932,
+  "source_zip_count": 213,
+  "first": "2009-03-15T22:00:00+00:00",
+  "end_exclusive": "2026-11-13T22:00:00+00:00",
+  "intrabar": "Simultaneous paired open/close and individual side extrema. No sequence between extrema inferred.",
+  "initial_quality": "Use same eligible-history clock and funding model as H1. Elapsed years prior to 2009-06 are sparse.",
+  "source_cpp_sha256": "73332e37453c79ecfef5658faf6cc241af109a6c6eede6e5384f99c6f8cb108a",
+  "patch_sha256": "169e62300610a152350c88227045656145d84f6846343a14e77cb70a295a50c4",
+  "builder_sha256": "7312d59b6cc92b3bd94239d1eb2b2aa26b06a20006fd3822bed5bb668de13e0e",
+  "npz_sha256": "5f6bba46749ec0796393e33b35e2dcbbeb1b677645d4a6a97e1627065bbc2b45"
+}

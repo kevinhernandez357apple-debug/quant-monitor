@@ -1,0 +1,69 @@
+{
+  "scelta": "NUCLEO",
+  "classifica_verificata": [
+    "NUCLEO",
+    "MOM126",
+    "X50_200",
+    "MISTO",
+    "SMA200",
+    "VOTO",
+    "MOM252",
+    "SEMIVOTO",
+    "MOM63",
+    "DON120_60",
+    "X20_100",
+    "DON55_20",
+    "SMA100",
+    "SMA50",
+    "DON20_10",
+    "BANDA15",
+    "VOL_REG",
+    "BANDA20_REG",
+    "SPRING20",
+    "RSI2_REG",
+    "RSI2",
+    "GENAGO",
+    "ORB60",
+    "ORB60_REG",
+    "NOTTE",
+    "ORB30"
+  ],
+  "conti_pac_confrontati": {
+    "A": {
+      "spot": 72,
+      "spot_caro": 72,
+      "rolling": 72,
+      "rolling_caro": 72
+    },
+    "B": {
+      "spot": 72,
+      "spot_caro": 72,
+      "rolling": 72,
+      "rolling_caro": 72
+    },
+    "C": {
+      "spot": 60,
+      "spot_caro": 60,
+      "rolling": 60,
+      "rolling_caro": 60
+    },
+    "D": {
+      "spot": 59,
+      "spot_caro": 59,
+      "rolling": 59,
+      "rolling_caro": 59
+    },
+    "E": {
+      "spot": 119,
+      "spot_caro": 119,
+      "rolling": 119,
+      "rolling_caro": 119
+    },
+    "T": {
+      "spot": 263,
+      "spot_caro": 263,
+      "rolling": 263,
+      "rolling_caro": 263
+    }
+  }
+}

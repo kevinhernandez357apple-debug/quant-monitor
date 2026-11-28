@@ -1,0 +1,18 @@
+{
+  "algorithm-type-name": "ImpulseOracleResearch",
+  "algorithm-id": "QuantMonitor",
+  "algorithm-language": "Python",
+  "live-mode": false,
+  "parameters": {
+    "start": "2022-01-01",
+    "end": "2023-12-31"
+  },
+  "data-provider": "QuantConnect.Lean.Engine.DataFeeds.DefaultDataProvider",
+  "history-provider": [
+    "QuantConnect.Lean.Engine.HistoricalData.SubscriptionDataReaderHistoryProvider"
+  ],
+  "setup-handler": "QuantConnect.Lean.Engine.Setup.BacktestingSetupHandler",
+  "data-feed-handler": "QuantConnect.Lean.Engine.DataFeeds.FileSystemDataFeed",
+  "real-time-handler": "QuantConnect.Lean.Engine.RealTime.BacktestingRealTimeHandler",
+  "transaction-handler": "QuantConnect.Lean.Engine.TransactionHandlers.BacktestingTransactionHandler"
+}

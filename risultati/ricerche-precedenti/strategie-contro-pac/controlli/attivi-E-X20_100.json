@@ -1,0 +1,36 @@
+{
+  "X20_100": {
+    "spot": {
+      "saldo": 129050.82523499998,
+      "rollover": 0.0,
+      "twr": 11.28105946991722,
+      "dd": 26.06642254066728,
+      "eventi_verificati": 144,
+      "mesi_verificati": 119
+    },
+    "spot_caro": {
+      "saldo": 128874.71054399997,
+      "rollover": 0.0,
+      "twr": 11.23750309962479,
+      "dd": 26.06762712985361,
+      "eventi_verificati": 144,
+      "mesi_verificati": 119
+    },
+    "rolling": {
+      "saldo": 114738.41403270159,
+      "rollover": 8701.778867298424,
+      "twr": 9.069369264135197,
+      "dd": 26.387893325212897,
+      "eventi_verificati": 1958,
+      "mesi_verificati": 119
+    },
+    "rolling_caro": {
+      "saldo": 102163.71993446474,
+      "rollover": 16088.83498453529,
+      "twr": 6.859144223034175,
+      "dd": 26.70853203779513,
+      "eventi_verificati": 2067,
+      "mesi_verificati": 119
+    }
+  }
+}

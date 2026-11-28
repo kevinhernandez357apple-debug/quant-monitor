@@ -1,0 +1,54 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}} | {{ticker}} | quantità {{strategy.order.contracts}} | prezzo simulato {{strategy.order.price}}
+strategy("Quant Monitor · Canale 55/20", shorttitle = "QM 55/20",
+     overlay = true, pyramiding = 0, currency = currency.USD, initial_capital = 10000,
+     commission_type = strategy.commission.percent, commission_value = 0.05,
+     margin_long = 100, margin_short = 100, slippage = 0,
+     calc_on_every_tick = false, calc_on_order_fills = false, process_orders_on_close = false)
+
+if barstate.isfirst and (not chart.is_standard or not timeframe.isdaily or timeframe.multiplier != 1)
+    runtime.error("Seleziona candele standard a 1 giorno.")
+
+// I livelli del canale comprendono solo sedute precedenti a quella del segnale.
+float massimo55 = ta.highest(high[1], 55)
+float minimo55 = ta.lowest(low[1], 55)
+float massimo20 = ta.highest(high[1], 20)
+float minimo20 = ta.lowest(low[1], 20)
+
+// Quantità in contratti o unità dell'attività. Un gap può cambiare
+// l'esposizione effettiva fra segnale ed esecuzione.
+float valoreContratto = strategy.convert_to_account(close * syminfo.pointvalue)
+float passo = syminfo.mincontract
+float quantita = valoreContratto > 0 and passo > 0 ? math.floor(0.85 * strategy.equity / (valoreContratto * passo)) * passo : 0
+bool pronto = barstate.isconfirmed and bar_index >= 199
+float posizione = strategy.position_size
+bool rischioShort = posizione < 0 and -posizione * valoreContratto >= strategy.equity
+bool buy = pronto and not rischioShort and close > massimo55 and posizione <= 0 and quantita > 0
+bool sell = pronto and close < minimo55 and posizione >= 0 and quantita > 0
+bool chiudiLong = pronto and posizione > 0 and close < minimo20 and not sell
+bool chiudiShort = pronto and posizione < 0 and (rischioShort or (close > massimo20 and not buy))
+
+// I segnali sono disponibili alla chiusura della candela giornaliera.
+// Il simulatore esegue gli ordini a mercato alla prima apertura successiva.
+if chiudiShort and rischioShort
+    strategy.close("Short", alert_message = "EXIT | limite di esposizione short")
+    alert("EXIT | " + syminfo.tickerid + " | limite di esposizione short", alert.freq_once_per_bar_close)
+else if buy
+    strategy.entry("Long", strategy.long, qty = quantita, alert_message = "BUY | ingresso long")
+    alert("BUY | " + syminfo.tickerid + " | segnale giornaliero confermato", alert.freq_once_per_bar_close)
+else if sell
+    strategy.entry("Short", strategy.short, qty = quantita, alert_message = "SELL | ingresso short")
+    alert("SELL | " + syminfo.tickerid + " | segnale giornaliero confermato", alert.freq_once_per_bar_close)
+else if chiudiLong
+    strategy.close("Long", alert_message = "EXIT | chiusura long")
+    alert("EXIT | " + syminfo.tickerid + " | chiusura long", alert.freq_once_per_bar_close)
+else if chiudiShort
+    strategy.close("Short", alert_message = "EXIT | chiusura short")
+    alert("EXIT | " + syminfo.tickerid + " | chiusura short", alert.freq_once_per_bar_close)
+
+plotshape(buy, title = "BUY confermato", style = shape.labelup, location = location.belowbar,
+     text = "BUY", color = color.teal, textcolor = color.white, size = size.small)
+plotshape(sell, title = "SELL confermato", style = shape.labeldown, location = location.abovebar,
+     text = "SELL", color = color.maroon, textcolor = color.white, size = size.small)
+plotshape(chiudiLong or chiudiShort, title = "EXIT confermato", style = shape.labeldown, location = location.abovebar,
+     text = "EXIT", color = color.gray, textcolor = color.white, size = size.tiny)

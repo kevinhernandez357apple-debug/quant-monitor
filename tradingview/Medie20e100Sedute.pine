@@ -1,0 +1,188 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+strategy("Medie a 20 e 100 sedute", overlay = true, initial_capital = 10000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1, pyramiding = 0, margin_long = 100,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.05,
+     process_orders_on_close = false, calc_on_every_tick = false, calc_on_order_fills = false, dynamic_requests = true)
+
+const string LONDON = "Europe/London"
+const int DAY_MS = 86400000
+const float FEE = 0.05
+int start = input.time(timestamp("01 Jan 2017 00:00 +0000"), "Inizio segnali e versamenti")
+bool useEnd = input.bool(false, "Termina il test a una data")
+int end = input.time(timestamp("14 Nov 2026 00:00 +0000"), "Fine test (esclusa)")
+float deposit = input.float(500.0, "Versamento mensile (USD)", minval = 1, step = 1)
+float spread = input.float(0.60, "Spread totale simulato (USD/oncia)", minval = 0, step = 0.01,
+     tooltip = "Nel confronto, il prezzo del grafico è trattato come intermedio. Il costo per lato è metà spread più 0,05 USD/oncia.")
+bool showComparison = input.bool(true, "Mostra confronto con il PAC")
+
+eligibleDay(int t) =>
+    int m = month(t, "UTC")
+    int d = dayofmonth(t, "UTC")
+    not ((m == 1 and d == 1) or (m == 12 and d == 25))
+
+snapshot(int t) =>
+    int wd = dayofweek(t, LONDON)
+    eligibleDay(t) and wd >= dayofweek.monday and wd <= dayofweek.friday and hour(t, LONDON) == 15 and minute(t, LONDON) == 45
+
+dayNumber(int t) =>
+    int(math.floor(t / DAY_MS))
+
+// La chiusura H1 delle 16:00 di Londra è anche la chiusura della M15 delle
+// 15:45 nelle sedute complete. Il timestamp H1 non dipende dallo storico M15
+// retrocaricato dal piano. Il grafico usa sempre le proprie M15 quando bastano.
+priorSamples() =>
+    var array<float> previous = array.new<float>()
+    var int lastStamp = na
+    var float sum19 = na
+    var float sum99 = na
+    var int previousRegime = na
+    int stamp = time_close - 15 * 60000
+    if snapshot(stamp) and (na(lastStamp) or dayNumber(stamp) != dayNumber(lastStamp))
+        if not na(lastStamp) and dayNumber(stamp) - dayNumber(lastStamp) > 10
+            array.clear(previous)
+        array.push(previous, close)
+        if array.size(previous) > 100
+            array.shift(previous)
+        int n = array.size(previous)
+        sum19 := n >= 19 ? array.sum(array.slice(previous, n - 19, n)) : na
+        sum99 := n >= 99 ? array.sum(array.slice(previous, n - 99, n)) : na
+        previousRegime := n == 100 ? (array.avg(array.slice(previous, n - 20, n)) > array.avg(previous) ? 1 : 0) : na
+        lastStamp := stamp
+    [sum19[1], sum99[1], lastStamp[1], previousRegime[1]]
+
+// L'offset [1] è interno al contesto H1: il chiamante vede solo ore già chiuse.
+[prior19, prior99, priorStamp, priorRegime] = request.security(syminfo.tickerid, "60", priorSamples(),
+     lookahead = barmerge.lookahead_on, calc_bars_count = 5000)
+int priorDay = dayNumber(priorStamp)
+
+if barstate.isfirst and (ticker.standard(syminfo.tickerid) != "OANDA:XAUUSD" or not chart.is_standard or not timeframe.isminutes or timeframe.multiplier != 15)
+    runtime.error("Apri OANDA:XAUUSD con candele standard da 15 minuti.")
+if barstate.isfirst and useEnd and end <= start
+    runtime.error("La fine del test deve essere successiva all'inizio.")
+
+var array<float> daily = array.new<float>()
+var float fast = na
+var float slow = na
+var int lastSample = na
+var bool wantGold = false
+var bool seedPending = time > start
+var string lastSignal = "Nessuno nel periodo"
+var int decisionMonth = na
+var bool flowPending = false
+var bool changePending = false
+var int firstFlow = na
+var int payments = 0
+var float activeCash = 0.0
+var float activeOz = 0.0
+var float pacCash = 0.0
+var float pacOz = 0.0
+var float activeValue = na
+var float pacValue = na
+
+bool alignLong = false
+bool buy = false
+bool sell = false
+float friction = spread / 2 + FEE
+// Il confronto usa due conti con capitale iniziale zero. I movimenti pendenti
+// usano l'open della barra disponibile successiva alla conferma del segnale.
+if barstate.isconfirmed and eligibleDay(time) and (not useEnd or time < end)
+    // Un grafico iniziato a strategia già attiva eredita il regime confermato.
+    // Un eventuale acquisto iniziale del Tester è solo contabile, senza alert.
+    int priorAge = dayNumber(time) - priorDay
+    if seedPending and not na(priorRegime) and priorAge >= 0 and priorAge <= 10
+        seedPending := false
+        if priorStamp >= start
+            wantGold := priorRegime == 1
+            alignLong := wantGold
+    if flowPending or changePending
+        if flowPending
+            activeCash += deposit
+            pacCash += deposit
+            payments += 1
+            if na(firstFlow)
+                firstFlow := time
+            float addition = math.floor(1000 * pacCash / (open + friction)) / 1000
+            pacCash -= addition * (open + friction)
+            pacOz += addition
+        if wantGold
+            float addition = math.floor(1000 * activeCash / (open + friction)) / 1000
+            activeCash -= addition * (open + friction)
+            activeOz += addition
+        else if activeOz > 0
+            activeCash += activeOz * (open - friction)
+            activeOz := 0.0
+        flowPending := false
+        changePending := false
+
+    if snapshot(time)
+        int today = dayNumber(time)
+        if not na(lastSample) and today - lastSample > 10
+            array.clear(daily)
+        lastSample := today
+        array.push(daily, close)
+        if array.size(daily) > 100
+            array.shift(daily)
+        int n = array.size(daily)
+        bool warm = not na(priorDay) and today > priorDay and today - priorDay <= 10
+        fast := n >= 20 ? array.avg(array.slice(daily, n - 20, n)) : warm ? (prior19 + close) / 20 : na
+        slow := n == 100 ? array.avg(daily) : warm ? (prior99 + close) / 100 : na
+        if time >= start
+            int m = year(time, LONDON) * 12 + month(time, LONDON)
+            flowPending := na(decisionMonth) or m != decisionMonth
+            decisionMonth := m
+            bool target = not na(slow) and fast > slow
+            if seedPending and not na(slow)
+                // Prima media disponibile, regime precedente sconosciuto:
+                // allinea il conto senza inventare un incrocio sul primo campione.
+                seedPending := false
+                wantGold := target
+                alignLong := target
+            buy := target and not wantGold
+            sell := not target and wantGold
+            if buy or sell
+                lastSignal := (buy ? "BUY" : "SELL") + " · " + str.format_time(time_close, "dd/MM/yyyy HH:mm", LONDON) + " Londra"
+            changePending := buy or sell or alignLong
+            wantGold := target
+
+    activeValue := activeCash + activeOz * (close - friction)
+    pacValue := pacCash + pacOz * (close - friction)
+
+// Il Tester nativo usa un'oncia per segnalare i cambi di posizione.
+// I due portafogli con versamenti mensili sono mostrati nella tabella.
+if alignLong and not sell and not buy
+    strategy.entry("BUY", strategy.long, qty = 1, comment = "Allineamento iniziale", disable_alert = true)
+if buy
+    strategy.entry("BUY", strategy.long, qty = 1, comment = "BUY", alert_message = "BUY | Medie a 20 e 100 sedute | ingresso oro")
+    alert("BUY | Medie a 20 e 100 sedute | ingresso oro", alert.freq_once_per_bar_close)
+if sell
+    strategy.close("BUY", comment = "SELL", alert_message = "SELL | Medie a 20 e 100 sedute | ritorno in liquidità")
+    alert("SELL | Medie a 20 e 100 sedute | ritorno in liquidità", alert.freq_once_per_bar_close)
+
+plot(fast, "Media a 20 sedute", color = color.teal, linewidth = 2, style = plot.style_stepline)
+plot(slow, "Media a 100 sedute", color = color.orange, linewidth = 2, style = plot.style_stepline)
+plotshape(buy, "Segnale BUY alla chiusura", shape.labelup, location.belowbar, color = #087957, text = "BUY", textcolor = color.white, size = size.small)
+plotshape(sell, "Segnale SELL alla chiusura", shape.labeldown, location.abovebar, color = #AF3838, text = "SELL", textcolor = color.white, size = size.small)
+plot(payments > 0 ? activeValue : na, "Strategia con versamenti (USD)", display = display.data_window)
+plot(payments > 0 ? pacValue : na, "PAC in oro (USD)", display = display.data_window)
+
+usd(float amount) =>
+    str.tostring(amount, "#.00") + " USD"
+
+var table panel = table.new(position.top_right, 2, 7, bgcolor = #19242B, border_width = 1)
+if barstate.islast and showComparison
+    string state = useEnd and time >= end ? "Test concluso" : na(slow) ? "Storico " + str.tostring(array.size(daily)) + "/100 sedute M15" : time < start ? "Prima della data iniziale" : wantGold ? "Oro" : "Liquidità"
+    table.cell(panel, 0, 0, "Medie 20/100", text_color = color.white)
+    table.cell(panel, 1, 0, state, text_color = color.white)
+    table.cell(panel, 0, 1, "Primo versamento", text_color = color.silver)
+    table.cell(panel, 1, 1, na(firstFlow) ? "In attesa" : str.format_time(firstFlow, "dd/MM/yyyy", LONDON), text_color = color.white)
+    table.cell(panel, 0, 2, "Totale versato", text_color = color.silver)
+    table.cell(panel, 1, 2, usd(payments * deposit), text_color = color.white)
+    table.cell(panel, 0, 3, "Medie 20/100", text_color = color.silver)
+    table.cell(panel, 1, 3, payments > 0 ? usd(activeValue) : "—", text_color = color.white)
+    table.cell(panel, 0, 4, "PAC oro", text_color = color.silver)
+    table.cell(panel, 1, 4, payments > 0 ? usd(pacValue) : "—", text_color = color.white)
+    table.cell(panel, 0, 5, "Differenza", text_color = color.silver)
+    table.cell(panel, 1, 5, payments > 0 ? usd(activeValue - pacValue) : "—", text_color = color.white)
+    table.cell(panel, 0, 6, "Ultimo segnale", text_color = color.silver)
+    table.cell(panel, 1, 6, lastSignal, text_color = color.white)

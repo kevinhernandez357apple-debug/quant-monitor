@@ -1,0 +1,48 @@
+{
+  "3": {
+    "monthly_decisions": 271,
+    "nonmissing_predictions": 223,
+    "maximum_prediction_error": 1.2030307305899157e-15,
+    "simulator_exports": {
+      "sviluppo": {
+        "monthly_decisions": 72,
+        "nonmissing_predictions": 72,
+        "maximum_prediction_error": 4.163336342344337e-16
+      },
+      "verifica": {
+        "monthly_decisions": 119,
+        "nonmissing_predictions": 119,
+        "maximum_prediction_error": 1.2030307305899157e-15
+      }
+    },
+    "prefix_dates_checked": [
+      "2011-03-01",
+      "2015-06-01",
+      "2019-03-01",
+      "2025-09-01"
+    ]
+  },
+  "7": {
+    "monthly_decisions": 271,
+    "nonmissing_predictions": 220,
+    "maximum_prediction_error": 1.1275702593849246e-15,
+    "simulator_exports": {
+      "sviluppo": {
+        "monthly_decisions": 72,
+        "nonmissing_predictions": 71,
+        "maximum_prediction_error": 4.85722573273506e-16
+      },
+      "verifica": {
+        "monthly_decisions": 119,
+        "nonmissing_predictions": 117,
+        "maximum_prediction_error": 1.1275702593849246e-15
+      }
+    },
+    "prefix_dates_checked": [
+      "2011-03-01",
+      "2015-06-01",
+      "2019-03-01",
+      "2025-09-01"
+    ]
+  }
+}

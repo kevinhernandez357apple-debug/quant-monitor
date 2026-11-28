@@ -1,0 +1,977 @@
+{
+  "primary": {
+    "window": "E",
+    "bar_count": 233198,
+    "daily_samples": 2547,
+    "counts": {
+      "BUY": 13,
+      "SELL": 13
+    },
+    "capital": {
+      "X20_100": {
+        "gross_buys": 92,
+        "gross_sells": 13,
+        "contributions": 119,
+        "funded": 59500,
+        "final": 129050.82523499998,
+        "drawdown_close_m15": 26.06642254066729,
+        "ledger_matches": true
+      },
+      "PAC": {
+        "gross_buys": 119,
+        "gross_sells": 0,
+        "contributions": 119,
+        "funded": 59500,
+        "final": 126929.91878499999,
+        "drawdown_close_m15": 30.99020048521658,
+        "ledger_matches": true
+      }
+    },
+    "long_topups_outside_cross": 79,
+    "closest_ma_gap_usd": 0.04564000000004853,
+    "pending_at_last_bar": null,
+    "first_3": [
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2017-02-16T15:45+00:00",
+        "signal_close_utc": "2017-02-16T16:00+00:00",
+        "execution_open_utc": "2017-02-16T16:00+00:00",
+        "epoch_execution": 1487260800,
+        "ma20": 1216.88165,
+        "ma100": 1216.82346,
+        "price_bid_ask": 1240.681,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2017-07-06T14:45+00:00",
+        "signal_close_utc": "2017-07-06T15:00+00:00",
+        "execution_open_utc": "2017-07-06T15:00+00:00",
+        "epoch_execution": 1499353200,
+        "ma20": 1247.3488499999999,
+        "ma100": 1249.5951,
+        "price_bid_ask": 1223.768,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2017-08-10T14:45+00:00",
+        "signal_close_utc": "2017-08-10T15:00+00:00",
+        "execution_open_utc": "2017-08-10T15:00+00:00",
+        "epoch_execution": 1502377200,
+        "ma20": 1256.40885,
+        "ma100": 1253.87347,
+        "price_bid_ask": 1286.872,
+        "monthly_deposit_same_fill": false
+      }
+    ],
+    "last_3": [
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-04-13T14:45+00:00",
+        "signal_close_utc": "2026-04-13T15:00+00:00",
+        "execution_open_utc": "2026-04-13T15:00+00:00",
+        "epoch_execution": 1776092400,
+        "ma20": 4659.1356,
+        "ma100": 4680.908890000001,
+        "price_bid_ask": 4718.715,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2026-08-27T14:45+00:00",
+        "signal_close_utc": "2026-08-27T15:00+00:00",
+        "execution_open_utc": "2026-08-27T15:00+00:00",
+        "epoch_execution": 1787842800,
+        "ma20": 4391.487999999999,
+        "ma100": 4380.12926,
+        "price_bid_ask": 4591.455,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-10-05T14:45+00:00",
+        "signal_close_utc": "2026-10-05T15:00+00:00",
+        "execution_open_utc": "2026-10-05T15:00+00:00",
+        "epoch_execution": 1791212400,
+        "ma20": 4278.8695,
+        "ma100": 4279.1724300000005,
+        "price_bid_ask": 4146.785,
+        "monthly_deposit_same_fill": false
+      }
+    ],
+    "events": [
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2017-02-16T15:45+00:00",
+        "signal_close_utc": "2017-02-16T16:00+00:00",
+        "execution_open_utc": "2017-02-16T16:00+00:00",
+        "epoch_execution": 1487260800,
+        "ma20": 1216.88165,
+        "ma100": 1216.82346,
+        "price_bid_ask": 1240.681,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2017-07-06T14:45+00:00",
+        "signal_close_utc": "2017-07-06T15:00+00:00",
+        "execution_open_utc": "2017-07-06T15:00+00:00",
+        "epoch_execution": 1499353200,
+        "ma20": 1247.3488499999999,
+        "ma100": 1249.5951,
+        "price_bid_ask": 1223.768,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2017-08-10T14:45+00:00",
+        "signal_close_utc": "2017-08-10T15:00+00:00",
+        "execution_open_utc": "2017-08-10T15:00+00:00",
+        "epoch_execution": 1502377200,
+        "ma20": 1256.40885,
+        "ma100": 1253.87347,
+        "price_bid_ask": 1286.872,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2017-11-13T15:45+00:00",
+        "signal_close_utc": "2017-11-13T16:00+00:00",
+        "execution_open_utc": "2017-11-13T16:00+00:00",
+        "epoch_execution": 1510588800,
+        "ma20": 1277.4120500000001,
+        "ma100": 1277.65041,
+        "price_bid_ask": 1278.772,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2018-01-12T15:45+00:00",
+        "signal_close_utc": "2018-01-12T16:00+00:00",
+        "execution_open_utc": "2018-01-12T16:00+00:00",
+        "epoch_execution": 1515772800,
+        "ma20": 1293.5209,
+        "ma100": 1290.22198,
+        "price_bid_ask": 1331.478,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2018-05-10T14:45+00:00",
+        "signal_close_utc": "2018-05-10T15:00+00:00",
+        "execution_open_utc": "2018-05-10T15:00+00:00",
+        "epoch_execution": 1525964400,
+        "ma20": 1324.2182500000001,
+        "ma100": 1325.17724,
+        "price_bid_ask": 1317.389,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2018-11-02T15:45+00:00",
+        "signal_close_utc": "2018-11-02T16:00+00:00",
+        "execution_open_utc": "2018-11-02T16:00+00:00",
+        "epoch_execution": 1541174400,
+        "ma20": 1221.01675,
+        "ma100": 1219.14072,
+        "price_bid_ask": 1231.702,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2019-04-24T14:45+00:00",
+        "signal_close_utc": "2019-04-24T15:00+00:00",
+        "execution_open_utc": "2019-04-24T15:00+00:00",
+        "epoch_execution": 1556118000,
+        "ma20": 1289.1105,
+        "ma100": 1290.61663,
+        "price_bid_ask": 1274.038,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2019-06-11T14:45+00:00",
+        "signal_close_utc": "2019-06-11T15:00+00:00",
+        "execution_open_utc": "2019-06-11T15:00+00:00",
+        "epoch_execution": 1560265200,
+        "ma20": 1299.8218,
+        "ma100": 1299.54977,
+        "price_bid_ask": 1326.115,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2019-11-21T15:45+00:00",
+        "signal_close_utc": "2019-11-21T16:00+00:00",
+        "execution_open_utc": "2019-11-21T16:00+00:00",
+        "epoch_execution": 1574352000,
+        "ma20": 1480.7279,
+        "ma100": 1481.46337,
+        "price_bid_ask": 1469.028,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2020-01-07T15:45+00:00",
+        "signal_close_utc": "2020-01-07T16:00+00:00",
+        "execution_open_utc": "2020-01-07T16:00+00:00",
+        "epoch_execution": 1578412800,
+        "ma20": 1498.4281500000002,
+        "ma100": 1494.91593,
+        "price_bid_ask": 1568.782,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2020-11-11T15:45+00:00",
+        "signal_close_utc": "2020-11-11T16:00+00:00",
+        "execution_open_utc": "2020-11-11T16:00+00:00",
+        "epoch_execution": 1605110400,
+        "ma20": 1899.2412499999998,
+        "ma100": 1902.14517,
+        "price_bid_ask": 1862.538,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2021-05-14T14:45+00:00",
+        "signal_close_utc": "2021-05-14T15:00+00:00",
+        "execution_open_utc": "2021-05-14T15:00+00:00",
+        "epoch_execution": 1621004400,
+        "ma20": 1797.3786499999999,
+        "ma100": 1795.18535,
+        "price_bid_ask": 1838.252,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2021-07-13T14:45+00:00",
+        "signal_close_utc": "2021-07-13T15:00+00:00",
+        "execution_open_utc": "2021-07-13T15:00+00:00",
+        "epoch_execution": 1626188400,
+        "ma20": 1790.4123,
+        "ma100": 1790.91913,
+        "price_bid_ask": 1812.718,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2021-07-16T14:45+00:00",
+        "signal_close_utc": "2021-07-16T15:00+00:00",
+        "execution_open_utc": "2021-07-16T15:00+00:00",
+        "epoch_execution": 1626447600,
+        "ma20": 1792.4803,
+        "ma100": 1791.68722,
+        "price_bid_ask": 1813.022,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2021-08-09T14:45+00:00",
+        "signal_close_utc": "2021-08-09T15:00+00:00",
+        "execution_open_utc": "2021-08-09T15:00+00:00",
+        "epoch_execution": 1628521200,
+        "ma20": 1803.4853500000002,
+        "ma100": 1804.47156,
+        "price_bid_ask": 1729.608,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2021-11-08T15:45+00:00",
+        "signal_close_utc": "2021-11-08T16:00+00:00",
+        "execution_open_utc": "2021-11-08T16:00+00:00",
+        "epoch_execution": 1636387200,
+        "ma20": 1788.6865999999998,
+        "ma100": 1786.0428700000002,
+        "price_bid_ask": 1821.752,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2021-12-16T15:45+00:00",
+        "signal_close_utc": "2021-12-16T16:00+00:00",
+        "execution_open_utc": "2021-12-16T16:00+00:00",
+        "epoch_execution": 1639670400,
+        "ma20": 1787.9926500000001,
+        "ma100": 1788.92377,
+        "price_bid_ask": 1797.228,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2021-12-31T15:45+00:00",
+        "signal_close_utc": "2021-12-31T16:00+00:00",
+        "execution_open_utc": "2021-12-31T16:00+00:00",
+        "epoch_execution": 1640966400,
+        "ma20": 1791.92315,
+        "ma100": 1791.57241,
+        "price_bid_ask": 1822.272,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2022-05-17T14:45+00:00",
+        "signal_close_utc": "2022-05-17T15:00+00:00",
+        "execution_open_utc": "2022-05-17T15:00+00:00",
+        "epoch_execution": 1652799600,
+        "ma20": 1877.1986499999998,
+        "ma100": 1883.10636,
+        "price_bid_ask": 1821.88,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2022-11-24T15:45+00:00",
+        "signal_close_utc": "2022-11-24T16:00+00:00",
+        "execution_open_utc": "2022-11-24T16:00+00:00",
+        "epoch_execution": 1669305600,
+        "ma20": 1715.18665,
+        "ma100": 1712.28588,
+        "price_bid_ask": 1757.092,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2023-06-30T14:45+00:00",
+        "signal_close_utc": "2023-06-30T15:00+00:00",
+        "execution_open_utc": "2023-06-30T15:00+00:00",
+        "epoch_execution": 1688137200,
+        "ma20": 1940.8785,
+        "ma100": 1943.72261,
+        "price_bid_ask": 1915.395,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2023-11-01T15:45+00:00",
+        "signal_close_utc": "2023-11-01T16:00+00:00",
+        "execution_open_utc": "2023-11-01T16:00+00:00",
+        "epoch_execution": 1698854400,
+        "ma20": 1929.7961,
+        "ma100": 1925.55779,
+        "price_bid_ask": 1979.455,
+        "monthly_deposit_same_fill": true
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-04-13T14:45+00:00",
+        "signal_close_utc": "2026-04-13T15:00+00:00",
+        "execution_open_utc": "2026-04-13T15:00+00:00",
+        "epoch_execution": 1776092400,
+        "ma20": 4659.1356,
+        "ma100": 4680.908890000001,
+        "price_bid_ask": 4718.715,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2026-08-27T14:45+00:00",
+        "signal_close_utc": "2026-08-27T15:00+00:00",
+        "execution_open_utc": "2026-08-27T15:00+00:00",
+        "epoch_execution": 1787842800,
+        "ma20": 4391.487999999999,
+        "ma100": 4380.12926,
+        "price_bid_ask": 4591.455,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-10-05T14:45+00:00",
+        "signal_close_utc": "2026-10-05T15:00+00:00",
+        "execution_open_utc": "2026-10-05T15:00+00:00",
+        "epoch_execution": 1791212400,
+        "ma20": 4278.8695,
+        "ma100": 4279.1724300000005,
+        "price_bid_ask": 4146.785,
+        "monthly_deposit_same_fill": false
+      }
+    ]
+  },
+  "primary_fresh_2022": {
+    "window": "D",
+    "bar_count": 115094,
+    "daily_samples": 1257,
+    "counts": {
+      "BUY": 4,
+      "SELL": 4
+    },
+    "capital": {
+      "X20_100": {
+        "gross_buys": 46,
+        "gross_sells": 4,
+        "contributions": 59,
+        "funded": 29500,
+        "final": 50509.65809000001,
+        "drawdown_close_m15": 26.066083981948807,
+        "ledger_matches": true
+      },
+      "PAC": {
+        "gross_buys": 59,
+        "gross_sells": 0,
+        "contributions": 59,
+        "funded": 29500,
+        "final": 46823.873112,
+        "drawdown_close_m15": 30.9903494006176,
+        "ledger_matches": true
+      }
+    },
+    "long_topups_outside_cross": 42,
+    "closest_ma_gap_usd": 0.04564000000004853,
+    "pending_at_last_bar": null,
+    "first_3": [
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2022-01-03T15:45+00:00",
+        "signal_close_utc": "2022-01-03T16:00+00:00",
+        "execution_open_utc": "2022-01-03T16:00+00:00",
+        "epoch_execution": 1641225600,
+        "ma20": 1793.4836500000001,
+        "ma100": 1791.85891,
+        "price_bid_ask": 1802.112,
+        "monthly_deposit_same_fill": true
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2022-05-17T14:45+00:00",
+        "signal_close_utc": "2022-05-17T15:00+00:00",
+        "execution_open_utc": "2022-05-17T15:00+00:00",
+        "epoch_execution": 1652799600,
+        "ma20": 1877.1986499999998,
+        "ma100": 1883.10636,
+        "price_bid_ask": 1821.88,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2022-11-24T15:45+00:00",
+        "signal_close_utc": "2022-11-24T16:00+00:00",
+        "execution_open_utc": "2022-11-24T16:00+00:00",
+        "epoch_execution": 1669305600,
+        "ma20": 1715.18665,
+        "ma100": 1712.28588,
+        "price_bid_ask": 1757.092,
+        "monthly_deposit_same_fill": false
+      }
+    ],
+    "last_3": [
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-04-13T14:45+00:00",
+        "signal_close_utc": "2026-04-13T15:00+00:00",
+        "execution_open_utc": "2026-04-13T15:00+00:00",
+        "epoch_execution": 1776092400,
+        "ma20": 4659.1356,
+        "ma100": 4680.908890000001,
+        "price_bid_ask": 4718.715,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2026-08-27T14:45+00:00",
+        "signal_close_utc": "2026-08-27T15:00+00:00",
+        "execution_open_utc": "2026-08-27T15:00+00:00",
+        "epoch_execution": 1787842800,
+        "ma20": 4391.487999999999,
+        "ma100": 4380.12926,
+        "price_bid_ask": 4591.455,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-10-05T14:45+00:00",
+        "signal_close_utc": "2026-10-05T15:00+00:00",
+        "execution_open_utc": "2026-10-05T15:00+00:00",
+        "epoch_execution": 1791212400,
+        "ma20": 4278.8695,
+        "ma100": 4279.1724300000005,
+        "price_bid_ask": 4146.785,
+        "monthly_deposit_same_fill": false
+      }
+    ],
+    "events": [
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2022-01-03T15:45+00:00",
+        "signal_close_utc": "2022-01-03T16:00+00:00",
+        "execution_open_utc": "2022-01-03T16:00+00:00",
+        "epoch_execution": 1641225600,
+        "ma20": 1793.4836500000001,
+        "ma100": 1791.85891,
+        "price_bid_ask": 1802.112,
+        "monthly_deposit_same_fill": true
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2022-05-17T14:45+00:00",
+        "signal_close_utc": "2022-05-17T15:00+00:00",
+        "execution_open_utc": "2022-05-17T15:00+00:00",
+        "epoch_execution": 1652799600,
+        "ma20": 1877.1986499999998,
+        "ma100": 1883.10636,
+        "price_bid_ask": 1821.88,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2022-11-24T15:45+00:00",
+        "signal_close_utc": "2022-11-24T16:00+00:00",
+        "execution_open_utc": "2022-11-24T16:00+00:00",
+        "epoch_execution": 1669305600,
+        "ma20": 1715.18665,
+        "ma100": 1712.28588,
+        "price_bid_ask": 1757.092,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2023-06-30T14:45+00:00",
+        "signal_close_utc": "2023-06-30T15:00+00:00",
+        "execution_open_utc": "2023-06-30T15:00+00:00",
+        "epoch_execution": 1688137200,
+        "ma20": 1940.8785,
+        "ma100": 1943.72261,
+        "price_bid_ask": 1915.395,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2023-11-01T15:45+00:00",
+        "signal_close_utc": "2023-11-01T16:00+00:00",
+        "execution_open_utc": "2023-11-01T16:00+00:00",
+        "epoch_execution": 1698854400,
+        "ma20": 1929.7961,
+        "ma100": 1925.55779,
+        "price_bid_ask": 1979.455,
+        "monthly_deposit_same_fill": true
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-04-13T14:45+00:00",
+        "signal_close_utc": "2026-04-13T15:00+00:00",
+        "execution_open_utc": "2026-04-13T15:00+00:00",
+        "epoch_execution": 1776092400,
+        "ma20": 4659.1356,
+        "ma100": 4680.908890000001,
+        "price_bid_ask": 4718.715,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2026-08-27T14:45+00:00",
+        "signal_close_utc": "2026-08-27T15:00+00:00",
+        "execution_open_utc": "2026-08-27T15:00+00:00",
+        "epoch_execution": 1787842800,
+        "ma20": 4391.487999999999,
+        "ma100": 4380.12926,
+        "price_bid_ask": 4591.455,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-10-05T14:45+00:00",
+        "signal_close_utc": "2026-10-05T15:00+00:00",
+        "execution_open_utc": "2026-10-05T15:00+00:00",
+        "epoch_execution": 1791212400,
+        "ma20": 4278.8695,
+        "ma100": 4279.1724300000005,
+        "price_bid_ask": 4146.785,
+        "monthly_deposit_same_fill": false
+      }
+    ]
+  },
+  "other_prices": {
+    "window": "E",
+    "bar_count": 233233,
+    "daily_samples": 2547,
+    "counts": {
+      "BUY": 13,
+      "SELL": 13
+    },
+    "capital": {
+      "X20_100": {
+        "gross_buys": 92,
+        "gross_sells": 13,
+        "contributions": 119,
+        "funded": 59500,
+        "final": 128866.076484472,
+        "drawdown_close_m15": 26.06239038001664,
+        "ledger_matches": true
+      },
+      "PAC": {
+        "gross_buys": 119,
+        "gross_sells": 0,
+        "contributions": 119,
+        "funded": 59500,
+        "final": 127135.354162868,
+        "drawdown_close_m15": 30.990991395873223,
+        "ledger_matches": true
+      }
+    },
+    "long_topups_outside_cross": 79,
+    "closest_ma_gap_usd": 0.0523395300001539,
+    "pending_at_last_bar": null,
+    "first_3": [
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2017-02-16T15:45+00:00",
+        "signal_close_utc": "2017-02-16T16:00+00:00",
+        "execution_open_utc": "2017-02-16T16:00+00:00",
+        "epoch_execution": 1487260800,
+        "ma20": 1216.7143,
+        "ma100": 1216.6508000000001,
+        "price_bid_ask": 1240.85,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2017-07-06T14:45+00:00",
+        "signal_close_utc": "2017-07-06T15:00+00:00",
+        "execution_open_utc": "2017-07-06T15:00+00:00",
+        "epoch_execution": 1499353200,
+        "ma20": 1247.18345,
+        "ma100": 1249.4125999999999,
+        "price_bid_ask": 1223.698,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2017-08-10T14:45+00:00",
+        "signal_close_utc": "2017-08-10T15:00+00:00",
+        "execution_open_utc": "2017-08-10T15:00+00:00",
+        "epoch_execution": 1502377200,
+        "ma20": 1256.2264,
+        "ma100": 1253.68622,
+        "price_bid_ask": 1287.168,
+        "monthly_deposit_same_fill": false
+      }
+    ],
+    "last_3": [
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-04-13T14:45+00:00",
+        "signal_close_utc": "2026-04-13T15:00+00:00",
+        "execution_open_utc": "2026-04-13T15:00+00:00",
+        "epoch_execution": 1776092400,
+        "ma20": 4658.63783605,
+        "ma100": 4680.35384198,
+        "price_bid_ask": 4718.416128,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2026-08-27T14:45+00:00",
+        "signal_close_utc": "2026-08-27T15:00+00:00",
+        "execution_open_utc": "2026-08-27T15:00+00:00",
+        "epoch_execution": 1787842800,
+        "ma20": 4390.90189395,
+        "ma100": 4379.54816515,
+        "price_bid_ask": 4592.238264,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-10-05T14:45+00:00",
+        "signal_close_utc": "2026-10-05T15:00+00:00",
+        "execution_open_utc": "2026-10-05T15:00+00:00",
+        "epoch_execution": 1791212400,
+        "ma20": 4278.2871714,
+        "ma100": 4278.608857050001,
+        "price_bid_ask": 4146.27058,
+        "monthly_deposit_same_fill": false
+      }
+    ],
+    "events": [
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2017-02-16T15:45+00:00",
+        "signal_close_utc": "2017-02-16T16:00+00:00",
+        "execution_open_utc": "2017-02-16T16:00+00:00",
+        "epoch_execution": 1487260800,
+        "ma20": 1216.7143,
+        "ma100": 1216.6508000000001,
+        "price_bid_ask": 1240.85,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2017-07-06T14:45+00:00",
+        "signal_close_utc": "2017-07-06T15:00+00:00",
+        "execution_open_utc": "2017-07-06T15:00+00:00",
+        "epoch_execution": 1499353200,
+        "ma20": 1247.18345,
+        "ma100": 1249.4125999999999,
+        "price_bid_ask": 1223.698,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2017-08-10T14:45+00:00",
+        "signal_close_utc": "2017-08-10T15:00+00:00",
+        "execution_open_utc": "2017-08-10T15:00+00:00",
+        "epoch_execution": 1502377200,
+        "ma20": 1256.2264,
+        "ma100": 1253.68622,
+        "price_bid_ask": 1287.168,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2017-11-13T15:45+00:00",
+        "signal_close_utc": "2017-11-13T16:00+00:00",
+        "execution_open_utc": "2017-11-13T16:00+00:00",
+        "epoch_execution": 1510588800,
+        "ma20": 1277.2017,
+        "ma100": 1277.46295,
+        "price_bid_ask": 1278.605,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2018-01-12T15:45+00:00",
+        "signal_close_utc": "2018-01-12T16:00+00:00",
+        "execution_open_utc": "2018-01-12T16:00+00:00",
+        "epoch_execution": 1515772800,
+        "ma20": 1293.3422500000001,
+        "ma100": 1290.03885,
+        "price_bid_ask": 1331.57,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2018-05-10T14:45+00:00",
+        "signal_close_utc": "2018-05-10T15:00+00:00",
+        "execution_open_utc": "2018-05-10T15:00+00:00",
+        "epoch_execution": 1525964400,
+        "ma20": 1324.0484000000001,
+        "ma100": 1324.9871799999999,
+        "price_bid_ask": 1317.141,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2018-11-02T15:45+00:00",
+        "signal_close_utc": "2018-11-02T16:00+00:00",
+        "execution_open_utc": "2018-11-02T16:00+00:00",
+        "epoch_execution": 1541174400,
+        "ma20": 1220.8423500000001,
+        "ma100": 1218.9573,
+        "price_bid_ask": 1231.844,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2019-04-24T14:45+00:00",
+        "signal_close_utc": "2019-04-24T15:00+00:00",
+        "execution_open_utc": "2019-04-24T15:00+00:00",
+        "epoch_execution": 1556118000,
+        "ma20": 1288.9371999999998,
+        "ma100": 1290.45232,
+        "price_bid_ask": 1273.872,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2019-06-11T14:45+00:00",
+        "signal_close_utc": "2019-06-11T15:00+00:00",
+        "execution_open_utc": "2019-06-11T15:00+00:00",
+        "epoch_execution": 1560265200,
+        "ma20": 1299.666,
+        "ma100": 1299.39011,
+        "price_bid_ask": 1326.304,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2019-11-21T15:45+00:00",
+        "signal_close_utc": "2019-11-21T16:00+00:00",
+        "execution_open_utc": "2019-11-21T16:00+00:00",
+        "epoch_execution": 1574352000,
+        "ma20": 1480.5626869,
+        "ma100": 1481.3007889500002,
+        "price_bid_ask": 1468.896,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2020-01-07T15:45+00:00",
+        "signal_close_utc": "2020-01-07T16:00+00:00",
+        "execution_open_utc": "2020-01-07T16:00+00:00",
+        "epoch_execution": 1578412800,
+        "ma20": 1498.2473922499998,
+        "ma100": 1494.74854898,
+        "price_bid_ask": 1568.908719,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2020-11-11T15:45+00:00",
+        "signal_close_utc": "2020-11-11T16:00+00:00",
+        "execution_open_utc": "2020-11-11T16:00+00:00",
+        "epoch_execution": 1605110400,
+        "ma20": 1899.05106385,
+        "ma100": 1901.96533087,
+        "price_bid_ask": 1862.47543,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2021-05-14T14:45+00:00",
+        "signal_close_utc": "2021-05-14T15:00+00:00",
+        "execution_open_utc": "2021-05-14T15:00+00:00",
+        "epoch_execution": 1621004400,
+        "ma20": 1797.1909898999997,
+        "ma100": 1795.01280562,
+        "price_bid_ask": 1838.46762,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2021-07-13T14:45+00:00",
+        "signal_close_utc": "2021-07-13T15:00+00:00",
+        "execution_open_utc": "2021-07-13T15:00+00:00",
+        "epoch_execution": 1626188400,
+        "ma20": 1790.227033,
+        "ma100": 1790.7333517,
+        "price_bid_ask": 1812.467434,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2021-07-16T14:45+00:00",
+        "signal_close_utc": "2021-07-16T15:00+00:00",
+        "execution_open_utc": "2021-07-16T15:00+00:00",
+        "epoch_execution": 1626447600,
+        "ma20": 1792.29981835,
+        "ma100": 1791.49997834,
+        "price_bid_ask": 1813.092546,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2021-08-09T14:45+00:00",
+        "signal_close_utc": "2021-08-09T15:00+00:00",
+        "execution_open_utc": "2021-08-09T15:00+00:00",
+        "epoch_execution": 1628521200,
+        "ma20": 1803.3188641000002,
+        "ma100": 1804.2835011299999,
+        "price_bid_ask": 1729.398051,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2021-11-08T15:45+00:00",
+        "signal_close_utc": "2021-11-08T16:00+00:00",
+        "execution_open_utc": "2021-11-08T16:00+00:00",
+        "epoch_execution": 1636387200,
+        "ma20": 1788.47368375,
+        "ma100": 1785.85194819,
+        "price_bid_ask": 1821.969321,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2021-12-16T15:45+00:00",
+        "signal_close_utc": "2021-12-16T16:00+00:00",
+        "execution_open_utc": "2021-12-16T16:00+00:00",
+        "epoch_execution": 1639670400,
+        "ma20": 1787.8092166499998,
+        "ma100": 1788.72841278,
+        "price_bid_ask": 1796.995529,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2021-12-31T15:45+00:00",
+        "signal_close_utc": "2021-12-31T16:00+00:00",
+        "execution_open_utc": "2021-12-31T16:00+00:00",
+        "epoch_execution": 1640966400,
+        "ma20": 1791.7185846,
+        "ma100": 1791.3727737999998,
+        "price_bid_ask": 1822.454418,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2022-05-17T14:45+00:00",
+        "signal_close_utc": "2022-05-17T15:00+00:00",
+        "execution_open_utc": "2022-05-17T15:00+00:00",
+        "epoch_execution": 1652799600,
+        "ma20": 1876.9849779,
+        "ma100": 1882.89918483,
+        "price_bid_ask": 1821.689589,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2022-11-24T15:45+00:00",
+        "signal_close_utc": "2022-11-24T16:00+00:00",
+        "execution_open_utc": "2022-11-24T16:00+00:00",
+        "epoch_execution": 1669305600,
+        "ma20": 1715.0284256999998,
+        "ma100": 1712.11570836,
+        "price_bid_ask": 1757.211372,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2023-06-30T14:45+00:00",
+        "signal_close_utc": "2023-06-30T15:00+00:00",
+        "execution_open_utc": "2023-06-30T15:00+00:00",
+        "epoch_execution": 1688137200,
+        "ma20": 1940.66253985,
+        "ma100": 1943.50197185,
+        "price_bid_ask": 1915.146894,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2023-11-01T15:45+00:00",
+        "signal_close_utc": "2023-11-01T16:00+00:00",
+        "execution_open_utc": "2023-11-01T16:00+00:00",
+        "epoch_execution": 1698854400,
+        "ma20": 1929.5792569500002,
+        "ma100": 1925.33295638,
+        "price_bid_ask": 1979.565834,
+        "monthly_deposit_same_fill": true
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-04-13T14:45+00:00",
+        "signal_close_utc": "2026-04-13T15:00+00:00",
+        "execution_open_utc": "2026-04-13T15:00+00:00",
+        "epoch_execution": 1776092400,
+        "ma20": 4658.63783605,
+        "ma100": 4680.35384198,
+        "price_bid_ask": 4718.416128,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "BUY",
+        "signal_bar_open_utc": "2026-08-27T14:45+00:00",
+        "signal_close_utc": "2026-08-27T15:00+00:00",
+        "execution_open_utc": "2026-08-27T15:00+00:00",
+        "epoch_execution": 1787842800,
+        "ma20": 4390.90189395,
+        "ma100": 4379.54816515,
+        "price_bid_ask": 4592.238264,
+        "monthly_deposit_same_fill": false
+      },
+      {
+        "side": "SELL",
+        "signal_bar_open_utc": "2026-10-05T14:45+00:00",
+        "signal_close_utc": "2026-10-05T15:00+00:00",
+        "execution_open_utc": "2026-10-05T15:00+00:00",
+        "epoch_execution": 1791212400,
+        "ma20": 4278.2871714,
+        "ma100": 4278.608857050001,
+        "price_bid_ask": 4146.27058,
+        "monthly_deposit_same_fill": false
+      }
+    ]
+  },
+  "same_side_same_fill_time_both_feeds": 26,
+  "only_primary": [],
+  "only_alternative": []
+}

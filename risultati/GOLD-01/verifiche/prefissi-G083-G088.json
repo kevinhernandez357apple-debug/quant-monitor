@@ -1,0 +1,162 @@
+{
+  "configurazioni_originali": 107,
+  "digest_originali_distinti": 107,
+  "nuove": {
+    "G083-01-LF": {
+      "order_digest": "530c4d3312a9b5b17d239acbaef49e927105b39e707a0e05a647d6bec0f755f0",
+      "n": 4430,
+      "nonzero": 2655,
+      "matched": [],
+      "transition_digest": "84465a93f78a7984ce84618938fabe0032a2938eee90866d9abdaa0a2e9bc06f",
+      "transitions": 1695,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G083-02-LF": {
+      "order_digest": "37678763ff90c9d7ce43889df2201cc732c3593e91be68c3b7b482169ceaf5ba",
+      "n": 4430,
+      "nonzero": 2655,
+      "matched": [],
+      "transition_digest": "7adc4b2aa17c1304ad330786fe7f8283f3ca9861e10dfece01fa68c0f30c789b",
+      "transitions": 2458,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G084-01-LF": {
+      "order_digest": "0cfdaff04566082babee17d0cc8473c6f26bbb94f629e5bb4968f5df539e8ab1",
+      "n": 4392,
+      "nonzero": 2454,
+      "matched": [],
+      "transition_digest": "f2e7e4fb768c7c3fa41912f8c5758296ced1d51b25d5d4c2fd4cf8ef48eab3cd",
+      "transitions": 84,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G084-02-LF": {
+      "order_digest": "7fa14408b06ed41230dbd18d853f62ad0bc44b9922744a71ab7eb79dca312312",
+      "n": 4392,
+      "nonzero": 2553,
+      "matched": [],
+      "transition_digest": "22729dfd237b9c81a38b924d82ecf274937d062783903bdf9f56df8cb4b5e767",
+      "transitions": 72,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G085-01-LF": {
+      "order_digest": "2cf6dc72af2d29fdcbfbac4a7a8b09c8d59f92048fe07a8f782e01739e1f6aed",
+      "n": 4480,
+      "nonzero": 1220,
+      "matched": [],
+      "transition_digest": "d1675301f1dc0a241aa28a18aa408c369a83f46e1d0f6d810160b59bc8640d82",
+      "transitions": 89,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G085-02-LF": {
+      "order_digest": "2b1202cad3c3685b3cc3638d45375eddb9e4bcbe5ed0265db7dd914b54b8e5a3",
+      "n": 4479,
+      "nonzero": 1642,
+      "matched": [],
+      "transition_digest": "9e62d975db96b95085762f301cd1f5155c1459472b20adf692c1809968461d32",
+      "transitions": 114,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G086-01-LF": {
+      "order_digest": "dcbc14c9cad5eda82fa355ae1dbd6ad9e3b6f146f9a32cd4bf70986a0675c4c7",
+      "n": 4481,
+      "nonzero": 262,
+      "matched": [],
+      "transition_digest": "4a9e5d499d60013e594b863c2a6443d7d9f72468f9339cd473ae59f387870115",
+      "transitions": 125,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G086-02-LF": {
+      "order_digest": "5fc8d75895c4e3afc61dcc677d29179875733b8c6e2936b6f2450e2fdce3381e",
+      "n": 4481,
+      "nonzero": 319,
+      "matched": [],
+      "transition_digest": "1c0b4c745a13c301cf0fb0454b43dc7a1f33d9c4303b2ae5167fc1085441eb9d",
+      "transitions": 149,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G087-01-LF": {
+      "order_digest": "134e319689bdcdeaf898cd41000500fb49b2a0beb37fdd65796d15f5f6890414",
+      "n": 4398,
+      "nonzero": 242,
+      "matched": [],
+      "transition_digest": "5379ef208d952c4bbf44f3a13be7ef390861e7647010ef8dffcd46b92d4d0afc",
+      "transitions": 55,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G087-02-LF": {
+      "order_digest": "eeffa60ccd64e71ba464e7d301abe6216133f08a995db60ad70c60794379819c",
+      "n": 4396,
+      "nonzero": 609,
+      "matched": [],
+      "transition_digest": "45cc92229071be309c11385b4f65ac1e785a1b026dab01dd4a12ea55a8351e70",
+      "transitions": 276,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G088-01-LF": {
+      "order_digest": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+      "n": 861,
+      "nonzero": 471,
+      "matched": [],
+      "transition_digest": "c8e0b46f5f53cab8a2a18bfcf60afd812720ad116bd1868795b01fc87dace53c",
+      "transitions": 54,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G088-02-LF": {
+      "order_digest": "eb17bad1a21cb20f4206900b6b1b06da93e8256213e2b29a4751bed70223a8b5",
+      "n": 863,
+      "nonzero": 451,
+      "matched": [],
+      "transition_digest": "ae1b91811927f44dc76ff9843b82399f65c744f609e454b8d3fa846069098ed6",
+      "transitions": 204,
+      "matched_effective": [],
+      "prefix_cutoffs": [
+        1372636800,
+        1483228800
+      ]
+    }
+  }
+}

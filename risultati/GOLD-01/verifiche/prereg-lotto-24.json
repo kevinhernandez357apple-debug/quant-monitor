@@ -1,0 +1,881 @@
+{
+  "checkpoint": 107,
+  "timestamp_utc": "2026-11-28T08:56:48+00:00",
+  "sha256_matrice": "1a3b0f7e90be6367317cf73b06fb6fd42ab2a28088af947237e8aa681f60fcae",
+  "source_sha256": {
+    "engine.py": "5f7d64be3772823ebec03c4fed6e8978e46fd9a8de1ec0228d5151cec8ac5eb3",
+    "signals.py": "1467044130b33d3c9c54eadcdf728a7a6acd4b9786feed71636ff261f0cc9457",
+    "catalog.py": "fe15bdd5dfc598e9450cc4f8848226cdc73e16720ebbdcdab95bc3550ddd8fc4",
+    "next_batch.py": "1ecd1716dcb517a17dc71069a068b21635890bd0d2dcc56ca2f7e302590b466f",
+    "variants.py": "0b17ba6f3ddb6d06e140d8c0a0a3e430cda4f635ea7aa12c753922bb6e449df8",
+    "wave_trend.py": "c7e2d0ea3aac006f0bdac9cba9d8b3e3840ae2d835420f9445e02e97872d198a",
+    "wave_alloc.py": "57dcc61d0d7de740aa63f5c59bf229d75aefd1612210fbe6d17e8a0a52a0faac",
+    "run_job.py": "173a64a03776b8b5ba04761965226005a77a2cc633227ad2ba2e496349d16f46",
+    "protocollo.json": "0a9bfd4cc9acaa255266cdd0c5c20f93cc01ebb8c0fcb7f15a2a54bf5d190512"
+  },
+  "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+  "configs": [
+    {
+      "id": "G089-01-LF",
+      "card": "G089",
+      "title": "Conferma a New York dei livelli londinesi",
+      "hypothesis": "La reazione di New York a un livello già visibile a Londra può avere persistenza intraday.",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "rule": "Feriali, estremi delle chiusure midpoint H1 delle 08, 09, 10 Londra. Alle 11 NY compra se le due H1 USA 09 e 10 confermano la variante. Continuazione: prima chiusura oltre il massimo e seconda ancora più alta. Rientro: prima sotto il minimo e seconda di nuovo fra i due livelli inclusi. Tutte e cinque le barre sono obbligatorie con ultimo tick negli ultimi due minuti. Flat dalle 14 NY alla prima quotazione osservata; ingresso valido soltanto nell’ora delle 11 NY.",
+      "difference": "G080 usa il segno di due aperture. Qui gli estremi delle tre chiusure H1 londinesi fissano i livelli prima dell’apertura USA.",
+      "entry": "Feriali, estremi delle chiusure midpoint H1 delle 08, 09, 10 Londra. Alle 11 NY compra se le due H1 USA 09 e 10 confermano la variante. Continuazione: prima chiusura oltre il massimo e seconda ancora più alta. Rientro: prima sotto il minimo e seconda di nuovo fra i due livelli inclusi. Tutte e cinque le barre sono obbligatorie con ultimo tick negli ultimi due minuti.",
+      "exit": "Flat dalle 14 NY alla prima quotazione osservata; ingresso valido soltanto nell’ora delle 11 NY.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G080-01-LF",
+        "G028-01-LF",
+        "G026-01-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "pattern": "continuation"
+      },
+      "priority": 280,
+      "timeframe": "H1"
+    },
+    {
+      "id": "G090-01-LF",
+      "card": "G090",
+      "title": "Rientro dopo normalizzazione dello spread a New York",
+      "hypothesis": "Una discesa durante l’apertura inizialmente poco liquida potrebbe riassorbirsi quando lo spread torna tipico.",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "rule": "H1 delle 09 NY con primo e ultimo tick entro due minuti dai bordi. Usare le mediane della percentuale di spread di apertura e di chiusura delle 20 precedenti barre 09 ammissibili, tutte entro 45 giorni. Se lo spread iniziale supera il multiplo prescritto della sua mediana, quello finale è al massimo la sua mediana e il midpoint chiude sotto l’open, compra dalle 10 NY. Ingresso valido nell’ora delle 10 NY, flat dalle 12 NY. Le uscite oltre una chiusura attendono la prima quotazione.",
+      "difference": "G022 e G030 utilizzano soltanto livelli o rendimenti. Qui l’informazione aggiuntiva è lo spread effettivo osservato alla medesima ora locale.",
+      "entry": "H1 delle 09 NY con primo e ultimo tick entro due minuti dai bordi. Usare le mediane della percentuale di spread di apertura e di chiusura delle 20 precedenti barre 09 ammissibili, tutte entro 45 giorni. Se lo spread iniziale supera il multiplo prescritto della sua mediana, quello finale è al massimo la sua mediana e il midpoint chiude sotto l’open, compra dalle 10 NY.",
+      "exit": "Ingresso valido nell’ora delle 10 NY, flat dalle 12 NY. Le uscite oltre una chiusura attendono la prima quotazione.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G022-01-LF",
+        "G030-01-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "spread_multiple": 1.25
+      },
+      "priority": 281,
+      "timeframe": "H1"
+    },
+    {
+      "id": "G091-01-LF",
+      "card": "G091",
+      "title": "Rischio di coda con velocità di rientro",
+      "hypothesis": "La media delle perdite peggiori può guidare la dimensione della posizione e un rientro graduale può limitare il riacquisto immediato dopo uno shock.",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "rule": "Alla prima H1 feriale di ogni settimana ISO, sulle ultime 100 variazioni percentuali semplici D1 concluse, calcolare la media delle cinque perdite peggiori (perdita minima zero). Peso desiderato min(1, 0,01/perdita), con peso 1 se la perdita è nulla. Dopo il primo target, in fase di rientro acquistare la frazione prefissata della differenza positiva fra il peso richiesto e il precedente peso obiettivo. Una riduzione di peso scatta integralmente al ribilanciamento. Nuovi acquisti al successivo calo del rischio con velocità piena o dimezzata. Nessun reset annuale.",
+      "difference": "G068 e G081 usano deviazioni standard, G069 la distanza dal massimo. Qui il denominatore è una perdita empirica unilaterale e il limite di rientro è isolato fra le due varianti.",
+      "entry": "Alla prima H1 feriale di ogni settimana ISO, sulle ultime 100 variazioni percentuali semplici D1 concluse, calcolare la media delle cinque perdite peggiori (perdita minima zero). Peso desiderato min(1, 0,01/perdita), con peso 1 se la perdita è nulla. Dopo il primo target, in fase di rientro acquistare la frazione prefissata della differenza positiva fra il peso richiesto e il precedente peso obiettivo.",
+      "exit": "Una riduzione di peso scatta integralmente al ribilanciamento. Nuovi acquisti al successivo calo del rischio con velocità piena o dimezzata. Nessun reset annuale.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G068-01-LF",
+        "G081-01-LF",
+        "G069-01-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "reentry_fraction": 1.0
+      },
+      "priority": 282,
+      "timeframe": "D1"
+    },
+    {
+      "id": "G092-01-LF",
+      "card": "G092",
+      "title": "Nucleo oro e tattica di rientro nelle bande",
+      "hypothesis": "Conservare un nucleo fisso può mantenere l’esposizione all’oro mentre la quota restante acquista rientri confermati.",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "rule": "A ciascun target D1 originario di G018-01-LF assegnare peso netto nucleo + (1−nucleo) × target G018, sullo stesso NAV. G018 compra al rientro dal basso nella banda di due deviazioni. Al segnale di uscita originale di G018 (centro banda o cinque sedute) il conto torna al peso del nucleo.",
+      "difference": "G070 impiega un incrocio di medie. Qui l’intera quota tattica segue il segnale G018 già registrato con il suo periodo di scadenza.",
+      "entry": "A ciascun target D1 originario di G018-01-LF assegnare peso netto nucleo + (1−nucleo) × target G018, sullo stesso NAV. G018 compra al rientro dal basso nella banda di due deviazioni.",
+      "exit": "Al segnale di uscita originale di G018 (centro banda o cinque sedute) il conto torna al peso del nucleo.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G018-01-LF",
+        "G067-02-LF",
+        "G067-03-LF",
+        "G070-01-LF",
+        "G070-02-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "core": 0.5
+      },
+      "priority": 283,
+      "timeframe": "D1"
+    },
+    {
+      "id": "G093-01-LF",
+      "card": "G093",
+      "title": "Combinazione di rottura e rientro",
+      "hypothesis": "La continuazione del breakout e il rientro di un estremo possono impegnare il capitale in momenti diversi.",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "rule": "Alla decisione di G009-01-LF (rottura 20/10) o G018-01-LF (rientro banda 20) aggiornare il peso netto (1−w)×target G009 + w×target G018 con gli ultimi target disponibili. Stato iniziale delle due componenti zero. Nessun sottoconto. Ridurre l’esposizione per la quota del componente che esce; tornare cash quando entrambi sono flat. I due pesi sono fissi.",
+      "difference": "G071 aggrega due segnali di tendenza e un controllo di volatilità; qui i due componenti sono di famiglie opposte e ciascuno è già stato misurato sul medesimo strumento.",
+      "entry": "Alla decisione di G009-01-LF (rottura 20/10) o G018-01-LF (rientro banda 20) aggiornare il peso netto (1−w)×target G009 + w×target G018 con gli ultimi target disponibili. Stato iniziale delle due componenti zero. Nessun sottoconto.",
+      "exit": "Ridurre l’esposizione per la quota del componente che esce; tornare cash quando entrambi sono flat. I due pesi sono fissi.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G009-01-LF",
+        "G018-01-LF",
+        "G071-01-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "reversion_weight": 0.25
+      },
+      "priority": 284,
+      "timeframe": "D1"
+    },
+    {
+      "id": "G094-01-LF",
+      "card": "G094",
+      "title": "Finestra londinese di fine mese",
+      "hypothesis": "Un eventuale effetto di fine mese può concentrarsi prima o dopo le 16 londinesi anziché su intere sedute.",
+      "family": "F",
+      "family_title": "Calendario",
+      "rule": "Negli ultimi due giorni di lunedì–venerdì del mese civile, compra all’apertura locale di Londra indicata. Il calendario è noto prima della decisione; nessun recupero retroattivo delle festività. Flat dopo due ore di orologio, alla prima quotazione disponibile. Il nuovo acquisto scade dopo un’ora.",
+      "difference": "G042 e G047 coprono intere sedute. G031 richiede il segno di un rendimento e non seleziona il termine del mese.",
+      "entry": "Negli ultimi due giorni di lunedì–venerdì del mese civile, compra all’apertura locale di Londra indicata. Il calendario è noto prima della decisione; nessun recupero retroattivo delle festività.",
+      "exit": "Flat dopo due ore di orologio, alla prima quotazione disponibile. Il nuovo acquisto scade dopo un’ora.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G042-01-LF",
+        "G047-01-LF",
+        "G031-01-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "entry_london_hour": 14
+      },
+      "priority": 285,
+      "timeframe": "H1"
+    },
+    {
+      "card": "G083",
+      "family": "A",
+      "title": "Momentum graduato per rumore storico",
+      "hypothesis": "Una variazione debole rispetto alla dispersione del percorso merita un peso ridotto.",
+      "difference": "G003 assegna l'intero capitale al segno; il peso qui cresce con il rapporto segnale/rumore.",
+      "entry": "Peso = log(C/C[-60]) diviso per k × radice(60) × deviazione standard popolazione degli ultimi 60 rendimenti log. Troncare il peso fra zero e uno ogni seduta.",
+      "exit": "Ridurre il peso con l'intensità del segnale; restare cash con numeratore non positivo o dispersione nulla.",
+      "controls": [
+        "G003-01-LF"
+      ],
+      "id": "G083-01-LF",
+      "family_title": "Trend e persistenza",
+      "rule": "Peso = log(C/C[-60]) diviso per k × radice(60) × deviazione standard popolazione degli ultimi 60 rendimenti log. Troncare il peso fra zero e uno ogni seduta. Ridurre il peso con l'intensità del segnale; restare cash con numeratore non positivo o dispersione nulla.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G083-02-LF",
+      "priority": 310,
+      "params": {
+        "n": 60,
+        "saturation": 1.0
+      }
+    },
+    {
+      "id": "G089-02-LF",
+      "card": "G089",
+      "title": "Conferma a New York dei livelli londinesi",
+      "hypothesis": "La reazione di New York a un livello già visibile a Londra può avere persistenza intraday.",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "rule": "Feriali, estremi delle chiusure midpoint H1 delle 08, 09, 10 Londra. Alle 11 NY compra se le due H1 USA 09 e 10 confermano la variante. Continuazione: prima chiusura oltre il massimo e seconda ancora più alta. Rientro: prima sotto il minimo e seconda di nuovo fra i due livelli inclusi. Tutte e cinque le barre sono obbligatorie con ultimo tick negli ultimi due minuti. Flat dalle 14 NY alla prima quotazione osservata; ingresso valido soltanto nell’ora delle 11 NY.",
+      "difference": "G080 usa il segno di due aperture. Qui gli estremi delle tre chiusure H1 londinesi fissano i livelli prima dell’apertura USA.",
+      "entry": "Feriali, estremi delle chiusure midpoint H1 delle 08, 09, 10 Londra. Alle 11 NY compra se le due H1 USA 09 e 10 confermano la variante. Continuazione: prima chiusura oltre il massimo e seconda ancora più alta. Rientro: prima sotto il minimo e seconda di nuovo fra i due livelli inclusi. Tutte e cinque le barre sono obbligatorie con ultimo tick negli ultimi due minuti.",
+      "exit": "Flat dalle 14 NY alla prima quotazione osservata; ingresso valido soltanto nell’ora delle 11 NY.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G080-01-LF",
+        "G028-01-LF",
+        "G026-01-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "pattern": "reclaim"
+      },
+      "priority": 310,
+      "timeframe": "H1"
+    },
+    {
+      "card": "G084",
+      "family": "A",
+      "title": "Trend con fascia di ingresso e uscita in ATR",
+      "hypothesis": "Un margine d'ingresso commisurato alle oscillazioni del giorno può ridurre i falsi cambi di lato.",
+      "difference": "G001 usa una fascia percentuale simmetrica. Qui la distanza segue l'ATR, con una soglia di ingresso fissa e due uscite.",
+      "entry": "A chiusura, long al superamento di SMA100 precedente + 1 ATR20 precedente. L'ATR è la media dei true range delle sedute; conservare lo stato nella fascia.",
+      "exit": "Cash sotto SMA100 precedente meno exit_atr × ATR20 precedente. Ribilanciamento D1.",
+      "controls": [
+        "G001-01-LF",
+        "G001-02-LF"
+      ],
+      "id": "G084-01-LF",
+      "family_title": "Trend e persistenza",
+      "rule": "A chiusura, long al superamento di SMA100 precedente + 1 ATR20 precedente. L'ATR è la media dei true range delle sedute; conservare lo stato nella fascia. Cash sotto SMA100 precedente meno exit_atr × ATR20 precedente. Ribilanciamento D1.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G084-02-LF",
+      "priority": 311,
+      "params": {
+        "average": 100,
+        "atr": 20,
+        "entry_atr": 1.0,
+        "exit_atr": 0.0
+      }
+    },
+    {
+      "id": "G090-02-LF",
+      "card": "G090",
+      "title": "Rientro dopo normalizzazione dello spread a New York",
+      "hypothesis": "Una discesa durante l’apertura inizialmente poco liquida potrebbe riassorbirsi quando lo spread torna tipico.",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "rule": "H1 delle 09 NY con primo e ultimo tick entro due minuti dai bordi. Usare le mediane della percentuale di spread di apertura e di chiusura delle 20 precedenti barre 09 ammissibili, tutte entro 45 giorni. Se lo spread iniziale supera il multiplo prescritto della sua mediana, quello finale è al massimo la sua mediana e il midpoint chiude sotto l’open, compra dalle 10 NY. Ingresso valido nell’ora delle 10 NY, flat dalle 12 NY. Le uscite oltre una chiusura attendono la prima quotazione.",
+      "difference": "G022 e G030 utilizzano soltanto livelli o rendimenti. Qui l’informazione aggiuntiva è lo spread effettivo osservato alla medesima ora locale.",
+      "entry": "H1 delle 09 NY con primo e ultimo tick entro due minuti dai bordi. Usare le mediane della percentuale di spread di apertura e di chiusura delle 20 precedenti barre 09 ammissibili, tutte entro 45 giorni. Se lo spread iniziale supera il multiplo prescritto della sua mediana, quello finale è al massimo la sua mediana e il midpoint chiude sotto l’open, compra dalle 10 NY.",
+      "exit": "Ingresso valido nell’ora delle 10 NY, flat dalle 12 NY. Le uscite oltre una chiusura attendono la prima quotazione.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G022-01-LF",
+        "G030-01-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "spread_multiple": 1.75
+      },
+      "priority": 311,
+      "timeframe": "H1"
+    },
+    {
+      "card": "G085",
+      "family": "B",
+      "title": "Rottura dopo contrazione geometrica del canale",
+      "hypothesis": "Una fascia di cinque sedute stretta rispetto al canale mensile può precedere una rottura persistente.",
+      "difference": "G011 usa volatilità dei rendimenti e G037 un percentile ATR. Qui il filtro misura la larghezza dei due canali di prezzo.",
+      "entry": "Dopo 20 sedute concluse, se (H5−L5)/(H20−L20) <= cap usando solo giorni precedenti, long sulla chiusura sopra H20. Un denominatore nullo blocca l'ingresso.",
+      "exit": "Cash su chiusura sotto il minimo delle 10 sedute precedenti. Mantenere lo stato fra gli eventi.",
+      "controls": [
+        "G009-01-LF",
+        "G011-01-LF",
+        "G037-01-LF"
+      ],
+      "id": "G085-01-LF",
+      "family_title": "Breakout e continuazione",
+      "rule": "Dopo 20 sedute concluse, se (H5−L5)/(H20−L20) <= cap usando solo giorni precedenti, long sulla chiusura sopra H20. Un denominatore nullo blocca l'ingresso. Cash su chiusura sotto il minimo delle 10 sedute precedenti. Mantenere lo stato fra gli eventi.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G085-02-LF",
+      "priority": 312,
+      "params": {
+        "small": 5,
+        "channel": 20,
+        "exit_days": 10,
+        "cap": 0.45
+      }
+    },
+    {
+      "id": "G091-02-LF",
+      "card": "G091",
+      "title": "Rischio di coda con velocità di rientro",
+      "hypothesis": "La media delle perdite peggiori può guidare la dimensione della posizione e un rientro graduale può limitare il riacquisto immediato dopo uno shock.",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "rule": "Alla prima H1 feriale di ogni settimana ISO, sulle ultime 100 variazioni percentuali semplici D1 concluse, calcolare la media delle cinque perdite peggiori (perdita minima zero). Peso desiderato min(1, 0,01/perdita), con peso 1 se la perdita è nulla. Dopo il primo target, in fase di rientro acquistare la frazione prefissata della differenza positiva fra il peso richiesto e il precedente peso obiettivo. Una riduzione di peso scatta integralmente al ribilanciamento. Nuovi acquisti al successivo calo del rischio con velocità piena o dimezzata. Nessun reset annuale.",
+      "difference": "G068 e G081 usano deviazioni standard, G069 la distanza dal massimo. Qui il denominatore è una perdita empirica unilaterale e il limite di rientro è isolato fra le due varianti.",
+      "entry": "Alla prima H1 feriale di ogni settimana ISO, sulle ultime 100 variazioni percentuali semplici D1 concluse, calcolare la media delle cinque perdite peggiori (perdita minima zero). Peso desiderato min(1, 0,01/perdita), con peso 1 se la perdita è nulla. Dopo il primo target, in fase di rientro acquistare la frazione prefissata della differenza positiva fra il peso richiesto e il precedente peso obiettivo.",
+      "exit": "Una riduzione di peso scatta integralmente al ribilanciamento. Nuovi acquisti al successivo calo del rischio con velocità piena o dimezzata. Nessun reset annuale.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G068-01-LF",
+        "G081-01-LF",
+        "G069-01-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "reentry_fraction": 0.5
+      },
+      "priority": 312,
+      "timeframe": "D1"
+    },
+    {
+      "card": "G086",
+      "family": "C",
+      "title": "Rientro nelle bande dopo oscillazioni laterali",
+      "hypothesis": "Il rientro da una deviazione negativa può funzionare meglio quando il cammino precedente era laterale.",
+      "difference": "Aggiunge al rientro di G018 un filtro di efficienza misurato prima dello sconfinamento. G035 usa volatilità e stop.",
+      "entry": "Quando lo z-score su media e deviazione delle 20 chiusure precedenti risale sopra −2 dopo essere stato <= −2, long se l'efficienza a 20 sedute chiusa due sedute prima è <= cap. Efficienza = spostamento assoluto / somma dei movimenti assoluti dei log prezzi.",
+      "exit": "Uscita al raggiungimento di z>=0 o dopo cinque sedute dal segnale, prima eventualità.",
+      "controls": [
+        "G018-01-LF",
+        "G035-01-LF",
+        "G038-01-LF"
+      ],
+      "id": "G086-01-LF",
+      "family_title": "Ritorno alla media",
+      "rule": "Quando lo z-score su media e deviazione delle 20 chiusure precedenti risale sopra −2 dopo essere stato <= −2, long se l'efficienza a 20 sedute chiusa due sedute prima è <= cap. Efficienza = spostamento assoluto / somma dei movimenti assoluti dei log prezzi. Uscita al raggiungimento di z>=0 o dopo cinque sedute dal segnale, prima eventualità.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G086-02-LF",
+      "priority": 313,
+      "params": {
+        "n": 20,
+        "z": 2.0,
+        "efficiency_cap": 0.25,
+        "hold": 5
+      }
+    },
+    {
+      "id": "G092-02-LF",
+      "card": "G092",
+      "title": "Nucleo oro e tattica di rientro nelle bande",
+      "hypothesis": "Conservare un nucleo fisso può mantenere l’esposizione all’oro mentre la quota restante acquista rientri confermati.",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "rule": "A ciascun target D1 originario di G018-01-LF assegnare peso netto nucleo + (1−nucleo) × target G018, sullo stesso NAV. G018 compra al rientro dal basso nella banda di due deviazioni. Al segnale di uscita originale di G018 (centro banda o cinque sedute) il conto torna al peso del nucleo.",
+      "difference": "G070 impiega un incrocio di medie. Qui l’intera quota tattica segue il segnale G018 già registrato con il suo periodo di scadenza.",
+      "entry": "A ciascun target D1 originario di G018-01-LF assegnare peso netto nucleo + (1−nucleo) × target G018, sullo stesso NAV. G018 compra al rientro dal basso nella banda di due deviazioni.",
+      "exit": "Al segnale di uscita originale di G018 (centro banda o cinque sedute) il conto torna al peso del nucleo.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G018-01-LF",
+        "G067-02-LF",
+        "G067-03-LF",
+        "G070-01-LF",
+        "G070-02-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "core": 0.75
+      },
+      "priority": 313,
+      "timeframe": "D1"
+    },
+    {
+      "card": "G087",
+      "family": "E",
+      "title": "Persistenza misurata su due scale temporali",
+      "hypothesis": "Il rapporto tra le varianze delle variazioni a cinque e a una seduta può distinguere persistenza e riassorbimento.",
+      "difference": "G039 considera un singolo ritardo. Qui più ritardi contribuiscono al rapporto; la coppia isola l'attivazione nel regime antipersistente.",
+      "entry": "Prima del segnale giornaliero, calcolare VR = varianza degli ultimi 100 rendimenti log a 5 sedute sovrapposti / (5 × varianza degli ultimi 100 rendimenti a 1). Se VR>1,2 long con momentum a 20 sedute positivo. Se VR<0,8 la variante reversion apre long con momentum a 5 sedute negativo.",
+      "exit": "Cash negli altri casi, incluso denominatore nullo. Riesame D1.",
+      "controls": [
+        "G039-01-LF",
+        "G003-02-LF"
+      ],
+      "id": "G087-01-LF",
+      "family_title": "Regimi",
+      "rule": "Prima del segnale giornaliero, calcolare VR = varianza degli ultimi 100 rendimenti log a 5 sedute sovrapposti / (5 × varianza degli ultimi 100 rendimenti a 1). Se VR>1,2 long con momentum a 20 sedute positivo. Se VR<0,8 la variante reversion apre long con momentum a 5 sedute negativo. Cash negli altri casi, incluso denominatore nullo. Riesame D1.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G087-02-LF",
+      "priority": 314,
+      "params": {
+        "n": 100,
+        "hi": 1.2,
+        "lo": 0.8,
+        "reversion": false
+      }
+    },
+    {
+      "id": "G093-02-LF",
+      "card": "G093",
+      "title": "Combinazione di rottura e rientro",
+      "hypothesis": "La continuazione del breakout e il rientro di un estremo possono impegnare il capitale in momenti diversi.",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "rule": "Alla decisione di G009-01-LF (rottura 20/10) o G018-01-LF (rientro banda 20) aggiornare il peso netto (1−w)×target G009 + w×target G018 con gli ultimi target disponibili. Stato iniziale delle due componenti zero. Nessun sottoconto. Ridurre l’esposizione per la quota del componente che esce; tornare cash quando entrambi sono flat. I due pesi sono fissi.",
+      "difference": "G071 aggrega due segnali di tendenza e un controllo di volatilità; qui i due componenti sono di famiglie opposte e ciascuno è già stato misurato sul medesimo strumento.",
+      "entry": "Alla decisione di G009-01-LF (rottura 20/10) o G018-01-LF (rientro banda 20) aggiornare il peso netto (1−w)×target G009 + w×target G018 con gli ultimi target disponibili. Stato iniziale delle due componenti zero. Nessun sottoconto.",
+      "exit": "Ridurre l’esposizione per la quota del componente che esce; tornare cash quando entrambi sono flat. I due pesi sono fissi.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G009-01-LF",
+        "G018-01-LF",
+        "G071-01-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "reversion_weight": 0.5
+      },
+      "priority": 314,
+      "timeframe": "D1"
+    },
+    {
+      "card": "G088",
+      "family": "H",
+      "title": "Previsione a cinque sedute con etichette disgiunte",
+      "hypothesis": "Posizione nel canale, sua contrazione e momentum possono aggiungere informazione al solo rendimento medio quinquiseduta.",
+      "difference": "G058 stima il rendimento a un giorno. Qui la previsione e il ribilanciamento sono a cinque sedute; il controllo appaiato prevede la sola media sullo stesso training.",
+      "entry": "Dalla seduta di indice 185 (zero-based) e ogni quinta seduta successiva, stimare su 32 rendimenti log a 5 sedute non sovrapposti, l'ultimo concluso cinque sedute prima. La baseline usa la media; ridge minimizza la somma degli errori quadrati + 8 × norma dei coefficienti al quadrato, intercetta libera. Feature al close: posizione fra L20 e H20, larghezza canale 5/20 e momentum log a 20. Standardizzare le feature soltanto sul training. Long con previsione >0,001.",
+      "exit": "Alla successiva revisione ridurre a zero se la previsione non supera 0,001. Mantenere fino a nuova revisione.",
+      "controls": [
+        "G058-01-LF",
+        "G003-02-LF"
+      ],
+      "id": "G088-01-LF",
+      "family_title": "Modelli predittivi",
+      "rule": "Dalla seduta di indice 185 (zero-based) e ogni quinta seduta successiva, stimare su 32 rendimenti log a 5 sedute non sovrapposti, l'ultimo concluso cinque sedute prima. La baseline usa la media; ridge minimizza la somma degli errori quadrati + 8 × norma dei coefficienti al quadrato, intercetta libera. Feature al close: posizione fra L20 e H20, larghezza canale 5/20 e momentum log a 20. Standardizzare le feature soltanto sul training. Long con previsione >0,001. Alla successiva revisione ridurre a zero se la previsione non supera 0,001. Mantenere fino a nuova revisione.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G088-02-LF",
+      "priority": 315,
+      "params": {
+        "model": "mean",
+        "observations": 32,
+        "horizon": 5,
+        "embargo": 5,
+        "ridge": 8.0,
+        "threshold": 0.001
+      }
+    },
+    {
+      "id": "G094-02-LF",
+      "card": "G094",
+      "title": "Finestra londinese di fine mese",
+      "hypothesis": "Un eventuale effetto di fine mese può concentrarsi prima o dopo le 16 londinesi anziché su intere sedute.",
+      "family": "F",
+      "family_title": "Calendario",
+      "rule": "Negli ultimi due giorni di lunedì–venerdì del mese civile, compra all’apertura locale di Londra indicata. Il calendario è noto prima della decisione; nessun recupero retroattivo delle festività. Flat dopo due ore di orologio, alla prima quotazione disponibile. Il nuovo acquisto scade dopo un’ora.",
+      "difference": "G042 e G047 coprono intere sedute. G031 richiede il segno di un rendimento e non seleziona il termine del mese.",
+      "entry": "Negli ultimi due giorni di lunedì–venerdì del mese civile, compra all’apertura locale di Londra indicata. Il calendario è noto prima della decisione; nessun recupero retroattivo delle festività.",
+      "exit": "Flat dopo due ore di orologio, alla prima quotazione disponibile. Il nuovo acquisto scade dopo un’ora.",
+      "sizing": "Un conto in USD, once intere al target netto indicato, tetto 1×, nessuno stop intrabar.",
+      "data": "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick.",
+      "costs": "Prezzi bid/ask HistData; commissioni, slippage e finanziamento sui due conti come da protocollo GOLD-01. Tre scenari con versamenti 500 e 0 USD.",
+      "criterion": "2011–2025: TWR superiore al PAC in ciascun anno completo, saldo finale superiore con versamenti, drawdown massimo 35%, esposizione all’ingresso ≤1×. Verifiche di copertura, attriti, finanziamento e validazione invariati.",
+      "controls": [
+        "G042-01-LF",
+        "G047-01-LF",
+        "G031-01-LF"
+      ],
+      "dependencies": [
+        "Quotazioni H1 bid/ask XAU/USD congelate, orari UTC dei primi e ultimi tick."
+      ],
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni, rischio, costi ed esposizione con PAC, componenti e altra variante preregistrata.",
+      "direction": "LF",
+      "params": {
+        "entry_london_hour": 16
+      },
+      "priority": 315,
+      "timeframe": "H1"
+    },
+    {
+      "card": "G083",
+      "family": "A",
+      "title": "Momentum graduato per rumore storico",
+      "hypothesis": "Una variazione debole rispetto alla dispersione del percorso merita un peso ridotto.",
+      "difference": "G003 assegna l'intero capitale al segno; il peso qui cresce con il rapporto segnale/rumore.",
+      "entry": "Peso = log(C/C[-60]) diviso per k × radice(60) × deviazione standard popolazione degli ultimi 60 rendimenti log. Troncare il peso fra zero e uno ogni seduta.",
+      "exit": "Ridurre il peso con l'intensità del segnale; restare cash con numeratore non positivo o dispersione nulla.",
+      "controls": [
+        "G003-01-LF"
+      ],
+      "id": "G083-02-LF",
+      "family_title": "Trend e persistenza",
+      "rule": "Peso = log(C/C[-60]) diviso per k × radice(60) × deviazione standard popolazione degli ultimi 60 rendimenti log. Troncare il peso fra zero e uno ogni seduta. Ridurre il peso con l'intensità del segnale; restare cash con numeratore non positivo o dispersione nulla.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G083-01-LF",
+      "priority": 330,
+      "params": {
+        "n": 60,
+        "saturation": 2.0
+      }
+    },
+    {
+      "card": "G084",
+      "family": "A",
+      "title": "Trend con fascia di ingresso e uscita in ATR",
+      "hypothesis": "Un margine d'ingresso commisurato alle oscillazioni del giorno può ridurre i falsi cambi di lato.",
+      "difference": "G001 usa una fascia percentuale simmetrica. Qui la distanza segue l'ATR, con una soglia di ingresso fissa e due uscite.",
+      "entry": "A chiusura, long al superamento di SMA100 precedente + 1 ATR20 precedente. L'ATR è la media dei true range delle sedute; conservare lo stato nella fascia.",
+      "exit": "Cash sotto SMA100 precedente meno exit_atr × ATR20 precedente. Ribilanciamento D1.",
+      "controls": [
+        "G001-01-LF",
+        "G001-02-LF"
+      ],
+      "id": "G084-02-LF",
+      "family_title": "Trend e persistenza",
+      "rule": "A chiusura, long al superamento di SMA100 precedente + 1 ATR20 precedente. L'ATR è la media dei true range delle sedute; conservare lo stato nella fascia. Cash sotto SMA100 precedente meno exit_atr × ATR20 precedente. Ribilanciamento D1.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G084-01-LF",
+      "priority": 331,
+      "params": {
+        "average": 100,
+        "atr": 20,
+        "entry_atr": 1.0,
+        "exit_atr": 0.5
+      }
+    },
+    {
+      "card": "G085",
+      "family": "B",
+      "title": "Rottura dopo contrazione geometrica del canale",
+      "hypothesis": "Una fascia di cinque sedute stretta rispetto al canale mensile può precedere una rottura persistente.",
+      "difference": "G011 usa volatilità dei rendimenti e G037 un percentile ATR. Qui il filtro misura la larghezza dei due canali di prezzo.",
+      "entry": "Dopo 20 sedute concluse, se (H5−L5)/(H20−L20) <= cap usando solo giorni precedenti, long sulla chiusura sopra H20. Un denominatore nullo blocca l'ingresso.",
+      "exit": "Cash su chiusura sotto il minimo delle 10 sedute precedenti. Mantenere lo stato fra gli eventi.",
+      "controls": [
+        "G009-01-LF",
+        "G011-01-LF",
+        "G037-01-LF"
+      ],
+      "id": "G085-02-LF",
+      "family_title": "Breakout e continuazione",
+      "rule": "Dopo 20 sedute concluse, se (H5−L5)/(H20−L20) <= cap usando solo giorni precedenti, long sulla chiusura sopra H20. Un denominatore nullo blocca l'ingresso. Cash su chiusura sotto il minimo delle 10 sedute precedenti. Mantenere lo stato fra gli eventi.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G085-01-LF",
+      "priority": 332,
+      "params": {
+        "small": 5,
+        "channel": 20,
+        "exit_days": 10,
+        "cap": 0.6
+      }
+    },
+    {
+      "card": "G086",
+      "family": "C",
+      "title": "Rientro nelle bande dopo oscillazioni laterali",
+      "hypothesis": "Il rientro da una deviazione negativa può funzionare meglio quando il cammino precedente era laterale.",
+      "difference": "Aggiunge al rientro di G018 un filtro di efficienza misurato prima dello sconfinamento. G035 usa volatilità e stop.",
+      "entry": "Quando lo z-score su media e deviazione delle 20 chiusure precedenti risale sopra −2 dopo essere stato <= −2, long se l'efficienza a 20 sedute chiusa due sedute prima è <= cap. Efficienza = spostamento assoluto / somma dei movimenti assoluti dei log prezzi.",
+      "exit": "Uscita al raggiungimento di z>=0 o dopo cinque sedute dal segnale, prima eventualità.",
+      "controls": [
+        "G018-01-LF",
+        "G035-01-LF",
+        "G038-01-LF"
+      ],
+      "id": "G086-02-LF",
+      "family_title": "Ritorno alla media",
+      "rule": "Quando lo z-score su media e deviazione delle 20 chiusure precedenti risale sopra −2 dopo essere stato <= −2, long se l'efficienza a 20 sedute chiusa due sedute prima è <= cap. Efficienza = spostamento assoluto / somma dei movimenti assoluti dei log prezzi. Uscita al raggiungimento di z>=0 o dopo cinque sedute dal segnale, prima eventualità.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G086-01-LF",
+      "priority": 333,
+      "params": {
+        "n": 20,
+        "z": 2.0,
+        "efficiency_cap": 0.35,
+        "hold": 5
+      }
+    },
+    {
+      "card": "G087",
+      "family": "E",
+      "title": "Persistenza misurata su due scale temporali",
+      "hypothesis": "Il rapporto tra le varianze delle variazioni a cinque e a una seduta può distinguere persistenza e riassorbimento.",
+      "difference": "G039 considera un singolo ritardo. Qui più ritardi contribuiscono al rapporto; la coppia isola l'attivazione nel regime antipersistente.",
+      "entry": "Prima del segnale giornaliero, calcolare VR = varianza degli ultimi 100 rendimenti log a 5 sedute sovrapposti / (5 × varianza degli ultimi 100 rendimenti a 1). Se VR>1,2 long con momentum a 20 sedute positivo. Se VR<0,8 la variante reversion apre long con momentum a 5 sedute negativo.",
+      "exit": "Cash negli altri casi, incluso denominatore nullo. Riesame D1.",
+      "controls": [
+        "G039-01-LF",
+        "G003-02-LF"
+      ],
+      "id": "G087-02-LF",
+      "family_title": "Regimi",
+      "rule": "Prima del segnale giornaliero, calcolare VR = varianza degli ultimi 100 rendimenti log a 5 sedute sovrapposti / (5 × varianza degli ultimi 100 rendimenti a 1). Se VR>1,2 long con momentum a 20 sedute positivo. Se VR<0,8 la variante reversion apre long con momentum a 5 sedute negativo. Cash negli altri casi, incluso denominatore nullo. Riesame D1.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G087-01-LF",
+      "priority": 334,
+      "params": {
+        "n": 100,
+        "hi": 1.2,
+        "lo": 0.8,
+        "reversion": true
+      }
+    },
+    {
+      "card": "G088",
+      "family": "H",
+      "title": "Previsione a cinque sedute con etichette disgiunte",
+      "hypothesis": "Posizione nel canale, sua contrazione e momentum possono aggiungere informazione al solo rendimento medio quinquiseduta.",
+      "difference": "G058 stima il rendimento a un giorno. Qui la previsione e il ribilanciamento sono a cinque sedute; il controllo appaiato prevede la sola media sullo stesso training.",
+      "entry": "Dalla seduta di indice 185 (zero-based) e ogni quinta seduta successiva, stimare su 32 rendimenti log a 5 sedute non sovrapposti, l'ultimo concluso cinque sedute prima. La baseline usa la media; ridge minimizza la somma degli errori quadrati + 8 × norma dei coefficienti al quadrato, intercetta libera. Feature al close: posizione fra L20 e H20, larghezza canale 5/20 e momentum log a 20. Standardizzare le feature soltanto sul training. Long con previsione >0,001.",
+      "exit": "Alla successiva revisione ridurre a zero se la previsione non supera 0,001. Mantenere fino a nuova revisione.",
+      "controls": [
+        "G058-01-LF",
+        "G003-02-LF"
+      ],
+      "id": "G088-02-LF",
+      "family_title": "Modelli predittivi",
+      "rule": "Dalla seduta di indice 185 (zero-based) e ogni quinta seduta successiva, stimare su 32 rendimenti log a 5 sedute non sovrapposti, l'ultimo concluso cinque sedute prima. La baseline usa la media; ridge minimizza la somma degli errori quadrati + 8 × norma dei coefficienti al quadrato, intercetta libera. Feature al close: posizione fra L20 e H20, larghezza canale 5/20 e momentum log a 20. Standardizzare le feature soltanto sul training. Long con previsione >0,001. Alla successiva revisione ridurre a zero se la previsione non supera 0,001. Mantenere fino a nuova revisione.",
+      "sizing": "Un solo conto USD, target long da 0 a 1, once intere, esposizione iniziale massima 1×. Nessuno stop di prezzo.",
+      "data": "XAU/USD H1 bid/ask congelato; D1 feriale UTC con almeno 12 ore quotate. Decisione dopo la chiusura UTC; esecuzioni al primo lato osservabile successivo.",
+      "costs": "GOLD-01 base, avverso e neutro; spread bid/ask, commissioni, slippage e finanziamento distinti; ciascuno con 500 USD mensili e con zero.",
+      "criterion": "Superare il PAC dello stesso oro per TWR netto in ogni anno completo 2011–2025, saldo finale superiore con flussi e drawdown massimo 35%; validazione come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "direction": "LF",
+      "timeframe": "D1",
+      "extension": true,
+      "reason": "",
+      "status": "pending",
+      "next_step": "Confronto appaiato con soglie e controlli preregistrati.",
+      "paired_with": "G088-01-LF",
+      "priority": 335,
+      "params": {
+        "model": "ridge",
+        "observations": 32,
+        "horizon": 5,
+        "embargo": 5,
+        "ridge": 8.0,
+        "threshold": 0.001
+      }
+    }
+  ],
+  "scartata_prima_del_backtest": {
+    "card": "G091",
+    "max_reentry_weekly_weight_increment": 0.25,
+    "reason": "stesse transizioni della versione senza cap nel periodo osservato",
+    "esito_economico_consultato": false
+  }
+}

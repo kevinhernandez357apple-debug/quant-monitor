@@ -1,0 +1,9 @@
+[Unit]
+Description=Quant Monitor backup e verifica del ripristino
+Requires=quant-monitor-db.service
+After=quant-monitor-db.service
+[Service]
+Type=oneshot
+ExecStart="@PROJECT@/ops/db-maintenance" scheduled
+UMask=0077
+NoNewPrivileges=yes

@@ -1,0 +1,165 @@
+{
+  "riservato-base": {
+    "annual": {
+      "2018": {
+        "start_nav": 10000.0,
+        "end_nav": 9528.03,
+        "return_pct": -4.71969999999936,
+        "dd_pct": 9.395502908174723,
+        "closed_trades": 85
+      },
+      "2019": {
+        "start_nav": 9528.03,
+        "end_nav": 9007.204,
+        "return_pct": -5.4662506310326435,
+        "dd_pct": 10.76778143944751,
+        "closed_trades": 88
+      },
+      "2020": {
+        "start_nav": 9007.204,
+        "end_nav": 8853.423,
+        "return_pct": -1.7073111700377286,
+        "dd_pct": 13.52177107530661,
+        "closed_trades": 89
+      },
+      "2021": {
+        "start_nav": 8853.423,
+        "end_nav": 8261.025,
+        "return_pct": -6.691174701582181,
+        "dd_pct": 11.024083931316031,
+        "closed_trades": 78
+      }
+    },
+    "trades": 340,
+    "max_dd_pct": 20.054994378733014,
+    "end_equity": 8261.024999999938,
+    "max_exposure_pct": 85.90686931493354,
+    "refused": 0
+  },
+  "riservato-stress": {
+    "annual": {
+      "2018": {
+        "start_nav": 10000.0,
+        "end_nav": 9284.4054,
+        "return_pct": -7.155945876163972,
+        "dd_pct": 11.478654600784587,
+        "closed_trades": 85
+      },
+      "2019": {
+        "start_nav": 9284.4054,
+        "end_nav": 8604.2511,
+        "return_pct": -7.325770876171001,
+        "dd_pct": 11.394344958342783,
+        "closed_trades": 88
+      },
+      "2020": {
+        "start_nav": 8604.2511,
+        "end_nav": 8478.2602,
+        "return_pct": -1.4642876126356397,
+        "dd_pct": 12.195290423688366,
+        "closed_trades": 89
+      },
+      "2021": {
+        "start_nav": 8478.2602,
+        "end_nav": 7780.0943,
+        "return_pct": -8.23477795800157,
+        "dd_pct": 10.590580512908943,
+        "closed_trades": 78
+      }
+    },
+    "trades": 340,
+    "max_dd_pct": 24.509407549974817,
+    "end_equity": 7780.094262027353,
+    "max_exposure_pct": 86.90161496023289,
+    "refused": 0
+  },
+  "recente-base": {
+    "annual": {
+      "2022": {
+        "start_nav": 10000.0,
+        "end_nav": 9865.824,
+        "return_pct": -1.341760000000758,
+        "dd_pct": 8.932723015803045,
+        "closed_trades": 84
+      },
+      "2023": {
+        "start_nav": 9865.824,
+        "end_nav": 10699.64,
+        "return_pct": 8.451559646715069,
+        "dd_pct": 6.512321684223887,
+        "closed_trades": 74
+      },
+      "2024": {
+        "start_nav": 10699.64,
+        "end_nav": 10305.445,
+        "return_pct": -3.684189374595759,
+        "dd_pct": 9.761727094762218,
+        "closed_trades": 81
+      },
+      "2025": {
+        "start_nav": 10305.445,
+        "end_nav": 11912.285,
+        "return_pct": 15.592145705498606,
+        "dd_pct": 9.201027897236912,
+        "closed_trades": 65
+      },
+      "2026": {
+        "start_nav": 11912.285,
+        "end_nav": 12750.605,
+        "return_pct": 7.037440759686264,
+        "dd_pct": 8.311857003532685,
+        "closed_trades": 55
+      }
+    },
+    "trades": 359,
+    "max_dd_pct": 13.053191912809902,
+    "end_equity": 12750.604999999836,
+    "max_exposure_pct": 85.60893523177377,
+    "refused": 0
+  },
+  "recente-stress": {
+    "annual": {
+      "2022": {
+        "start_nav": 10000.0,
+        "end_nav": 9686.4968,
+        "return_pct": -3.135031789589393,
+        "dd_pct": 10.056530189098778,
+        "closed_trades": 84
+      },
+      "2023": {
+        "start_nav": 9686.4968,
+        "end_nav": 10289.4284,
+        "return_pct": 6.224454009176061,
+        "dd_pct": 7.764309808050629,
+        "closed_trades": 74
+      },
+      "2024": {
+        "start_nav": 10289.4284,
+        "end_nav": 9577.9482,
+        "return_pct": -6.914671093496628,
+        "dd_pct": 11.088166524706589,
+        "closed_trades": 81
+      },
+      "2025": {
+        "start_nav": 9577.9482,
+        "end_nav": 11004.6665,
+        "return_pct": 14.895865510561212,
+        "dd_pct": 10.217133590656458,
+        "closed_trades": 65
+      },
+      "2026": {
+        "start_nav": 11004.6665,
+        "end_nav": 11861.8261,
+        "return_pct": 7.7890553316664946,
+        "dd_pct": 9.053229076954727,
+        "closed_trades": 54
+      }
+    },
+    "trades": 358,
+    "max_dd_pct": 14.667920052683481,
+    "end_equity": 11861.826083835613,
+    "max_exposure_pct": 85.544848566707,
+    "refused": 0
+  },
+  "rule": "PB240"
+}

@@ -1,0 +1,16 @@
+{
+  "source": "https://www.oanda.com/bvi-en/cfds/financing-costs/",
+  "public_widget_api": "https://labs-api.oanda.com/v1/financing-rates",
+  "division_id": 13,
+  "trading_group_id": 1,
+  "first": "2025-11-28",
+  "last": "2026-11-27",
+  "calendar_days": 365,
+  "positive_settlement_days": 246,
+  "cutoff_new_york": [
+    "17:00"
+  ],
+  "field_note": "Tassi annuali firmati in frazione, negativo a debito. days = giorni di regolamento. Importi del widget in USD per 10 once. Ogni digest è quello del JSON ufficiale della singola data, decodificato dall'eventuale gzip.",
+  "collected_utc": "2026-11-28T09:01:44.617568+00:00",
+  "csv_sha256": "d15d5b5078aac4d4c1e30fa66498d0e8742b1974db9272f0b9dc024739f2032b"
+}

@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -eu -o pipefail
+umask 077
+project=$(cd "$(dirname "$0")/.." && pwd -P)
+cd "$project"
+opt="$HOME/.local/opt/quant-monitor-pg"
+state="$HOME/.local/share/quant-monitor"
+units="$HOME/.config/systemd/user"
+mkdir -p "$opt" "$state" "$units" "$HOME/.config/quant-monitor" "$HOME/.local/state/quant-monitor"
+pgbin="$opt/usr/lib/postgresql/17/bin"
+if ! test -x "$pgbin/initdb"; then
+    tmp=$(mktemp -d)
+    trap 'rm -rf "$tmp"' EXIT
+    (cd "$tmp" && apt-get download postgresql-17 postgresql-client-17)
+    for package in "$tmp"/*.deb; do dpkg-deb -x "$package" "$opt"; done
+fi
+test -x .venv/bin/python || python3 -m venv .venv
+.venv/bin/python -m pip install -q -r requirements.lock
+if ! test -s "$state/pgdata/PG_VERSION"; then
+    "$pgbin/initdb" -D "$state/pgdata" -L "$opt/usr/share/postgresql/17" --auth-local=peer --auth-host=reject --encoding=UTF8 --locale=C.UTF-8
+fi
+for name in quant-monitor-db.service quant-monitor-backup.timer quant-monitor-market.timer; do install -m 600 "ops/$name" "$units/$name"; done
+for name in quant-monitor.service quant-monitor-backup.service quant-monitor-market.service; do
+    .venv/bin/python -c 'from pathlib import Path;import sys;Path(sys.argv[2]).write_text(Path(sys.argv[1]).read_text().replace("@PROJECT@",str(Path.cwd())))' "ops/$name.in" "$units/$name"
+done
+loginctl --no-ask-password enable-linger "$(id -un)"
+systemctl --user daemon-reload
+systemctl --user enable --now quant-monitor-db.service
+export PGHOST="/run/user/$(id -u)/quant-monitor-pg" PGPORT=55432
+if ! "$pgbin/psql" -X -d postgres -Atc "select datname from pg_database where datname='quant_monitor'" | grep -qx quant_monitor; then
+    "$pgbin/createdb" quant_monitor
+fi
+"$pgbin/psql" -X -v ON_ERROR_STOP=1 --single-transaction -d quant_monitor -f quant_monitor/schema.sql >/dev/null
+systemctl --user enable --now quant-monitor-backup.timer quant-monitor-market.timer quant-monitor.service

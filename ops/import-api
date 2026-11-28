@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""One-time same-origin loopback form for the authorized Telegram application."""
+import os
+import re
+import secrets
+import sys
+import time
+from http.server import BaseHTTPRequestHandler, HTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from quant_monitor.common import CREDENTIALS, initialize, private_json
+
+initialize()
+if CREDENTIALS.exists():
+    sys.exit("Parametri Telegram già registrati.")
+path = "/" + secrets.token_urlsafe(32)
+page = b"""<!doctype html><html lang=it><meta charset=utf-8>
+<title>Quant Monitor | Autorizzazione locale</title>
+<h1>Autorizzazione Telegram sul Debian</h1><form method=post autocomplete=off>
+<label>API ID <input name=api_id type=password required autocomplete=off inputmode=numeric></label>
+<label>API hash <input name=api_hash type=password required autocomplete=off></label>
+<button>Salva sul Debian</button></form></html>"""
+
+
+class Import(BaseHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+    def respond(self, code, body):
+        if code >= 400:
+            print(f"Richiesta locale rifiutata (HTTP {code})",flush=True)
+        self.send_response(code)
+        self.send_header("Content-Type","text/html; charset=utf-8")
+        self.send_header("Cache-Control","no-store")
+        self.send_header("Referrer-Policy","same-origin")
+        self.send_header("X-Frame-Options","DENY")
+        self.send_header("Content-Security-Policy","default-src 'none'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self):
+        if self.headers.get("Host")==host and secrets.compare_digest(self.path,path):
+            self.respond(200,page)
+        else:
+            self.respond(404,b"")
+
+    def do_POST(self):
+        if self.headers.get("Host")!=host or self.headers.get("Origin")!="http://"+host or self.path!=path:
+            return self.respond(403,b"")
+        length = self.headers.get("Content-Length","")
+        if not length.isdigit() or not 0<int(length)<=512:
+            return self.respond(400,b"")
+        fields = parse_qs(self.rfile.read(int(length)).decode("ascii","replace"))
+        number = fields.get("api_id",[""])[0]
+        secret = fields.get("api_hash",[""])[0]
+        if not re.fullmatch(r"[1-9][0-9]{0,10}",number) or not re.fullmatch(r"[0-9a-fA-F]{32}",secret):
+            return self.respond(400,b"Parametri non validi")
+        if CREDENTIALS.exists():
+            return self.respond(409,b"Configurazione gia presente")
+        private_json(CREDENTIALS,{"api_id":int(number),"api_hash":secret})
+        self.respond(200,b"Parametri salvati sul Debian. Questa pagina puo essere chiusa.")
+
+
+with HTTPServer(("127.0.0.1",0),Import) as server:
+    server.timeout=2
+    host="127.0.0.1:"+str(server.server_port)
+    print("http://"+host+path,flush=True)
+    until=time.monotonic()+600
+    while not CREDENTIALS.exists() and time.monotonic()<until:
+        server.handle_request()

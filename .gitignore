@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.session*
+*.dump
+
+# Stato privato del computer di acquisizione
+.env.*
+pgdata/
+market-downloads/
+*.pem
+*.key
+*.sqlite3-wal
+*.sqlite3-shm

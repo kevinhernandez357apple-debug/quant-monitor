@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Run a Python QCAlgorithm with the local open-source LEAN backtesting engine."""
+import argparse
+import ast
+import fcntl
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+
+def link_data(view, user_data, defaults):
+    """Overlay missing reference paths without writing into the user's price data."""
+    view.mkdir(mode=0o700)
+    names = set(defaults)
+    if user_data.is_dir():
+        names.update(entry.name for entry in user_data.iterdir())
+    for name in sorted(names):
+        supplied = user_data / name
+        if supplied.is_symlink() and not supplied.exists():
+            raise ValueError(f"Broken link in data source: {supplied}")
+        destination = view / name
+        fallback = defaults.get(name)
+        if isinstance(fallback, dict):
+            if supplied.exists() and not supplied.is_dir():
+                raise ValueError(f"Expected data directory: {supplied}")
+            link_data(destination, supplied, fallback)
+        elif name == "interest-rate.csv" and fallback is not None:
+            # Snapshot the small series so its exact version remains with the run.
+            shutil.copyfile(supplied if supplied.exists() else fallback, destination)
+        else:
+            destination.symlink_to(supplied if supplied.exists() else fallback)
+
+
+def arguments():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--algorithm", type=Path, required=True, help="Python file with one QCAlgorithm")
+    parser.add_argument("--data", type=Path, required=True, help="Local LEAN data root")
+    parser.add_argument("--output", type=Path, required=True, help="New or empty directory for this run")
+    parser.add_argument("--param", action="append", default=[], metavar="NAME=VALUE")
+    return parser.parse_args()
+
+
+def run():
+    args = arguments()
+    os.umask(0o077)
+    data = args.data.resolve(strict=True)
+    algorithm = args.algorithm.resolve(strict=True)
+    source = algorithm.read_bytes()
+    classes = [
+        node.name for node in ast.parse(source).body if isinstance(node, ast.ClassDef)
+        and any(isinstance(base, ast.Name) and base.id == "QCAlgorithm" for base in node.bases)
+    ]
+    if len(classes) != 1 or not data.is_dir():
+        raise ValueError("Provide one QCAlgorithm subclass and a LEAN data directory")
+    params = {}
+    for item in args.param:
+        key, sep, value = item.partition("=")
+        if not sep or not key or key in params:
+            raise ValueError(f"Invalid or duplicate --param key: {key}")
+        params[key] = value
+
+    runtime = Path(os.environ.get("QM_LEAN_ROOT", Path.home() / ".local/opt/quant-monitor-lean")).resolve()
+    engine_source = runtime / "source"
+    binaries = engine_source / "Launcher/bin/Release"
+    engine = binaries / "QuantConnect.Lean.Launcher.dll"
+    sdk = runtime / "dotnet"
+    python = runtime / "python311"
+    if not all(p.is_file() for p in (engine, sdk / "dotnet", python / "lib/libpython3.11.so.1.0")):
+        raise ValueError("LEAN runtime is missing. Run ops/lean-install first.")
+
+    output = args.output.resolve()
+    if data == output or data in output.parents:
+        raise ValueError("Keep results outside the data directory")
+    output.mkdir(mode=0o700, parents=True, exist_ok=True)
+    # Lock the directory itself so two processes cannot claim the same empty run.
+    directory_fd = os.open(output, os.O_RDONLY | os.O_DIRECTORY)
+    try:
+        fcntl.flock(directory_fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if any(output.iterdir()):
+            raise ValueError(f"Output directory must be empty: {output}")
+        view = output / "data"
+        reference = engine_source / "Data"
+        rates = Path(__file__).resolve().parents[1] / "lean/reference/interest-rate.csv"
+        link_data(view, data, {
+            "market-hours": reference / "market-hours",
+            "symbol-properties": reference / "symbol-properties",
+            "alternative": {"interest-rate": {"usa": {"interest-rate.csv": rates}}},
+            "equity": {"usa": {name: reference / "equity/usa" / name for name in ("map_files", "factor_files")}},
+        })
+        config = {
+            "algorithm-type-name": classes[0],
+            "algorithm-id": "QuantMonitor",
+            "algorithm-language": "Python",
+            "algorithm-location": str(algorithm),
+            "data-folder": str(view),
+            "composer-dll-directory": str(binaries),
+            "results-destination-folder": str(output),
+            "object-store-root": str(output / "storage"),
+            "parameters": params,
+            "live-mode": False,
+            "environment": "backtesting",
+            "job-user-id": "0",
+            "job-queue-handler": "QuantConnect.Queues.JobQueue",
+            "log-handler": "QuantConnect.Logging.ConsoleLogHandler",
+            "messaging-handler": "QuantConnect.Messaging.Messaging",
+            "api-handler": "QuantConnect.Api.Api",
+            "map-file-provider": "QuantConnect.Data.Auxiliary.LocalDiskMapFileProvider",
+            "factor-file-provider": "QuantConnect.Data.Auxiliary.LocalDiskFactorFileProvider",
+            "data-provider": "QuantConnect.Lean.Engine.DataFeeds.DefaultDataProvider",
+            "data-channel-provider": "DataChannelProvider",
+            "object-store": "QuantConnect.Lean.Engine.Storage.LocalObjectStore",
+            "data-aggregator": "QuantConnect.Lean.Engine.DataFeeds.AggregationManager",
+            "setup-handler": "QuantConnect.Lean.Engine.Setup.BacktestingSetupHandler",
+            "result-handler": "QuantConnect.Lean.Engine.Results.BacktestingResultHandler",
+            "data-feed-handler": "QuantConnect.Lean.Engine.DataFeeds.FileSystemDataFeed",
+            "real-time-handler": "QuantConnect.Lean.Engine.RealTime.BacktestingRealTimeHandler",
+            "history-provider": ["QuantConnect.Lean.Engine.HistoricalData.SubscriptionDataReaderHistoryProvider"],
+            "transaction-handler": "QuantConnect.Lean.Engine.TransactionHandlers.BacktestingTransactionHandler",
+            "python-additional-paths": [str(binaries), str(algorithm.parent)],
+            "debugging": False,
+        }
+        config_path = output / "config.json"
+        config_path.write_text(json.dumps(config, indent=2) + "\n")
+        env = {
+            "HOME": str(Path.home()), "PATH": f"{python}/bin:{sdk}:/usr/bin:/bin", "LANG": "C.UTF-8",
+            "DOTNET_ROOT": str(sdk), "DOTNET_PROCESSOR_COUNT": "2", "DOTNET_CLI_TELEMETRY_OPTOUT": "1",
+            "PYTHONHOME": str(python), "PYTHONNET_PYDLL": str(python / "lib/libpython3.11.so.1.0"),
+            "MPLCONFIGDIR": str(output / ".matplotlib"), "OPENBLAS_NUM_THREADS": "1", "TZ": "UTC",
+            "PYTHONDONTWRITEBYTECODE": "1",
+        }
+        engine_changes = subprocess.check_output(["git", "-C", engine_source, "diff", "HEAD", "--"])
+        manifest = {
+            "engine_commit": subprocess.check_output(["git", "-C", engine_source, "rev-parse", "HEAD"], text=True).strip(),
+            "engine_diff_sha256": hashlib.sha256(engine_changes).hexdigest(),
+            "risk_free_rates_sha256": hashlib.sha256((view / "alternative/interest-rate/usa/interest-rate.csv").read_bytes()).hexdigest(),
+            "algorithm_sha256": hashlib.sha256(source).hexdigest(), "algorithm": str(algorithm),
+            "data_root": str(data), "parameters": params, "mode": "backtest",
+        }
+        (output / "run.json").write_text(json.dumps(manifest, indent=2) + "\n")
+        with (output / "engine.log").open("w") as log:
+            proc = subprocess.run([sdk / "dotnet", engine, "--config", config_path], cwd=binaries,
+                                  env=env, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT)
+        summary = output / "QuantMonitor-summary.json"
+        if proc.returncode or not summary.is_file():
+            raise RuntimeError(f"Backtest failed (exit {proc.returncode}); see {output / 'engine.log'}")
+        state = json.loads(summary.read_text())["state"]
+        if state.get("Status") != "Completed" or state.get("RuntimeError"):
+            raise RuntimeError(f"Incomplete LEAN report; see {output / 'engine.log'}")
+        print(summary)
+    finally:
+        os.close(directory_fd)
+
+
+if __name__ == "__main__":
+    try:
+        run()
+    except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as exc:
+        sys.exit(str(exc))

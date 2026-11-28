@@ -1,0 +1,20 @@
+[Unit]
+Description=Quant Monitor acquisizione MTProto e bot personale
+Requires=quant-monitor-db.service
+After=quant-monitor-db.service
+ConditionPathExists=%h/.config/quant-monitor/live-check.json
+
+[Service]
+Type=simple
+WorkingDirectory=@PROJECT@
+ExecStart="@PROJECT@/.venv/bin/python" -m quant_monitor.service
+Environment=PYTHONUNBUFFERED=1
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+LogRateLimitIntervalSec=60s
+LogRateLimitBurst=30
+
+[Install]
+WantedBy=default.target

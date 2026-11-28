@@ -1,0 +1,11 @@
+2021-06-01 00:00:00 Launching analysis for QuantMonitor with LEAN Engine v2.5.0.0
+2021-06-01 00:00:00 Algorithm starting warm up...
+2021-06-23 13:24:00 Processing algorithm warm-up request 10%...
+2021-11-05 01:16:00 Processing algorithm warm-up request 73%...
+2022-01-01 00:00:00 Algorithm finished warming up.
+2022-01-03 16:00:00 INIT LONG | 2022-01-03 16:00 Europe/London
+2022-05-17 16:00:00 SELL | 2022-05-17 16:00 Europe/London
+2022-11-24 16:00:00 BUY | 2022-11-24 16:00 Europe/London
+2023-07-04 16:00:00 SELL | 2023-07-04 16:00 Europe/London
+2023-12-04 16:00:00 BUY | 2023-12-04 16:00 Europe/London
+2023-12-29 22:00:00 Algorithm Id:(QuantMonitor) completed in 14.64 seconds at 59k data points per second. Processing total of 862,299 data points.

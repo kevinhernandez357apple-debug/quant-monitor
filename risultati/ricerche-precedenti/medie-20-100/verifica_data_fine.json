@@ -1,0 +1,13 @@
+{
+  "source_sha": "4cf88cf09a9c1e21585d748e64961c09924a1602515532a29a6f8772620c66cb",
+  "input_period": "2022-01-01 through July 2026",
+  "deposits": 55,
+  "exact_markers": 6,
+  "comparison": {
+    "Medie 20/100": "53789.48 USD",
+    "Primo versamento": "03/01/2022",
+    "Totale versato": "27500.00 USD",
+    "PAC oro": "46866.57 USD",
+    "Differenza": "6922.91 USD"
+  }
+}

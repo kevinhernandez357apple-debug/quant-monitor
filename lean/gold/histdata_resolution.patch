@@ -1,0 +1,29 @@
+--- histdata_hours.cpp
++++ histdata_quarters.cpp
+@@ -117,19 +117,21 @@
+     if (!std::cin.eof() || rows == 0) throw std::runtime_error("empty or unreadable stream");
+     long rejected = 0;
+     std::cout << std::setprecision(12);
+-    for (int hour = 0; hour < days * 24; ++hour) {
++    constexpr int width = 15;
++    for (int start = 0; start < days * 24 * 60; start += width) {
+         Bar bar;
+         int rejected_mins = 0, present = 0;
+-        for (int m = 0; m < 60; ++m) {
+-            const auto& minute = minutes[60*hour+m];
++        const int offset_in_hour = (start % 60)*60000;
++        for (int m = start; m < start + width; ++m) {
++            const auto& minute = minutes[m];
+             if (minute.rejected) { ++rejected_mins; continue; }
+             if (minute.ticks) { ++present; bar.merge(minute); }
+         }
+         rejected += rejected_mins;
+         if (!bar.ticks) continue;
+-        std::cout << hour << ',' << bar.bo << ',' << bar.bh << ',' << bar.bl << ',' << bar.bc
++        std::cout << start / width << ',' << bar.bo << ',' << bar.bh << ',' << bar.bl << ',' << bar.bc
+                   << ',' << bar.ao << ',' << bar.ah << ',' << bar.al << ',' << bar.ac
+-                  << ',' << bar.first << ',' << bar.last << ',' << bar.ticks
++                  << ',' << bar.first - offset_in_hour << ',' << bar.last - offset_in_hour << ',' << bar.ticks
+                   << ',' << present << ',' << rejected_mins << '\n';
+     }
+     std::cerr << rows << ' ' << inversions << ' ' << stale << ' ' << invalid << ' '

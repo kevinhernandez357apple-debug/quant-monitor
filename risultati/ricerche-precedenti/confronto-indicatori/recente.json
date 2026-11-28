@@ -1,0 +1,1127 @@
+{
+  "start_utc": "2018-01-01",
+  "requested_end_exclusive": "2026-11-14",
+  "last_bar_end_utc": "2026-11-13T21:45:00+00:00",
+  "models": {
+    "I": {
+      "base": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 8967.898,
+            "return_pct": -10.32101999999564,
+            "dd_pct": 11.54284332232266,
+            "closed_trades": 574
+          },
+          "2019": {
+            "start_nav": 8967.898,
+            "end_nav": 8435.077,
+            "return_pct": -5.941425738785844,
+            "dd_pct": 9.413650633125936,
+            "closed_trades": 575
+          },
+          "2020": {
+            "start_nav": 8435.077,
+            "end_nav": 5934.134,
+            "return_pct": -29.649320332227504,
+            "dd_pct": 32.529619385369415,
+            "closed_trades": 557
+          },
+          "2021": {
+            "start_nav": 5934.134,
+            "end_nav": 4697.36,
+            "return_pct": -20.841693160286678,
+            "dd_pct": 21.51217094699569,
+            "closed_trades": 579
+          },
+          "2022": {
+            "start_nav": 4697.36,
+            "end_nav": 4089.393,
+            "return_pct": -12.942738048610591,
+            "dd_pct": 17.8966885926387,
+            "closed_trades": 576
+          },
+          "2023": {
+            "start_nav": 4089.393,
+            "end_nav": 3735.79,
+            "return_pct": -8.646833405353282,
+            "dd_pct": 11.143137517787395,
+            "closed_trades": 582
+          },
+          "2024": {
+            "start_nav": 3735.79,
+            "end_nav": 3321.305,
+            "return_pct": -11.09497589533326,
+            "dd_pct": 15.137596842080214,
+            "closed_trades": 613
+          },
+          "2025": {
+            "start_nav": 3321.305,
+            "end_nav": 3345.795,
+            "return_pct": 0.7373607663249127,
+            "dd_pct": 2.6408575107048526,
+            "closed_trades": 53
+          },
+          "2026": {
+            "start_nav": 3345.795,
+            "end_nav": 3345.795,
+            "return_pct": 0.0,
+            "dd_pct": 0.0,
+            "closed_trades": 0
+          }
+        },
+        "trades": 4109,
+        "max_dd_pct": 67.92604471477979,
+        "end_equity": 3345.794999999316,
+        "max_exposure_pct": 85.92853248459292,
+        "refused": 0,
+        "ledger_sha256": "acc02326f8e209f1acd539e34f5f850fac90242001942125407781ff98d9525a",
+        "long": 2054,
+        "short": 2055,
+        "last_exit_utc": "2025-02-06T15:30:00+00:00",
+        "wins": 1205,
+        "losses": 2904,
+        "flat": 0,
+        "profit_factor": 0.7889266141953677,
+        "cagr_pct": -11.614890503837271
+      },
+      "stress": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 8146.6682,
+            "return_pct": -18.533318288216783,
+            "dd_pct": 18.634977188658375,
+            "closed_trades": 574
+          },
+          "2019": {
+            "start_nav": 8146.6682,
+            "end_nav": 6987.3219,
+            "return_pct": -14.23092485117886,
+            "dd_pct": 16.008517017146495,
+            "closed_trades": 575
+          },
+          "2020": {
+            "start_nav": 6987.3219,
+            "end_nav": 4550.9215,
+            "return_pct": -34.8688734398382,
+            "dd_pct": 37.192105883435275,
+            "closed_trades": 557
+          },
+          "2021": {
+            "start_nav": 4550.9215,
+            "end_nav": 3606.706,
+            "return_pct": -20.74778695637629,
+            "dd_pct": 21.606882590520225,
+            "closed_trades": 579
+          },
+          "2022": {
+            "start_nav": 3606.706,
+            "end_nav": 3126.9556,
+            "return_pct": -13.301621782097616,
+            "dd_pct": 15.691962661936486,
+            "closed_trades": 576
+          },
+          "2023": {
+            "start_nav": 3126.9556,
+            "end_nav": 2601.262,
+            "return_pct": -16.811673606715715,
+            "dd_pct": 18.790930414316676,
+            "closed_trades": 582
+          },
+          "2024": {
+            "start_nav": 2601.262,
+            "end_nav": 2509.8386,
+            "return_pct": -3.514580943380108,
+            "dd_pct": 6.345321441075303,
+            "closed_trades": 106
+          },
+          "2025": {
+            "start_nav": 2509.8386,
+            "end_nav": 2509.8386,
+            "return_pct": 0.0,
+            "dd_pct": 0.0,
+            "closed_trades": 0
+          },
+          "2026": {
+            "start_nav": 2509.8386,
+            "end_nav": 2509.8386,
+            "return_pct": 0.0,
+            "dd_pct": 0.0,
+            "closed_trades": 0
+          }
+        },
+        "trades": 3549,
+        "max_dd_pct": 75.19743757170124,
+        "end_equity": 2509.8385800546694,
+        "max_exposure_pct": 85.39312640677295,
+        "refused": 0,
+        "ledger_sha256": "6badb32890529d0ae5fb34cf009e59149411bde3296cc54fe14043eb329568bf",
+        "long": 1775,
+        "short": 1774,
+        "last_exit_utc": "2024-03-06T08:30:00+00:00",
+        "cagr_pct": -14.434298301030523
+      }
+    },
+    "Z": {
+      "base": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 9819.02,
+            "return_pct": -1.8097999999976633,
+            "dd_pct": 7.2484194891933695,
+            "closed_trades": 434
+          },
+          "2019": {
+            "start_nav": 9819.02,
+            "end_nav": 9125.79,
+            "return_pct": -7.060073204858952,
+            "dd_pct": 14.964355931416517,
+            "closed_trades": 468
+          },
+          "2020": {
+            "start_nav": 9125.79,
+            "end_nav": 8014.24,
+            "return_pct": -12.18031534804137,
+            "dd_pct": 16.229414414886623,
+            "closed_trades": 446
+          },
+          "2021": {
+            "start_nav": 8014.24,
+            "end_nav": 7168.912,
+            "return_pct": -10.547824871725753,
+            "dd_pct": 14.93429253463483,
+            "closed_trades": 437
+          },
+          "2022": {
+            "start_nav": 7168.912,
+            "end_nav": 7886.217,
+            "return_pct": 10.005772145063352,
+            "dd_pct": 5.584959806607959,
+            "closed_trades": 423
+          },
+          "2023": {
+            "start_nav": 7886.217,
+            "end_nav": 7037.999,
+            "return_pct": -10.755702005154,
+            "dd_pct": 15.261254702275718,
+            "closed_trades": 459
+          },
+          "2024": {
+            "start_nav": 7037.999,
+            "end_nav": 6893.601,
+            "return_pct": -2.051691112776277,
+            "dd_pct": 8.62921741040844,
+            "closed_trades": 420
+          },
+          "2025": {
+            "start_nav": 6893.601,
+            "end_nav": 7492.562,
+            "return_pct": 8.688651983191908,
+            "dd_pct": 6.246855165885279,
+            "closed_trades": 395
+          },
+          "2026": {
+            "start_nav": 7492.562,
+            "end_nav": 9884.882,
+            "return_pct": 31.929265316723843,
+            "dd_pct": 9.530244453016268,
+            "closed_trades": 337
+          }
+        },
+        "trades": 3819,
+        "max_dd_pct": 37.30294949815782,
+        "end_equity": 9884.882000000594,
+        "max_exposure_pct": 85.4320108171273,
+        "refused": 0,
+        "ledger_sha256": "e5c47141d36079b515b3d669c4714388645bebb4f07e8e3f5e9436eff7081cac",
+        "long": 1908,
+        "short": 1911,
+        "last_exit_utc": "2026-11-13T21:45:00+00:00",
+        "wins": 1065,
+        "losses": 2753,
+        "flat": 1,
+        "profit_factor": 0.9973531213178557,
+        "cagr_pct": -0.13048317016659539
+      },
+      "stress": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 9022.8326,
+            "return_pct": -9.771674353970283,
+            "dd_pct": 12.81883243829397,
+            "closed_trades": 434
+          },
+          "2019": {
+            "start_nav": 9022.8326,
+            "end_nav": 7853.8591,
+            "return_pct": -12.955725583836209,
+            "dd_pct": 16.307087439362444,
+            "closed_trades": 468
+          },
+          "2020": {
+            "start_nav": 7853.8591,
+            "end_nav": 6464.0162,
+            "return_pct": -17.696305378393017,
+            "dd_pct": 20.985843822440366,
+            "closed_trades": 446
+          },
+          "2021": {
+            "start_nav": 6464.0162,
+            "end_nav": 5566.7979,
+            "return_pct": -13.880199961174355,
+            "dd_pct": 17.194726366462888,
+            "closed_trades": 437
+          },
+          "2022": {
+            "start_nav": 5566.7979,
+            "end_nav": 5752.0021,
+            "return_pct": 3.3269435949246473,
+            "dd_pct": 6.626037743198143,
+            "closed_trades": 423
+          },
+          "2023": {
+            "start_nav": 5752.0021,
+            "end_nav": 4867.7534,
+            "return_pct": -15.37288489926899,
+            "dd_pct": 19.05306469590243,
+            "closed_trades": 459
+          },
+          "2024": {
+            "start_nav": 4867.7534,
+            "end_nav": 4582.7897,
+            "return_pct": -5.854112292611791,
+            "dd_pct": 8.335210305354279,
+            "closed_trades": 420
+          },
+          "2025": {
+            "start_nav": 4582.7897,
+            "end_nav": 4508.3329,
+            "return_pct": -1.6247040568843074,
+            "dd_pct": 10.936796274064786,
+            "closed_trades": 303
+          },
+          "2026": {
+            "start_nav": 4508.3329,
+            "end_nav": 4508.3329,
+            "return_pct": 0.0,
+            "dd_pct": 0.0,
+            "closed_trades": 0
+          }
+        },
+        "trades": 3390,
+        "max_dd_pct": 56.61174357467394,
+        "end_equity": 4508.332904329073,
+        "max_exposure_pct": 85.49741294168304,
+        "refused": 0,
+        "ledger_sha256": "90f5c8ea00ea518a2107b7742bb5ea433a7fc16e33af6eeb6b487fcddd21e97c",
+        "long": 1694,
+        "short": 1696,
+        "last_exit_utc": "2025-10-02T19:00:00+00:00",
+        "cagr_pct": -8.591972222144806
+      }
+    },
+    "T": {
+      "base": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 8412.404,
+            "return_pct": -15.87595999999577,
+            "dd_pct": 15.884993951645377,
+            "closed_trades": 683
+          },
+          "2019": {
+            "start_nav": 8412.404,
+            "end_nav": 7577.395,
+            "return_pct": -9.925926049200795,
+            "dd_pct": 12.38858270809886,
+            "closed_trades": 697
+          },
+          "2020": {
+            "start_nav": 7577.395,
+            "end_nav": 4902.704,
+            "return_pct": -35.298291827204444,
+            "dd_pct": 36.98376775956793,
+            "closed_trades": 692
+          },
+          "2021": {
+            "start_nav": 4902.704,
+            "end_nav": 4057.343,
+            "return_pct": -17.24275012320242,
+            "dd_pct": 19.223990668899493,
+            "closed_trades": 675
+          },
+          "2022": {
+            "start_nav": 4057.343,
+            "end_nav": 4017.025,
+            "return_pct": -0.9937045007076262,
+            "dd_pct": 8.404202865140963,
+            "closed_trades": 667
+          },
+          "2023": {
+            "start_nav": 4017.025,
+            "end_nav": 3867.62,
+            "return_pct": -3.7192947517174946,
+            "dd_pct": 7.635177774600599,
+            "closed_trades": 660
+          },
+          "2024": {
+            "start_nav": 3867.62,
+            "end_nav": 3565.284,
+            "return_pct": -7.817107161516712,
+            "dd_pct": 13.829453625020315,
+            "closed_trades": 658
+          },
+          "2025": {
+            "start_nav": 3565.284,
+            "end_nav": 3368.395,
+            "return_pct": -5.522393166997597,
+            "dd_pct": 6.335445195114319,
+            "closed_trades": 76
+          },
+          "2026": {
+            "start_nav": 3368.395,
+            "end_nav": 3368.395,
+            "return_pct": 0.0,
+            "dd_pct": 0.0,
+            "closed_trades": 0
+          }
+        },
+        "trades": 4808,
+        "max_dd_pct": 66.5860986530108,
+        "end_equity": 3368.394999999382,
+        "max_exposure_pct": 85.5047807025223,
+        "refused": 0,
+        "ledger_sha256": "64e1eb2044e2ead4f0e4cd9059c7d68a63ad56a89f725b4e3edd3e47fa92bf74",
+        "long": 2354,
+        "short": 2454,
+        "last_exit_utc": "2025-03-03T10:45:00+00:00",
+        "wins": 1704,
+        "losses": 3104,
+        "flat": 0,
+        "profit_factor": 0.783361052922768,
+        "cagr_pct": -11.54776719759596
+      },
+      "stress": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 7687.2917,
+            "return_pct": -23.127083383012483,
+            "dd_pct": 23.127083383012483,
+            "closed_trades": 683
+          },
+          "2019": {
+            "start_nav": 7687.2917,
+            "end_nav": 6325.5035,
+            "return_pct": -17.71479730494422,
+            "dd_pct": 19.206466901516585,
+            "closed_trades": 697
+          },
+          "2020": {
+            "start_nav": 6325.5035,
+            "end_nav": 4041.6895,
+            "return_pct": -36.10485703239651,
+            "dd_pct": 37.23940471732451,
+            "closed_trades": 692
+          },
+          "2021": {
+            "start_nav": 4041.6895,
+            "end_nav": 3407.8756,
+            "return_pct": -15.681905404753781,
+            "dd_pct": 16.959867752983882,
+            "closed_trades": 675
+          },
+          "2022": {
+            "start_nav": 3407.8756,
+            "end_nav": 3136.44,
+            "return_pct": -7.964949188825232,
+            "dd_pct": 12.800850194246616,
+            "closed_trades": 667
+          },
+          "2023": {
+            "start_nav": 3136.44,
+            "end_nav": 2791.308,
+            "return_pct": -11.003942984195925,
+            "dd_pct": 14.634546132630511,
+            "closed_trades": 660
+          },
+          "2024": {
+            "start_nav": 2791.308,
+            "end_nav": 2729.0535,
+            "return_pct": -2.2302955839875738,
+            "dd_pct": 6.180028577864672,
+            "closed_trades": 260
+          },
+          "2025": {
+            "start_nav": 2729.0535,
+            "end_nav": 2729.0535,
+            "return_pct": 0.0,
+            "dd_pct": 0.0,
+            "closed_trades": 0
+          },
+          "2026": {
+            "start_nav": 2729.0535,
+            "end_nav": 2729.0535,
+            "return_pct": 0.0,
+            "dd_pct": 0.0,
+            "closed_trades": 0
+          }
+        },
+        "trades": 4334,
+        "max_dd_pct": 73.22563729534417,
+        "end_equity": 2729.053542903898,
+        "max_exposure_pct": 86.03951929172389,
+        "refused": 0,
+        "ledger_sha256": "d264d2661f5dcdb177d8c98eaa3389e482c7c1c9ecb5ccf54dd1527e230ae305",
+        "long": 2151,
+        "short": 2183,
+        "last_exit_utc": "2024-07-02T07:45:00+00:00",
+        "cagr_pct": -13.622498171947338
+      }
+    },
+    "IZ": {
+      "base": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 9856.4,
+            "return_pct": -1.4359999999992268,
+            "dd_pct": 2.5611100446323642,
+            "closed_trades": 123
+          },
+          "2019": {
+            "start_nav": 9856.4,
+            "end_nav": 9253.375,
+            "return_pct": -6.1181060021910705,
+            "dd_pct": 7.349161474021459,
+            "closed_trades": 130
+          },
+          "2020": {
+            "start_nav": 9253.375,
+            "end_nav": 8998.923,
+            "return_pct": -2.7498291164045563,
+            "dd_pct": 5.476715252543207,
+            "closed_trades": 137
+          },
+          "2021": {
+            "start_nav": 8998.923,
+            "end_nav": 8690.196,
+            "return_pct": -3.4307105416963246,
+            "dd_pct": 4.506562251143098,
+            "closed_trades": 134
+          },
+          "2022": {
+            "start_nav": 8690.196,
+            "end_nav": 8207.483,
+            "return_pct": -5.5546848425517155,
+            "dd_pct": 8.832004765860969,
+            "closed_trades": 132
+          },
+          "2023": {
+            "start_nav": 8207.483,
+            "end_nav": 8252.513,
+            "return_pct": 0.5486456688371666,
+            "dd_pct": 3.612433061549558,
+            "closed_trades": 127
+          },
+          "2024": {
+            "start_nav": 8252.513,
+            "end_nav": 8180.855,
+            "return_pct": -0.8683173234628527,
+            "dd_pct": 5.904570688120514,
+            "closed_trades": 161
+          },
+          "2025": {
+            "start_nav": 8180.855,
+            "end_nav": 8094.105,
+            "return_pct": -1.0604026107303377,
+            "dd_pct": 6.066529730383441,
+            "closed_trades": 150
+          },
+          "2026": {
+            "start_nav": 8094.105,
+            "end_nav": 8643.962,
+            "return_pct": 6.793302038954674,
+            "dd_pct": 6.260473577168546,
+            "closed_trades": 148
+          }
+        },
+        "trades": 1242,
+        "max_dd_pct": 21.982190423400016,
+        "end_equity": 8643.961999999925,
+        "max_exposure_pct": 85.89595043278368,
+        "refused": 0,
+        "ledger_sha256": "78e081420e7647a77ac006f2f0492a53fe2281501f81ce1070acdfe0ec8cb52b",
+        "long": 691,
+        "short": 551,
+        "last_exit_utc": "2026-11-12T19:30:00+00:00",
+        "wins": 394,
+        "losses": 848,
+        "flat": 0,
+        "profit_factor": 0.9085647358363597,
+        "cagr_pct": -1.629861463529747
+      },
+      "stress": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 9661.1913,
+            "return_pct": -3.3880874126021254,
+            "dd_pct": 3.9183031000356694,
+            "closed_trades": 123
+          },
+          "2019": {
+            "start_nav": 9661.1913,
+            "end_nav": 8872.2976,
+            "return_pct": -8.165593771446634,
+            "dd_pct": 8.733174357865014,
+            "closed_trades": 130
+          },
+          "2020": {
+            "start_nav": 8872.2976,
+            "end_nav": 8483.6523,
+            "return_pct": -4.380435652346593,
+            "dd_pct": 5.9447362168309255,
+            "closed_trades": 137
+          },
+          "2021": {
+            "start_nav": 8483.6523,
+            "end_nav": 8104.182,
+            "return_pct": -4.472959041806934,
+            "dd_pct": 5.3079558385949905,
+            "closed_trades": 134
+          },
+          "2022": {
+            "start_nav": 8104.182,
+            "end_nav": 7543.5225,
+            "return_pct": -6.91815061037222,
+            "dd_pct": 9.891162154209843,
+            "closed_trades": 132
+          },
+          "2023": {
+            "start_nav": 7543.5225,
+            "end_nav": 7484.0308,
+            "return_pct": -0.7886468702975713,
+            "dd_pct": 4.660804188332001,
+            "closed_trades": 127
+          },
+          "2024": {
+            "start_nav": 7484.0308,
+            "end_nav": 7335.2378,
+            "return_pct": -1.9881394810517206,
+            "dd_pct": 5.703988145483574,
+            "closed_trades": 161
+          },
+          "2025": {
+            "start_nav": 7335.2378,
+            "end_nav": 7342.0216,
+            "return_pct": 0.0924818021540652,
+            "dd_pct": 3.9562974303964604,
+            "closed_trades": 150
+          },
+          "2026": {
+            "start_nav": 7342.0216,
+            "end_nav": 7839.4989,
+            "return_pct": 6.7757547153660225,
+            "dd_pct": 7.030522727141175,
+            "closed_trades": 148
+          }
+        },
+        "trades": 1242,
+        "max_dd_pct": 29.11591187654764,
+        "end_equity": 7839.498932054915,
+        "max_exposure_pct": 85.4519185231007,
+        "refused": 0,
+        "ledger_sha256": "c21d716fce095d257822dfa4f6a913f0aebe4b4d4d0e69bf360b7cb42aec351b",
+        "long": 691,
+        "short": 551,
+        "last_exit_utc": "2026-11-12T19:30:00+00:00",
+        "cagr_pct": -2.7075399857799054
+      }
+    },
+    "ZI": {
+      "base": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 9629.295,
+            "return_pct": -3.707049999997103,
+            "dd_pct": 7.691649404695278,
+            "closed_trades": 382
+          },
+          "2019": {
+            "start_nav": 9629.295,
+            "end_nav": 9281.166,
+            "return_pct": -3.615311401299748,
+            "dd_pct": 14.030283301046452,
+            "closed_trades": 395
+          },
+          "2020": {
+            "start_nav": 9281.166,
+            "end_nav": 8215.269,
+            "return_pct": -11.484516061882733,
+            "dd_pct": 16.413642449179022,
+            "closed_trades": 371
+          },
+          "2021": {
+            "start_nav": 8215.269,
+            "end_nav": 7406.069,
+            "return_pct": -9.84995135277753,
+            "dd_pct": 14.273173107645942,
+            "closed_trades": 378
+          },
+          "2022": {
+            "start_nav": 7406.069,
+            "end_nav": 7727.923,
+            "return_pct": 4.345814223444511,
+            "dd_pct": 5.504229545070705,
+            "closed_trades": 371
+          },
+          "2023": {
+            "start_nav": 7727.923,
+            "end_nav": 7277.197,
+            "return_pct": -5.832433889414013,
+            "dd_pct": 11.115745291454893,
+            "closed_trades": 397
+          },
+          "2024": {
+            "start_nav": 7277.197,
+            "end_nav": 6860.008,
+            "return_pct": -5.732825427155164,
+            "dd_pct": 7.779198422789058,
+            "closed_trades": 358
+          },
+          "2025": {
+            "start_nav": 6860.008,
+            "end_nav": 7461.233,
+            "return_pct": 8.764202607341609,
+            "dd_pct": 5.6573268694891095,
+            "closed_trades": 353
+          },
+          "2026": {
+            "start_nav": 7461.233,
+            "end_nav": 9775.52,
+            "return_pct": 31.01748732414553,
+            "dd_pct": 9.314579330943618,
+            "closed_trades": 283
+          }
+        },
+        "trades": 3288,
+        "max_dd_pct": 37.295205072568,
+        "end_equity": 9775.520000000664,
+        "max_exposure_pct": 85.63001759021694,
+        "refused": 0,
+        "ledger_sha256": "af2b0dc886e14ab435f81ddd3f08e2524c0f5e56bc59ac50aa6175ce4c1c9131",
+        "long": 1599,
+        "short": 1689,
+        "last_exit_utc": "2026-11-13T21:45:00+00:00",
+        "wins": 916,
+        "losses": 2371,
+        "flat": 1,
+        "profit_factor": 0.9941651037542181,
+        "cagr_pct": -0.2556969158889144
+      },
+      "stress": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 8965.827,
+            "return_pct": -10.34172971287466,
+            "dd_pct": 12.03494120391414,
+            "closed_trades": 382
+          },
+          "2019": {
+            "start_nav": 8965.827,
+            "end_nav": 8061.8179,
+            "return_pct": -10.082830888895,
+            "dd_pct": 15.839201452234185,
+            "closed_trades": 395
+          },
+          "2020": {
+            "start_nav": 8061.8179,
+            "end_nav": 6686.9389,
+            "return_pct": -17.054205392630926,
+            "dd_pct": 20.305415352597123,
+            "closed_trades": 371
+          },
+          "2021": {
+            "start_nav": 6686.9389,
+            "end_nav": 5675.7787,
+            "return_pct": -15.121421693825177,
+            "dd_pct": 18.381490368031084,
+            "closed_trades": 378
+          },
+          "2022": {
+            "start_nav": 5675.7787,
+            "end_nav": 5678.0949,
+            "return_pct": 0.04080993229484964,
+            "dd_pct": 6.338859272460084,
+            "closed_trades": 371
+          },
+          "2023": {
+            "start_nav": 5678.0949,
+            "end_nav": 5141.3183,
+            "return_pct": -9.453464221349172,
+            "dd_pct": 14.482466103154257,
+            "closed_trades": 397
+          },
+          "2024": {
+            "start_nav": 5141.3183,
+            "end_nav": 4718.2027,
+            "return_pct": -8.229709901531933,
+            "dd_pct": 9.696395426526827,
+            "closed_trades": 358
+          },
+          "2025": {
+            "start_nav": 4718.2027,
+            "end_nav": 4958.1291,
+            "return_pct": 5.085122605318304,
+            "dd_pct": 9.603451816354813,
+            "closed_trades": 329
+          },
+          "2026": {
+            "start_nav": 4958.1291,
+            "end_nav": 5980.9261,
+            "return_pct": 20.628688465372914,
+            "dd_pct": 4.276220807707565,
+            "closed_trades": 145
+          }
+        },
+        "trades": 3126,
+        "max_dd_pct": 54.201106755863904,
+        "end_equity": 5980.92607276759,
+        "max_exposure_pct": 85.72376346943383,
+        "refused": 0,
+        "ledger_sha256": "caf9553c33385bd74979ab56554441a04c957d66b5e9446c0b6cf9762dae3a39",
+        "long": 1525,
+        "short": 1601,
+        "last_exit_utc": "2026-11-13T21:45:00+00:00",
+        "cagr_pct": -5.631556105358482
+      }
+    },
+    "TI": {
+      "base": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 9220.576,
+            "return_pct": -7.794239999997421,
+            "dd_pct": 8.760574998078397,
+            "closed_trades": 326
+          },
+          "2019": {
+            "start_nav": 9220.576,
+            "end_nav": 8910.959,
+            "return_pct": -3.3578921750648694,
+            "dd_pct": 7.7008156784681425,
+            "closed_trades": 332
+          },
+          "2020": {
+            "start_nav": 8910.959,
+            "end_nav": 7036.287,
+            "return_pct": -21.037825446171475,
+            "dd_pct": 21.676376347054827,
+            "closed_trades": 337
+          },
+          "2021": {
+            "start_nav": 7036.287,
+            "end_nav": 6478.645,
+            "return_pct": -7.925231020278945,
+            "dd_pct": 12.647402258743156,
+            "closed_trades": 310
+          },
+          "2022": {
+            "start_nav": 6478.645,
+            "end_nav": 6593.888,
+            "return_pct": 1.778813316674266,
+            "dd_pct": 7.880831185556481,
+            "closed_trades": 296
+          },
+          "2023": {
+            "start_nav": 6593.888,
+            "end_nav": 6553.721,
+            "return_pct": -0.6091550235633236,
+            "dd_pct": 6.767153392157366,
+            "closed_trades": 324
+          },
+          "2024": {
+            "start_nav": 6553.721,
+            "end_nav": 6202.537,
+            "return_pct": -5.358543642614022,
+            "dd_pct": 9.019992526857513,
+            "closed_trades": 312
+          },
+          "2025": {
+            "start_nav": 6202.537,
+            "end_nav": 6084.551,
+            "return_pct": -1.9022216231849187,
+            "dd_pct": 6.642711331774908,
+            "closed_trades": 297
+          },
+          "2026": {
+            "start_nav": 6084.551,
+            "end_nav": 5661.403,
+            "return_pct": -6.954465497948059,
+            "dd_pct": 12.052336713708446,
+            "closed_trades": 210
+          }
+        },
+        "trades": 2744,
+        "max_dd_pct": 46.00526899501901,
+        "end_equity": 5661.403000000099,
+        "max_exposure_pct": 85.7757385986813,
+        "refused": 0,
+        "ledger_sha256": "bfb11da5def38d590999becd597cc457a3fa7a25cb1bc92aee1b566dde0c76f8",
+        "long": 1298,
+        "short": 1446,
+        "last_exit_utc": "2026-11-10T16:00:00+00:00",
+        "wins": 989,
+        "losses": 1755,
+        "flat": 0,
+        "profit_factor": 0.8270916205415264,
+        "cagr_pct": -6.214017854897502
+      },
+      "stress": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 8748.1883,
+            "return_pct": -12.518116816436608,
+            "dd_pct": 12.518116816436608,
+            "closed_trades": 326
+          },
+          "2019": {
+            "start_nav": 8748.1883,
+            "end_nav": 8192.451,
+            "return_pct": -6.352598826971789,
+            "dd_pct": 8.316587223193928,
+            "closed_trades": 332
+          },
+          "2020": {
+            "start_nav": 8192.451,
+            "end_nav": 6359.7125,
+            "return_pct": -22.37106520847767,
+            "dd_pct": 22.905459326508492,
+            "closed_trades": 337
+          },
+          "2021": {
+            "start_nav": 6359.7125,
+            "end_nav": 5826.046,
+            "return_pct": -8.391361844882873,
+            "dd_pct": 12.340872478208166,
+            "closed_trades": 310
+          },
+          "2022": {
+            "start_nav": 5826.046,
+            "end_nav": 5795.9699,
+            "return_pct": -0.5162346563728937,
+            "dd_pct": 7.548513189504414,
+            "closed_trades": 296
+          },
+          "2023": {
+            "start_nav": 5795.9699,
+            "end_nav": 5611.323,
+            "return_pct": -3.1857803193962253,
+            "dd_pct": 9.142779753663389,
+            "closed_trades": 324
+          },
+          "2024": {
+            "start_nav": 5611.323,
+            "end_nav": 5241.4332,
+            "return_pct": -6.591846930219047,
+            "dd_pct": 9.875499730240211,
+            "closed_trades": 312
+          },
+          "2025": {
+            "start_nav": 5241.4332,
+            "end_nav": 5113.0917,
+            "return_pct": -2.4485957428660554,
+            "dd_pct": 8.263131621970054,
+            "closed_trades": 291
+          },
+          "2026": {
+            "start_nav": 5113.0917,
+            "end_nav": 5039.0269,
+            "return_pct": -1.4485319253500828,
+            "dd_pct": 8.08529587944873,
+            "closed_trades": 91
+          }
+        },
+        "trades": 2619,
+        "max_dd_pct": 51.83579374465608,
+        "end_equity": 5039.026930411266,
+        "max_exposure_pct": 85.94538122233214,
+        "refused": 0,
+        "ledger_sha256": "989d78879e0803020c07489e678e746eeeacaeaeade756bd1fb0d3c471eb8cda",
+        "long": 1242,
+        "short": 1377,
+        "last_exit_utc": "2026-11-10T16:00:00+00:00",
+        "cagr_pct": -7.437631633712439
+      }
+    },
+    "ATT": {
+      "base": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 9691.472,
+            "return_pct": -3.085279999997692,
+            "dd_pct": 6.861011999893318,
+            "closed_trades": 470
+          },
+          "2019": {
+            "start_nav": 9691.472,
+            "end_nav": 9124.786,
+            "return_pct": -5.847264481595593,
+            "dd_pct": 11.53477249682452,
+            "closed_trades": 479
+          },
+          "2020": {
+            "start_nav": 9124.786,
+            "end_nav": 7010.014,
+            "return_pct": -23.1761270894446,
+            "dd_pct": 25.65603118749603,
+            "closed_trades": 455
+          },
+          "2021": {
+            "start_nav": 7010.014,
+            "end_nav": 5936.288,
+            "return_pct": -15.317030750579686,
+            "dd_pct": 18.156835886036205,
+            "closed_trades": 477
+          },
+          "2022": {
+            "start_nav": 5936.288,
+            "end_nav": 5634.992,
+            "return_pct": -5.075494989464979,
+            "dd_pct": 10.165159606115548,
+            "closed_trades": 473
+          },
+          "2023": {
+            "start_nav": 5634.992,
+            "end_nav": 5431.246,
+            "return_pct": -3.61572829207627,
+            "dd_pct": 9.32075590901814,
+            "closed_trades": 483
+          },
+          "2024": {
+            "start_nav": 5431.246,
+            "end_nav": 5031.07,
+            "return_pct": -7.368033044353206,
+            "dd_pct": 9.903749727292677,
+            "closed_trades": 487
+          },
+          "2025": {
+            "start_nav": 5031.07,
+            "end_nav": 4920.098,
+            "return_pct": -2.2057335715873316,
+            "dd_pct": 7.780929893920718,
+            "closed_trades": 434
+          },
+          "2026": {
+            "start_nav": 4920.098,
+            "end_nav": 5449.571,
+            "return_pct": 10.76143198773607,
+            "dd_pct": 9.003767778701643,
+            "closed_trades": 202
+          }
+        },
+        "trades": 3960,
+        "max_dd_pct": 53.913463750732696,
+        "end_equity": 5449.570999999769,
+        "max_exposure_pct": 85.85600582396607,
+        "refused": 0,
+        "ledger_sha256": "0d3355fab9fc44117d56ef7b6a09da993152919a34b9d8b4528dd8505518c594",
+        "long": 2011,
+        "short": 1949,
+        "last_exit_utc": "2026-11-13T21:45:00+00:00",
+        "wins": 1189,
+        "losses": 2771,
+        "flat": 0,
+        "profit_factor": 0.8681001351976592,
+        "cagr_pct": -6.616465546898553
+      },
+      "stress": {
+        "annual": {
+          "2018": {
+            "start_nav": 10000.0,
+            "end_nav": 9000.6172,
+            "return_pct": -9.993827528764577,
+            "dd_pct": 11.836317238148952,
+            "closed_trades": 470
+          },
+          "2019": {
+            "start_nav": 9000.6172,
+            "end_nav": 8023.4728,
+            "return_pct": -10.856415799583585,
+            "dd_pct": 12.739499855626358,
+            "closed_trades": 479
+          },
+          "2020": {
+            "start_nav": 8023.4728,
+            "end_nav": 5923.8589,
+            "return_pct": -26.168393599874197,
+            "dd_pct": 28.41617037587101,
+            "closed_trades": 455
+          },
+          "2021": {
+            "start_nav": 5923.8589,
+            "end_nav": 4848.2288,
+            "return_pct": -18.157590289931612,
+            "dd_pct": 20.306614254710496,
+            "closed_trades": 477
+          },
+          "2022": {
+            "start_nav": 4848.2288,
+            "end_nav": 4179.2568,
+            "return_pct": -13.798277323973407,
+            "dd_pct": 15.847352322688845,
+            "closed_trades": 473
+          },
+          "2023": {
+            "start_nav": 4179.2568,
+            "end_nav": 3941.7895,
+            "return_pct": -5.68204526608308,
+            "dd_pct": 8.48361754438869,
+            "closed_trades": 483
+          },
+          "2024": {
+            "start_nav": 3941.7895,
+            "end_nav": 3535.6271,
+            "return_pct": -10.304010884897563,
+            "dd_pct": 12.735603304494914,
+            "closed_trades": 487
+          },
+          "2025": {
+            "start_nav": 3535.6271,
+            "end_nav": 3424.9291,
+            "return_pct": -3.1309304298113516,
+            "dd_pct": 6.2256644336443845,
+            "closed_trades": 92
+          },
+          "2026": {
+            "start_nav": 3424.9291,
+            "end_nav": 3424.9291,
+            "return_pct": 0.0,
+            "dd_pct": 0.0,
+            "closed_trades": 0
+          }
+        },
+        "trades": 3416,
+        "max_dd_pct": 66.58691921517965,
+        "end_equity": 3424.929075506888,
+        "max_exposure_pct": 85.58348406943375,
+        "refused": 0,
+        "ledger_sha256": "3477e1195de24efd4ddc71f7211dde762157ae787b2e998edeb94851cd53f4e3",
+        "long": 1726,
+        "short": 1690,
+        "last_exit_utc": "2025-03-12T00:15:00+00:00",
+        "cagr_pct": -11.381591561693305
+      }
+    }
+  }
+}

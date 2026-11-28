@@ -1,0 +1,214 @@
+{
+ "room": "TITAN",
+ "observed": "2026-11-27T10:11:35.768522+00:00",
+ "messages": 110,
+ "first": "2026-10-20T19:52:06+00:00",
+ "latest": "2026-11-25T18:19:28+00:00",
+ "classifications": {
+  "reply_or_forward": 9,
+  "no_direction": 45,
+  "complete": 34,
+  "no_recognized_symbol": 4,
+  "no_text": 9,
+  "ambiguous_or_unsupported_symbol": 2,
+  "direction_ambiguous": 1,
+  "entry_missing_or_ambiguous": 2,
+  "service_or_other": 4
+ },
+ "candidates": 34,
+ "edited": 22,
+ "edit_delays": {
+  "under_1m": 6,
+  "1m_to_under_15m": 9,
+  "15m_to_under_24h": 7
+ },
+ "by_symbol": {
+  "GBPUSD": 13,
+  "EURUSD": 20,
+  "USDCAD": 1
+ },
+ "market": {
+  "window_minutes": 240,
+  "cohorts": {
+   "unedited": {
+    "signals": 12,
+    "price_sources": {
+     "dukascopy": 2,
+     "none": 6,
+     "histdata": 4
+    },
+    "outcomes": {
+     "time_exit": 1,
+     "entry_unconfirmed": 4,
+     "no_start_prices": 6,
+     "no_entry": 1
+    },
+    "priced_exits": 1,
+    "sum_r_low": -0.17,
+    "sum_r_high": -0.17,
+    "mean_r_low": -0.17,
+    "mean_r_high": -0.17
+   },
+   "after_last_edit": {
+    "signals": 22,
+    "price_sources": {
+     "dukascopy": 5,
+     "none": 8,
+     "histdata": 9
+    },
+    "outcomes": {
+     "no_entry": 5,
+     "entry_unconfirmed": 6,
+     "no_start_prices": 8,
+     "sl_first": 2,
+     "tp1_first": 1
+    },
+    "priced_exits": 3,
+    "sum_r_low": -1.0667,
+    "sum_r_high": -1.0667,
+    "mean_r_low": -0.3556,
+    "mean_r_high": -0.3556
+   }
+  },
+  "by_source": {
+   "unedited": {
+    "dukascopy": {
+     "signals": 2,
+     "price_sources": {
+      "dukascopy": 2
+     },
+     "outcomes": {
+      "time_exit": 1,
+      "entry_unconfirmed": 1
+     },
+     "priced_exits": 1,
+     "sum_r_low": -0.17,
+     "sum_r_high": -0.17,
+     "mean_r_low": -0.17,
+     "mean_r_high": -0.17
+    },
+    "none": {
+     "signals": 6,
+     "price_sources": {
+      "none": 6
+     },
+     "outcomes": {
+      "no_start_prices": 6
+     },
+     "priced_exits": 0,
+     "sum_r_low": null,
+     "sum_r_high": null,
+     "mean_r_low": null,
+     "mean_r_high": null
+    },
+    "histdata": {
+     "signals": 4,
+     "price_sources": {
+      "histdata": 4
+     },
+     "outcomes": {
+      "entry_unconfirmed": 3,
+      "no_entry": 1
+     },
+     "priced_exits": 0,
+     "sum_r_low": null,
+     "sum_r_high": null,
+     "mean_r_low": null,
+     "mean_r_high": null
+    }
+   },
+   "after_last_edit": {
+    "dukascopy": {
+     "signals": 5,
+     "price_sources": {
+      "dukascopy": 5
+     },
+     "outcomes": {
+      "no_entry": 1,
+      "entry_unconfirmed": 3,
+      "sl_first": 1
+     },
+     "priced_exits": 1,
+     "sum_r_low": -1.0,
+     "sum_r_high": -1.0,
+     "mean_r_low": -1.0,
+     "mean_r_high": -1.0
+    },
+    "none": {
+     "signals": 8,
+     "price_sources": {
+      "none": 8
+     },
+     "outcomes": {
+      "no_start_prices": 8
+     },
+     "priced_exits": 0,
+     "sum_r_low": null,
+     "sum_r_high": null,
+     "mean_r_low": null,
+     "mean_r_high": null
+    },
+    "histdata": {
+     "signals": 9,
+     "price_sources": {
+      "histdata": 9
+     },
+     "outcomes": {
+      "entry_unconfirmed": 3,
+      "tp1_first": 1,
+      "sl_first": 1,
+      "no_entry": 4
+     },
+     "priced_exits": 2,
+     "sum_r_low": -0.0667,
+     "sum_r_high": -0.0667,
+     "mean_r_low": -0.0333,
+     "mean_r_high": -0.0333
+    }
+   }
+  }
+ },
+ "ticks": {
+  "source": "HistData ASCII paired ticks",
+  "window_minutes": 240,
+  "cohorts": {
+   "unedited": {
+    "signals": 12,
+    "price_sources": {
+     "none": 8,
+     "histdata": 4
+    },
+    "outcomes": {
+     "no_start_prices": 8,
+     "no_entry": 1,
+     "tp1_first": 1,
+     "sl_first": 2
+    },
+    "priced_exits": 3,
+    "sum_r_low": -0.317,
+    "sum_r_high": -0.3099,
+    "mean_r_low": -0.1057,
+    "mean_r_high": -0.1033
+   },
+   "after_last_edit": {
+    "signals": 22,
+    "price_sources": {
+     "histdata": 9,
+     "none": 13
+    },
+    "outcomes": {
+     "sl_first": 3,
+     "no_start_prices": 13,
+     "time_exit": 1,
+     "no_entry": 4,
+     "tp1_first": 1
+    },
+    "priced_exits": 5,
+    "sum_r_low": -1.8591,
+    "sum_r_high": -1.8448,
+    "mean_r_low": -0.3718,
+    "mean_r_high": -0.369
+   }
+  }
+ }
+}

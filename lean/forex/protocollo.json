@@ -1,0 +1,69 @@
+{
+  "id": "FX-01",
+  "reference_utc": "2026-11-28T00:00:00Z",
+  "status_at_definition": "prima di qualsiasi rendimento della campagna",
+  "universe": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY"
+  ],
+  "benchmark": "VT USD con distribuzioni reinvestite; quote frazionarie, nessuna imposta, 1 bp ad acquisto; costi correnti del fondo gia inclusi nella serie",
+  "budget": {
+    "batch_A": 6,
+    "batch_B": 1,
+    "campaign_unique_configurations": 7,
+    "simulation_wall_clock_hours_max": 2,
+    "workers_max": 4,
+    "download_soft_limit_gib": 22
+  },
+  "data_split": "Comuni a FX e VT, prime 9 giornate di calendario escluse per warm-up oltre al controllo delle 48 barre. Riserva ultimi 20% dei giorni di borsa ETF, sviluppo primi 55%, validazione successivi 25%; date identificate dalla sola copertura, persistite. Conti separati a ogni partizione. Niente negoziazione il primo giorno del conto, finanziato alla chiusura VT. Non leggere prezzi del test nel motore di ricerca.",
+  "accounts": {
+    "initial_usd": 10000,
+    "monthly_flows_usd": [
+      0,
+      500
+    ],
+    "flow_time": "Alla chiusura della prima seduta VT di ogni mese successivo all'inizio. In entrambe le simulazioni il flusso entra dopo i rendimenti della giornata.",
+    "idle_cash_rate": 0
+  },
+  "execution": "Ingresso nei feriali alla prima quotazione della barra 08 UTC, su informazioni da barre gia chiuse, solo se l'ultima barra di segnale termina alle 08. Chiusura alle 16 UTC alla prima apertura H1 disponibile a partire da tale ora. Salto della finestra di ingresso in assenza di quotazione. I buchi possono ritardare le uscite. Niente stop intrabar o selezione dei giorni per gli esiti.",
+  "sizing": "Un conto USD spot sintetico collateralizzato. Per ogni coppia 30% del capitale decisionale per posizione, importi arrotondati verso zero al lotto di 1000 unita base. Per la coppia USDJPY base USD. Rischio aggregato massimo 90% all'apertura, leva consentita 1x, nessun reinvestimento intraday; una posizione per coppia. Nella prova B solo le due coppie estreme al medesimo limite per coppia.",
+  "costs": {
+    "base": {
+      "slippage_pips_per_side": 0.15,
+      "commission_usd_per_million_per_side": 30,
+      "fallback_overnight_annual_debit": 0.04
+    },
+    "adverse": {
+      "slippage_pips_per_side": 0.5,
+      "commission_usd_per_million_per_side": 60,
+      "fallback_overnight_annual_debit": 0.1
+    },
+    "spread": "osservato, fill ai lati senza ulteriore addebito; conversione P&L JPY al bid/ask del cambio di uscita secondo il segno",
+    "rollover": "se un buco costringe a tenere la posizione oltre le 17 New York, addebito stimato sul nozionale a ogni rollover feriale, mercoledi triplo. Festivita di valuta non modellate per i carry accidentali; risultato inconcludente se materiali"
+  },
+  "A": {
+    "families": [
+      "trend",
+      "breakout",
+      "reversion"
+    ],
+    "hours": [
+      1,
+      4
+    ],
+    "trend": "segno della differenza tra medie semplici 12 e 48 chiusure di midpoint",
+    "breakout": "ultima chiusura midpoint sopra il massimo dei massimi delle 20 barre precedenti o sotto il minimo dei minimi; altrimenti cash. Massimi/minimi midpoint approssimati dalla media degli estremi dei lati",
+    "reversion": "contro la deviazione di almeno 1.5 deviazioni standard, chiusura corrente rispetto alle 20 chiusure precedenti, deviazione popolazione"
+  },
+  "B": {
+    "family": "relative_strength",
+    "hours": 4,
+    "rule": "Quando tutte le coppie hanno un segnale disponibile, ordinare i tre rendimenti log contro USD sulle ultime 12 barre H4 (segno invertito per USDJPY). Comprare la valuta estera piu forte e vendere la piu debole, parita esatta agli estremi implica cash. Momentum trasversale a esposizione dollaro compensata in prima approssimazione; non combinazione selezionata sui risultati."
+  },
+  "selection": "Scarto se il TWR netto a flussi zero non supera VT in validazione. Se lo supera, richiedere vantaggio anche nel caso mensile e avverso, DD massimo giornaliero <=15%, almeno 252 sedute e 50 round trip in validazione e limite inferiore simultaneo dell'eccesso log medio >0. Una sola candidata, massimo eccesso medio in validazione fra le idonee. I casi con vantaggio ma evidenza insufficiente sono inconcludenti. Test finale aperto una volta solo per la candidata congelata; altrimenti resta sigillato.",
+  "inference": "Bootstrap a blocchi circolari sincronizzati di 20 rendimenti giornalieri di borsa, 1999 repliche seed 27112026. Limite simultaneo unilaterale 95% dal massimo degli scarti centrati tra tutte le sette strategie. Intervalli marginali bootstrap 95% descrittivi. Dipendenza temporale piu lunga del blocco non coperta.",
+  "metrics": "TWR composto da NAV pre-flusso; XIRR annuale ACT/365; volatilita e Sharpe con tasso soglia zero e 252 sedute, Sortino semideviazione rispetto a zero, DD su indice depurato dai flussi; DD giornaliero non intraday. Operazioni, spread, slippage, commissioni, swap stimato, turnover, esposizioni per valuta, anni e coppie. Nessun rendimento prima dei prezzi osservati.",
+  "stopping": "Dopo i due lotti e sette configurazioni si chiude FX-01. Qualunque nuova ipotesi usa un nuovo protocollo e registra che la validazione FX-01 e' gia osservata. Niente aumento della leva o selezione di periodi a posteriori.",
+  "quality_before_returns": "Inizio ammissibile al primo di sei mesi consecutivi con, per ciascuna coppia, almeno 90% delle ore nominali New York osservate, 90% delle aperture con spread positivo e 99% dei tick validi. Nessuna correzione del regime storico di bid/ask incrociati. Tutti i buchi successivi restano visibili. Una posizione residua a fine validazione blocca la promozione; convenzione di materialita prima dei risultati: addebiti overnight stimati superiori a 10 bp dei 10.000 USD iniziali nel conto base senza flussi."
+}

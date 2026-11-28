@@ -1,0 +1,632 @@
+{
+  "I": {
+    "base": {
+      "end_equity": 5479.8629999997975,
+      "trades": 2242,
+      "max_dd_pct": 46.475516776117004,
+      "wins": 643,
+      "losses": 1599,
+      "flat": 0,
+      "net_profit_fills": 18199.830000000005,
+      "net_loss_fills": -22719.967000000026,
+      "fees": 975.6999999999576,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 8524.827,
+          "return_pct": -14.751730000001995,
+          "dd_pct": 17.02321497500102,
+          "closed_trades": 559
+        },
+        "2015": {
+          "start_nav": 8524.827,
+          "end_nav": 6460.587,
+          "return_pct": -24.21445033430041,
+          "dd_pct": 25.442485138743987,
+          "closed_trades": 573
+        },
+        "2016": {
+          "start_nav": 6460.587,
+          "end_nav": 5663.369,
+          "return_pct": -12.339714642027966,
+          "dd_pct": 15.889502700882494,
+          "closed_trades": 565
+        },
+        "2017": {
+          "start_nav": 5663.369,
+          "end_nav": 5479.863,
+          "return_pct": -3.240226797866985,
+          "dd_pct": 5.6538809215011065,
+          "closed_trades": 545
+        }
+      },
+      "ledger_sha256": "64f0e53816afffac41b07810e81778528a6aa53dddca58577c92659595eaf6ac"
+    },
+    "stress": {
+      "end_equity": 3928.4107090408256,
+      "trades": 2242,
+      "max_dd_pct": 61.10304437786399,
+      "wins": 611,
+      "losses": 1631,
+      "flat": 0,
+      "net_profit_fills": 14707.75270421918,
+      "net_loss_fills": -20779.341995178103,
+      "fees": 2467.799999999991,
+      "financing": 500.539290958904,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 7976.9931,
+          "return_pct": -20.23006875835547,
+          "dd_pct": 21.953880457240967,
+          "closed_trades": 559
+        },
+        "2015": {
+          "start_nav": 7976.9931,
+          "end_nav": 5501.5666,
+          "return_pct": -31.032075881373743,
+          "dd_pct": 31.39174689234214,
+          "closed_trades": 573
+        },
+        "2016": {
+          "start_nav": 5501.5666,
+          "end_nav": 4379.6702,
+          "return_pct": -20.392306758307043,
+          "dd_pct": 22.616119243766878,
+          "closed_trades": 565
+        },
+        "2017": {
+          "start_nav": 4379.6702,
+          "end_nav": 3928.4107,
+          "return_pct": -10.303504629743854,
+          "dd_pct": 10.504920177174986,
+          "closed_trades": 545
+        }
+      },
+      "ledger_sha256": "9c09b031c7e24b1d916aab3015b7c7067784a9e5b17f4290b8fd1d0a41fd440d"
+    }
+  },
+  "Z": {
+    "base": {
+      "end_equity": 10645.393999999042,
+      "trades": 1734,
+      "max_dd_pct": 16.083286349078996,
+      "wins": 496,
+      "losses": 1238,
+      "flat": 0,
+      "net_profit_fills": 25554.09699999999,
+      "net_loss_fills": -24908.702999999987,
+      "fees": 1147.1000000000124,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 11218.072,
+          "return_pct": 12.180719999998013,
+          "dd_pct": 4.800358284893275,
+          "closed_trades": 448
+        },
+        "2015": {
+          "start_nav": 11218.072,
+          "end_nav": 9935.619,
+          "return_pct": -11.432026822437013,
+          "dd_pct": 13.480096940990846,
+          "closed_trades": 450
+        },
+        "2016": {
+          "start_nav": 9935.619,
+          "end_nav": 10091.056,
+          "return_pct": 1.5644420342578735,
+          "dd_pct": 12.555696276855961,
+          "closed_trades": 446
+        },
+        "2017": {
+          "start_nav": 10091.056,
+          "end_nav": 10645.394,
+          "return_pct": 5.493359664239805,
+          "dd_pct": 5.090907772406728,
+          "closed_trades": 390
+        }
+      },
+      "ledger_sha256": "935ffcee0066ed1251b505c424576b93becc637875da1f29c5f5c284f81bee6d"
+    },
+    "stress": {
+      "end_equity": 7736.690043507582,
+      "trades": 1734,
+      "max_dd_pct": 30.73886631302027,
+      "wins": 466,
+      "losses": 1268,
+      "flat": 0,
+      "net_profit_fills": 20644.77946312328,
+      "net_loss_fills": -22908.08941961643,
+      "fees": 2931.2999999999665,
+      "financing": 800.9089564931504,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 10338.629,
+          "return_pct": 3.386290466852815,
+          "dd_pct": 6.482434311261999,
+          "closed_trades": 448
+        },
+        "2015": {
+          "start_nav": 10338.629,
+          "end_nav": 8399.4435,
+          "return_pct": -18.756698757791355,
+          "dd_pct": 20.14438584286775,
+          "closed_trades": 450
+        },
+        "2016": {
+          "start_nav": 8399.4435,
+          "end_nav": 7914.0865,
+          "return_pct": -5.778442963440689,
+          "dd_pct": 14.128200863909312,
+          "closed_trades": 446
+        },
+        "2017": {
+          "start_nav": 7914.0865,
+          "end_nav": 7736.69,
+          "return_pct": -2.241527727328685,
+          "dd_pct": 7.092935590791388,
+          "closed_trades": 390
+        }
+      },
+      "ledger_sha256": "5ba9d4f4c295c4c67a2dec7f53a460bbdc9d6d7bb315bc2a88bd1a1477fedba1"
+    }
+  },
+  "T": {
+    "base": {
+      "end_equity": 6292.732999999982,
+      "trades": 2617,
+      "max_dd_pct": 37.52333825745665,
+      "wins": 908,
+      "losses": 1709,
+      "flat": 0,
+      "net_profit_fills": 23332.31800000001,
+      "net_loss_fills": -27039.585000000003,
+      "fees": 1323.9000000000663,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 8701.85,
+          "return_pct": -12.981500000000523,
+          "dd_pct": 17.32149225766941,
+          "closed_trades": 668
+        },
+        "2015": {
+          "start_nav": 8701.85,
+          "end_nav": 8537.346,
+          "return_pct": -1.8904485827752393,
+          "dd_pct": 9.09634368596176,
+          "closed_trades": 653
+        },
+        "2016": {
+          "start_nav": 8537.346,
+          "end_nav": 7270.177,
+          "return_pct": -14.842657191122155,
+          "dd_pct": 16.51516207818875,
+          "closed_trades": 663
+        },
+        "2017": {
+          "start_nav": 7270.177,
+          "end_nav": 6292.733,
+          "return_pct": -13.444569506352188,
+          "dd_pct": 14.13281882760842,
+          "closed_trades": 633
+        }
+      },
+      "ledger_sha256": "232278b3d2e000781c602a10b42a2878cb52fa50287bd5fda82a1f7dbb45c3d8"
+    },
+    "stress": {
+      "end_equity": 4214.391166794578,
+      "trades": 2617,
+      "max_dd_pct": 58.138217693811605,
+      "wins": 853,
+      "losses": 1764,
+      "flat": 0,
+      "net_profit_fills": 18114.178365917818,
+      "net_loss_fills": -23899.787199123286,
+      "fees": 3241.2000000000053,
+      "financing": 642.6648332054795,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 7770.6671,
+          "return_pct": -22.293328542465428,
+          "dd_pct": 25.254351098259136,
+          "closed_trades": 668
+        },
+        "2015": {
+          "start_nav": 7770.6671,
+          "end_nav": 6918.0352,
+          "return_pct": -10.972441914782538,
+          "dd_pct": 15.906552323134283,
+          "closed_trades": 653
+        },
+        "2016": {
+          "start_nav": 6918.0352,
+          "end_nav": 5310.7094,
+          "return_pct": -23.23384796378053,
+          "dd_pct": 24.23659245155631,
+          "closed_trades": 663
+        },
+        "2017": {
+          "start_nav": 5310.7094,
+          "end_nav": 4214.3912,
+          "return_pct": -20.64353686646315,
+          "dd_pct": 21.02208129169884,
+          "closed_trades": 633
+        }
+      },
+      "ledger_sha256": "22f35490ae0958ea80cd2dfa558157097ed654644e617a592f875aa37669f4e9"
+    }
+  },
+  "IZ": {
+    "base": {
+      "end_equity": 9823.26599999976,
+      "trades": 529,
+      "max_dd_pct": 7.3375296127088525,
+      "wins": 175,
+      "losses": 354,
+      "flat": 0,
+      "net_profit_fills": 6850.095000000007,
+      "net_loss_fills": -7026.8290000000125,
+      "fees": 329.60000000000093,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 9917.106,
+          "return_pct": -0.8289400000006442,
+          "dd_pct": 3.8516116596644108,
+          "closed_trades": 151
+        },
+        "2015": {
+          "start_nav": 9917.106,
+          "end_nav": 9488.01,
+          "return_pct": -4.326826798060523,
+          "dd_pct": 5.9972661017864555,
+          "closed_trades": 129
+        },
+        "2016": {
+          "start_nav": 9488.01,
+          "end_nav": 9472.302,
+          "return_pct": -0.16555631792183334,
+          "dd_pct": 5.758023634177407,
+          "closed_trades": 130
+        },
+        "2017": {
+          "start_nav": 9472.302,
+          "end_nav": 9823.266,
+          "return_pct": 3.705160582928535,
+          "dd_pct": 2.0305704783834426,
+          "closed_trades": 119
+        }
+      },
+      "ledger_sha256": "ca2fbf31a81aa1f73b757748c76f759969de797a8c8ce75e3289b6aa431ba861"
+    },
+    "stress": {
+      "end_equity": 8977.257856986525,
+      "trades": 529,
+      "max_dd_pct": 13.711792831944441,
+      "wins": 166,
+      "losses": 363,
+      "flat": 0,
+      "net_profit_fills": 6177.889666739729,
+      "net_loss_fills": -7200.631809753434,
+      "fees": 936.2999999999963,
+      "financing": 138.83014301369872,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 9692.7743,
+          "return_pct": -3.072257285478408,
+          "dd_pct": 5.575695726187207,
+          "closed_trades": 151
+        },
+        "2015": {
+          "start_nav": 9692.7743,
+          "end_nav": 9086.002,
+          "return_pct": -6.260047807158287,
+          "dd_pct": 7.14744906392691,
+          "closed_trades": 129
+        },
+        "2016": {
+          "start_nav": 9086.002,
+          "end_nav": 8867.6982,
+          "return_pct": -2.402638212617525,
+          "dd_pct": 7.182805384454378,
+          "closed_trades": 130
+        },
+        "2017": {
+          "start_nav": 8867.6982,
+          "end_nav": 8977.2579,
+          "return_pct": 1.2354913465036255,
+          "dd_pct": 2.6315323888343505,
+          "closed_trades": 119
+        }
+      },
+      "ledger_sha256": "bc696a7a054476c25a2063fcecd37bf31850ab728b638a6fe1314fc54a5eb036"
+    }
+  },
+  "ZI": {
+    "base": {
+      "end_equity": 10364.733999999225,
+      "trades": 1471,
+      "max_dd_pct": 17.389782677321087,
+      "wins": 425,
+      "losses": 1046,
+      "flat": 0,
+      "net_profit_fills": 21213.94799999999,
+      "net_loss_fills": -20849.214000000004,
+      "fees": 943.5000000000117,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 10843.556,
+          "return_pct": 8.435559999997988,
+          "dd_pct": 4.916795631739626,
+          "closed_trades": 356
+        },
+        "2015": {
+          "start_nav": 10843.556,
+          "end_nav": 9435.687,
+          "return_pct": -12.983462251684486,
+          "dd_pct": 14.757483615155964,
+          "closed_trades": 388
+        },
+        "2016": {
+          "start_nav": 9435.687,
+          "end_nav": 9806.704,
+          "return_pct": 3.932061332681114,
+          "dd_pct": 11.749789273585904,
+          "closed_trades": 378
+        },
+        "2017": {
+          "start_nav": 9806.704,
+          "end_nav": 10364.734,
+          "return_pct": 5.69029104987675,
+          "dd_pct": 4.272210160656258,
+          "closed_trades": 349
+        }
+      },
+      "ledger_sha256": "8ab7f98c84e3d02d4d61c16c6624621aa1e90a9e20669b943202ebfc189be820"
+    },
+    "stress": {
+      "end_equity": 7918.13089402798,
+      "trades": 1471,
+      "max_dd_pct": 28.72784543116325,
+      "wins": 404,
+      "losses": 1067,
+      "flat": 0,
+      "net_profit_fills": 17626.85070958903,
+      "net_loss_fills": -19708.71981556165,
+      "fees": 2475.2999999999806,
+      "financing": 708.4541059726021,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 10174.0825,
+          "return_pct": 1.7408251758928905,
+          "dd_pct": 6.687900434154095,
+          "closed_trades": 356
+        },
+        "2015": {
+          "start_nav": 10174.0825,
+          "end_nav": 8243.2273,
+          "return_pct": -18.97817566933516,
+          "dd_pct": 20.388305966654592,
+          "closed_trades": 388
+        },
+        "2016": {
+          "start_nav": 8243.2273,
+          "end_nav": 7994.3483,
+          "return_pct": -3.0191931854484766,
+          "dd_pct": 13.542772204928404,
+          "closed_trades": 378
+        },
+        "2017": {
+          "start_nav": 7994.3483,
+          "end_nav": 7918.1309,
+          "return_pct": -0.9533912190240357,
+          "dd_pct": 5.913850676540467,
+          "closed_trades": 349
+        }
+      },
+      "ledger_sha256": "19a2df3a4a96df9b91d8e20298de7e0433107a5b7a2c250870ef92da900eb769"
+    }
+  },
+  "TI": {
+    "base": {
+      "end_equity": 8182.019999999705,
+      "trades": 1174,
+      "max_dd_pct": 19.800502479040684,
+      "wins": 420,
+      "losses": 753,
+      "flat": 1,
+      "net_profit_fills": 10661.383999999987,
+      "net_loss_fills": -12479.363999999998,
+      "fees": 645.100000000002,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 9146.594,
+          "return_pct": -8.534060000000899,
+          "dd_pct": 12.374594966661132,
+          "closed_trades": 291
+        },
+        "2015": {
+          "start_nav": 9146.594,
+          "end_nav": 8807.267,
+          "return_pct": -3.709872767941025,
+          "dd_pct": 5.3611236667263205,
+          "closed_trades": 274
+        },
+        "2016": {
+          "start_nav": 8807.267,
+          "end_nav": 8400.976,
+          "return_pct": -4.61313367699725,
+          "dd_pct": 8.527217236897158,
+          "closed_trades": 312
+        },
+        "2017": {
+          "start_nav": 8400.976,
+          "end_nav": 8182.02,
+          "return_pct": -2.6063162184968958,
+          "dd_pct": 4.822736023064346,
+          "closed_trades": 297
+        }
+      },
+      "ledger_sha256": "0807f4a507ae84d40deea4b7acb1c22d4cb5072283d8cf0c4089ee53b5c8acf9"
+    },
+    "stress": {
+      "end_equity": 6753.812407780754,
+      "trades": 1174,
+      "max_dd_pct": 32.577549306214195,
+      "wins": 397,
+      "losses": 777,
+      "flat": 0,
+      "net_profit_fills": 9085.161882849301,
+      "net_loss_fills": -12331.34947506849,
+      "fees": 1752.9000000000092,
+      "financing": 278.8025922191778,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 8794.7774,
+          "return_pct": -12.052226266300426,
+          "dd_pct": 14.853136751881115,
+          "closed_trades": 291
+        },
+        "2015": {
+          "start_nav": 8794.7774,
+          "end_nav": 8034.1781,
+          "return_pct": -8.64830589430835,
+          "dd_pct": 9.401437091287159,
+          "closed_trades": 274
+        },
+        "2016": {
+          "start_nav": 8034.1781,
+          "end_nav": 7241.0583,
+          "return_pct": -9.871822617935521,
+          "dd_pct": 12.924093216011723,
+          "closed_trades": 312
+        },
+        "2017": {
+          "start_nav": 7241.0583,
+          "end_nav": 6753.8124,
+          "return_pct": -6.728932175238455,
+          "dd_pct": 7.1217521046487855,
+          "closed_trades": 297
+        }
+      },
+      "ledger_sha256": "3ad18808738ecf6659c34a7c21fbb87f243da6b8d41b558e1b8094d5e10c8a18"
+    }
+  },
+  "ATT": {
+    "base": {
+      "end_equity": 8394.22299999951,
+      "trades": 1843,
+      "max_dd_pct": 27.673783465715676,
+      "wins": 561,
+      "losses": 1282,
+      "flat": 0,
+      "net_profit_fills": 20282.75400000001,
+      "net_loss_fills": -21888.531000000043,
+      "fees": 1055.4000000000046,
+      "financing": 0.0,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 10250.19,
+          "return_pct": 2.501899999998014,
+          "dd_pct": 5.029868325576811,
+          "closed_trades": 454
+        },
+        "2015": {
+          "start_nav": 10250.19,
+          "end_nav": 8581.168,
+          "return_pct": -16.28283963517051,
+          "dd_pct": 17.963267415463985,
+          "closed_trades": 479
+        },
+        "2016": {
+          "start_nav": 8581.168,
+          "end_nav": 7968.248,
+          "return_pct": -7.142617415252584,
+          "dd_pct": 13.568426274743143,
+          "closed_trades": 462
+        },
+        "2017": {
+          "start_nav": 7968.248,
+          "end_nav": 8394.223,
+          "return_pct": 5.34590539852724,
+          "dd_pct": 4.431451601786783,
+          "closed_trades": 448
+        }
+      },
+      "ledger_sha256": "6398e9f642b4b1f1ea4ab49a4bb33549e6f18c84f8b422962f76d3f93286c408"
+    },
+    "stress": {
+      "end_equity": 6197.8390322192,
+      "trades": 1843,
+      "max_dd_pct": 41.132457673578415,
+      "wins": 536,
+      "losses": 1307,
+      "flat": 0,
+      "net_profit_fills": 16917.03863956165,
+      "net_loss_fills": -20719.1996073425,
+      "fees": 2766.5999999998894,
+      "financing": 466.02096778082256,
+      "refused": 0,
+      "annual": {
+        "2014": {
+          "start_nav": 10000.0,
+          "end_nav": 9518.2663,
+          "return_pct": -4.817336769312497,
+          "dd_pct": 8.424874273336,
+          "closed_trades": 454
+        },
+        "2015": {
+          "start_nav": 9518.2663,
+          "end_nav": 7402.185,
+          "return_pct": -22.231794079430557,
+          "dd_pct": 23.23476540336451,
+          "closed_trades": 479
+        },
+        "2016": {
+          "start_nav": 7402.185,
+          "end_nav": 6402.4358,
+          "return_pct": -13.506136087614351,
+          "dd_pct": 18.18383408582103,
+          "closed_trades": 462
+        },
+        "2017": {
+          "start_nav": 6402.4358,
+          "end_nav": 6197.839,
+          "return_pct": -3.195607978073567,
+          "dd_pct": 7.337784421017907,
+          "closed_trades": 448
+        }
+      },
+      "ledger_sha256": "0fca7446402a18b96e19fd7e8bbd79a76fb71f62b0831d762e3178016be98066"
+    }
+  }
+}

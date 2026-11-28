@@ -1,0 +1,329 @@
+{
+  "start_utc": "2009-07-01",
+  "requested_end_exclusive": "2009-11-01",
+  "last_bar_end_utc": "2009-10-30T21:00:00+00:00",
+  "models": {
+    "I": {
+      "base": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 8327.948,
+            "return_pct": -16.720519999999784,
+            "dd_pct": 18.90474686895879,
+            "closed_trades": 196
+          }
+        },
+        "trades": 196,
+        "max_dd_pct": 18.90474686895879,
+        "end_equity": 8327.948000000022,
+        "max_exposure_pct": 85.28060762755234,
+        "refused": 0,
+        "ledger_sha256": "930b535b0dde9053d706819e04ae07c9bd747fd2ffda15ec0c1418e4207e936d",
+        "long": 98,
+        "short": 98,
+        "last_exit_utc": "2009-10-30T21:00:00+00:00",
+        "wins": 48,
+        "losses": 148,
+        "flat": 0,
+        "profit_factor": 0.5247073431000284
+      },
+      "stress": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 7981.2383,
+            "return_pct": -20.18761656438389,
+            "dd_pct": 22.266394892543286,
+            "closed_trades": 196
+          }
+        },
+        "trades": 196,
+        "max_dd_pct": 22.266394892543286,
+        "end_equity": 7981.238343561611,
+        "max_exposure_pct": 85.32500519075542,
+        "refused": 0,
+        "ledger_sha256": "98666af347823e74d6f4d2c01d5175e0ab7bdab99bddd18f25fd45b13c37a3bb",
+        "long": 98,
+        "short": 98,
+        "last_exit_utc": "2009-10-30T21:00:00+00:00"
+      }
+    },
+    "Z": {
+      "base": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 8916.152,
+            "return_pct": -10.838480000000105,
+            "dd_pct": 13.304202961009825,
+            "closed_trades": 164
+          }
+        },
+        "trades": 164,
+        "max_dd_pct": 13.304202961009825,
+        "end_equity": 8916.15199999999,
+        "max_exposure_pct": 85.36708069722222,
+        "refused": 0,
+        "ledger_sha256": "778fb73dbe2d5bd8df564b871cfbc4a2e2f9811fc99e84ba5d407089412d3276",
+        "long": 82,
+        "short": 82,
+        "last_exit_utc": "2009-10-30T21:00:00+00:00",
+        "wins": 35,
+        "losses": 129,
+        "flat": 0,
+        "profit_factor": 0.6489968126772668
+      },
+      "stress": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 8615.6932,
+            "return_pct": -13.8430680712331,
+            "dd_pct": 16.19493920654427,
+            "closed_trades": 164
+          }
+        },
+        "trades": 164,
+        "max_dd_pct": 16.19493920654427,
+        "end_equity": 8615.69319287669,
+        "max_exposure_pct": 85.305575382911,
+        "refused": 0,
+        "ledger_sha256": "cad497380d647a391b194c57dad05c72ffa11b4ab6b4324f7d8e47bdc2dfb550",
+        "long": 82,
+        "short": 82,
+        "last_exit_utc": "2009-10-30T21:00:00+00:00"
+      }
+    },
+    "T": {
+      "base": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 8459.514,
+            "return_pct": -15.404859999999864,
+            "dd_pct": 16.78233676028251,
+            "closed_trades": 247
+          }
+        },
+        "trades": 247,
+        "max_dd_pct": 16.78233676028251,
+        "end_equity": 8459.514000000014,
+        "max_exposure_pct": 85.40961838045786,
+        "refused": 0,
+        "ledger_sha256": "3bdff031eab99a62384c84c17cfab0498d4721173049e93baf9f3ad483f95e00",
+        "long": 114,
+        "short": 133,
+        "last_exit_utc": "2009-10-30T21:00:00+00:00",
+        "wins": 72,
+        "losses": 175,
+        "flat": 0,
+        "profit_factor": 0.5929772144433765
+      },
+      "stress": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 8064.3404,
+            "return_pct": -19.356596493151123,
+            "dd_pct": 20.496901704780377,
+            "closed_trades": 247
+          }
+        },
+        "trades": 247,
+        "max_dd_pct": 20.496901704780377,
+        "end_equity": 8064.340350684888,
+        "max_exposure_pct": 85.24838387776472,
+        "refused": 0,
+        "ledger_sha256": "3001f59977d03be79c7bef67d919a138652d3ec1dd58908346559f3892f485ac",
+        "long": 114,
+        "short": 133,
+        "last_exit_utc": "2009-10-30T21:00:00+00:00"
+      }
+    },
+    "IZ": {
+      "base": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 9765.402,
+            "return_pct": -2.345980000000014,
+            "dd_pct": 4.167927456588094,
+            "closed_trades": 40
+          }
+        },
+        "trades": 40,
+        "max_dd_pct": 4.167927456588094,
+        "end_equity": 9765.401999999998,
+        "max_exposure_pct": 84.92366819946807,
+        "refused": 0,
+        "ledger_sha256": "09eaa8a00cc964ef7ec1f210b1e9d2a2d6f928af7e47c40af0a9b39d0561e444",
+        "long": 22,
+        "short": 18,
+        "last_exit_utc": "2009-10-29T00:00:00+00:00",
+        "wins": 12,
+        "losses": 28,
+        "flat": 0,
+        "profit_factor": 0.6972257068665563
+      },
+      "stress": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 9681.9519,
+            "return_pct": -3.180481369863297,
+            "dd_pct": 4.619630364760652,
+            "closed_trades": 40
+          }
+        },
+        "trades": 40,
+        "max_dd_pct": 4.619630364760652,
+        "end_equity": 9681.95186301367,
+        "max_exposure_pct": 84.93622320799774,
+        "refused": 0,
+        "ledger_sha256": "ffd543c26d0957c18f758827ead7289e4027b114b4631140feef0b128f452687",
+        "long": 22,
+        "short": 18,
+        "last_exit_utc": "2009-10-29T00:00:00+00:00"
+      }
+    },
+    "ZI": {
+      "base": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 9169.608,
+            "return_pct": -8.303919999999977,
+            "dd_pct": 10.816020199501441,
+            "closed_trades": 142
+          }
+        },
+        "trades": 142,
+        "max_dd_pct": 10.816020199501441,
+        "end_equity": 9169.608000000002,
+        "max_exposure_pct": 85.40353485042039,
+        "refused": 0,
+        "ledger_sha256": "ccfdab662cb8ee2a39b196246518837809e5aa901936eec4d3085ddb5ac694d8",
+        "long": 68,
+        "short": 74,
+        "last_exit_utc": "2009-10-30T21:00:00+00:00",
+        "wins": 31,
+        "losses": 111,
+        "flat": 0,
+        "profit_factor": 0.6966828383805103
+      },
+      "stress": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 8929.8489,
+            "return_pct": -10.701511484931803,
+            "dd_pct": 13.109495105162317,
+            "closed_trades": 142
+          }
+        },
+        "trades": 142,
+        "max_dd_pct": 13.109495105162317,
+        "end_equity": 8929.84885150682,
+        "max_exposure_pct": 84.86734896429705,
+        "refused": 0,
+        "ledger_sha256": "321e74bd0589b6d6befa4159c14179196716d2fe57390c80bc331a00494c07e4",
+        "long": 68,
+        "short": 74,
+        "last_exit_utc": "2009-10-30T21:00:00+00:00"
+      }
+    },
+    "TI": {
+      "base": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 9012.359,
+            "return_pct": -9.876410000000146,
+            "dd_pct": 10.534930977932177,
+            "closed_trades": 114
+          }
+        },
+        "trades": 114,
+        "max_dd_pct": 10.534930977932177,
+        "end_equity": 9012.358999999986,
+        "max_exposure_pct": 85.34138688157033,
+        "refused": 0,
+        "ledger_sha256": "84e1c36835d14913db5b7dd00a6915a3a402dc9eaaac5cbfd39b17a250a4dc48",
+        "long": 49,
+        "short": 65,
+        "last_exit_utc": "2009-10-30T21:00:00+00:00",
+        "wins": 33,
+        "losses": 80,
+        "flat": 1,
+        "profit_factor": 0.46698446947026084
+      },
+      "stress": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 8825.1281,
+            "return_pct": -11.748718865753617,
+            "dd_pct": 12.305014806326753,
+            "closed_trades": 114
+          }
+        },
+        "trades": 114,
+        "max_dd_pct": 12.305014806326753,
+        "end_equity": 8825.128113424638,
+        "max_exposure_pct": 85.20653438323178,
+        "refused": 0,
+        "ledger_sha256": "6d2cbee1077ecff17de64bec9ca8e979c6a2599eb713b4dfcea002c762c37051",
+        "long": 49,
+        "short": 65,
+        "last_exit_utc": "2009-10-30T21:00:00+00:00"
+      }
+    },
+    "ATT": {
+      "base": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 8563.181,
+            "return_pct": -14.36818999999987,
+            "dd_pct": 16.971216804371625,
+            "closed_trades": 164
+          }
+        },
+        "trades": 164,
+        "max_dd_pct": 16.971216804371625,
+        "end_equity": 8563.181000000013,
+        "max_exposure_pct": 85.61968851141873,
+        "refused": 0,
+        "ledger_sha256": "acc6d49221391a59f85d2f8c355eb661dfa8fa9b5e5dcc588fd930236a662c58",
+        "long": 86,
+        "short": 78,
+        "last_exit_utc": "2009-10-30T19:15:00+00:00",
+        "wins": 37,
+        "losses": 127,
+        "flat": 0,
+        "profit_factor": 0.5153591802770525
+      },
+      "stress": {
+        "annual": {
+          "2009": {
+            "start_nav": 10000.0,
+            "end_nav": 8317.7549,
+            "return_pct": -16.82245094246597,
+            "dd_pct": 19.338400220653885,
+            "closed_trades": 164
+          }
+        },
+        "trades": 164,
+        "max_dd_pct": 19.338400220653885,
+        "end_equity": 8317.754905753403,
+        "max_exposure_pct": 85.2929819587302,
+        "refused": 0,
+        "ledger_sha256": "a09d4992c6d86f1098a8d863e78c2de4372e2b043411e9487a169dced988020b",
+        "long": 86,
+        "short": 78,
+        "last_exit_utc": "2009-10-30T19:15:00+00:00"
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "conferme": 1,
+  "inizio_utc": 2010,
+  "fine_utc": "2012-12-31T22:30:00+00:00",
+  "base": {
+    "annual": {
+      "2010": {
+        "start_nav": 10000.0,
+        "end_nav": 7157.597,
+        "return_pct": -28.424029999999433,
+        "dd_pct": 30.410257047082247,
+        "closed_trades": 511
+      },
+      "2011": {
+        "start_nav": 7157.597,
+        "end_nav": 6368.697,
+        "return_pct": -11.02185551938546,
+        "dd_pct": 15.702892570588368,
+        "closed_trades": 488
+      },
+      "2012": {
+        "start_nav": 6368.697,
+        "end_nav": 5544.877,
+        "return_pct": -12.935456028134496,
+        "dd_pct": 16.635707697371327,
+        "closed_trades": 475
+      }
+    },
+    "trades": 1474,
+    "max_dd_pct": 47.373874337354415,
+    "end_equity": 5544.877000000038,
+    "max_exposure_pct": 85.61368446793315,
+    "refused": 0,
+    "cagr_pct": -17.842541307296887,
+    "win_loss_flat": {
+      "perdita": 1083,
+      "utile": 391
+    }
+  },
+  "stress": {
+    "annual": {
+      "2010": {
+        "start_nav": 10000.0,
+        "end_nav": 6561.4335,
+        "return_pct": -34.385664680547876,
+        "dd_pct": 35.98560467988805,
+        "closed_trades": 511
+      },
+      "2011": {
+        "start_nav": 6561.4335,
+        "end_nav": 5391.4163,
+        "return_pct": -17.831731401537166,
+        "dd_pct": 20.992157655536314,
+        "closed_trades": 488
+      },
+      "2012": {
+        "start_nav": 5391.4163,
+        "end_nav": 4494.44,
+        "return_pct": -16.637118985929277,
+        "dd_pct": 19.119956068696354,
+        "closed_trades": 475
+      }
+    },
+    "trades": 1474,
+    "max_dd_pct": 56.81790974844066,
+    "end_equity": 4494.439978849241,
+    "max_exposure_pct": 85.55841561271863,
+    "refused": 0,
+    "cagr_pct": -23.39671757676648
+  }
+}

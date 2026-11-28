@@ -1,0 +1,71 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}} | {{ticker}} | quantità eseguita {{strategy.order.contracts}} | prezzo simulato {{strategy.order.price}}
+strategy("Quant Monitor · Impulse + Oracle Ricerca", shorttitle = "QM IO Ric",
+     overlay = true, pyramiding = 0, initial_capital = 10000, currency = currency.USD,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.25,
+     margin_long = 100, margin_short = 100, slippage = 0,
+     calc_on_every_tick = false, calc_on_order_fills = false, process_orders_on_close = false)
+
+// Riferimenti per le formule degli indicatori:
+// Zero Lag Trend Signals (MTF), AlgoAlpha: https://www.tradingview.com/script/tHK4O1Fi-Zero-Lag-Trend-Signals-MTF-AlgoAlpha/
+// Momentum Shift, BigBeluga: https://www.tradingview.com/script/frV6xCiE-Momentum-Shift-Bigbeluga/
+const int EXIT_LENGTH = 240
+
+if barstate.isfirst and (ticker.standard(syminfo.tickerid) != "OANDA:XAUUSD" or not timeframe.isminutes or timeframe.multiplier != 15 or not chart.is_standard)
+    runtime.error("Seleziona OANDA:XAUUSD, intervallo 15 minuti e candele standard.")
+if barstate.isfirst and syminfo.pointvalue != 1
+    runtime.error("Il modello dei costi richiede un contratto del simulatore pari a un'oncia.")
+
+float basis = ta.ema(2 * close - close[34], 70)
+float atr = ta.atr(70)
+float width = 1.2 * ta.highest(atr, 210)
+bool breaksAbove = ta.crossover(close, basis + width)
+bool breaksBelow = ta.crossunder(close, basis - width)
+var int trend = 0
+if breaksAbove
+    trend := 1
+else if breaksBelow
+    trend := -1
+
+float momentum = ta.hma(close - close[50], 50)
+bool turnsUp = ta.crossover(momentum, momentum[2])
+bool turnsDown = ta.crossunder(momentum, momentum[2])
+float priceMean = ta.sma(close, 960)
+bool enterLong = trend == 1 and turnsUp and momentum < 0 and close > priceMean
+bool enterShort = trend == -1 and turnsDown and momentum > 0 and close < priceMean
+float exitLow = ta.lowest(low[1], EXIT_LENGTH)
+float exitHigh = ta.highest(high[1], EXIT_LENGTH)
+
+// Entrambi i limiti si applicano all'equity e al prezzo noti a fine candela.
+// Il filtro sulle specifiche del simbolo mantiene la commissione a 0,25 USD/oncia per lato.
+int riskTicks = na(atr) ? na : math.max(1, math.round(3 * atr / syminfo.mintick))
+float stopDistance = riskTicks * syminfo.mintick
+float liquidatableEquity = strategy.equity - 0.25 * math.abs(strategy.position_size)
+float maxOunces = math.floor(math.min(0.85 * liquidatableEquity / close, 0.0075 * liquidatableEquity / stopDistance))
+float qty = math.floor(maxOunces / syminfo.pointvalue / syminfo.mincontract) * syminfo.mincontract
+bool ready = barstate.isconfirmed and bar_index >= 959 and qty > 0
+bool buy = ready and enterLong and strategy.position_size <= 0
+bool sell = ready and enterShort and strategy.position_size >= 0
+
+// La distanza dello stop è fissata sul segnale e si applica al prezzo di esecuzione.
+if buy
+    strategy.cancel("SL Short")
+    strategy.entry("Long", strategy.long, qty = qty, alert_message = "BUY | ingresso long")
+    strategy.exit("SL Long", from_entry = "Long", loss = riskTicks, alert_message = "STOP | uscita long")
+    alert("BUY | " + syminfo.tickerid + " M15 | segnale confermato", alert.freq_once_per_bar_close)
+else if sell
+    strategy.cancel("SL Long")
+    strategy.entry("Short", strategy.short, qty = qty, alert_message = "SELL | ingresso short")
+    strategy.exit("SL Short", from_entry = "Short", loss = riskTicks, alert_message = "STOP | uscita short")
+    alert("SELL | " + syminfo.tickerid + " M15 | segnale confermato", alert.freq_once_per_bar_close)
+else if barstate.isconfirmed and strategy.position_size > 0 and close < exitLow
+    strategy.cancel("SL Long")
+    strategy.close("Long", alert_message = "USCITA | canale long")
+else if barstate.isconfirmed and strategy.position_size < 0 and close > exitHigh
+    strategy.cancel("SL Short")
+    strategy.close("Short", alert_message = "USCITA | canale short")
+
+plotshape(buy, title = "BUY confermato", style = shape.labelup, location = location.belowbar,
+     color = color.teal, text = "BUY", textcolor = color.white, size = size.small)
+plotshape(sell, title = "SELL confermato", style = shape.labeldown, location = location.abovebar,
+     color = color.maroon, text = "SELL", textcolor = color.white, size = size.small)

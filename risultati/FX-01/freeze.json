@@ -1,0 +1,33 @@
+{
+  "campaign": "FX-01",
+  "sha256": {
+    "engine.py": "873c927ad1015d5842aa11e54f7f135d3b7b4b8963475c53827bb0f9b88fa38f",
+    "campagna.py": "e8ab9dd14c933a67dea395c9b1c63172eca0dfb9cd11f8d2d6a324c9f74dbb9d",
+    "protocollo.json": "ea5c3fd1c9aba44d6e109ec54df3010d4ca6f46f31de3e1bc10f977d52658355",
+    "fx-manifest.json": "05ee6c855cba3cb8a30b09417a0988b545a02dbf572ddc1a9e05cedc761817a5",
+    "quality-monthly.json": "5058e530f1171a0410839d5f20fdbbf63c0f0be89d93a8edd25ba7ca30f1baa6",
+    "vt.csv": "f248ffbb8200cf5c94b31eceec11fe5f01c1626fa3594b088a0ddca8122f5124",
+    "vt.manifest.json": "d96cea53a527e8319249fc52c9bd8e0479c8b09a4ed81b7e5bd33f941965e9be"
+  },
+  "inputs": {
+    "fx": "QM_STATE/forex/fx-h1",
+    "vt": "QM_STATE/forex/data/vt.csv"
+  },
+  "split": {
+    "sviluppo": [
+      "2009-06-10",
+      "2019-01-08",
+      2412
+    ],
+    "validazione": [
+      "2019-01-09",
+      "2023-05-16",
+      1096
+    ],
+    "holdout": [
+      "2023-05-17",
+      "2026-11-13",
+      878
+    ]
+  }
+}

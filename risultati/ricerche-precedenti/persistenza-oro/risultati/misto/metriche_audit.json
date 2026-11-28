@@ -1,0 +1,234 @@
+{
+  "prova2009": {
+    "MISTO": {
+      "base": {
+        "final": 10805.994342410959,
+        "dd_m15": 15.383426180044268,
+        "dd_month": 9.092619297855354,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 8.059943424109584
+      },
+      "stress": {
+        "final": 10580.354684821916,
+        "dd_m15": 16.08108672756431,
+        "dd_month": 9.716862203705867,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 5.803546848219154
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 11641.755538246578,
+        "dd_m15": 11.579420401761842,
+        "dd_month": 6.232116904464702,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 1,
+        "lowest_year": 16.417555382465785
+      },
+      "stress": {
+        "final": 11378.55307649315,
+        "dd_m15": 11.98057685100623,
+        "dd_month": 6.566112927261203,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 13.785530764931497
+      }
+    },
+    "MISTO_ritardo": {
+      "stress": {
+        "final": 10905.46005665754,
+        "dd_m15": 14.894444978061816,
+        "dd_month": 8.60325397055508,
+        "above_10000": true,
+        "years_full": 1,
+        "years_above_zero": 1,
+        "years_ge_15": 0,
+        "lowest_year": 9.054600566575388
+      }
+    }
+  },
+  "prova2017": {
+    "MISTO": {
+      "base": {
+        "final": 10848.534822273967,
+        "dd_m15": 19.585711185868682,
+        "dd_month": 11.4304912695115,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 2,
+        "years_ge_15": 1,
+        "lowest_year": -7.591719179643574
+      },
+      "stress": {
+        "final": 10189.876360602739,
+        "dd_m15": 19.77931962991861,
+        "dd_month": 13.981626349476628,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -7.774286882528569
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 13174.653337205478,
+        "dd_m15": 20.18295418317323,
+        "dd_month": 14.501223153367071,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -6.119385619980799
+      },
+      "stress": {
+        "final": 11600.667674410954,
+        "dd_m15": 24.347709054654054,
+        "dd_month": 17.927254073775735,
+        "above_10000": true,
+        "years_full": 5,
+        "years_above_zero": 3,
+        "years_ge_15": 1,
+        "lowest_year": -9.632667007497131
+      }
+    },
+    "MISTO_ritardo": {
+      "stress": {
+        "final": 9979.877843506856,
+        "dd_m15": 20.899502925074785,
+        "dd_month": 14.644188185507211,
+        "above_10000": false,
+        "years_full": 5,
+        "years_above_zero": 2,
+        "years_ge_15": 0,
+        "lowest_year": -8.451058027370696
+      }
+    }
+  },
+  "prova2022": {
+    "MISTO": {
+      "base": {
+        "final": 17406.58062473973,
+        "dd_m15": 28.931499173911035,
+        "dd_month": 23.92791197753229,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 2,
+        "lowest_year": -1.624973339178104
+      },
+      "stress": {
+        "final": 16015.458249479443,
+        "dd_m15": 31.404770374421187,
+        "dd_month": 26.123379537827883,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": -2.923066678356212
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 16581.917680876715,
+        "dd_m15": 30.812405085304405,
+        "dd_month": 26.491063514803926,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 2,
+        "lowest_year": -2.3177057227397158
+      },
+      "stress": {
+        "final": 14966.119361753425,
+        "dd_m15": 34.296286175220416,
+        "dd_month": 29.79120298573219,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 3,
+        "years_ge_15": 2,
+        "lowest_year": -4.465091445479485
+      }
+    },
+    "MISTO_ritardo": {
+      "stress": {
+        "final": 16138.529223999994,
+        "dd_m15": 31.222331704854113,
+        "dd_month": 25.962039584132267,
+        "above_10000": true,
+        "years_full": 4,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": -1.4513982816438675
+      }
+    }
+  },
+  "pubblicazione": {
+    "MISTO": {
+      "base": {
+        "final": 17443.358719972606,
+        "dd_m15": 28.885949250333866,
+        "dd_month": 23.888055180675604,
+        "above_10000": true,
+        "years_full": 2,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": 19.720815153972595
+      },
+      "stress": {
+        "final": 16398.258439945203,
+        "dd_m15": 30.87320629244543,
+        "dd_month": 25.653621592516473,
+        "above_10000": true,
+        "years_full": 2,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": 16.852070307945198
+      }
+    },
+    "PASSIVO": {
+      "base": {
+        "final": 16084.974554082191,
+        "dd_m15": 31.468415661431614,
+        "dd_month": 27.087804517352907,
+        "above_10000": true,
+        "years_full": 2,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": 19.532055153972607
+      },
+      "stress": {
+        "final": 14918.289108164383,
+        "dd_m15": 34.36888009845913,
+        "dd_month": 29.858198946255854,
+        "above_10000": true,
+        "years_full": 2,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": 16.66331030794519
+      }
+    },
+    "MISTO_ritardo": {
+      "stress": {
+        "final": 16499.81541315068,
+        "dd_m15": 30.725936083751126,
+        "dd_month": 25.52365330848656,
+        "above_10000": true,
+        "years_full": 2,
+        "years_above_zero": 2,
+        "years_ge_15": 2,
+        "lowest_year": 17.936051929863005
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "campaign":"GOLD-01",
+  "registered_local":"2026-11-28",
+  "asset":"CFD di ricerca XAU/USD, unita di un'oncia, contrattazione e valorizzazione su bid/ask osservati HistData; specifiche dimensionali LEAN OANDA, prezzi indicativi di un fornitore esterno",
+  "capital":10000,
+  "monthly":[500,0],
+  "cash_interest":0,
+  "currency":"USD",
+  "rule":"stessa strategia sul conto continuo, tutti gli anni completi con TWR strettamente maggiore del PAC, delta saldo finale positivo nel conto con contributi, drawdown massimo 35%, esposizione assoluta all'ingresso <=1; controllo a flussi zero registrato",
+  "pac":"acquista il massimo numero di once intere con capitale disponibile alla prima quotazione concordata dell'avvio e al primo acquisto del mese successivo. Stessa ora di contribuzione per i due conti. Mantiene l'oro salvo liquidazione richiesta dal margine.",
+  "funding":"Scenari illustrativi per CFD, senza storico completo dei tassi addebitati dal broker. Oltre le 17 New York addebito distinto per lato e ponderazione weekend secondo il motore. Base long 5% short 2%, avverso long 2% short 8%, neutro 0% con gli stessi attriti base come diagnostica. Confrontare la variazione dell'eccesso nei tre scenari. Calendario delle festivita di finanziamento e dimensione realmente eseguibile da verificare prima di qualsiasi promozione.",
+  "execution":"Commissione e slippage base 0,05 USD per oncia per lato. Avverso 0,10 e 0,20 USD/oncia con maggiorazione dello spread. Margine iniziale modellato 5%, soglia di chiusura al 50% del margine richiesto. Stop su chiusura quando specificato, ordine sulla quotazione successiva, nessuna precedenza intrabar presunta.",
+  "calendar":"Archivio acquisito fino all'ultima osservazione completa. Inizio ammissibile dal 1 giugno 2009 dopo il segmento iniziale con quotazioni incrociate; prima seduta feriale disponibile successiva alle prime 252 sedute per warm-up comune. Chiusura conti sull'ultima barra. Anni completi dal gennaio seguente all'avvio fino al dicembre precedente la fine, senza rimuovere anni in perdita. Ai fini della promozione servono tutti i dodici mesi e almeno dodici giorni osservati per mese e 220 sedute per anno. Anni parziali espliciti.",
+  "stage":"Sviluppo fino al 2016 incluso; 2017-2025 selezione storica ripetutamente osservata, su conto continuo; 2026 parziale. Storico oro gia esaminato 2005-2026 in campagne precedenti. Nessun anno storico finale vergine verificato. Test confermativo prospettico: congelare una sola candidata e un timestamp prima dei rendimenti, osservare almeno il primo intero anno civile futuro, sulla medesima variante e fonti, senza riutilizzare quel periodo. Nessun vincitore finale automaticamente dal runner.",
+  "multiple_testing":"Conteggio cumulativo di tutte le configurazioni, incluse scartate, e degli esperimenti storici gia descritti (35 configurazioni note nel confronto PAC precedente, piu studi in parte sovrapposti). Solo per la famiglia corrente calcolare un limite simultaneo esplorativo sull'eccesso log medio giornaliero con blocchi circolari condivisi di 20 sedute, 999 repliche, seed 28112026. Nessuna inferenza finale sulle prove storiche prive di serie sincronizzate. Il criterio annuale rimane separato.",
+  "risk":"0,5% di rischio teorico del NAV sulle strategie con stop; gap e segnali di chiusura possono eccedere il limite. Liquidabilita, commissioni, esposizione e funding calcolati per PAC e strategia con le stesse ipotesi.",
+  "initial_batch":["G002","G009","G017","G025","G038","G065","G068","G070"],
+  "operations":{"workers":1,"job_timeout_s":900,"batch_jobs":8,"batch_time_s":3600,"retry_limit":2,"min_disk_free_gib":8,"seed":28112026},
+  "candidate":"Successo storico su ogni anno richiesto nello scenario principale e negli scenari avverso e neutro, rischio e copertura validi. Prima di candidatura forward: perturbazioni, ritardo, concentrazione, controllo feed/motore indipendente e codice congelato. Caso dipendente dal finanziamento classificato inconcludente."
+}

@@ -1,0 +1,8 @@
+{
+  "id": "G052-ratio60-lag2-LF",
+  "registrato_utc": "2026-11-28T08:12:36.479301+00:00",
+  "rules": "Ogni feriale sulla barra 15–16 UTC formare log(mid_XAU / mid_XAG). Esigere la barra osservata su entrambe le serie e ultimo tick di entrambi nell’ultimo minuto; niente interpolazione. Calcolare z-score contro le 60 osservazioni antecedenti e il loro 25o percentile empirico q25, con copertura massima 110 giorni. Dopo z sotto il quartile inferiore, un riattraversamento ≥q25 con z<0 attiva long oro. Uscita a z>=0 o al decimo campione comune dopo l’ingresso. Azzerare lo stato dopo più di cinque giorni senza campione; nessun ordine argento. Alla prima apertura H1 di ogni giorno feriale si possono usare dati al più tardi di due giorni interi prima (giorno del dato +3 alle 00 UTC; minimo 56 ore dalla chiusura 16 UTC). Se l’ultimo campione ammissibile risale a più di 120h, target flat. Target 1 o 0, un unico conto oro; PAC, costi e rischio GOLD-01.",
+  "prima_dei_rendimenti": true,
+  "finestre_parametri": 60,
+  "semplificazioni": "Cross a close comuni su due feed indicativi, non spread eseguibile a due gambe. Intento informativo, senza prezzi di esecuzione XAG."
+}

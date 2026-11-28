@@ -1,0 +1,151 @@
+{
+  "BO96": {
+    "annual": {
+      "2014": {
+        "start_nav": 10000.0,
+        "end_nav": 9963.652,
+        "return_pct": -0.3634799999990723,
+        "dd_pct": 5.389944820780035,
+        "closed_trades": 175
+      },
+      "2015": {
+        "start_nav": 9963.652,
+        "end_nav": 9384.482,
+        "return_pct": -5.812828468918041,
+        "dd_pct": 10.0975620785126,
+        "closed_trades": 179
+      },
+      "2016": {
+        "start_nav": 9384.482,
+        "end_nav": 9301.996,
+        "return_pct": -0.8789616731098238,
+        "dd_pct": 7.7665414413297995,
+        "closed_trades": 179
+      },
+      "2017": {
+        "start_nav": 9301.996,
+        "end_nav": 9257.898,
+        "return_pct": -0.47407029630900377,
+        "dd_pct": 5.30054090990234,
+        "closed_trades": 184
+      }
+    },
+    "trades": 717,
+    "max_dd_pct": 12.852446835143338,
+    "end_equity": 9257.898000000421,
+    "max_exposure_pct": 85.61506214965989,
+    "refused": 0
+  },
+  "BO480": {
+    "annual": {
+      "2014": {
+        "start_nav": 10000.0,
+        "end_nav": 9321.184,
+        "return_pct": -6.788159999999466,
+        "dd_pct": 8.768289536581786,
+        "closed_trades": 73
+      },
+      "2015": {
+        "start_nav": 9321.184,
+        "end_nav": 9197.289,
+        "return_pct": -1.3291766367874769,
+        "dd_pct": 5.202991168716686,
+        "closed_trades": 58
+      },
+      "2016": {
+        "start_nav": 9197.289,
+        "end_nav": 9918.292,
+        "return_pct": 7.839299167396163,
+        "dd_pct": 6.538833643628738,
+        "closed_trades": 58
+      },
+      "2017": {
+        "start_nav": 9918.292,
+        "end_nav": 10327.97,
+        "return_pct": 4.13052973233734,
+        "dd_pct": 3.909841187146179,
+        "closed_trades": 63
+      }
+    },
+    "trades": 252,
+    "max_dd_pct": 12.837450832157804,
+    "end_equity": 10327.970000000147,
+    "max_exposure_pct": 85.3005870382883,
+    "refused": 0
+  },
+  "PB48": {
+    "annual": {
+      "2014": {
+        "start_nav": 10000.0,
+        "end_nav": 10210.571,
+        "return_pct": 2.1057100000005713,
+        "dd_pct": 4.760109999999662,
+        "closed_trades": 106
+      },
+      "2015": {
+        "start_nav": 10210.571,
+        "end_nav": 9676.177,
+        "return_pct": -5.233732765777754,
+        "dd_pct": 7.9694930130317925,
+        "closed_trades": 103
+      },
+      "2016": {
+        "start_nav": 9676.177,
+        "end_nav": 9104.615,
+        "return_pct": -5.906898974666886,
+        "dd_pct": 11.857160578005798,
+        "closed_trades": 107
+      },
+      "2017": {
+        "start_nav": 9104.615,
+        "end_nav": 9733.145,
+        "return_pct": 6.903422055738373,
+        "dd_pct": 2.856863971791068,
+        "closed_trades": 101
+      }
+    },
+    "trades": 417,
+    "max_dd_pct": 16.788356067180978,
+    "end_equity": 9733.14500000017,
+    "max_exposure_pct": 85.47829966851094,
+    "refused": 0
+  },
+  "PB240": {
+    "annual": {
+      "2014": {
+        "start_nav": 10000.0,
+        "end_nav": 10317.628,
+        "return_pct": 3.1762800000002978,
+        "dd_pct": 5.759565785067366,
+        "closed_trades": 74
+      },
+      "2015": {
+        "start_nav": 10317.628,
+        "end_nav": 11119.055,
+        "return_pct": 7.76755083629681,
+        "dd_pct": 9.468917130187481,
+        "closed_trades": 68
+      },
+      "2016": {
+        "start_nav": 11119.055,
+        "end_nav": 11265.607,
+        "return_pct": 1.318025677541823,
+        "dd_pct": 13.680322274753266,
+        "closed_trades": 67
+      },
+      "2017": {
+        "start_nav": 11265.607,
+        "end_nav": 12114.535,
+        "return_pct": 7.535572650457456,
+        "dd_pct": 4.136750709634285,
+        "closed_trades": 68
+      }
+    },
+    "trades": 277,
+    "max_dd_pct": 13.680322274753266,
+    "end_equity": 12114.535000000045,
+    "max_exposure_pct": 85.56813616736316,
+    "refused": 0
+  },
+  "rule": "PB240"
+}

@@ -1,0 +1,539 @@
+{
+  "start_utc": "2010-01-01",
+  "requested_end_exclusive": "2013-01-01",
+  "last_bar_end_utc": "2012-12-31T22:30:00+00:00",
+  "models": {
+    "I": {
+      "base": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 6494.012,
+            "return_pct": -35.05987999999904,
+            "dd_pct": 36.40086191383393,
+            "closed_trades": 602
+          },
+          "2011": {
+            "start_nav": 6494.012,
+            "end_nav": 4369.384,
+            "return_pct": -32.716724268449525,
+            "dd_pct": 35.24388763903799,
+            "closed_trades": 603
+          },
+          "2012": {
+            "start_nav": 4369.384,
+            "end_nav": 3846.133,
+            "return_pct": -11.975395158679913,
+            "dd_pct": 15.165785588159352,
+            "closed_trades": 570
+          }
+        },
+        "trades": 1775,
+        "max_dd_pct": 63.22024387235341,
+        "end_equity": 3846.1329999999007,
+        "max_exposure_pct": 85.71532120110919,
+        "refused": 0,
+        "ledger_sha256": "cafb72f8534d9fc9d61f3a36d31dad2f589fc2123bfb5bbb48a3057724257b1b",
+        "long": 888,
+        "short": 887,
+        "last_exit_utc": "2012-12-31T22:30:00+00:00",
+        "wins": 474,
+        "losses": 1301,
+        "flat": 0,
+        "profit_factor": 0.6641021653651935,
+        "cagr_pct": -27.27206250931492
+      },
+      "stress": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 5910.5309,
+            "return_pct": -40.89469056219146,
+            "dd_pct": 42.102914666837485,
+            "closed_trades": 602
+          },
+          "2011": {
+            "start_nav": 5910.5309,
+            "end_nav": 3733.4216,
+            "return_pct": -36.8344116145631,
+            "dd_pct": 37.81849964755241,
+            "closed_trades": 603
+          },
+          "2012": {
+            "start_nav": 3733.4216,
+            "end_nav": 3345.3437,
+            "return_pct": -10.394698155767445,
+            "dd_pct": 12.731784468848407,
+            "closed_trades": 570
+          }
+        },
+        "trades": 1775,
+        "max_dd_pct": 67.63632747003787,
+        "end_equity": 3345.3437362191603,
+        "max_exposure_pct": 85.79994603173857,
+        "refused": 0,
+        "ledger_sha256": "4b64dd52b019dff774a8bebd5e82cc3f07108fc792cff0e6c09488c8da84d88b",
+        "long": 888,
+        "short": 887,
+        "last_exit_utc": "2012-12-31T22:30:00+00:00",
+        "cagr_pct": -30.57584146638358
+      }
+    },
+    "Z": {
+      "base": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 7791.565,
+            "return_pct": -22.084349999998775,
+            "dd_pct": 24.417364730922685,
+            "closed_trades": 536
+          },
+          "2011": {
+            "start_nav": 7791.565,
+            "end_nav": 7629.324,
+            "return_pct": -2.0822646028085368,
+            "dd_pct": 14.194377523440437,
+            "closed_trades": 446
+          },
+          "2012": {
+            "start_nav": 7629.324,
+            "end_nav": 6673.469,
+            "return_pct": -12.528698479705158,
+            "dd_pct": 14.920617726916753,
+            "closed_trades": 465
+          }
+        },
+        "trades": 1447,
+        "max_dd_pct": 35.35365608128895,
+        "end_equity": 6673.469000000482,
+        "max_exposure_pct": 85.75782979729479,
+        "refused": 0,
+        "ledger_sha256": "5aec2ad92267b047caa97a83e5d9f60e3bc6a6ed46ba0d5f9b59cf8e83a5fb3e",
+        "long": 724,
+        "short": 723,
+        "last_exit_utc": "2012-12-31T11:30:00+00:00",
+        "wins": 381,
+        "losses": 1066,
+        "flat": 0,
+        "profit_factor": 0.8200270359992348,
+        "cagr_pct": -12.609994196399777
+      },
+      "stress": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 7078.4796,
+            "return_pct": -29.21520400438319,
+            "dd_pct": 31.27937117463161,
+            "closed_trades": 536
+          },
+          "2011": {
+            "start_nav": 7078.4796,
+            "end_nav": 6441.2283,
+            "return_pct": -9.00265731990938,
+            "dd_pct": 17.93755964073561,
+            "closed_trades": 446
+          },
+          "2012": {
+            "start_nav": 6441.2283,
+            "end_nav": 5293.6681,
+            "return_pct": -17.81586018157454,
+            "dd_pct": 19.524177374447937,
+            "closed_trades": 465
+          }
+        },
+        "trades": 1447,
+        "max_dd_pct": 48.38828097358609,
+        "end_equity": 5293.6681031233375,
+        "max_exposure_pct": 85.50804564386215,
+        "refused": 0,
+        "ledger_sha256": "3c998020a301f43df2a7ffd256eb2be48f2462ec12d2d537586d316ec10ebce5",
+        "long": 724,
+        "short": 723,
+        "last_exit_utc": "2012-12-31T11:30:00+00:00",
+        "cagr_pct": -19.102230544759568
+      }
+    },
+    "T": {
+      "base": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 7721.1,
+            "return_pct": -22.78899999999866,
+            "dd_pct": 25.398707690682908,
+            "closed_trades": 721
+          },
+          "2011": {
+            "start_nav": 7721.1,
+            "end_nav": 5289.013,
+            "return_pct": -31.499229384412743,
+            "dd_pct": 32.66929816449381,
+            "closed_trades": 699
+          },
+          "2012": {
+            "start_nav": 5289.013,
+            "end_nav": 3961.046,
+            "return_pct": -25.108030553153384,
+            "dd_pct": 27.767937737598235,
+            "closed_trades": 713
+          }
+        },
+        "trades": 2133,
+        "max_dd_pct": 61.86681871756517,
+        "end_equity": 3961.0459999998952,
+        "max_exposure_pct": 85.7025968934212,
+        "refused": 0,
+        "ledger_sha256": "d38efafe1592a21c6a11eac2cad746209ed356103c056e5a3a5b48bf4271aac0",
+        "long": 1031,
+        "short": 1102,
+        "last_exit_utc": "2012-12-31T22:30:00+00:00",
+        "wins": 714,
+        "losses": 1419,
+        "flat": 0,
+        "profit_factor": 0.7006422237371159,
+        "cagr_pct": -26.55498608720951
+      },
+      "stress": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 6835.5153,
+            "return_pct": -31.64484661260304,
+            "dd_pct": 33.48371052034861,
+            "closed_trades": 721
+          },
+          "2011": {
+            "start_nav": 6835.5153,
+            "end_nav": 4229.8435,
+            "return_pct": -38.11961075971182,
+            "dd_pct": 39.11365559689295,
+            "closed_trades": 699
+          },
+          "2012": {
+            "start_nav": 4229.8435,
+            "end_nav": 3063.8775,
+            "return_pct": -27.56522847045576,
+            "dd_pct": 30.028278092692506,
+            "closed_trades": 713
+          }
+        },
+        "trades": 2133,
+        "max_dd_pct": 70.39709546672384,
+        "end_equity": 3063.8774739724595,
+        "max_exposure_pct": 85.72912992144572,
+        "refused": 0,
+        "ledger_sha256": "a18c70725ee597ac4a75eb133787ff1db461c22e825dec8f07ebcdb955dd8cd3",
+        "long": 1031,
+        "short": 1102,
+        "last_exit_utc": "2012-12-31T22:30:00+00:00",
+        "cagr_pct": -32.57981432672795
+      }
+    },
+    "IZ": {
+      "base": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 9387.954,
+            "return_pct": -6.120459999999817,
+            "dd_pct": 7.802080042225834,
+            "closed_trades": 124
+          },
+          "2011": {
+            "start_nav": 9387.954,
+            "end_nav": 9145.956,
+            "return_pct": -2.577750167928572,
+            "dd_pct": 8.514959477313122,
+            "closed_trades": 143
+          },
+          "2012": {
+            "start_nav": 9145.956,
+            "end_nav": 9362.648,
+            "return_pct": 2.369265716999558,
+            "dd_pct": 3.2630970840001106,
+            "closed_trades": 125
+          }
+        },
+        "trades": 392,
+        "max_dd_pct": 13.489872275308246,
+        "end_equity": 9362.647999999823,
+        "max_exposure_pct": 85.51641896025205,
+        "refused": 0,
+        "ledger_sha256": "5eb899a6a4262079aabe6599dca24799b2b10b183d94e42fb09431fe88739649",
+        "long": 217,
+        "short": 175,
+        "last_exit_utc": "2012-12-31T22:30:00+00:00",
+        "wins": 117,
+        "losses": 275,
+        "flat": 0,
+        "profit_factor": 0.8934432574378413,
+        "cagr_pct": -2.1708998584584305
+      },
+      "stress": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 9207.9899,
+            "return_pct": -7.920101459725515,
+            "dd_pct": 9.473214832821263,
+            "closed_trades": 124
+          },
+          "2011": {
+            "start_nav": 9207.9899,
+            "end_nav": 8868.625,
+            "return_pct": -3.6855479120647683,
+            "dd_pct": 9.277438591907494,
+            "closed_trades": 143
+          },
+          "2012": {
+            "start_nav": 8868.625,
+            "end_nav": 8976.7633,
+            "return_pct": 1.2193362897816806,
+            "dd_pct": 3.246462482830037,
+            "closed_trades": 125
+          }
+        },
+        "trades": 392,
+        "max_dd_pct": 15.803360215885654,
+        "end_equity": 8976.763338958886,
+        "max_exposure_pct": 85.40155855896138,
+        "refused": 0,
+        "ledger_sha256": "3130340d0b4c273645faac44594206b863f9539d2994a121b09c72465a37dcf9",
+        "long": 217,
+        "short": 175,
+        "last_exit_utc": "2012-12-31T22:30:00+00:00",
+        "cagr_pct": -3.5335597090453086
+      }
+    },
+    "ZI": {
+      "base": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 8060.686,
+            "return_pct": -19.393139999998986,
+            "dd_pct": 21.855868180869443,
+            "closed_trades": 452
+          },
+          "2011": {
+            "start_nav": 8060.686,
+            "end_nav": 7965.079,
+            "return_pct": -1.1860901168939675,
+            "dd_pct": 12.193665428308098,
+            "closed_trades": 383
+          },
+          "2012": {
+            "start_nav": 7965.079,
+            "end_nav": 6994.44,
+            "return_pct": -12.186181706418909,
+            "dd_pct": 14.528523210552379,
+            "closed_trades": 395
+          }
+        },
+        "trades": 1230,
+        "max_dd_pct": 32.42539879001013,
+        "end_equity": 6994.440000000401,
+        "max_exposure_pct": 85.48646106511357,
+        "refused": 0,
+        "ledger_sha256": "9d57e359f33dcc50541c440cbfaac40a7c68d16b1af7c182d18840660167fb78",
+        "long": 596,
+        "short": 634,
+        "last_exit_utc": "2012-12-31T11:30:00+00:00",
+        "wins": 337,
+        "losses": 893,
+        "flat": 0,
+        "profit_factor": 0.8231905795138831,
+        "cagr_pct": -11.231087585121402
+      },
+      "stress": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 7447.964,
+            "return_pct": -25.52035969972546,
+            "dd_pct": 27.7497528394998,
+            "closed_trades": 452
+          },
+          "2011": {
+            "start_nav": 7447.964,
+            "end_nav": 7151.3073,
+            "return_pct": -3.9830573906835753,
+            "dd_pct": 13.431220447862058,
+            "closed_trades": 383
+          },
+          "2012": {
+            "start_nav": 7151.3073,
+            "end_nav": 5950.8649,
+            "return_pct": -16.786335497590933,
+            "dd_pct": 18.351071784833838,
+            "closed_trades": 395
+          }
+        },
+        "trades": 1230,
+        "max_dd_pct": 42.103509148103925,
+        "end_equity": 5950.864904328845,
+        "max_exposure_pct": 85.58988020963285,
+        "refused": 0,
+        "ledger_sha256": "d8a69cd93aa393cede64b7655bfdf204827fcb2ddf9cc16527e55880668bfa32",
+        "long": 596,
+        "short": 634,
+        "last_exit_utc": "2012-12-31T11:30:00+00:00",
+        "cagr_pct": -15.884810350691026
+      }
+    },
+    "TI": {
+      "base": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 9051.417,
+            "return_pct": -9.485829999999606,
+            "dd_pct": 13.905333329585122,
+            "closed_trades": 346
+          },
+          "2011": {
+            "start_nav": 9051.417,
+            "end_nav": 8499.031,
+            "return_pct": -6.102757170509509,
+            "dd_pct": 10.154932614865608,
+            "closed_trades": 341
+          },
+          "2012": {
+            "start_nav": 8499.031,
+            "end_nav": 7280.881,
+            "return_pct": -14.33281041097576,
+            "dd_pct": 17.87976740495155,
+            "closed_trades": 326
+          }
+        },
+        "trades": 1013,
+        "max_dd_pct": 30.140652670185187,
+        "end_equity": 7280.880999999789,
+        "max_exposure_pct": 85.70821150706135,
+        "refused": 0,
+        "ledger_sha256": "81f06ccddbe31c8d6f801c7f7ba33c20a9fd7fb70ce63f9c87f39b9d0eb6767d",
+        "long": 475,
+        "short": 538,
+        "last_exit_utc": "2012-12-28T11:30:00+00:00",
+        "wins": 350,
+        "losses": 663,
+        "flat": 0,
+        "profit_factor": 0.7898207834881652,
+        "cagr_pct": -10.035718958638851
+      },
+      "stress": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 8552.3272,
+            "return_pct": -14.47672813040992,
+            "dd_pct": 18.161288776740324,
+            "closed_trades": 346
+          },
+          "2011": {
+            "start_nav": 8552.3272,
+            "end_nav": 7617.5349,
+            "return_pct": -10.930268270164223,
+            "dd_pct": 13.375901774499322,
+            "closed_trades": 341
+          },
+          "2012": {
+            "start_nav": 7617.5349,
+            "end_nav": 6358.1214,
+            "return_pct": -16.5330848845429,
+            "dd_pct": 19.055443516254577,
+            "closed_trades": 326
+          }
+        },
+        "trades": 1013,
+        "max_dd_pct": 38.67173345424728,
+        "end_equity": 6358.121373917884,
+        "max_exposure_pct": 85.41100223252114,
+        "refused": 0,
+        "ledger_sha256": "2f6c12aa6c99d59131f7c51315c37512edad062075f31958d1e2b65cf6583988",
+        "long": 475,
+        "short": 538,
+        "last_exit_utc": "2012-12-28T11:30:00+00:00",
+        "cagr_pct": -14.00850490685982
+      }
+    },
+    "ATT": {
+      "base": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 7157.597,
+            "return_pct": -28.424029999999433,
+            "dd_pct": 30.410257047082247,
+            "closed_trades": 511
+          },
+          "2011": {
+            "start_nav": 7157.597,
+            "end_nav": 6368.697,
+            "return_pct": -11.02185551938546,
+            "dd_pct": 15.702892570588368,
+            "closed_trades": 488
+          },
+          "2012": {
+            "start_nav": 6368.697,
+            "end_nav": 5544.877,
+            "return_pct": -12.935456028134496,
+            "dd_pct": 16.635707697371327,
+            "closed_trades": 475
+          }
+        },
+        "trades": 1474,
+        "max_dd_pct": 47.373874337354415,
+        "end_equity": 5544.877000000038,
+        "max_exposure_pct": 85.61368446793315,
+        "refused": 0,
+        "ledger_sha256": "d6f11ec544b41c8cd5d69eeb83acae2fe351805e9a932d9231c8da4867f2db25",
+        "long": 749,
+        "short": 725,
+        "last_exit_utc": "2012-12-31T22:30:00+00:00",
+        "wins": 391,
+        "losses": 1083,
+        "flat": 0,
+        "profit_factor": 0.7270367003269219,
+        "cagr_pct": -17.842541307296887
+      },
+      "stress": {
+        "annual": {
+          "2010": {
+            "start_nav": 10000.0,
+            "end_nav": 6561.4335,
+            "return_pct": -34.385664680547876,
+            "dd_pct": 35.98560467988805,
+            "closed_trades": 511
+          },
+          "2011": {
+            "start_nav": 6561.4335,
+            "end_nav": 5391.4163,
+            "return_pct": -17.831731401537166,
+            "dd_pct": 20.992157655536314,
+            "closed_trades": 488
+          },
+          "2012": {
+            "start_nav": 5391.4163,
+            "end_nav": 4494.44,
+            "return_pct": -16.637118985929277,
+            "dd_pct": 19.119956068696354,
+            "closed_trades": 475
+          }
+        },
+        "trades": 1474,
+        "max_dd_pct": 56.81790974844066,
+        "end_equity": 4494.439978849241,
+        "max_exposure_pct": 85.55841561271863,
+        "refused": 0,
+        "ledger_sha256": "4eb4aa331c644b225b6f4d50060bb63db692bb578c15f891d59052355308f032",
+        "long": 749,
+        "short": 725,
+        "last_exit_utc": "2012-12-31T22:30:00+00:00",
+        "cagr_pct": -23.39671757676648
+      }
+    }
+  }
+}
