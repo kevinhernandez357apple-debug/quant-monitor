@@ -1,6 +1,7 @@
 # Annaly · segnali XAUUSD e verifica dei risultati
 
-**Astra Pro, seguire le istruzioni pubbliche di @annalymaster nel modello base avrebbe portato 10.000 USD a 9.189,34 USD dal 3 settembre al 28 novembre 2026.** Il PAC in oro sullo stesso feed avrebbe chiuso a 8.218,52 USD. Il capitale mantenuto in dollari sarebbe rimasto a 10.000 USD. I riepiloghi pubblicitari appartengono alla sala VIP, di cui mancano il registro completo del conto e gli eseguiti del broker. [Censimento e verifica dei riepiloghi](censimento.md) · [Scenari e statistiche](replay.json)
+**Il segno del risultato dipende da come si esce.** Dal 3 settembre al 28 novembre 2026 il conto da 10.000 USD termina a 9.189,34 USD con la ripartizione originaria su tre obiettivi. Chiudendo tutta la quantità residua al primo target da 50 pip, termina a 10.692,57 USD con gli stessi costi base. Il PAC oro chiude a 8.218,52 USD. Il risultato effettivo di chi ha seguito il canale richiede le sue date e i suoi eseguiti. [Risultati originari](replay.json) · [Controllo delle uscite al TP1](verifica-tp1.json) · [Audit delle schede VIP](censimento.md)
+
 
 ## Quali operazioni sono entrate nel conto
 
@@ -9,6 +10,18 @@ Su 2.085 post leggibili, 212 ticket riportano zona, stop e obiettivi. Cinque rip
 Il calcolo usa 20.491.784 tick bid/ask XAUUSD di settembre–novembre, con agosto come storico iniziale. Gli orari sono UTC, con ordine originale delle righe anche a parità di millisecondo. L’archivio mensile parziale di novembre ripeteva una data e ometteva la seduta del 27. Per il mese sono stati richiesti gli archivi giornalieri dall’1 al 27. Il manifest identifica i file, le date senza archivio e l’impronta di ciascuna serie. Una lacuna superiore a 15 minuti in attesa o in posizione è segnalata, anche se cade a mercato chiuso. Le quotazioni sono indicative della sede. [Manifest del mercato](mercato.json) · [Archivio del fornitore](https://www.exness.com/tick-history/)
 
 Il replay compra all’ask e vende al bid dopo un ritardo base di cinque secondi. Richiede un prezzo nella zona entro quattro ore. La scadenza di una posizione è 24 ore dal fill, al primo tick utile. I target sono tre gambe della stessa posizione. La convenzione primaria è 0,10 USD/oncia per pip, con obiettivi di 50 pip, 200 pip e una terza gamba aperta. L’esecuzione base usa spread osservato, slippage di 0,05 USD per oncia e per lato, commissione di 0,035 e finanziamento annuo ipotetico del 5% sul nozionale al rollover UTC. Il rischio iniziale è lo 0,5% dell’equity al livello dello stop, con budget simultaneo del 2% e limite del nozionale all’apertura di tre volte l’equity. Lo stop può essere superato da un salto di prezzo. Queste dimensioni e tariffe sono ipotesi di ricerca. [Protocollo congelato](prereg.json) · [Motore](../../lean/annaly/replay.py)
+
+## Cosa cambia se si chiude tutto al primo target
+
+I ticket indicano un primo obiettivo fra 50 e 100 pip. Questo controllo successivo al backtest confronta entrambi gli estremi. Chiude tutta la quantità ancora aperta quando si raggiunge il primo target e applica le istruzioni di gestione esplicite già disponibili. Le 207 istruzioni, le quotazioni, la definizione di pip (0,10 USD/oncia), il conto da 10.000 USD senza apporti e le regole di rischio sono le stesse. Cambiare il momento delle uscite cambia anche il capitale disponibile per gli ingressi successivi.
+
+| Gestione | Trade in utile / chiusi, base | Saldo base USD | Saldo avverso USD |
+|---|---:|---:|---:|
+| Tre obiettivi, modello originario | 44 / 148 | 9.189,34 | 8.905,28 |
+| Intera posizione residua al TP1 da 50 pip | 98 / 152 | 10.692,57 | 10.417,53 |
+| Intera posizione residua al TP1 da 100 pip | 60 / 144 | 9.950,86 | 9.631,78 |
+
+Il risultato positivo con uscita a 50 pip rende plausibile un guadagno di chi ha scelto questa gestione nel periodo. È un controllo retrospettivo sullo stesso campione. Orari effettivi, broker, taglia e uscite del singolo follower rimangono da riconciliare con il suo storico. Il controllo ricalcola i percorsi dai tick e una seconda implementazione contabile riconcilia saldi, operazioni, profit factor, drawdown, commissioni e finanziamento. [Tutti i valori](verifica-tp1.json) · [Codice di replica](../../lean/annaly/tp1_check.py)
 
 ## Saldo e rischio
 

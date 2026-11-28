@@ -1,6 +1,6 @@
 # MULTI-02 · consegne ad Astra Pro
 
-**La prima consegna riguarda il canale Annaly.** Fra il 3 settembre e il 28 novembre 2026, su 207 istruzioni distinte sull’oro, la simulazione base chiude a 9.189,34 USD su 10.000 iniziali. Il rapporto include la verifica dei riepiloghi VIP, le motivazioni dei verdetti sui prezzi e quattro ipotesi autonome. [Annaly, registro e verifiche](../TELEGRAM-ANNALY-01/README.md)
+**La prima consegna riguarda il canale Annaly.** Fra il 3 settembre e il 28 novembre 2026, su 207 istruzioni distinte sull’oro, il conto da 10.000 USD chiude a 9.189,34 USD con uscite su tre target o a 10.692,57 USD chiudendo tutta la quantità residua al primo target da 50 pip, con gli stessi costi base. Il rapporto include la verifica dei riepiloghi VIP, le motivazioni dei verdetti sui prezzi e quattro ipotesi autonome. [Annaly, registro e verifiche](../TELEGRAM-ANNALY-01/README.md)
 
 ## Risultati della ricerca multiasset
 
