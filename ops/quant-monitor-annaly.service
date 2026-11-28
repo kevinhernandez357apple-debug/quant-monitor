@@ -1,0 +1,9 @@
+[Unit]
+Description=Quant Monitor, osservazione privata Annaly
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documenti/ChatGPT/Trade X
+ExecStart="%h/Documenti/ChatGPT/Trade X/.venv/bin/python" -m lean.annaly.watch
+UMask=0077
+TimeoutStartSec=180

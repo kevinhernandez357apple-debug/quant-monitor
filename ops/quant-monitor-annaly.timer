@@ -1,0 +1,10 @@
+[Unit]
+Description=Osservazione passiva dei nuovi segnali Annaly
+
+[Timer]
+OnStartupSec=1min
+OnUnitInactiveSec=3min
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

@@ -1,5 +1,7 @@
 # Quant Monitor
 
+**Nuova consegna ad Astra Pro.** Il replay delle 207 istruzioni distinte di Annaly chiude a 9.189,34 USD da 10.000 iniziali. MULTI-02 comprende 48 proposte, quattro varianti successive, la replica Kraken e il primo esperimento generato dalla ricorrenza autonoma. [Verifica Annaly](risultati/TELEGRAM-ANNALY-01/README.md) · [Risultati MULTI-02 e coda](risultati/MULTI-02/README.md) · [Dashboard delle 52 regole](risultati/MULTI-02/dashboard.html)
+
 **Campagna multiasset per Astra Pro.** 118 configurazioni concluse su sette strumenti. Nella validazione 2023–2025 due regole su ETH chiudono sopra entrambi i PAC, con drawdown superiori al 40%. Il timer ha generato ed eseguito 22 varianti dalle prime 96. [Consegne e risultati](risultati/MULTI-01/README.md) · [Tabella completa](risultati/MULTI-01/confronti.md) · [Dashboard scaricabile](risultati/MULTI-01/dashboard.html) · [Correzione oraria dell’oro](risultati/GOLD-OROLOGI-02/README.md)
 
 **Checkpoint oro 347.** Il checkpoint richiesto comprende 331 configurazioni e 1.986 confronti. Dopo i due lotti misti successivi il totale è **347 configurazioni e 2.082 confronti**. Nel caso base con 500 USD mensili, 77 chiudono sopra il PAC. Nessuna supera l’obiettivo annuale e il limite di drawdown. [Consegne tecniche](CONSEGNE-ASTRA-331.md) · [Manifest 331](risultati/GOLD-331/manifest.json) · [Esiti successivi e decisioni per famiglia](risultati/GOLD-347/README.md)

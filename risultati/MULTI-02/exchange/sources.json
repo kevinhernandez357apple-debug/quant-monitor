@@ -1,0 +1,103 @@
+{
+  "provider_receipt": {
+    "source": "Kraken",
+    "utc": "2026-11-28T15:52:03.766575+00:00",
+    "url_manifest": "https://assets.kraken.com/marketing/institutions/OHLCVT_Full_PARTS_SHA256SUMS.txt",
+    "url_pair": "https://api.kraken.com/0/public/AssetPairs?pair=ETHUSD",
+    "url_recent": "https://api.kraken.com/0/public/OHLC?pair=ETHUSD&interval=1440",
+    "url_fees": "https://www.kraken.com/pro/fees",
+    "crc32_zip_members": {
+      "ETHUSD_1440.csv": "7988bf8f",
+      "ETHUSD_60.csv": "751c5e4a"
+    },
+    "size_parts": [
+      2097152000,
+      2097152000,
+      2097152000,
+      2097152000,
+      1157945626
+    ],
+    "sha256": {
+      "OHLCVT_Full_PARTS_SHA256SUMS.txt": "2b9be0b727fe0ca453ac0a425700e2e77679a8c6146d3302ced7d0416b1db0d3",
+      "ETHUSD_1440.csv": "63f81fbd846bf54f7a55e4ac98e8da42bd419ebbf70227fbf15272add46cec63",
+      "ETHUSD_60.csv": "2d01e67714b628bde75a15eef88013e9f360671d65e01c82f7205c32673d06eb",
+      "assetpairs.json": "3141431112037fe81acc4249c9fb7844c3b5cacdc68247e312764832ecf68d96",
+      "recent.json": "67acd69c199bc7b940967878e3bd7fe4b50a8ce96f226403fec97343a9b7e7be",
+      "fees.html": "b34cdfeb6db90ff6d1cec8c384a79298c78a365ca4b53964f9a3d4e43efdec66"
+    }
+  },
+  "reference_fingerprints": {
+    "ETH": "89526f3b2f8ecc63dbce1c4ca7efcd12000eba2964d12311605d819b2bfe7952",
+    "GLOBAL": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28"
+  },
+  "quality": {
+    "from": "2015-08-07",
+    "archive_until": "2026-09-30",
+    "through": "2026-11-27",
+    "observations": 4125,
+    "dates_without_exchange_trades": [
+      "2015-08-09",
+      "2015-08-10",
+      "2015-09-04",
+      "2015-09-21",
+      "2015-10-10",
+      "2018-01-12"
+    ],
+    "closed_rest_overlap_days": 662,
+    "closed_rest_close_differences": 0,
+    "closed_rest_trade_differences": 0,
+    "additional_rest_days": 58,
+    "hourly_to_daily": [
+      {
+        "utc_date": "2018-01-15",
+        "hours": 24,
+        "four_prices_and_trades_equal": true
+      },
+      {
+        "utc_date": "2018-09-15",
+        "hours": 24,
+        "four_prices_and_trades_equal": true
+      },
+      {
+        "utc_date": "2020-01-15",
+        "hours": 24,
+        "four_prices_and_trades_equal": true
+      },
+      {
+        "utc_date": "2020-09-15",
+        "hours": 24,
+        "four_prices_and_trades_equal": true
+      },
+      {
+        "utc_date": "2023-01-15",
+        "hours": 24,
+        "four_prices_and_trades_equal": true
+      },
+      {
+        "utc_date": "2023-09-15",
+        "hours": 24,
+        "four_prices_and_trades_equal": true
+      },
+      {
+        "utc_date": "2025-01-15",
+        "hours": 24,
+        "four_prices_and_trades_equal": true
+      },
+      {
+        "utc_date": "2025-09-15",
+        "hours": 24,
+        "four_prices_and_trades_equal": true
+      }
+    ],
+    "pair": {
+      "wsname": "ETH/USD",
+      "execution_venue": "international",
+      "pair_decimals": 2,
+      "lot_decimals": 8,
+      "ordermin": "0.002",
+      "costmin": "0.5",
+      "tick_size": "0.01"
+    }
+  },
+  "rule_prereg_sha256": "a2ad02e0f6ff6ac909e10b04f05fc9e19e5c1b78e459f59a40641e7580d0eeb0"
+}

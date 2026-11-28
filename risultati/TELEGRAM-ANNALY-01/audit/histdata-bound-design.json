@@ -1,0 +1,5 @@
+{
+  "registered_utc": "2026-11-28T16:12:53.305429+00:00",
+  "status": "Supplementary after initial strict local tick replay and mirror checks.",
+  "test": "Use optimistic range bound even when minute contains small out-of-order ticks on HistData. Require clock checks on all hours, every enclosing UTC minute with positive, uncrossed quotes, no backward jump >1s or across a minute in the enclosing minutes. Compute highest bid or lowest ask across whole minutes, best published zone edge, no cost or latency. This certifies an impossible number if ceiling falls short; does not certify fills or trade sequence."
+}

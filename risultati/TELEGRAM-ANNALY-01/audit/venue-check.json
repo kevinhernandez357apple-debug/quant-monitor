@@ -1,0 +1,49 @@
+{
+  "conditional_selection": "All contradicted numerical assertions from the primary Exness replay only. No inference about rate of agreement for other assertions.",
+  "selected": 14,
+  "unique_hours": 22,
+  "clock_accepted_hours": 18,
+  "histdata_raw_order_or_crossing_affected_hours": 14,
+  "histdata_ticks_counted_per_eligible_claim_window": 7302,
+  "histdata_verdicts": {
+    "contradicted": 2,
+    "unverifiable_clock_or_nonmonotone": 12
+  },
+  "histdata_optimistic_minute_bound": {
+    "contradicted_by_optimistic_bound": 10,
+    "clock_or_malformed": 4
+  },
+  "dukascopy_mirror_minute_bound": {
+    "contradicted_by_optimistic_bound": 8,
+    "missing_minutes": 6
+  },
+  "corroborated_on_any_secondary_check": 11,
+  "intersection": {
+    "contradicted / contradicted_by_optimistic_bound / contradicted_by_optimistic_bound": 2,
+    "unverifiable_clock_or_nonmonotone / contradicted_by_optimistic_bound / contradicted_by_optimistic_bound": 5,
+    "unverifiable_clock_or_nonmonotone / contradicted_by_optimistic_bound / clock_or_malformed": 1,
+    "unverifiable_clock_or_nonmonotone / missing_minutes / contradicted_by_optimistic_bound": 3,
+    "unverifiable_clock_or_nonmonotone / missing_minutes / clock_or_malformed": 3
+  },
+  "histdata_sha256": {
+    "202610": "feb3b05031db23ec7c9eea706cd050e32656b5771ba01fe734c39ce2a95285e1",
+    "202609": "d8f7afb9adede3ed701f258385bd433cbb63e892bb50777e86803ba6e3142b88",
+    "202611": "34cfc9f2412e88ba345692077e952b4c34f17a011af0eb7b2fbac34165ec075f"
+  },
+  "dukascopy_mirror_sha256": {
+    "2026_09_bid": "09cc828da25ee817719c3fb5b3be22058f62d6f7b991ca00f7102a381953e325",
+    "2026_09_ask": "697c9079a8ed80eb2716604f27900e4352206db0a62847510530efdcfaf3645d",
+    "2026_10_bid": "05cdf7ebea1932a6a4748ed47ad74fe2de0023bb11f9b835c38bba424358dd7d",
+    "2026_10_ask": "43d37686754e87fd343d14012832fd476b47551d390a15520fb62963f2ff74c0"
+  },
+  "mirror_revision": "9d19afba6e1a1c2f9c4fbe85cb2fcf2778584dc7",
+  "minute_parity": {
+    "common_minutes": 720,
+    "all_8_bid_ask_prices_equal": 707
+  },
+  "official_direct": {
+    "status": "HTTP 429 on first relevant hourly BI5 via HTTPS and HTTP on datafeed.dukascopy.com. No new official hourly BI5 obtained. Remaining hourly downloads not requested after the rate-limit response.",
+    "official_tick_hours_obtained": 0
+  },
+  "method": "Alternative tick replay from HistData with UK seasonal adjustment, explicit clock and malformed-data gates. Minute bars come from independent download of a non-official Dukascopy mirror. Bounds use complete rounded minutes and the best entry-zone edge. Same underlying quotes may appear in HistData and the mirror, so the latter are not two further independences."
+}

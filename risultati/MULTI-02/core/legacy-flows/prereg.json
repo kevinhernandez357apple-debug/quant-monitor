@@ -1,0 +1,396 @@
+{
+  "configs": [
+    {
+      "id": "GLOBAL-sma-1"
+    },
+    {
+      "id": "SP500-sma-1"
+    },
+    {
+      "id": "NASDAQ100-sma-1"
+    },
+    {
+      "id": "BTC-sma-1"
+    },
+    {
+      "id": "ETH-sma-1"
+    },
+    {
+      "id": "GOLD_ETC-sma-1"
+    },
+    {
+      "id": "EURUSD-sma-1"
+    },
+    {
+      "id": "GLOBAL-sma-2"
+    },
+    {
+      "id": "SP500-sma-2"
+    },
+    {
+      "id": "NASDAQ100-sma-2"
+    },
+    {
+      "id": "BTC-sma-2"
+    },
+    {
+      "id": "ETH-sma-2"
+    },
+    {
+      "id": "GOLD_ETC-sma-2"
+    },
+    {
+      "id": "EURUSD-sma-2"
+    },
+    {
+      "id": "GLOBAL-momentum-1"
+    },
+    {
+      "id": "SP500-momentum-1"
+    },
+    {
+      "id": "NASDAQ100-momentum-1"
+    },
+    {
+      "id": "BTC-momentum-1"
+    },
+    {
+      "id": "ETH-momentum-1"
+    },
+    {
+      "id": "GOLD_ETC-momentum-1"
+    },
+    {
+      "id": "EURUSD-momentum-1"
+    },
+    {
+      "id": "GLOBAL-momentum-2"
+    },
+    {
+      "id": "SP500-momentum-2"
+    },
+    {
+      "id": "NASDAQ100-momentum-2"
+    },
+    {
+      "id": "BTC-momentum-2"
+    },
+    {
+      "id": "ETH-momentum-2"
+    },
+    {
+      "id": "GOLD_ETC-momentum-2"
+    },
+    {
+      "id": "EURUSD-momentum-2"
+    },
+    {
+      "id": "GLOBAL-breakout-1"
+    },
+    {
+      "id": "SP500-breakout-1"
+    },
+    {
+      "id": "NASDAQ100-breakout-1"
+    },
+    {
+      "id": "BTC-breakout-1"
+    },
+    {
+      "id": "ETH-breakout-1"
+    },
+    {
+      "id": "GOLD_ETC-breakout-1"
+    },
+    {
+      "id": "EURUSD-breakout-1"
+    },
+    {
+      "id": "GLOBAL-breakout-2"
+    },
+    {
+      "id": "SP500-breakout-2"
+    },
+    {
+      "id": "NASDAQ100-breakout-2"
+    },
+    {
+      "id": "BTC-breakout-2"
+    },
+    {
+      "id": "ETH-breakout-2"
+    },
+    {
+      "id": "GOLD_ETC-breakout-2"
+    },
+    {
+      "id": "EURUSD-breakout-2"
+    },
+    {
+      "id": "GLOBAL-reversion-1"
+    },
+    {
+      "id": "SP500-reversion-1"
+    },
+    {
+      "id": "NASDAQ100-reversion-1"
+    },
+    {
+      "id": "BTC-reversion-1"
+    },
+    {
+      "id": "ETH-reversion-1"
+    },
+    {
+      "id": "GOLD_ETC-reversion-1"
+    },
+    {
+      "id": "EURUSD-reversion-1"
+    },
+    {
+      "id": "GLOBAL-reversion-2"
+    },
+    {
+      "id": "SP500-reversion-2"
+    },
+    {
+      "id": "NASDAQ100-reversion-2"
+    },
+    {
+      "id": "BTC-reversion-2"
+    },
+    {
+      "id": "ETH-reversion-2"
+    },
+    {
+      "id": "GOLD_ETC-reversion-2"
+    },
+    {
+      "id": "EURUSD-reversion-2"
+    },
+    {
+      "id": "GLOBAL-vol_budget-1"
+    },
+    {
+      "id": "SP500-vol_budget-1"
+    },
+    {
+      "id": "NASDAQ100-vol_budget-1"
+    },
+    {
+      "id": "BTC-vol_budget-1"
+    },
+    {
+      "id": "ETH-vol_budget-1"
+    },
+    {
+      "id": "GOLD_ETC-vol_budget-1"
+    },
+    {
+      "id": "EURUSD-vol_budget-1"
+    },
+    {
+      "id": "GLOBAL-vol_budget-2"
+    },
+    {
+      "id": "SP500-vol_budget-2"
+    },
+    {
+      "id": "NASDAQ100-vol_budget-2"
+    },
+    {
+      "id": "BTC-vol_budget-2"
+    },
+    {
+      "id": "ETH-vol_budget-2"
+    },
+    {
+      "id": "GOLD_ETC-vol_budget-2"
+    },
+    {
+      "id": "EURUSD-vol_budget-2"
+    },
+    {
+      "id": "GLOBAL-ema_cross-1"
+    },
+    {
+      "id": "SP500-ema_cross-1"
+    },
+    {
+      "id": "NASDAQ100-ema_cross-1"
+    },
+    {
+      "id": "BTC-ema_cross-1"
+    },
+    {
+      "id": "ETH-ema_cross-1"
+    },
+    {
+      "id": "GOLD_ETC-ema_cross-1"
+    },
+    {
+      "id": "EURUSD-ema_cross-1"
+    },
+    {
+      "id": "GLOBAL-ema_cross-2"
+    },
+    {
+      "id": "SP500-ema_cross-2"
+    },
+    {
+      "id": "NASDAQ100-ema_cross-2"
+    },
+    {
+      "id": "BTC-ema_cross-2"
+    },
+    {
+      "id": "ETH-ema_cross-2"
+    },
+    {
+      "id": "GOLD_ETC-ema_cross-2"
+    },
+    {
+      "id": "EURUSD-ema_cross-2"
+    },
+    {
+      "id": "GLOBAL-drawdown-1"
+    },
+    {
+      "id": "SP500-drawdown-1"
+    },
+    {
+      "id": "NASDAQ100-drawdown-1"
+    },
+    {
+      "id": "BTC-drawdown-1"
+    },
+    {
+      "id": "ETH-drawdown-1"
+    },
+    {
+      "id": "GOLD_ETC-drawdown-1"
+    },
+    {
+      "id": "EURUSD-drawdown-1"
+    },
+    {
+      "id": "GLOBAL-consensus-1"
+    },
+    {
+      "id": "SP500-consensus-1"
+    },
+    {
+      "id": "NASDAQ100-consensus-1"
+    },
+    {
+      "id": "BTC-consensus-1"
+    },
+    {
+      "id": "ETH-consensus-1"
+    },
+    {
+      "id": "M09-turnover-BTC-sma-1"
+    },
+    {
+      "id": "M09-risk-ETH-sma-2"
+    },
+    {
+      "id": "M10-turnover-ETH-momentum-1"
+    },
+    {
+      "id": "M10-risk-BTC-momentum-1"
+    },
+    {
+      "id": "M11-turnover-ETH-breakout-1"
+    },
+    {
+      "id": "M11-risk-ETH-momentum-2"
+    },
+    {
+      "id": "M12-turnover-BTC-reversion-1"
+    },
+    {
+      "id": "M12-risk-ETH-reversion-1"
+    },
+    {
+      "id": "M13-turnover-BTC-reversion-2"
+    },
+    {
+      "id": "M13-risk-ETH-reversion-2"
+    },
+    {
+      "id": "M14-turnover-ETH-vol_budget-2"
+    },
+    {
+      "id": "M14-risk-BTC-vol_budget-2"
+    },
+    {
+      "id": "M15-turnover-ETH-ema_cross-1"
+    },
+    {
+      "id": "M15-risk-BTC-ema_cross-2"
+    },
+    {
+      "id": "M16-turnover-ETH-consensus-1"
+    },
+    {
+      "id": "M16-risk-BTC-consensus-1"
+    },
+    {
+      "id": "M17-risk-M09-turnover-BTC-sma-1"
+    },
+    {
+      "id": "M18-risk-M10-turnover-ETH-momentum-1"
+    },
+    {
+      "id": "M20-turnover-M12-risk-ETH-reversion-1"
+    },
+    {
+      "id": "M20-risk-M12-turnover-BTC-reversion-1"
+    },
+    {
+      "id": "M21-turnover-M13-risk-ETH-reversion-2"
+    },
+    {
+      "id": "M23-risk-M15-turnover-ETH-ema_cross-1"
+    }
+  ],
+  "protocol": {
+    "objective": "Replay original 118 exact targets, native bars, account windows and fee models with 10000 USD initial, zero or 500 per month. Reconcile 500 arm to all existing 118 results. Annual TWR, annualized TWR and ACT/365 XIRR with end-of-day liquidation.",
+    "prior_batches": {
+      "001.json": "be1d85b56673b8c0c2c15022a18606ca9091fb9fa240a015170dea95ae3f7f61",
+      "002.json": "fd65713d785952113d12805f7d8f8025279f9c5c9bfa32a74eeb9ecc5f3b77b4",
+      "003.json": "4fe3c119000af73c472e5067d3135132d9ca4c440bcf318a81bb48e99ccc0a31",
+      "004.json": "6a55f27d1e5c545f3c8f5af051f11277e7075f5e8895309be8e8c6d3f2cfbd7d",
+      "005.json": "22554ec0e8d6c8938aad623ec00f5059a2f559cf03f2be90883615f61314ecdd",
+      "006.json": "83e935e5102e062a54c58c3eb400b5efb615439fbc08f7c71f656784e80c747a",
+      "007.json": "6fdd93bc1726dfeff97106386ff1a2aaf7490ce12b31f8f0b4d115d04b6b9c57",
+      "008.json": "20118d5e3d092945f506f659063efc5298c71d3db53268ef1f27dbcdcc44938d",
+      "009.json": "46e058178efeea68b742cbcee640e911820870ca39a079c37d9ec243bd34e6f0",
+      "010.json": "db27b7411b50dc0eeeecc57b314514a36b2257409a1bec61ec650ae1fc96227f",
+      "011.json": "d64c5a5b3d252da7d0fd3f7da2485730ad17bdcc979268d50f832540fe3434bc",
+      "012.json": "9e87d3af34c589c7d682b3413029dae7651c16ff2200446b071391e534fdf954",
+      "013.json": "d9d33b05318dacf8c000a40f926b73353238c6aafc8310aba101cebbb4920756",
+      "014.json": "5d83422bc0b262de176f7884c353d295235365a9bd93f0a251a95018e012a374",
+      "015.json": "c9a1a21d2d08d28d49dc0addafe89e0cf648c06fdd540d5d981cb42b44453350",
+      "016.json": "18bf9c6cd0c57d005de390988493fc8a04c53601029b52816418018004674909",
+      "017.json": "f21d59d8b5f88ed57cbb1f0378a407e84ae88573be450bbcaa3cbe275f29a290",
+      "018.json": "61d1e405d5b27fe1091839e5c3e5da46c9db78e9dbfd8788ffa588a6706a5763",
+      "020.json": "993e874630ea8e49bd2de24ef4072d77d9567e3fea6a4f1e649c967043c4b1ec",
+      "021.json": "0022a4cfed5666e6b4fff73cda2d89a2fa8148d84b30cd823fd96eb35b412370",
+      "023.json": "a65a1b81bb0dabf6aeed31de80d96eec09d9369a9676e2d63a146ad8a1a49f20"
+    },
+    "data_sha256": {
+      "GLOBAL": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28",
+      "SP500": "416d9d957cde691a87de1bdf9320c07fbf71435354bc7548213ec9cb5c9b4c5f",
+      "NASDAQ100": "52794bf1dda0723c30ac885f6cb253ba1e8dbd79476fad39bdf900621b8818a8",
+      "BTC": "affe41c6eab1d28998b66fc3a3f0c0102c41be61640cdd374c0ebb4e25647e34",
+      "ETH": "89526f3b2f8ecc63dbce1c4ca7efcd12000eba2964d12311605d819b2bfe7952",
+      "GOLD_ETC": "c2f6da482f4d80d9dafd8d3d1288257a6e43e562afc00cc739c2e64250826ab1",
+      "EURUSD": "6a5ef32ca4556827ae8d27532cb65521b4352cc238aabbd4a706d4a1d988d419"
+    }
+  },
+  "extra": {},
+  "registered_utc": "2026-11-28T15:55:29.138945+00:00",
+  "sha256": "c4d63805e4d3992dc5ae0a7d58a28975ef408e873b8675c92b7e807cdab577e4"
+}

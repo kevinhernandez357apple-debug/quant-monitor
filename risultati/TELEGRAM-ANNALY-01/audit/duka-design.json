@@ -1,0 +1,6 @@
+{
+  "frozen_utc": "2026-11-28T16:09:22.614434+00:00",
+  "population": "Every assertion contradicted on Exness in the deduplicated study. Targeted agreement check, no prediction of concordance in the full population.",
+  "feed": "Dukascopy Bank direct XAUUSD hourly .bi5. Parse >IIIff, first int ms within UTC hour, quoted ask and bid divided by 1000 as tested in the existing GOLD clock study. Fetch every hour spanning original actionable time to the individual assertion. No substitution for missing source or gaps >15 minutes.",
+  "check": "Same rules, real Dukascopy bid/ask, 5s latency, same slippage and pips. Also compare best attainable direction from most favorable published entry-zone boundary with the claim. Publish aggregate coverage, disagreement and per-feed results only."
+}

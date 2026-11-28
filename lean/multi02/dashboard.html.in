@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MULTI-02 · Strategie e PAC</title>
+<style>
+:root{color-scheme:light;--ink:#172d39;--muted:#465d69;--rule:#c4d2d2;--positive:#006149;--negative:#873b2b}*{box-sizing:border-box}
+body{margin:0;background:#f5f7f4;color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible Next",Arial,sans-serif}
+main{max-width:1560px;margin:auto;padding:24px clamp(13px,4vw,64px) 64px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #97a7a6;padding:8px 0 15px;gap:12px;flex-wrap:wrap}
+nav{display:flex;flex-wrap:wrap;gap:10px 24px}a{color:#00574a;text-underline-offset:.18em}a:focus-visible,select:focus-visible{outline:3px solid #5c63c8;outline-offset:2px}
+h1{font:clamp(2.1rem,4vw,3.5rem)/1.06 Georgia,serif;margin:28px 0 8px;letter-spacing:-.028em}h2{font:1.55rem Georgia,serif;margin:0 0 6px}
+p{margin:5px 0 15px;color:var(--muted);max-width:92ch}
+fieldset{display:flex;align-items:end;flex-wrap:wrap;gap:10px 16px;border:0;padding:0;margin:22px 0}
+label{display:grid;font-size:.86rem;font-weight:600;gap:3px}select{font:inherit;font-weight:normal;background:#fff;color:var(--ink);border:1px solid #879d9b;border-radius:4px;min-height:40px;padding:6px 20px 6px 8px}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:1px;margin:18px 0 24px;border:1px solid var(--rule);background:var(--rule)}
+.summary div{background:white;padding:11px 16px;color:var(--muted);font-size:.85rem}.summary strong{display:block;color:var(--ink);font-size:1.65rem}
+.scroll{overflow:auto;max-height:62vh;background:white;border:1px solid var(--rule)}table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+th,td{border-bottom:1px solid #dbe2df;padding:8px 12px;text-align:right}th{position:sticky;top:0;background:#e7eeea;font-size:.8rem}
+td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}tbody tr:nth-child(even){background:#f8faf8}.gain{color:var(--positive)}.loss{color:var(--negative)}
+.small{font-size:.88rem}.empty{padding:16px 0}@media(max-width:640px){main{padding:12px 10px 30px}header{display:grid}fieldset{gap:8px}.summary{grid-template-columns:1fr 1fr}}
+</style></head><body><main>
+<header><strong>Quant Monitor · MULTI-02</strong><nav aria-label="Dossier"><a href="core/README.md">Dossier multiasset</a><a href="exchange/README.md">Verifica ETH su exchange</a><a href="../TELEGRAM-ANNALY-01/ipotesi/README.md">Studio del canale Telegram</a></nav></header>
+<h1>Strategie e piani di accumulo</h1>
+<p>Gennaio 2023 – dicembre 2025. Ogni conto parte da 10.000 USD. Confronta il saldo netto di liquidazione con il PAC degli stessi strumenti, con VT e con il paniere fisso 50% VT, 30% SPY e 20% QQQ.</p>
+<form id="filters"><fieldset aria-label="Seleziona scenario e regole">
+<label>Apporto mensile<select id="flow"><option value="500">500 USD</option><option value="0">0 USD</option></select></label>
+<label>Costi<select id="cost"><option value="base">Base</option><option value="stress">Avversi</option></select></label>
+<label>Esposizione<select id="kind"><option value="">Tutte</option><option value="single">Strumento singolo</option><option value="basket">Portafoglio condiviso</option></select></label>
+<label>Strumento incluso<select id="asset"><option value="">Tutti</option></select></label>
+<label>Risultato<select id="gate"><option value="">Tutte le regole</option><option value="both">Saldo sopra entrambi i PAC</option><option value="annual">Ogni anno e DD ≤35%</option></select></label>
+<label>Ordina per<select id="order"><option value="batch">Lotto e regola</option><option value="own">Eccesso sul PAC proprio</option><option value="global">Eccesso su VT</option><option value="dd">Drawdown crescente</option></select></label>
+</fieldset></form>
+<div class="summary" aria-live="polite"><div>Regole visualizzate<strong id="count"></strong></div><div>Saldo sopra entrambi i PAC<strong id="both"></strong></div><div>Ogni anno e drawdown ≤35%<strong id="passed"></strong></div></div>
+<h2>Confronto dei risultati</h2>
+<p class="small">Gli scarti Δ sono in USD, al netto dei costi. La colonna «Anni vinti» conta gli anni solari con rendimento superiore a entrambi i PAC. I versamenti iniziano dal secondo mese.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Risultati scorrevoli"><table><thead><tr>
+<th scope="col">Regola</th><th scope="col">Strumenti</th><th scope="col">Lotto</th><th scope="col">Saldo USD</th><th scope="col">Δ PAC proprio</th><th scope="col">Δ VT</th><th scope="col">Δ paniere fisso</th><th scope="col">TWR annuo</th><th scope="col">XIRR</th><th scope="col">Drawdown</th><th scope="col">Anni vinti / 3</th>
+</tr></thead><tbody id="results"></tbody></table></div>
+<p id="empty" class="empty" hidden>Nessuna regola soddisfa questi filtri.</p>
+<p class="small">Per i portafogli il PAC proprio distribuisce ogni apporto in parti uguali tra le componenti. Le 48 configurazioni iniziali e le 4 varianti trimestrali usano gli stessi dati storici. I risultati completi per ciascun anno sono nelle tabelle <a href="core/confronti-0.md">senza nuovi apporti</a> e <a href="core/confronti-500.md">con apporti da 500 USD</a>.</p>
+<noscript>Per consultare i risultati senza JavaScript apri le due tabelle per apporto mensile.</noscript></main>
+<script id="dataset" type="application/json">/*STRATEGY_ROWS*/</script>
+<script>
+"use strict";
+const configs=JSON.parse(document.getElementById("dataset").textContent);
+const el=id=>document.getElementById(id);
+const names={GLOBAL:"VT",SP500:"SPY",NASDAQ100:"QQQ",GOLD_ETC:"Xetra-Gold",BTC:"BTC",ETH:"ETH",EURUSD:"EUR/USD"};
+const number=new Intl.NumberFormat("it-IT",{minimumFractionDigits:2,maximumFractionDigits:2});
+const percent=new Intl.NumberFormat("it-IT",{style:"percent",minimumFractionDigits:2,maximumFractionDigits:2});
+for(const asset of [...new Set(configs.flatMap(r=>r.assets))].sort()){
+  el("asset").add(new Option(names[asset] || asset,asset));
+}
+function display(){
+  const profile=el("cost").value+"-"+el("flow").value;
+  let rows=configs.filter(r=>(!el("kind").value || r.kind===el("kind").value)
+                     && (!el("asset").value || r.assets.includes(el("asset").value)));
+  const gate=el("gate").value;
+  rows=rows.filter(r=>!gate || (gate==="both"?r.cases[profile].beats_both:r.cases[profile].pass));
+  const order=el("order").value;
+  rows.sort((a,b)=>{
+    if(order==="dd")return a.cases[profile].dd-b.cases[profile].dd;
+    if(order==="own" || order==="global")return b.cases[profile].deltas[order]-a.cases[profile].deltas[order];
+    return a.batch-b.batch || a.id.localeCompare(b.id);
+  });
+  const fragment=document.createDocumentFragment();
+  for(const r of rows){
+    const s=r.cases[profile],tr=document.createElement("tr");
+    function cell(value,style){const td=document.createElement("td");td.textContent=value;if(style)td.className=style;tr.append(td);}
+    cell(r.id);cell(r.assets.map(a=>names[a] || a).join(" · "));cell(r.batch);cell(number.format(s.end_nav));
+    for(const k of ["own","global","fixed"]){
+      const value=s.deltas[k];
+      cell((value>0?"+":"")+number.format(value),value>0?"gain":value<0?"loss":"");
+    }
+    cell(percent.format(s.twr_cagr));cell(percent.format(s.xirr));cell(percent.format(s.dd));cell(s.years_won.length+" / 3");
+    fragment.append(tr);
+  }
+  el("results").replaceChildren(fragment);el("empty").hidden=rows.length>0;
+  el("count").textContent=rows.length+" / "+configs.length;
+  el("both").textContent=rows.filter(r=>r.cases[profile].beats_both).length;
+  el("passed").textContent=rows.filter(r=>r.cases[profile].pass).length;
+}
+document.getElementById("filters").addEventListener("change",display);display();
+</script></body></html>

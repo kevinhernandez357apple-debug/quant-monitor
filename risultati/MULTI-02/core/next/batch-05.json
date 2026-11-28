@@ -1,0 +1,228 @@
+{
+  "configs": [
+    {
+      "id": "equity_crypto-invvol-quarterly",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "BTC",
+        "ETH"
+      ],
+      "method": "invvol",
+      "params": {
+        "interval_months": 3
+      },
+      "sources": [
+        "invvol"
+      ],
+      "category": "adaptive execution variant",
+      "parent": "equity_crypto-invvol",
+      "batch": 5
+    },
+    {
+      "id": "equity_crypto-rotation-quarterly",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "BTC",
+        "ETH"
+      ],
+      "method": "rotation",
+      "params": {
+        "interval_months": 3
+      },
+      "sources": [
+        "rotation"
+      ],
+      "category": "adaptive execution variant",
+      "parent": "equity_crypto-rotation",
+      "batch": 5
+    },
+    {
+      "id": "equity_crypto-cross_reversal-quarterly",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "BTC",
+        "ETH"
+      ],
+      "method": "cross_reversal",
+      "params": {
+        "interval_months": 3
+      },
+      "sources": [
+        "cross_reversal"
+      ],
+      "category": "adaptive execution variant",
+      "parent": "equity_crypto-cross_reversal",
+      "batch": 5
+    },
+    {
+      "id": "equity_crypto-combination-quarterly",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "BTC",
+        "ETH"
+      ],
+      "method": "combination",
+      "params": {
+        "interval_months": 3
+      },
+      "sources": [
+        "combination"
+      ],
+      "category": "adaptive execution variant",
+      "parent": "equity_crypto-combination",
+      "batch": 5
+    }
+  ],
+  "protocol": {
+    "study": "MULTI-02",
+    "sources": {
+      "trend": {
+        "reference": "Carver, Advanced Futures Trading Strategies (2023), strategy five",
+        "original": "Slow long-only filter following a positive trend.",
+        "adaptation": "EMA 16/64 or SMA 20/100 of native closes, next native close. No leverage. SMA change is a control, not a novel family."
+      },
+      "confirmation": {
+        "reference": "Carver (2023), strategy five; MULTI-01/prereg/after-007.json",
+        "original": "Long-only trend filtering; MULTI-01 added confirmation to limit churn.",
+        "adaptation": "ETH 16/64 needs three consecutive native signals to accept a new state. Exact parent kept."
+      },
+      "risk": {
+        "reference": "Moreira and Muir, Volatility Managed Portfolios, section 2 'Volatility Managed Factors', https://www.nber.org/papers/w22208",
+        "original": "Rescale risk by inverse lagged realized variance.",
+        "adaptation": "Use fixed 100%, a fixed 65% cap, or a 15% annual risk budget on 63 native past log returns, inverse standard deviation, capped at 100%, five discrete steps. Direction identical in all three. Native annualizers 365.25 crypto, 252 otherwise."
+      },
+      "reversal": {
+        "reference": "Chan, Algorithmic Trading (2013), chapter 3 Implementing Mean Reversion Strategies; Carver (2023), strategy twenty-six",
+        "original": "Enter on sizeable deviations from a moving reference and exit on normalization.",
+        "adaptation": "Long-only daily close below previous 20-observation mean minus 1.75 sample SD; exit at mean. Native next-close entry and exit, no short."
+      },
+      "rotation": {
+        "reference": "Asness, Moskowitz & Pedersen, Value and Momentum Everywhere (2013), section I.B Momentum Measures, https://w4.stern.nyu.edu/facdir/lpederse/papers/ValMomEverywhere.pdf",
+        "original": "Cross-sectional ranking by trailing 12-month return, skipping the last month.",
+        "adaptation": "Rank real investable lines on last common information as of 28 and 364 calendar days before month start; hold the top half (ceiling) in equal weights, tie broken by identifier. No short."
+      },
+      "invvol": {
+        "reference": "Carver (2023), strategies four/five; Moreira & Muir, section 2",
+        "original": "Equalization of instrument risk and scaling exposure with lagged realized risk.",
+        "adaptation": "Inverse volatility of 26 completed weekly log returns, same week endpoints across clocks, normalized sum one, volatility floor 1% annualized. No covariance claimed."
+      },
+      "combination": {
+        "reference": "Carver (2023), strategy nine Multiple trend following rules; Asness et al. section I.B",
+        "original": "Combine trend signals or rank by past performance.",
+        "adaptation": "Top half by relative 12-to-1 momentum, invest selected risk sleeves only if last price exceeds native SMA100. Normalize inverse vol across selected names before applying trend gates; closed sleeves held in cash."
+      },
+      "cross_reversal": {
+        "reference": "Chan (2013), chapters 3 and 4 (Mean Reversion of Stocks and ETFs), cross-sectional mean reversion",
+        "original": "Allocate on relative short-horizon price weakness with attention to transaction costs.",
+        "adaptation": "Monthly buy lower half of trailing 28-calendar-day performers only when their return is negative; equal sleeves, remainder cash; common-account execution."
+      }
+    },
+    "fees": {
+      "base": {
+        "GLOBAL": [
+          3,
+          1
+        ],
+        "SP500": [
+          2,
+          1
+        ],
+        "NASDAQ100": [
+          3,
+          1
+        ],
+        "GOLD_ETC": [
+          8,
+          4
+        ],
+        "BTC": [
+          85,
+          0
+        ],
+        "ETH": [
+          85,
+          0
+        ],
+        "EURUSD": [
+          1,
+          2
+        ]
+      },
+      "stress": {
+        "GLOBAL": [
+          6,
+          2
+        ],
+        "SP500": [
+          4,
+          2
+        ],
+        "NASDAQ100": [
+          6,
+          2
+        ],
+        "GOLD_ETC": [
+          16,
+          8
+        ],
+        "BTC": [
+          125,
+          0
+        ],
+        "ETH": [
+          125,
+          0
+        ],
+        "EURUSD": [
+          2,
+          4
+        ]
+      }
+    },
+    "holding_cost_apr": {
+      "GOLD_ETC": {
+        "base": 0.0036,
+        "stress": 0.0036
+      }
+    },
+    "fx_long_daily_drag_apr": {
+      "base": 0.0,
+      "stress": 0.02
+    },
+    "flow_usd": [
+      0,
+      500
+    ],
+    "initial_usd": 10000,
+    "cost_labels": [
+      "base",
+      "stress"
+    ],
+    "fixed_passive_basket": {
+      "GLOBAL": 0.5,
+      "SP500": 0.3,
+      "NASDAQ100": 0.2
+    },
+    "benchmarks": "Single asset PAC or equal recurring USD contributions across investable portfolio sleeves; global VT PAC; fixed equity basket with no sales. Same initial capital and external flows. For native years before comparable benchmarks, emit missing benchmarks explicitly.",
+    "windows": "Common restarted Jan 2023-Dec 2025. Development 2019-22 or 2022 for ETC. Extended matched from first full calendar year with native warm-up 252 closes and sufficient data for all benchmark lines and 364 calendar days for portfolio signals; optionally separate pre-2019 restarted to Dec 2018. Native-only history from first usable full year even before VT inception. Expanded histories are exploratory, include previously observed years.",
+    "causality": "Single assets reuse MULTI-01 next native close. Monthly portfolios form targets at prior end of calendar month, before today's marks. Weights use prior history, weekly as-of marks for vol. Sell lagged quantities first at next own native marks. Once all sale proceeds are known, buy with fixed budgets from next calendar day. With no sales use already available cash. No purchase can use later same-day sale proceeds. Rebalance quarterly only in follow-ups.",
+    "account": "Fractional holdings, unlevered USD bank; first calendar day of every month from month two credits all accounts, cash pays zero. Fixed per-order and proportional fees on both sides, prorated annual custody 4GLD and adverse EUR drag. Every daily liquidation NAV includes estimated exit cost. ETFs total return and cryptocurrency reference daily marks are proxies.",
+    "metric": "Annual and annualized TWR plus terminal NAV and dated XIRR (ACT/365, deposit start of day, final liquidation close; end-exclusive next midnight). Positive terminal excess over own and global PAC, positive annual TWR excess every complete year, daily unitized DD <=35%. Third fixed-basket excess reported separately.",
+    "continuation": "After each initial tranche rank its four pooled rules by train base-500 absolute execution fees; choose the largest, tie by id. Preregister and run its quarterly version as a new paired friction hypothesis. Continue that direction only if both train tariffs cut fees >=20%, keep annualized TWR within 1 pp and DD within +3 pp vs parent, at 500. Select no future test window. All prior viewed history remains exploratory.",
+    "data_version": "Frozen MULTI-01 seven-asset daily SHA-256 on read. End date 2025-12-31 for core; no prospective observations are consumed. Pre-2019 economic evaluation capital resets, no leverage, pre-selected surviving lines."
+  },
+  "extra": {
+    "source_plans": [
+      "08691a352000cf97f3bf95690d235a4d1d1781fdf88456235ffc67b9afdf6012",
+      "cca93759a5c46bb4914ca0bafb74b2676b0f1eb45ed3c764b7af431cefa06615",
+      "e4224c7d89a31174cc9952737e5357bb395e756c6770755e8955c9792163fdd9",
+      "5629e943a4c8b6b2b4866cfca05a4dd7c318dbf9942457bc232353516c549e07"
+    ]
+  },
+  "registered_utc": "2026-11-28T15:55:57.041101+00:00",
+  "sha256": "37bc913ae9d114cbc6e6dd2249729ef515b84a0ab3a06dcc06c04524393be28b"
+}

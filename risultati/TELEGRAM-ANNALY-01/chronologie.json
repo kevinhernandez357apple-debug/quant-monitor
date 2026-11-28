@@ -1,0 +1,13 @@
+{
+  "tickets": 207,
+  "originals_captured_by_signal_time": 0,
+  "ticket_posts": 212,
+  "source_post_edits": 84,
+  "linked_claims_whose_parent_was_observed_by_declaration": 0,
+  "explicit_target_revisions": {
+    "level_not_yet_reached": 1,
+    "no_model_position_at_revision": 1
+  },
+  "standalone_update_claims": 325,
+  "reading": "Test only concerns explicit revised target prices; an earlier touch is marked solely on the independently observed quote side. The initial unobserved version of an edited post is unknown."
+}

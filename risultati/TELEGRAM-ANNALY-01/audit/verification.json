@@ -1,0 +1,66 @@
+{
+  "dataset": "Exness XAUUSD CSV: monthly September and October 2026, independently dated daily archives in November.",
+  "selection": "First two eligible tickets in each UTC publication month, selected by publication and internal sequence before observing path outcomes.",
+  "sample_by_month": {
+    "2026-09": 2,
+    "2026-10": 2,
+    "2026-11": 2
+  },
+  "coverage": {
+    "windows": 6,
+    "rows_including_overlapping_windows": 6945573,
+    "windows_identical_to_binary": 6
+  },
+  "comparison": {
+    "base": {
+      "sample_claim_mismatches": 0,
+      "sample_claims": 6,
+      "tickets": 6,
+      "entry_observed": 6,
+      "exit_components": 11,
+      "state_mismatches": 0,
+      "gap_mismatches": 0,
+      "uncertain_management_mismatches": 0,
+      "entry_mismatches": 0,
+      "entry_price_mismatches": 0,
+      "tickets_with_exit_mismatches": 0
+    },
+    "adverse": {
+      "tickets": 6,
+      "entry_observed": 6,
+      "exit_components": 11,
+      "state_mismatches": 0,
+      "gap_mismatches": 0,
+      "uncertain_management_mismatches": 0,
+      "entry_mismatches": 0,
+      "entry_price_mismatches": 0,
+      "tickets_with_exit_mismatches": 0
+    }
+  },
+  "sample_claims_verdicts": {
+    "unverifiable": 6
+  },
+  "passive_control": {
+    "base": {
+      "0": {
+        "ending_usd": 8218.5156,
+        "delta_to_engine_usd": 0.0
+      },
+      "500": {
+        "ending_usd": 9218.5156,
+        "delta_to_engine_usd": 0.0
+      }
+    },
+    "adverse": {
+      "0": {
+        "ending_usd": 8159.8168,
+        "delta_to_engine_usd": 0.0
+      },
+      "500": {
+        "ending_usd": 9159.8168,
+        "delta_to_engine_usd": 0.0
+      }
+    }
+  },
+  "scope": "Observed price-path transitions under assumed latency and costs. The selected sample tests software against Exness quotes. It does not establish trader fills or completeness."
+}

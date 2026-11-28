@@ -1,0 +1,1014 @@
+{
+  "duplicate_map_sha256": "363cae83e2e171ffb14b4878c4c6ef33b177db31e4f54a5b1bd5229386135319",
+  "used_ticket_fields_sha256": "cc78fa6a0bfa39886e4c670ad0546b41d94d933bad03503f8ca02b273b5069a7",
+  "algorithm_source_sha256": "c9814f5246639f16577190fad54b157481041ce5ae8757f4f20373e2f4c75aac",
+  "source_ticket_snapshot_sha256": "975888b00ddadaa7bc93520247f39b8dc4096696f41a587c34c2bd20455a1438",
+  "reference_definition": "Published-ticket availability. Latest visible edited text effective at edit. Never actual observed historic delivery.",
+  "complete_h1_bars": 1862,
+  "complete_m5_bars": 23270,
+  "periods": {
+    "development": {
+      "geometry": {
+        "n": 137,
+        "by_side": {
+          "sell": 68,
+          "buy": 69
+        },
+        "by_weekday_utc": {
+          "Fri": 33,
+          "Mon": 32,
+          "Wed": 24,
+          "Thu": 27,
+          "Tue": 21
+        },
+        "by_hour_utc": {
+          "07": 26,
+          "08": 37,
+          "09": 21,
+          "10": 22,
+          "11": 19,
+          "12": 10,
+          "13": 2
+        },
+        "median_zone_width_oz": {
+          "sell": 2.0,
+          "buy": 2.0
+        },
+        "median_midzone_to_stop_usd_oz": {
+          "sell": 7.0,
+          "buy": 7.0
+        },
+        "number_with_valid_stop": 136,
+        "nominal_reward_risk_at_first_target_levels": {
+          "tp1_low": {
+            "n": 136,
+            "median_reward_to_risk": 0.7142857142857143
+          },
+          "tp2_low": {
+            "n": 136,
+            "median_reward_to_risk": 2.857142857142857
+          },
+          "tp3_low": {
+            "n": 136,
+            "median_reward_to_risk": 7.142857142857143
+          }
+        },
+        "last_closed_h1": {
+          "n": 136,
+          "side_along_12h_momentum": 79,
+          "median_atr14_usd_oz": 14.69553571428576,
+          "median_fraction_of_20h_range_back_from_directional_extreme": 0.5368746814018435,
+          "side_along_sma20_100": 64,
+          "side_against": 72,
+          "flat": 0,
+          "median_risk_atr": 0.4597723756574903,
+          "median_distance_from_directional_20h_extreme_atr": 2.4377858816385567,
+          "within_one_atr_of_directional_20h_extreme": 23
+        }
+      },
+      "all_post_denominator": 142,
+      "duplicate_posts": 5,
+      "rules": {
+        "sma20_100": {
+          "alert_matching": {
+            "channel": 137,
+            "algorithm": 14,
+            "coincidences": 2,
+            "unexplained": 135,
+            "extra": 12,
+            "median_absolute_minutes": 44.65833333333333
+          },
+          "all_post_sensitivity": {
+            "channel": 142,
+            "algorithm": 14,
+            "coincidences": 2,
+            "unexplained": 140,
+            "extra": 12,
+            "median_absolute_minutes": 44.65833333333333
+          },
+          "entry_matching": {
+            "base": {
+              "channel": 137,
+              "algorithm": 14,
+              "coincidences": 2,
+              "unexplained": 135,
+              "extra": 12,
+              "median_absolute_minutes": 44.65853333333334
+            },
+            "adverse": {
+              "channel": 137,
+              "algorithm": 14,
+              "coincidences": 2,
+              "unexplained": 135,
+              "extra": 12,
+              "median_absolute_minutes": 44.6519
+            }
+          },
+          "scenarios": {
+            "base": {
+              "alerts": 14,
+              "states": {
+                "stop": 9,
+                "target": 5
+              },
+              "uncertain_intervals": 0,
+              "all_resolved": {
+                "n": 14,
+                "net_1oz_usd": -43.79585714286845,
+                "sum_r": 0.8487536306526982,
+                "mean_r": 0.06062525933233568,
+                "win_rate": 0.35714285714285715,
+                "profit_factor": 0.7513435692791361,
+                "mean_win_loss": 1.3524184247024449,
+                "settled_pnl_drawdown_usd": 141.35000000000878,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 7
+              },
+              "continuous_quotes_only": {
+                "n": 14,
+                "net_1oz_usd": -43.79585714286845,
+                "sum_r": 0.8487536306526982,
+                "mean_r": 0.06062525933233568,
+                "win_rate": 0.35714285714285715,
+                "profit_factor": 0.7513435692791361,
+                "mean_win_loss": 1.3524184247024449,
+                "settled_pnl_drawdown_usd": 141.35000000000878,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 7
+              }
+            },
+            "adverse": {
+              "alerts": 14,
+              "states": {
+                "stop": 9,
+                "target": 5
+              },
+              "uncertain_intervals": 1,
+              "all_resolved": {
+                "n": 14,
+                "net_1oz_usd": -46.41220568494943,
+                "sum_r": 0.7029418924099953,
+                "mean_r": 0.050210135172142505,
+                "win_rate": 0.35714285714285715,
+                "profit_factor": 0.7398365714083062,
+                "mean_win_loss": 1.3317058285349512,
+                "settled_pnl_drawdown_usd": 142.21199999999814,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 7
+              },
+              "continuous_quotes_only": {
+                "n": 13,
+                "net_1oz_usd": -23.36635714285633,
+                "sum_r": 1.765774205398533,
+                "mean_r": 0.13582878503065635,
+                "win_rate": 0.38461538461538464,
+                "profit_factor": 0.8495894307204901,
+                "mean_win_loss": 1.3593430891527842,
+                "settled_pnl_drawdown_usd": 142.21199999999817,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 7
+              }
+            }
+          },
+          "rotated_day_reference": {
+            "rotations": 39,
+            "median": 1.0,
+            "p10": 0.0,
+            "p90": 2.0
+          }
+        },
+        "breakout20": {
+          "alert_matching": {
+            "channel": 137,
+            "algorithm": 25,
+            "coincidences": 1,
+            "unexplained": 136,
+            "extra": 24,
+            "median_absolute_minutes": 27.266666666666666
+          },
+          "all_post_sensitivity": {
+            "channel": 142,
+            "algorithm": 25,
+            "coincidences": 1,
+            "unexplained": 141,
+            "extra": 24,
+            "median_absolute_minutes": 27.266666666666666
+          },
+          "entry_matching": {
+            "base": {
+              "channel": 137,
+              "algorithm": 25,
+              "coincidences": 1,
+              "unexplained": 136,
+              "extra": 24,
+              "median_absolute_minutes": 27.357983333333333
+            },
+            "adverse": {
+              "channel": 137,
+              "algorithm": 25,
+              "coincidences": 1,
+              "unexplained": 136,
+              "extra": 24,
+              "median_absolute_minutes": 28.267766666666667
+            }
+          },
+          "scenarios": {
+            "base": {
+              "alerts": 25,
+              "states": {
+                "stop": 19,
+                "target": 4,
+                "time_exit": 2
+              },
+              "uncertain_intervals": 7,
+              "all_resolved": {
+                "n": 25,
+                "net_1oz_usd": -191.96264083310834,
+                "sum_r": -10.838144714446516,
+                "mean_r": -0.43352578857786056,
+                "win_rate": 0.2,
+                "profit_factor": 0.41372475708008905,
+                "mean_win_loss": 1.6548990283203562,
+                "settled_pnl_drawdown_usd": 191.96264083310834,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 5
+              },
+              "continuous_quotes_only": {
+                "n": 18,
+                "net_1oz_usd": -162.54414285715592,
+                "sum_r": -9.169246816157123,
+                "mean_r": -0.509402600897618,
+                "win_rate": 0.16666666666666666,
+                "profit_factor": 0.3647368659073714,
+                "mean_win_loss": 1.8236843295368572,
+                "settled_pnl_drawdown_usd": 162.54414285715592,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 4
+              }
+            },
+            "adverse": {
+              "alerts": 25,
+              "states": {
+                "stop": 19,
+                "target": 4,
+                "time_exit": 2
+              },
+              "uncertain_intervals": 9,
+              "all_resolved": {
+                "n": 25,
+                "net_1oz_usd": -200.23544157229674,
+                "sum_r": -11.347430451672146,
+                "mean_r": -0.4538972180668858,
+                "win_rate": 0.2,
+                "profit_factor": 0.40077799040479267,
+                "mean_win_loss": 1.6031119616191705,
+                "settled_pnl_drawdown_usd": 200.23544157229674,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 5
+              },
+              "continuous_quotes_only": {
+                "n": 16,
+                "net_1oz_usd": -125.0756428571342,
+                "sum_r": -7.355904905558062,
+                "mean_r": -0.4597440565973788,
+                "win_rate": 0.1875,
+                "profit_factor": 0.42675944710178326,
+                "mean_win_loss": 1.8492909374410609,
+                "settled_pnl_drawdown_usd": 125.0756428571342,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 4
+              }
+            }
+          },
+          "rotated_day_reference": {
+            "rotations": 39,
+            "median": 2.0,
+            "p10": 1.0,
+            "p90": 4.200000000000003
+          }
+        },
+        "reversion20": {
+          "alert_matching": {
+            "channel": 137,
+            "algorithm": 65,
+            "coincidences": 7,
+            "unexplained": 130,
+            "extra": 58,
+            "median_absolute_minutes": 44.233333333333334
+          },
+          "all_post_sensitivity": {
+            "channel": 142,
+            "algorithm": 65,
+            "coincidences": 7,
+            "unexplained": 135,
+            "extra": 58,
+            "median_absolute_minutes": 44.233333333333334
+          },
+          "entry_matching": {
+            "base": {
+              "channel": 137,
+              "algorithm": 65,
+              "coincidences": 7,
+              "unexplained": 130,
+              "extra": 58,
+              "median_absolute_minutes": 44.32553333333333
+            },
+            "adverse": {
+              "channel": 137,
+              "algorithm": 65,
+              "coincidences": 7,
+              "unexplained": 130,
+              "extra": 58,
+              "median_absolute_minutes": 45.23408333333333
+            }
+          },
+          "scenarios": {
+            "base": {
+              "alerts": 65,
+              "states": {
+                "stop": 41,
+                "target": 22,
+                "time_exit": 2
+              },
+              "uncertain_intervals": 16,
+              "all_resolved": {
+                "n": 65,
+                "net_1oz_usd": 31.354897819471297,
+                "sum_r": 3.953592024494691,
+                "mean_r": 0.06082449268453371,
+                "win_rate": 0.36923076923076925,
+                "profit_factor": 1.0450224640049715,
+                "mean_win_loss": 1.7852467093418263,
+                "settled_pnl_drawdown_usd": 110.50017582869893,
+                "max_overlapping_positions": 2,
+                "longest_loss_streak": 5
+              },
+              "continuous_quotes_only": {
+                "n": 49,
+                "net_1oz_usd": 44.170064632815055,
+                "sum_r": 4.300965587698775,
+                "mean_r": 0.08777480791221988,
+                "win_rate": 0.3673469387755102,
+                "profit_factor": 1.0874650968748218,
+                "mean_win_loss": 1.87285655572886,
+                "settled_pnl_drawdown_usd": 115.349180424374,
+                "max_overlapping_positions": 2,
+                "longest_loss_streak": 7
+              }
+            },
+            "adverse": {
+              "alerts": 65,
+              "states": {
+                "stop": 40,
+                "target": 23,
+                "time_exit": 2
+              },
+              "uncertain_intervals": 15,
+              "all_resolved": {
+                "n": 65,
+                "net_1oz_usd": 88.83494380367996,
+                "sum_r": 5.8468893664776,
+                "mean_r": 0.08995214409965539,
+                "win_rate": 0.38461538461538464,
+                "profit_factor": 1.1305605012902666,
+                "mean_win_loss": 1.8088968020644267,
+                "settled_pnl_drawdown_usd": 113.61962524688525,
+                "max_overlapping_positions": 2,
+                "longest_loss_streak": 5
+              },
+              "continuous_quotes_only": {
+                "n": 50,
+                "net_1oz_usd": 39.98975833383871,
+                "sum_r": 2.7945695397023957,
+                "mean_r": 0.05589139079404793,
+                "win_rate": 0.36,
+                "profit_factor": 1.0759638023303517,
+                "mean_win_loss": 1.912824537476181,
+                "settled_pnl_drawdown_usd": 117.12076232716552,
+                "max_overlapping_positions": 2,
+                "longest_loss_streak": 7
+              }
+            }
+          },
+          "rotated_day_reference": {
+            "rotations": 39,
+            "median": 9.0,
+            "p10": 6.0,
+            "p90": 13.0
+          }
+        },
+        "ny_m5_gap": {
+          "alert_matching": {
+            "channel": 137,
+            "algorithm": 36,
+            "coincidences": 0,
+            "unexplained": 137,
+            "extra": 36,
+            "median_absolute_minutes": null
+          },
+          "all_post_sensitivity": {
+            "channel": 142,
+            "algorithm": 36,
+            "coincidences": 0,
+            "unexplained": 142,
+            "extra": 36,
+            "median_absolute_minutes": null
+          },
+          "entry_matching": {
+            "base": {
+              "channel": 137,
+              "algorithm": 29,
+              "coincidences": 0,
+              "unexplained": 137,
+              "extra": 29,
+              "median_absolute_minutes": null
+            },
+            "adverse": {
+              "channel": 137,
+              "algorithm": 29,
+              "coincidences": 0,
+              "unexplained": 137,
+              "extra": 29,
+              "median_absolute_minutes": null
+            }
+          },
+          "scenarios": {
+            "base": {
+              "alerts": 36,
+              "states": {
+                "stop": 18,
+                "target": 11,
+                "unfilled_limit": 7
+              },
+              "uncertain_intervals": 0,
+              "all_resolved": {
+                "n": 29,
+                "net_1oz_usd": 0.6132499999909768,
+                "sum_r": -2.1634907538005326,
+                "mean_r": -0.07460312944139769,
+                "win_rate": 0.3793103448275862,
+                "profit_factor": 1.0047157478679432,
+                "mean_win_loss": 1.6440803146929979,
+                "settled_pnl_drawdown_usd": 66.81850000000651,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 6
+              },
+              "continuous_quotes_only": {
+                "n": 29,
+                "net_1oz_usd": 0.6132499999909768,
+                "sum_r": -2.1634907538005326,
+                "mean_r": -0.07460312944139769,
+                "win_rate": 0.3793103448275862,
+                "profit_factor": 1.0047157478679432,
+                "mean_win_loss": 1.6440803146929979,
+                "settled_pnl_drawdown_usd": 66.81850000000651,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 6
+              }
+            },
+            "adverse": {
+              "alerts": 36,
+              "states": {
+                "stop": 18,
+                "target": 11,
+                "unfilled_limit": 7
+              },
+              "uncertain_intervals": 0,
+              "all_resolved": {
+                "n": 29,
+                "net_1oz_usd": -4.164749999998161,
+                "sum_r": -2.966089572145168,
+                "mean_r": -0.10227895076362647,
+                "win_rate": 0.3793103448275862,
+                "profit_factor": 0.9691044576820773,
+                "mean_win_loss": 1.5858072943888537,
+                "settled_pnl_drawdown_usd": 70.2274999999987,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 6
+              },
+              "continuous_quotes_only": {
+                "n": 29,
+                "net_1oz_usd": -4.164749999998161,
+                "sum_r": -2.966089572145168,
+                "mean_r": -0.10227895076362647,
+                "win_rate": 0.3793103448275862,
+                "profit_factor": 0.9691044576820773,
+                "mean_win_loss": 1.5858072943888537,
+                "settled_pnl_drawdown_usd": 70.2274999999987,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 6
+              }
+            }
+          },
+          "rotated_day_reference": {
+            "rotations": 39,
+            "median": 0.0,
+            "p10": 0.0,
+            "p90": 1.0
+          }
+        }
+      }
+    },
+    "november": {
+      "geometry": {
+        "n": 70,
+        "by_side": {
+          "buy": 33,
+          "sell": 37
+        },
+        "by_weekday_utc": {
+          "Mon": 15,
+          "Tue": 14,
+          "Wed": 16,
+          "Thu": 13,
+          "Fri": 12
+        },
+        "by_hour_utc": {
+          "07": 19,
+          "08": 16,
+          "09": 13,
+          "10": 4,
+          "11": 6,
+          "12": 6,
+          "13": 4,
+          "14": 2
+        },
+        "median_zone_width_oz": {
+          "buy": 2.0,
+          "sell": 2.0
+        },
+        "median_midzone_to_stop_usd_oz": {
+          "buy": 6.625,
+          "sell": 6.5
+        },
+        "number_with_valid_stop": 69,
+        "nominal_reward_risk_at_first_target_levels": {
+          "tp1_low": {
+            "n": 69,
+            "median_reward_to_risk": 0.7692307692307693
+          },
+          "tp2_low": {
+            "n": 69,
+            "median_reward_to_risk": 3.076923076923077
+          },
+          "tp3_low": {
+            "n": 69,
+            "median_reward_to_risk": 7.6923076923076925
+          }
+        },
+        "last_closed_h1": {
+          "n": 69,
+          "side_along_12h_momentum": 36,
+          "median_atr14_usd_oz": 18.05314285714267,
+          "median_fraction_of_20h_range_back_from_directional_extreme": 0.5064693371144999,
+          "side_along_sma20_100": 38,
+          "side_against": 31,
+          "flat": 0,
+          "median_risk_atr": 0.34837483141146314,
+          "median_distance_from_directional_20h_extreme_atr": 2.4761972256517395,
+          "within_one_atr_of_directional_20h_extreme": 13
+        }
+      },
+      "all_post_denominator": 70,
+      "duplicate_posts": 0,
+      "rules": {
+        "sma20_100": {
+          "alert_matching": {
+            "channel": 70,
+            "algorithm": 3,
+            "coincidences": 0,
+            "unexplained": 70,
+            "extra": 3,
+            "median_absolute_minutes": null
+          },
+          "all_post_sensitivity": {
+            "channel": 70,
+            "algorithm": 3,
+            "coincidences": 0,
+            "unexplained": 70,
+            "extra": 3,
+            "median_absolute_minutes": null
+          },
+          "entry_matching": {
+            "base": {
+              "channel": 70,
+              "algorithm": 3,
+              "coincidences": 0,
+              "unexplained": 70,
+              "extra": 3,
+              "median_absolute_minutes": null
+            },
+            "adverse": {
+              "channel": 70,
+              "algorithm": 3,
+              "coincidences": 0,
+              "unexplained": 70,
+              "extra": 3,
+              "median_absolute_minutes": null
+            }
+          },
+          "scenarios": {
+            "base": {
+              "alerts": 3,
+              "states": {
+                "target": 2,
+                "stop": 1
+              },
+              "uncertain_intervals": 2,
+              "all_resolved": {
+                "n": 3,
+                "net_1oz_usd": 58.19251037449918,
+                "sum_r": 2.931538879276359,
+                "mean_r": 0.977179626425453,
+                "win_rate": 0.6666666666666666,
+                "profit_factor": 3.975034721713794,
+                "mean_win_loss": 1.987517360856897,
+                "settled_pnl_drawdown_usd": 19.560279397672677,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 1
+              },
+              "continuous_quotes_only": {
+                "n": 1,
+                "net_1oz_usd": 34.62685714285697,
+                "sum_r": 1.9959650524131456,
+                "mean_r": 1.9959650524131456,
+                "win_rate": 1.0,
+                "profit_factor": null,
+                "mean_win_loss": null,
+                "settled_pnl_drawdown_usd": 0,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 0
+              }
+            },
+            "adverse": {
+              "alerts": 3,
+              "states": {
+                "target": 2,
+                "stop": 1
+              },
+              "uncertain_intervals": 2,
+              "all_resolved": {
+                "n": 3,
+                "net_1oz_usd": 57.17562399530617,
+                "sum_r": 2.8802711758392734,
+                "mean_r": 0.9600903919464244,
+                "win_rate": 0.6666666666666666,
+                "profit_factor": 3.8438593548857236,
+                "mean_win_loss": 1.9219296774428618,
+                "settled_pnl_drawdown_usd": 20.10494080766652,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 1
+              },
+              "continuous_quotes_only": {
+                "n": 1,
+                "net_1oz_usd": 34.55685714285697,
+                "sum_r": 1.9919301048262914,
+                "mean_r": 1.9919301048262914,
+                "win_rate": 1.0,
+                "profit_factor": null,
+                "mean_win_loss": null,
+                "settled_pnl_drawdown_usd": 0,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 0
+              }
+            }
+          },
+          "rotated_day_reference": {
+            "rotations": 19,
+            "median": 0.0,
+            "p10": 0.0,
+            "p90": 0.1999999999999993
+          }
+        },
+        "breakout20": {
+          "alert_matching": {
+            "channel": 70,
+            "algorithm": 7,
+            "coincidences": 1,
+            "unexplained": 69,
+            "extra": 6,
+            "median_absolute_minutes": 42.833333333333336
+          },
+          "all_post_sensitivity": {
+            "channel": 70,
+            "algorithm": 7,
+            "coincidences": 1,
+            "unexplained": 69,
+            "extra": 6,
+            "median_absolute_minutes": 42.833333333333336
+          },
+          "entry_matching": {
+            "base": {
+              "channel": 70,
+              "algorithm": 7,
+              "coincidences": 1,
+              "unexplained": 69,
+              "extra": 6,
+              "median_absolute_minutes": 42.91786666666667
+            },
+            "adverse": {
+              "channel": 70,
+              "algorithm": 7,
+              "coincidences": 1,
+              "unexplained": 69,
+              "extra": 6,
+              "median_absolute_minutes": 43.84155
+            }
+          },
+          "scenarios": {
+            "base": {
+              "alerts": 7,
+              "states": {
+                "target": 5,
+                "time_exit": 1,
+                "stop": 1
+              },
+              "uncertain_intervals": 2,
+              "all_resolved": {
+                "n": 7,
+                "net_1oz_usd": 177.05943060525897,
+                "sum_r": 8.769905685880806,
+                "mean_r": 1.2528436694115435,
+                "win_rate": 0.7142857142857143,
+                "profit_factor": 8.483773260158529,
+                "mean_win_loss": 3.3935093040634117,
+                "settled_pnl_drawdown_usd": 23.659112114990545,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 2
+              },
+              "continuous_quotes_only": {
+                "n": 5,
+                "net_1oz_usd": 142.0979999999985,
+                "sum_r": 6.977550803525624,
+                "mean_r": 1.3955101607051248,
+                "win_rate": 0.8,
+                "profit_factor": 8.482780410742388,
+                "mean_win_loss": 2.120695102685597,
+                "settled_pnl_drawdown_usd": 18.990000000000073,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 1
+              }
+            },
+            "adverse": {
+              "alerts": 7,
+              "states": {
+                "target": 5,
+                "time_exit": 1,
+                "stop": 1
+              },
+              "uncertain_intervals": 2,
+              "all_resolved": {
+                "n": 7,
+                "net_1oz_usd": 175.73681149506268,
+                "sum_r": 8.706635978736326,
+                "mean_r": 1.2438051398194752,
+                "win_rate": 0.7142857142857143,
+                "profit_factor": 8.220377290152284,
+                "mean_win_loss": 3.2881509160609133,
+                "settled_pnl_drawdown_usd": 24.33900673511152,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 2
+              },
+              "continuous_quotes_only": {
+                "n": 5,
+                "net_1oz_usd": 141.55150000000032,
+                "sum_r": 6.948255250358809,
+                "mean_r": 1.3896510500717618,
+                "win_rate": 0.8,
+                "profit_factor": 8.350842572638488,
+                "mean_win_loss": 2.087710643159622,
+                "settled_pnl_drawdown_usd": 19.25649999999827,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 1
+              }
+            }
+          },
+          "rotated_day_reference": {
+            "rotations": 19,
+            "median": 0.0,
+            "p10": 0.0,
+            "p90": 1.0
+          }
+        },
+        "reversion20": {
+          "alert_matching": {
+            "channel": 70,
+            "algorithm": 25,
+            "coincidences": 3,
+            "unexplained": 67,
+            "extra": 22,
+            "median_absolute_minutes": 46.53333333333333
+          },
+          "all_post_sensitivity": {
+            "channel": 70,
+            "algorithm": 25,
+            "coincidences": 3,
+            "unexplained": 67,
+            "extra": 22,
+            "median_absolute_minutes": 46.53333333333333
+          },
+          "entry_matching": {
+            "base": {
+              "channel": 70,
+              "algorithm": 25,
+              "coincidences": 3,
+              "unexplained": 67,
+              "extra": 22,
+              "median_absolute_minutes": 46.617866666666664
+            },
+            "adverse": {
+              "channel": 70,
+              "algorithm": 25,
+              "coincidences": 3,
+              "unexplained": 67,
+              "extra": 22,
+              "median_absolute_minutes": 47.54155
+            }
+          },
+          "scenarios": {
+            "base": {
+              "alerts": 25,
+              "states": {
+                "stop": 22,
+                "target": 3
+              },
+              "uncertain_intervals": 2,
+              "all_resolved": {
+                "n": 25,
+                "net_1oz_usd": -337.11019546299565,
+                "sum_r": -16.42468110897467,
+                "mean_r": -0.6569872443589868,
+                "win_rate": 0.12,
+                "profit_factor": 0.23343553126638686,
+                "mean_win_loss": 1.7118605626201702,
+                "settled_pnl_drawdown_usd": 337.11019546299565,
+                "max_overlapping_positions": 2,
+                "longest_loss_streak": 11
+              },
+              "continuous_quotes_only": {
+                "n": 23,
+                "net_1oz_usd": -352.09171428571995,
+                "sum_r": -17.340342594780815,
+                "mean_r": -0.7539279389035137,
+                "win_rate": 0.08695652173913043,
+                "profit_factor": 0.16786204693804596,
+                "mean_win_loss": 1.7625514928494825,
+                "settled_pnl_drawdown_usd": 352.09171428571995,
+                "max_overlapping_positions": 2,
+                "longest_loss_streak": 11
+              }
+            },
+            "adverse": {
+              "alerts": 25,
+              "states": {
+                "stop": 22,
+                "target": 3
+              },
+              "uncertain_intervals": 2,
+              "all_resolved": {
+                "n": 25,
+                "net_1oz_usd": -342.62857386134084,
+                "sum_r": -16.729445642885203,
+                "mean_r": -0.669177825715408,
+                "win_rate": 0.12,
+                "profit_factor": 0.2295911197225753,
+                "mean_win_loss": 1.6836682112988854,
+                "settled_pnl_drawdown_usd": 342.62857386134084,
+                "max_overlapping_positions": 2,
+                "longest_loss_streak": 11
+              },
+              "continuous_quotes_only": {
+                "n": 23,
+                "net_1oz_usd": -356.72671428570857,
+                "sum_r": -17.58999005942374,
+                "mean_r": -0.7647821764966842,
+                "win_rate": 0.08695652173913043,
+                "profit_factor": 0.16577010400617168,
+                "mean_win_loss": 1.7405860920648026,
+                "settled_pnl_drawdown_usd": 356.72671428570857,
+                "max_overlapping_positions": 2,
+                "longest_loss_streak": 11
+              }
+            }
+          },
+          "rotated_day_reference": {
+            "rotations": 19,
+            "median": 2.0,
+            "p10": 1.0,
+            "p90": 3.0
+          }
+        },
+        "ny_m5_gap": {
+          "alert_matching": {
+            "channel": 70,
+            "algorithm": 19,
+            "coincidences": 1,
+            "unexplained": 69,
+            "extra": 18,
+            "median_absolute_minutes": 50.1
+          },
+          "all_post_sensitivity": {
+            "channel": 70,
+            "algorithm": 19,
+            "coincidences": 1,
+            "unexplained": 69,
+            "extra": 18,
+            "median_absolute_minutes": 50.1
+          },
+          "entry_matching": {
+            "base": {
+              "channel": 70,
+              "algorithm": 8,
+              "coincidences": 0,
+              "unexplained": 70,
+              "extra": 8,
+              "median_absolute_minutes": null
+            },
+            "adverse": {
+              "channel": 70,
+              "algorithm": 8,
+              "coincidences": 0,
+              "unexplained": 70,
+              "extra": 8,
+              "median_absolute_minutes": null
+            }
+          },
+          "scenarios": {
+            "base": {
+              "alerts": 19,
+              "states": {
+                "stop": 4,
+                "unfilled_limit": 11,
+                "target": 4
+              },
+              "uncertain_intervals": 0,
+              "all_resolved": {
+                "n": 8,
+                "net_1oz_usd": 3.73100000000062,
+                "sum_r": 1.844224411093068,
+                "mean_r": 0.2305280513866335,
+                "win_rate": 0.5,
+                "profit_factor": 1.1015155225423945,
+                "mean_win_loss": 1.1015155225423945,
+                "settled_pnl_drawdown_usd": 29.101000000000077,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 3
+              },
+              "continuous_quotes_only": {
+                "n": 8,
+                "net_1oz_usd": 3.73100000000062,
+                "sum_r": 1.844224411093068,
+                "mean_r": 0.2305280513866335,
+                "win_rate": 0.5,
+                "profit_factor": 1.1015155225423945,
+                "mean_win_loss": 1.1015155225423945,
+                "settled_pnl_drawdown_usd": 29.101000000000077,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 3
+              }
+            },
+            "adverse": {
+              "alerts": 19,
+              "states": {
+                "stop": 5,
+                "unfilled_limit": 11,
+                "target": 3
+              },
+              "uncertain_intervals": 0,
+              "all_resolved": {
+                "n": 8,
+                "net_1oz_usd": -11.162999999999215,
+                "sum_r": -0.8877539635673679,
+                "mean_r": -0.11096924544592102,
+                "win_rate": 0.375,
+                "profit_factor": 0.7444017035307183,
+                "mean_win_loss": 1.2406695058845305,
+                "settled_pnl_drawdown_usd": 33.63949999999872,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 3
+              },
+              "continuous_quotes_only": {
+                "n": 8,
+                "net_1oz_usd": -11.162999999999215,
+                "sum_r": -0.8877539635673679,
+                "mean_r": -0.11096924544592102,
+                "win_rate": 0.375,
+                "profit_factor": 0.7444017035307183,
+                "mean_win_loss": 1.2406695058845305,
+                "settled_pnl_drawdown_usd": 33.63949999999872,
+                "max_overlapping_positions": 1,
+                "longest_loss_streak": 3
+              }
+            }
+          },
+          "rotated_day_reference": {
+            "rotations": 19,
+            "median": 1.0,
+            "p10": 0.0,
+            "p90": 2.0
+          }
+        }
+      }
+    }
+  }
+}

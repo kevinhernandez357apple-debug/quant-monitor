@@ -1,0 +1,1118 @@
+{
+  "configs": [
+    {
+      "id": "ETH-ema-c1-fixed",
+      "kind": "single",
+      "assets": [
+        "ETH"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "ETH-ema_cross-1",
+      "category": "replication/control",
+      "batch": 1
+    },
+    {
+      "id": "ETH-ema-c3-cap",
+      "kind": "single",
+      "assets": [
+        "ETH"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "cap",
+      "confirm": 3,
+      "sources": [
+        "trend",
+        "risk",
+        "confirmation"
+      ],
+      "parent": "ETH-ema-c3-fixed",
+      "category": "paired risk variant",
+      "batch": 1
+    },
+    {
+      "id": "BTC-ema-c1-vol",
+      "kind": "single",
+      "assets": [
+        "BTC"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "vol",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "BTC-ema-c1-fixed",
+      "category": "paired risk variant",
+      "batch": 1
+    },
+    {
+      "id": "SP500-ema-c1-fixed",
+      "kind": "single",
+      "assets": [
+        "SP500"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "SP500-ema_cross-1",
+      "category": "replication/control",
+      "batch": 1
+    },
+    {
+      "id": "GOLD_ETC-ema-c1-cap",
+      "kind": "single",
+      "assets": [
+        "GOLD_ETC"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "cap",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "GOLD_ETC-ema-c1-fixed",
+      "category": "paired risk variant",
+      "batch": 1
+    },
+    {
+      "id": "NASDAQ100-sma-02",
+      "kind": "single",
+      "assets": [
+        "NASDAQ100"
+      ],
+      "method": "sma",
+      "params": {
+        "fast": 20,
+        "slow": 100
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend"
+      ],
+      "parent": "MULTI-01/NASDAQ100-sma-2",
+      "category": "moving average control",
+      "batch": 1
+    },
+    {
+      "id": "EURUSD-sma-02",
+      "kind": "single",
+      "assets": [
+        "EURUSD"
+      ],
+      "method": "sma",
+      "params": {
+        "fast": 20,
+        "slow": 100
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend"
+      ],
+      "parent": "MULTI-01/EURUSD-sma-2",
+      "category": "moving average control",
+      "batch": 1
+    },
+    {
+      "id": "BTC-reversion-02",
+      "kind": "single",
+      "assets": [
+        "BTC"
+      ],
+      "method": "reversion",
+      "params": {
+        "window": 20,
+        "sigma": 1.75
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "reversal"
+      ],
+      "parent": "MULTI-01/BTC-reversion-2",
+      "category": "mean-reversion variant",
+      "batch": 1
+    },
+    {
+      "id": "equities-rotation",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "SP500",
+        "NASDAQ100"
+      ],
+      "method": "rotation",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "rotation"
+      ],
+      "category": "new pooled-capital family",
+      "parent": "equities-equal-contribution-basket",
+      "batch": 1
+    },
+    {
+      "id": "equity_crypto-invvol",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "BTC",
+        "ETH"
+      ],
+      "method": "invvol",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "invvol"
+      ],
+      "category": "universe replication",
+      "parent": "equity_crypto-equal-contribution-basket",
+      "batch": 1
+    },
+    {
+      "id": "equity_gold-combination",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "GOLD_ETC"
+      ],
+      "method": "combination",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "combination"
+      ],
+      "category": "universe replication",
+      "parent": "equity_gold-equal-contribution-basket",
+      "batch": 1
+    },
+    {
+      "id": "broad-cross_reversal",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "SP500",
+        "NASDAQ100",
+        "GOLD_ETC",
+        "BTC",
+        "ETH"
+      ],
+      "method": "cross_reversal",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "cross_reversal"
+      ],
+      "category": "universe replication",
+      "parent": "broad-equal-contribution-basket",
+      "batch": 1
+    },
+    {
+      "id": "ETH-ema-c1-cap",
+      "kind": "single",
+      "assets": [
+        "ETH"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "cap",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "ETH-ema-c1-fixed",
+      "category": "paired risk variant",
+      "batch": 2
+    },
+    {
+      "id": "ETH-ema-c3-vol",
+      "kind": "single",
+      "assets": [
+        "ETH"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "vol",
+      "confirm": 3,
+      "sources": [
+        "trend",
+        "risk",
+        "confirmation"
+      ],
+      "parent": "ETH-ema-c3-fixed",
+      "category": "paired risk variant",
+      "batch": 2
+    },
+    {
+      "id": "NASDAQ100-ema-c1-fixed",
+      "kind": "single",
+      "assets": [
+        "NASDAQ100"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "NASDAQ100-ema_cross-1",
+      "category": "replication/control",
+      "batch": 2
+    },
+    {
+      "id": "SP500-ema-c1-cap",
+      "kind": "single",
+      "assets": [
+        "SP500"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "cap",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "SP500-ema-c1-fixed",
+      "category": "paired risk variant",
+      "batch": 2
+    },
+    {
+      "id": "GOLD_ETC-ema-c1-vol",
+      "kind": "single",
+      "assets": [
+        "GOLD_ETC"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "vol",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "GOLD_ETC-ema-c1-fixed",
+      "category": "paired risk variant",
+      "batch": 2
+    },
+    {
+      "id": "BTC-sma-02",
+      "kind": "single",
+      "assets": [
+        "BTC"
+      ],
+      "method": "sma",
+      "params": {
+        "fast": 20,
+        "slow": 100
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend"
+      ],
+      "parent": "MULTI-01/BTC-sma-2",
+      "category": "moving average control",
+      "batch": 2
+    },
+    {
+      "id": "GLOBAL-reversion-02",
+      "kind": "single",
+      "assets": [
+        "GLOBAL"
+      ],
+      "method": "reversion",
+      "params": {
+        "window": 20,
+        "sigma": 1.75
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "reversal"
+      ],
+      "parent": "MULTI-01/GLOBAL-reversion-2",
+      "category": "mean-reversion variant",
+      "batch": 2
+    },
+    {
+      "id": "ETH-reversion-02",
+      "kind": "single",
+      "assets": [
+        "ETH"
+      ],
+      "method": "reversion",
+      "params": {
+        "window": 20,
+        "sigma": 1.75
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "reversal"
+      ],
+      "parent": "MULTI-01/ETH-reversion-2",
+      "category": "mean-reversion variant",
+      "batch": 2
+    },
+    {
+      "id": "equity_crypto-rotation",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "BTC",
+        "ETH"
+      ],
+      "method": "rotation",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "rotation"
+      ],
+      "category": "universe replication",
+      "parent": "equity_crypto-equal-contribution-basket",
+      "batch": 2
+    },
+    {
+      "id": "equity_gold-invvol",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "GOLD_ETC"
+      ],
+      "method": "invvol",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "invvol"
+      ],
+      "category": "universe replication",
+      "parent": "equity_gold-equal-contribution-basket",
+      "batch": 2
+    },
+    {
+      "id": "broad-combination",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "SP500",
+        "NASDAQ100",
+        "GOLD_ETC",
+        "BTC",
+        "ETH"
+      ],
+      "method": "combination",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "combination"
+      ],
+      "category": "universe replication",
+      "parent": "broad-equal-contribution-basket",
+      "batch": 2
+    },
+    {
+      "id": "equities-cross_reversal",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "SP500",
+        "NASDAQ100"
+      ],
+      "method": "cross_reversal",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "cross_reversal"
+      ],
+      "category": "new pooled-capital family",
+      "parent": "equities-equal-contribution-basket",
+      "batch": 2
+    },
+    {
+      "id": "ETH-ema-c1-vol",
+      "kind": "single",
+      "assets": [
+        "ETH"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "vol",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "ETH-ema-c1-fixed",
+      "category": "paired risk variant",
+      "batch": 3
+    },
+    {
+      "id": "BTC-ema-c1-fixed",
+      "kind": "single",
+      "assets": [
+        "BTC"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "BTC-ema_cross-1",
+      "category": "replication/control",
+      "batch": 3
+    },
+    {
+      "id": "NASDAQ100-ema-c1-cap",
+      "kind": "single",
+      "assets": [
+        "NASDAQ100"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "cap",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "NASDAQ100-ema-c1-fixed",
+      "category": "paired risk variant",
+      "batch": 3
+    },
+    {
+      "id": "SP500-ema-c1-vol",
+      "kind": "single",
+      "assets": [
+        "SP500"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "vol",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "SP500-ema-c1-fixed",
+      "category": "paired risk variant",
+      "batch": 3
+    },
+    {
+      "id": "GLOBAL-sma-02",
+      "kind": "single",
+      "assets": [
+        "GLOBAL"
+      ],
+      "method": "sma",
+      "params": {
+        "fast": 20,
+        "slow": 100
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend"
+      ],
+      "parent": "MULTI-01/GLOBAL-sma-2",
+      "category": "moving average control",
+      "batch": 3
+    },
+    {
+      "id": "ETH-sma-02",
+      "kind": "single",
+      "assets": [
+        "ETH"
+      ],
+      "method": "sma",
+      "params": {
+        "fast": 20,
+        "slow": 100
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend"
+      ],
+      "parent": "MULTI-01/ETH-sma-2",
+      "category": "moving average control",
+      "batch": 3
+    },
+    {
+      "id": "SP500-reversion-02",
+      "kind": "single",
+      "assets": [
+        "SP500"
+      ],
+      "method": "reversion",
+      "params": {
+        "window": 20,
+        "sigma": 1.75
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "reversal"
+      ],
+      "parent": "MULTI-01/SP500-reversion-2",
+      "category": "mean-reversion variant",
+      "batch": 3
+    },
+    {
+      "id": "GOLD_ETC-reversion-02",
+      "kind": "single",
+      "assets": [
+        "GOLD_ETC"
+      ],
+      "method": "reversion",
+      "params": {
+        "window": 20,
+        "sigma": 1.75
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "reversal"
+      ],
+      "parent": "MULTI-01/GOLD_ETC-reversion-2",
+      "category": "mean-reversion variant",
+      "batch": 3
+    },
+    {
+      "id": "equity_gold-rotation",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "GOLD_ETC"
+      ],
+      "method": "rotation",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "rotation"
+      ],
+      "category": "universe replication",
+      "parent": "equity_gold-equal-contribution-basket",
+      "batch": 3
+    },
+    {
+      "id": "broad-invvol",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "SP500",
+        "NASDAQ100",
+        "GOLD_ETC",
+        "BTC",
+        "ETH"
+      ],
+      "method": "invvol",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "invvol"
+      ],
+      "category": "universe replication",
+      "parent": "broad-equal-contribution-basket",
+      "batch": 3
+    },
+    {
+      "id": "equities-combination",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "SP500",
+        "NASDAQ100"
+      ],
+      "method": "combination",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "combination"
+      ],
+      "category": "new pooled-capital family",
+      "parent": "equities-equal-contribution-basket",
+      "batch": 3
+    },
+    {
+      "id": "equity_crypto-cross_reversal",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "BTC",
+        "ETH"
+      ],
+      "method": "cross_reversal",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "cross_reversal"
+      ],
+      "category": "universe replication",
+      "parent": "equity_crypto-equal-contribution-basket",
+      "batch": 3
+    },
+    {
+      "id": "ETH-ema-c3-fixed",
+      "kind": "single",
+      "assets": [
+        "ETH"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "fixed",
+      "confirm": 3,
+      "sources": [
+        "trend",
+        "risk",
+        "confirmation"
+      ],
+      "parent": "M15-turnover-ETH-ema_cross-1",
+      "category": "replication/control",
+      "batch": 4
+    },
+    {
+      "id": "BTC-ema-c1-cap",
+      "kind": "single",
+      "assets": [
+        "BTC"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "cap",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "BTC-ema-c1-fixed",
+      "category": "paired risk variant",
+      "batch": 4
+    },
+    {
+      "id": "NASDAQ100-ema-c1-vol",
+      "kind": "single",
+      "assets": [
+        "NASDAQ100"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "vol",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "NASDAQ100-ema-c1-fixed",
+      "category": "paired risk variant",
+      "batch": 4
+    },
+    {
+      "id": "GOLD_ETC-ema-c1-fixed",
+      "kind": "single",
+      "assets": [
+        "GOLD_ETC"
+      ],
+      "method": "ema_cross",
+      "params": {
+        "fast": 16,
+        "slow": 64
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend",
+        "risk"
+      ],
+      "parent": "GOLD_ETC-ema_cross-1",
+      "category": "replication/control",
+      "batch": 4
+    },
+    {
+      "id": "SP500-sma-02",
+      "kind": "single",
+      "assets": [
+        "SP500"
+      ],
+      "method": "sma",
+      "params": {
+        "fast": 20,
+        "slow": 100
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend"
+      ],
+      "parent": "MULTI-01/SP500-sma-2",
+      "category": "moving average control",
+      "batch": 4
+    },
+    {
+      "id": "GOLD_ETC-sma-02",
+      "kind": "single",
+      "assets": [
+        "GOLD_ETC"
+      ],
+      "method": "sma",
+      "params": {
+        "fast": 20,
+        "slow": 100
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "trend"
+      ],
+      "parent": "MULTI-01/GOLD_ETC-sma-2",
+      "category": "moving average control",
+      "batch": 4
+    },
+    {
+      "id": "NASDAQ100-reversion-02",
+      "kind": "single",
+      "assets": [
+        "NASDAQ100"
+      ],
+      "method": "reversion",
+      "params": {
+        "window": 20,
+        "sigma": 1.75
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "reversal"
+      ],
+      "parent": "MULTI-01/NASDAQ100-reversion-2",
+      "category": "mean-reversion variant",
+      "batch": 4
+    },
+    {
+      "id": "EURUSD-reversion-02",
+      "kind": "single",
+      "assets": [
+        "EURUSD"
+      ],
+      "method": "reversion",
+      "params": {
+        "window": 20,
+        "sigma": 1.75
+      },
+      "risk": "fixed",
+      "confirm": 1,
+      "sources": [
+        "reversal"
+      ],
+      "parent": "MULTI-01/EURUSD-reversion-2",
+      "category": "mean-reversion variant",
+      "batch": 4
+    },
+    {
+      "id": "broad-rotation",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "SP500",
+        "NASDAQ100",
+        "GOLD_ETC",
+        "BTC",
+        "ETH"
+      ],
+      "method": "rotation",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "rotation"
+      ],
+      "category": "universe replication",
+      "parent": "broad-equal-contribution-basket",
+      "batch": 4
+    },
+    {
+      "id": "equities-invvol",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "SP500",
+        "NASDAQ100"
+      ],
+      "method": "invvol",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "invvol"
+      ],
+      "category": "new pooled-capital family",
+      "parent": "equities-equal-contribution-basket",
+      "batch": 4
+    },
+    {
+      "id": "equity_crypto-combination",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "BTC",
+        "ETH"
+      ],
+      "method": "combination",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "combination"
+      ],
+      "category": "universe replication",
+      "parent": "equity_crypto-equal-contribution-basket",
+      "batch": 4
+    },
+    {
+      "id": "equity_gold-cross_reversal",
+      "kind": "basket",
+      "assets": [
+        "GLOBAL",
+        "GOLD_ETC"
+      ],
+      "method": "cross_reversal",
+      "params": {
+        "interval_months": 1
+      },
+      "sources": [
+        "cross_reversal"
+      ],
+      "category": "universe replication",
+      "parent": "equity_gold-equal-contribution-basket",
+      "batch": 4
+    }
+  ],
+  "protocol": {
+    "study": "MULTI-02",
+    "sources": {
+      "trend": {
+        "reference": "Carver, Advanced Futures Trading Strategies (2023), strategy five",
+        "original": "Slow long-only filter following a positive trend.",
+        "adaptation": "EMA 16/64 or SMA 20/100 of native closes, next native close. No leverage. SMA change is a control, not a novel family."
+      },
+      "confirmation": {
+        "reference": "Carver (2023), strategy five; MULTI-01/prereg/after-007.json",
+        "original": "Long-only trend filtering; MULTI-01 added confirmation to limit churn.",
+        "adaptation": "ETH 16/64 needs three consecutive native signals to accept a new state. Exact parent kept."
+      },
+      "risk": {
+        "reference": "Moreira and Muir, Volatility Managed Portfolios, section 2 'Volatility Managed Factors', https://www.nber.org/papers/w22208",
+        "original": "Rescale risk by inverse lagged realized variance.",
+        "adaptation": "Use fixed 100%, a fixed 65% cap, or a 15% annual risk budget on 63 native past log returns, inverse standard deviation, capped at 100%, five discrete steps. Direction identical in all three. Native annualizers 365.25 crypto, 252 otherwise."
+      },
+      "reversal": {
+        "reference": "Chan, Algorithmic Trading (2013), chapter 3 Implementing Mean Reversion Strategies; Carver (2023), strategy twenty-six",
+        "original": "Enter on sizeable deviations from a moving reference and exit on normalization.",
+        "adaptation": "Long-only daily close below previous 20-observation mean minus 1.75 sample SD; exit at mean. Native next-close entry and exit, no short."
+      },
+      "rotation": {
+        "reference": "Asness, Moskowitz & Pedersen, Value and Momentum Everywhere (2013), section I.B Momentum Measures, https://w4.stern.nyu.edu/facdir/lpederse/papers/ValMomEverywhere.pdf",
+        "original": "Cross-sectional ranking by trailing 12-month return, skipping the last month.",
+        "adaptation": "Rank real investable lines on last common information as of 28 and 364 calendar days before month start; hold the top half (ceiling) in equal weights, tie broken by identifier. No short."
+      },
+      "invvol": {
+        "reference": "Carver (2023), strategies four/five; Moreira & Muir, section 2",
+        "original": "Equalization of instrument risk and scaling exposure with lagged realized risk.",
+        "adaptation": "Inverse volatility of 26 completed weekly log returns, same week endpoints across clocks, normalized sum one, volatility floor 1% annualized. No covariance claimed."
+      },
+      "combination": {
+        "reference": "Carver (2023), strategy nine Multiple trend following rules; Asness et al. section I.B",
+        "original": "Combine trend signals or rank by past performance.",
+        "adaptation": "Top half by relative 12-to-1 momentum, invest selected risk sleeves only if last price exceeds native SMA100. Normalize inverse vol across selected names before applying trend gates; closed sleeves held in cash."
+      },
+      "cross_reversal": {
+        "reference": "Chan (2013), chapters 3 and 4 (Mean Reversion of Stocks and ETFs), cross-sectional mean reversion",
+        "original": "Allocate on relative short-horizon price weakness with attention to transaction costs.",
+        "adaptation": "Monthly buy lower half of trailing 28-calendar-day performers only when their return is negative; equal sleeves, remainder cash; common-account execution."
+      }
+    },
+    "fees": {
+      "base": {
+        "GLOBAL": [
+          3,
+          1
+        ],
+        "SP500": [
+          2,
+          1
+        ],
+        "NASDAQ100": [
+          3,
+          1
+        ],
+        "GOLD_ETC": [
+          8,
+          4
+        ],
+        "BTC": [
+          85,
+          0
+        ],
+        "ETH": [
+          85,
+          0
+        ],
+        "EURUSD": [
+          1,
+          2
+        ]
+      },
+      "stress": {
+        "GLOBAL": [
+          6,
+          2
+        ],
+        "SP500": [
+          4,
+          2
+        ],
+        "NASDAQ100": [
+          6,
+          2
+        ],
+        "GOLD_ETC": [
+          16,
+          8
+        ],
+        "BTC": [
+          125,
+          0
+        ],
+        "ETH": [
+          125,
+          0
+        ],
+        "EURUSD": [
+          2,
+          4
+        ]
+      }
+    },
+    "holding_cost_apr": {
+      "GOLD_ETC": {
+        "base": 0.0036,
+        "stress": 0.0036
+      }
+    },
+    "fx_long_daily_drag_apr": {
+      "base": 0.0,
+      "stress": 0.02
+    },
+    "flow_usd": [
+      0,
+      500
+    ],
+    "initial_usd": 10000,
+    "cost_labels": [
+      "base",
+      "stress"
+    ],
+    "fixed_passive_basket": {
+      "GLOBAL": 0.5,
+      "SP500": 0.3,
+      "NASDAQ100": 0.2
+    },
+    "benchmarks": "Single asset PAC or equal recurring USD contributions across investable portfolio sleeves; global VT PAC; fixed equity basket with no sales. Same initial capital and external flows. For native years before comparable benchmarks, emit missing benchmarks explicitly.",
+    "windows": "Common restarted Jan 2023-Dec 2025. Development 2019-22 or 2022 for ETC. Extended matched from first full calendar year with native warm-up 252 closes and sufficient data for all benchmark lines and 364 calendar days for portfolio signals; optionally separate pre-2019 restarted to Dec 2018. Native-only history from first usable full year even before VT inception. Expanded histories are exploratory, include previously observed years.",
+    "causality": "Single assets reuse MULTI-01 next native close. Monthly portfolios form targets at prior end of calendar month, before today's marks. Weights use prior history, weekly as-of marks for vol. Sell lagged quantities first at next own native marks. Once all sale proceeds are known, buy with fixed budgets from next calendar day. With no sales use already available cash. No purchase can use later same-day sale proceeds. Rebalance quarterly only in follow-ups.",
+    "account": "Fractional holdings, unlevered USD bank; first calendar day of every month from month two credits all accounts, cash pays zero. Fixed per-order and proportional fees on both sides, prorated annual custody 4GLD and adverse EUR drag. Every daily liquidation NAV includes estimated exit cost. ETFs total return and cryptocurrency reference daily marks are proxies.",
+    "metric": "Annual and annualized TWR plus terminal NAV and dated XIRR (ACT/365, deposit start of day, final liquidation close; end-exclusive next midnight). Positive terminal excess over own and global PAC, positive annual TWR excess every complete year, daily unitized DD <=35%. Third fixed-basket excess reported separately.",
+    "continuation": "After each initial tranche rank its four pooled rules by train base-500 absolute execution fees; choose the largest, tie by id. Preregister and run its quarterly version as a new paired friction hypothesis. Continue that direction only if both train tariffs cut fees >=20%, keep annualized TWR within 1 pp and DD within +3 pp vs parent, at 500. Select no future test window. All prior viewed history remains exploratory.",
+    "data_version": "Frozen MULTI-01 seven-asset daily SHA-256 on read. End date 2025-12-31 for core; no prospective observations are consumed. Pre-2019 economic evaluation capital resets, no leverage, pre-selected surviving lines."
+  },
+  "extra": {},
+  "registered_utc": "2026-11-28T15:52:48.847737+00:00",
+  "sha256": "ae95dd9253c99340b168b5e242eb82ebcf0e82de75eaded11f0345f04f04b8fe"
+}

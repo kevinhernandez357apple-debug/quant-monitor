@@ -1,0 +1,6 @@
+{
+  "congelato_utc": "2026-11-28T15:59:59.317363+00:00",
+  "selezione": "Primi due ticket validi con livelli eseguibili per mese UTC di pubblicazione, in ordine cronologico e chiave primaria privata a parità. Tutti i mesi nel ledger, inclusi i mesi parziali. Nessuna selezione per esito o disponibilità delle quotazioni.",
+  "regole": "Replica a partire dal timestamp e dai tick bid/ask inclusi nel perimetro primario congelato. Verificare ingresso, uscita, lato bid/ask, aggiornamenti e mancanze con replica indipendente. Dichiarare ogni differenza o impossibilità. Verificare i casi sintetici di bordo.",
+  "pubblicazione": "Solo conteggi e differenze aggregate. Nessun testo, messaggio, orario individuale, serie grezza o identificativo del canale e dei messaggi."
+}

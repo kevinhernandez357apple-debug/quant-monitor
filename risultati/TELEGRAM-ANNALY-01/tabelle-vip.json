@@ -1,0 +1,56 @@
+{
+  "scope": "Una osservazione per data e totale nativi distinti, in ordine di post, prima copia conservata. Righe e segni delle immagini letti visivamente.",
+  "caption_unique": 44,
+  "images_reviewed": 44,
+  "itemized_image_rows": 612,
+  "exact_pip_rows": 611,
+  "checks": {
+    "image_date_equals_caption_date": {
+      "supportata": 43,
+      "contraddetta": 1
+    },
+    "image_total_equals_caption_total": {
+      "supportata": 44,
+      "contraddetta": 0
+    },
+    "image_winrate_within_1pp": {
+      "supportata": 35,
+      "contraddetta": 9
+    },
+    "row_signs_equal_image_winloss": {
+      "supportata": 35,
+      "contraddetta": 9
+    },
+    "same_signed_pips_sequence_as_itemized_caption": {
+      "supportata": 7,
+      "contraddetta": 5
+    },
+    "signed_sum_equals_image_total": {
+      "supportata": 20,
+      "contraddetta": 24
+    },
+    "visible_row_count_equals_image_n": {
+      "supportata": 35,
+      "contraddetta": 9
+    }
+  },
+  "quote_check": {
+    "unit": "intersezione tra zona stampata e intervallo min bid / max ask di tutti i tick disponibili. Overlap non prova esecuzione né ordine di stop e target.",
+    "all_UTC_day": {
+      "intersects": 587,
+      "outside": 16,
+      "outside_by_50_or_more": 13
+    },
+    "same_day_any_zone_UTC_plus_minus_14h": {
+      "intersects": 590,
+      "outside": 13,
+      "outside_by_50_or_more": 11
+    }
+  },
+  "exact_side_zone_public_ticket_by_image_date": {
+    "without_exact_public_ticket": 527,
+    "with_exact_public_ticket": 76,
+    "levels_or_day_unknown": 9,
+    "also_printed_under_entry_exit_ambiguous": 69
+  }
+}

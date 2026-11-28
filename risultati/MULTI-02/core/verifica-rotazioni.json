@@ -1,0 +1,50 @@
+{
+  "period": "2023-01-01..2025-12-31",
+  "accounts": 16,
+  "scalar_comparisons": 128,
+  "maximum_absolute_error": {
+    "end_nav": 6.912159733474255e-11,
+    "fees": 6.252776074688882e-13,
+    "orders": 0.0,
+    "twr": 1.6653345369377348e-14,
+    "max_dd": 1.8041124150158794e-15,
+    "2023": 3.969047313034935e-15,
+    "2024": 3.164135620181696e-15,
+    "2025": 2.6645352591003757e-15
+  },
+  "cases": [
+    [
+      "equity_gold-combination",
+      "base-0"
+    ],
+    [
+      "equity_gold-combination",
+      "base-500"
+    ],
+    [
+      "equity_gold-combination",
+      "stress-0"
+    ],
+    [
+      "equity_gold-combination",
+      "stress-500"
+    ],
+    [
+      "equity_gold-rotation",
+      "base-0"
+    ],
+    [
+      "equity_gold-rotation",
+      "base-500"
+    ],
+    [
+      "equity_gold-rotation",
+      "stress-0"
+    ],
+    [
+      "equity_gold-rotation",
+      "stress-500"
+    ]
+  ],
+  "scope": "Two strategy accounts and their own buy-only equal contribution baskets. Shared own accounts are checked per strategy."
+}

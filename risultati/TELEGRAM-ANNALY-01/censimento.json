@@ -1,0 +1,151 @@
+{
+  "period": {
+    "utc": "2026-11-28T15:50:36.099287+00:00",
+    "first_utc": "2026-09-03T15:12:16+00:00",
+    "last_utc": "2026-11-28T14:55:36+00:00",
+    "channel_title": "Trade FX With Annaly Trader 💎",
+    "username": "annalymaster",
+    "peer": -1003900835877
+  },
+  "coverage": {
+    "official_items": 2087,
+    "readable_history_rows": 2085,
+    "telegram_placeholders": 2,
+    "remaining_id_gaps": 132,
+    "polls": 6,
+    "with_edits": 655,
+    "replies": 542,
+    "has_discussion_comments": 0,
+    "media": {
+      "none": 508,
+      "MessageMediaPhoto": 1447,
+      "video/mp4": 121,
+      "video/webm": 1,
+      "application/x-tgsticker": 2,
+      "MessageMediaPoll": 6
+    },
+    "media_read": {
+      "single-image": 1447,
+      "video-frames": 122,
+      "animated-sticker": 2
+    }
+  },
+  "classes": {
+    "media_or_service_only": 574,
+    "other_text": 722,
+    "recap": 57,
+    "conditional_forecast": 66,
+    "ticket": 212,
+    "reply": 370,
+    "other_directional_text": 84
+  },
+  "supplemental_classes": {
+    "affermazione_o_gestione": 41,
+    "richiamo_senza_tutti_i_livelli": 14,
+    "reclutamento_o_gioco": 8,
+    "attivazione_o_istruzione_collegata": 10,
+    "piano_condizionato_fuori_formato": 1,
+    "modifica_collegata": 7,
+    "richiamo_duplicato_entro_il_giorno": 1,
+    "livello_ambiguo_o_incompleto": 2,
+    "richiamo_con_zona_e_stop_senza_tp": 4,
+    "variazione_con_originale_incerto": 1
+  },
+  "conditional_branches": 234,
+  "signals": {
+    "identical_text_and_media_within_two_seconds": 5,
+    "distinct_tickets": 207,
+    "tickets": 212,
+    "valid_stop": 210,
+    "target_template_confirmed": 212,
+    "actionable_from_edit": 84,
+    "with_updates_before_last_edit": 10,
+    "updates_before_last_edit": 13,
+    "side": {
+      "sell": 105,
+      "buy": 107
+    },
+    "with_any_linked_event": 143,
+    "linked_events": 262,
+    "linked_claims": 230,
+    "unattributed_claims_or_operations": 160,
+    "operation_mentions": {
+      "breakeven": 19,
+      "partial_unspecified": 42,
+      "partial": 5,
+      "close": 27,
+      "move_target": 2,
+      "cancel": 6,
+      "close_at_breakeven": 2,
+      "move_stop": 1,
+      "hold_remainder_to_target": 1,
+      "close_at_price": 2,
+      "move_entry": 7,
+      "breakeven_shorthand": 7,
+      "close_specific_entry": 2
+    }
+  },
+  "recaps": {
+    "post_daily": 46,
+    "distinct_daily_claims": 44,
+    "distinct_dates": 43,
+    "vip_labeled": 44,
+    "conflicting_date_count": 1,
+    "checks_after_deduplication": {
+      "count_equation": {
+        "supportata": 43,
+        "contraddetta": 1
+      },
+      "percentage": {
+        "contraddetta": 11,
+        "supportata": 33
+      },
+      "rate_within_one_percentage_point": {
+        "supportata": 35,
+        "contraddetta": 9
+      },
+      "sum_pips": {
+        "supportata": 6,
+        "contraddetta": 6
+      },
+      "winning_lines": {
+        "supportata": 12
+      }
+    },
+    "rows_with_all_itemized_legs": 12,
+    "itemized_rows_total": 168,
+    "itemized_rows_exact_side_zone_UTC_candidate_counts": {
+      "0": 148,
+      "1": 20
+    },
+    "distinct_compatible_public_instructions": 17,
+    "advertised_n_exceeds_visible_standard_tickets_utc": 44,
+    "executable_broker_evidence": "non verificabile"
+  },
+  "visual_review": {
+    "status": "attestazione privata presente",
+    "photos_visually_screened_as_thumbnails": 1447,
+    "videos_visually_sampled": 122,
+    "sampled_video_frames": 366,
+    "stickers_visually_sampled": 2,
+    "downloaded_files_outside_visual_triage": 0,
+    "video_audio_transcribed": 0,
+    "videos_reviewed_frame_by_frame": 0,
+    "keyword_candidates": 83,
+    "candidate_classes": {
+      "didattica": 18,
+      "grafico_ticket_gia_in_didascalia": 4,
+      "retrospettiva_o_promozione": 61
+    },
+    "ticket_graphics_verified_numerically": 4,
+    "image_only_macro_posts": 1,
+    "image_only_macro_scenarios": 3,
+    "interpretative_conditions": 3,
+    "aggregate_weekly_recap_visually_summed": {
+      "rows": 5,
+      "summed_pips": 8625,
+      "reported_pips": 8625
+    },
+    "original_private_broker_executions_verified": 0
+  }
+}

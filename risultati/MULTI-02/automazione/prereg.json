@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-28T15:56:23.511454+00:00",
+  "origine": "Idea formulata in questo turno Codex",
+  "classe": "storico esplorativo",
+  "idea": "Sul Nasdaq 100 la concentrazione dei rendimenti di inizio mese sopravvive alle frizioni e batte i due PAC?",
+  "metodo": "Acquistare con tutta la cassa alla prima chiusura nativa del mese, liquidare alla terza. Ordini determinati prima della chiusura contando le sedute trascorse. Cassa infruttifera.",
+  "controllo": "Placebo stessa linea, acquisto alla seduta 11 e vendita alla 13, identica durata. PAC Nasdaq e VT investono alla prima chiusura disponibile.",
+  "motivazione": "MULTI-01 Nasdaq: 8 configurazioni battono entrambi i PAC in sviluppo base, zero superano il criterio annuale e rischio. Verificare concentrazione temporale senza stimare un trend. Due intervalli su circa 21 limitano il rischio di mercato. Il placebo pareggia esposizione e numero di ordini.",
+  "fonte": "McConnell e Xu, Equity Returns at the Turn of the Month, https://docs.lib.purdue.edu/ciberwp/43/ . Adattamento limitato al tratto successivo alla prima chiusura.",
+  "dati": "DATASET",
+  "periodo": "2019-01-01/2022-12-31",
+  "criteri": "Proseguire solo con NAV finale strettamente superiore ai tre controlli, TWR annuale strettamente sopra entrambi i PAC ogni anno, massimo DD unitizzato <=35%, in tutti i quattro scenari. Altrimenti archiviare questa regola.",
+  "registered_utc": "2026-11-28T15:56:23.511600+00:00",
+  "proposal_sha256": "cf510d3623e7e1ac39dc8cb4628fb9d9ea0de27bec19a8099ed75e63b6a99b85",
+  "initial": 10000,
+  "monthly": [
+    0,
+    500
+  ],
+  "flows": "Primo giorno di calendario da febbraio 2019, prima del rendimento giornaliero",
+  "fees": "Entrambe le linee: 3 bp + 1 USD per lato, stress 6 bp + 2 USD, quote frazionarie e NAV di liquidazione giornaliero. TWR composto da NAV / (NAV precedente + apporto).",
+  "hashes": {
+    "NASDAQ100": "52794bf1dda0723c30ac885f6cb253ba1e8dbd79476fad39bdf900621b8818a8",
+    "GLOBAL": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28"
+  }
+}

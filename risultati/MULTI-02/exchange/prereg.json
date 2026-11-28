@@ -1,0 +1,64 @@
+{
+  "recorded_utc": "2026-11-28T15:51:10.119731+00:00",
+  "study": "ETH Kraken spot MULTI-02; no new signal selection",
+  "parent": "738e2fdf168939253423dc16d24bc0263d2c830a",
+  "source_rules": [
+    "ETH-ema_cross-1",
+    "M15-turnover-ETH-ema_cross-1"
+  ],
+  "assets": {
+    "exchange": "Kraken international spot ETH/USD, no staking/leverage",
+    "signal_reference": "Coin Metrics Community PriceUSD",
+    "global": "same MULTI-01 frozen VT ETFIQ total return index; fractional; no taxes; USD cash earns zero"
+  },
+  "rules": "EMA16/64 using all available native daily closes from inception. First 63 targets zero. Long when fast>slow; other rule requires the same new weight on three consecutive observations. Fill intent on UTC day after signal at that day’s final published mark, no trade without actual observation; VT first native close after deposit. A/B/C paths keep same decisions/fill date convention.",
+  "paths": {
+    "A": "reference signals and fills; exact continuous-quantity MULTI-01 baseline",
+    "A_grid": "reference signals and fills with exchange price/quantity grids, fees and minimums to isolate venue effects",
+    "B": "reference signals, Kraken closes and grid",
+    "C": "Kraken signals and closes and grid"
+  },
+  "fees": {
+    "base": "keep MULTI-01 85bp one-way (80bp taker entry tier today plus 5bp model for crossing and slippage)",
+    "stress": "125bp one-way (80bp plus 45bp stress). Simulated current tariff, historical tier schedule not available. On venue grids, simulate slippage as an adverse tick-rounded price and separately charge fee; for A use original all-in basis.",
+    "global": "3bp + 1 USD in base; 6bp + 2 USD in stress",
+    "tier_model": "Additionally on B/C and A_grid use published Kraken USD 30-day maker/taker schedule for takers with own rolling traded USD notional prior to each order, low starting tier; add 5bp assumed crossing/slippage. No account-wide volume, institutional discount, historical schedule, or order book size assumed."
+  },
+  "sizes": "Use public AssetPairs precision, minimum base quantity and USD notional, all fills fully funded; liquidate at estimated executable bid net of fee; show dust remaining, assigned zero liquidation value if minimum not met.",
+  "windows": {
+    "early": [
+      "2017-01-01",
+      "2018-12-31"
+    ],
+    "development": [
+      "2019-01-01",
+      "2022-12-31"
+    ],
+    "validation": [
+      "2023-01-01",
+      "2025-12-31"
+    ],
+    "continuous": [
+      "2019-01-01",
+      "2025-12-31"
+    ],
+    "extended": [
+      "2017-01-01",
+      "2025-12-31"
+    ],
+    "recent": [
+      "2026-01-01",
+      "2026-11-27"
+    ]
+  },
+  "timing": "All windows restarted at USD 10,000, monthly USD 0 or 500 on first calendar date from the second month. All windows require a common date range and at least 252 prior native observations at first fill. The extra 2026 window requires public OHLC extension from REST matching last 30 overlapping closed daily marks; skip and disclose if unavailable. XIRR actual/365: initial payment on commencement day and subsequent payments at start of day, redemption after last close, dated next midnight for daily reference. Drawdown and TWR use daily unitized net liquidation value, zero external flows from returns.",
+  "tests": "Reproduce A with 500 base/stress against archived MULTI-01 across full/validation/train; verify alternative signal recursion and prefixes; validate daily OHLC from 60-minute Kraken candles in 2018, 2020, 2023 and 2025 (Jan 15, Sep 15 UTC). Check overlapping Kraken REST 1d vs archive incl trade counts and close. Publish SHA of locally retained original inputs and only portfolio aggregates and risk diagnostics.",
+  "sources": [
+    "https://support.kraken.com/articles/360047124832-downloadable-historical-ohlcvt-open-high-low-close-volume-trades-data",
+    "https://api.kraken.com/0/public/AssetPairs?pair=ETHUSD",
+    "https://www.kraken.com/pro/fees",
+    "https://docs.kraken.com/api/docs/rest-api/get-ohlc-data/",
+    "https://www.kraken.com/legal",
+    "https://github.com/coinmetrics/docs-website/blob/master/asset-metrics/market/priceusd.md"
+  ]
+}

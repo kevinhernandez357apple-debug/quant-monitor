@@ -1,0 +1,4 @@
+{
+  "registered_utc": "2026-11-28T16:10:54.530937+00:00",
+  "contents": "Following HTTP 429 on direct Dukascopy BI5; check all Exness contradictions using local HistData bid/ask as a separately labelled source; Europe DST correction prespecified by GOLD-OROLOGI-02. For each hour, require at least 30 common minute returns and correlation >0.70 at chosen timestamp with Exness, >0.20 above either alternate +/-1h. Inspect minute-level consistency with the pinned Dukascopy mirror where available. For that mirror compare the most favourable permitted zone edge against ALL full bid highs or ask lows in the floor-rounded time range, including prices outside the window at both ends. Only report price impossibility if every minute is present; any unresolved case is left open. No bank-execution claim."
+}

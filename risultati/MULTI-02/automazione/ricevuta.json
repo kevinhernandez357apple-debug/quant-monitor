@@ -1,0 +1,32 @@
+{
+  "automation": "ricerca-autonoma-multi-02",
+  "status": "ACTIVE",
+  "execution_environment": "local",
+  "nominal_rule": "FREQ=DAILY;BYHOUR=16;BYMINUTE=57",
+  "local_timezone": "Europe/Rome",
+  "next_nominal_utc": "2026-11-29T15:57:00+00:00",
+  "first_status": "PENDING_REVIEW",
+  "cron_event": "automation_cron_scheduled",
+  "independent_root": true,
+  "automation_run_linked_to_proposal": true,
+  "run_created_utc": "2026-11-28T15:55:23.785000+00:00",
+  "scheduled_turn_utc": "2026-11-28T15:55:23.901Z",
+  "proposed": "2026-11-28T15:56:23.511454+00:00",
+  "registered": "2026-11-28T15:56:23.511600+00:00",
+  "started": "2026-11-28T15:56:55.551958+00:00",
+  "finished": "2026-11-28T15:56:55.583327+00:00",
+  "original_sha256": {
+    "proposal.json": "91f0b34960fc359c1b55eeb14e4cb54b9554558dc82f07f6855ab8521e4cf28f",
+    "prereg.json": "3cd0d2664dfe1fd25ff90cd47a43fdcf60205877560ddcd2f0413ec4d16f3710",
+    "studio.py": "78300d85e1e13b2da59a749c8b6c89bc179dfa08e7a9e7d81844138779d7f053",
+    "risultati.json": "80c06628b16ebb9cb3cecaa5fea7a856b749a86ee4a609c6fda6186cb3e5d55e"
+  },
+  "portable_sha256": {
+    "proposal.json": "cf510d3623e7e1ac39dc8cb4628fb9d9ea0de27bec19a8099ed75e63b6a99b85",
+    "prereg.json": "cdcfbf80f9770bb0937d4d78ca4e40f54755284443b5d68b506bfa32c7b02593",
+    "studio.py": "78300d85e1e13b2da59a749c8b6c89bc179dfa08e7a9e7d81844138779d7f053",
+    "risultati.json": "80c06628b16ebb9cb3cecaa5fea7a856b749a86ee4a609c6fda6186cb3e5d55e"
+  },
+  "reconciled_scenarios": 4,
+  "decision": "archiviare la regola"
+}

@@ -1,0 +1,182 @@
+{
+  "source": "Exness XAUUSD indicative ticks, timestamp with Z, bid and ask",
+  "format": "little-endian int64 UTC epoch milliseconds, float64 bid, float64 ask",
+  "months": [
+    {
+      "month": 8,
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/08/Exness_XAUUSD_2026_08.zip",
+      "archive_sha256": "f20f46fe2e793e263b7df4889ff32e192c08da3c48da7409f65cca1f768172dc",
+      "daily_replacement": [],
+      "normalized_sha256": "93b8ed8c4bf8bfb0436a63f2c58256bf1f83befe44a68203c4572e3a2605fd39",
+      "count": 6493205,
+      "first_utc": "2026-08-02T22:01:30.645000+00:00",
+      "last_utc": "2026-08-31T23:59:59.806000+00:00"
+    },
+    {
+      "month": 9,
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/09/Exness_XAUUSD_2026_09.zip",
+      "archive_sha256": "a102af39e9207a421a26ba7625089d08c2ff131bb692ac5b7aa73fff39c7126b",
+      "daily_replacement": [],
+      "normalized_sha256": "7bc8944117327639ae44e3e871d5d403826690ae2c22661980edcafd8f3dc511",
+      "count": 6593804,
+      "first_utc": "2026-09-01T00:00:00.064000+00:00",
+      "last_utc": "2026-09-30T23:59:59.960000+00:00"
+    },
+    {
+      "month": 10,
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/10/Exness_XAUUSD_2026_10.zip",
+      "archive_sha256": "5f0d3751320641e1595cb019e349ae58cb7b93bdf7b50df23885ae82664fa4d2",
+      "daily_replacement": [],
+      "normalized_sha256": "de62be7e95a927837bb5f7e859c93f501dcaf18b89965bcc9938afb00154f2c7",
+      "count": 5914198,
+      "first_utc": "2026-10-01T00:00:00.048000+00:00",
+      "last_utc": "2026-10-30T20:57:59.993000+00:00"
+    },
+    {
+      "month": 11,
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/Exness_XAUUSD_2026_11.zip",
+      "archive_sha256": "c4914d04fef174e6e282814c46aebaca766c623afe8aa02f39e36c02ce2a10c3",
+      "daily_replacement": [
+        {
+          "day": 1,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/01/Exness_XAUUSD_2026_11_01.zip",
+          "sha256": "d3ec855a13654fc129c3e18429746e973b57345351b8f4ed5d05608c03f792fe"
+        },
+        {
+          "day": 2,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/02/Exness_XAUUSD_2026_11_02.zip",
+          "sha256": "d78f89b96b32e5ad662d33490fad2ce68f34e8dd8f364be08f2b47fef2960c08"
+        },
+        {
+          "day": 3,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/03/Exness_XAUUSD_2026_11_03.zip",
+          "sha256": "dcdee3f60e527b0ad5db8e568f418de6e73fd463075c6227141ff8fa5f06f072"
+        },
+        {
+          "day": 4,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/04/Exness_XAUUSD_2026_11_04.zip",
+          "sha256": "47f37eeaf7db47b66f11ba50f191fcdf9aac3aae022495cffc3ec2f438982032"
+        },
+        {
+          "day": 5,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/05/Exness_XAUUSD_2026_11_05.zip",
+          "sha256": "142e5c96cd78be8ddeb8bff4552829e69d097f712946bbd1d7c6ad9f4aedbfd5"
+        },
+        {
+          "day": 6,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/06/Exness_XAUUSD_2026_11_06.zip",
+          "sha256": "55a48a89ab4dd8aa4f5b368683b1e01b6151a1534e4b613e60a0595d0362c48c"
+        },
+        {
+          "day": 7,
+          "http": 404,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/07/Exness_XAUUSD_2026_11_07.zip"
+        },
+        {
+          "day": 8,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/08/Exness_XAUUSD_2026_11_08.zip",
+          "sha256": "ffb0a2e2aa9837194890f71a595a9591bbf4ec8a038a57ef9542361b80a63266"
+        },
+        {
+          "day": 9,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/09/Exness_XAUUSD_2026_11_09.zip",
+          "sha256": "333a60acfee111e1a870555b413d0d210a0e69c04d2ecda64c659e827a333678"
+        },
+        {
+          "day": 10,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/10/Exness_XAUUSD_2026_11_10.zip",
+          "sha256": "d69c1cf075966de665f72f526bbc68c154db01cdf15c49d278d0bbd4f899066b"
+        },
+        {
+          "day": 11,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/11/Exness_XAUUSD_2026_11_11.zip",
+          "sha256": "255cde58dc1583666ab2717b255fe6a46678a31a360fcf1f177301aa5ab625b5"
+        },
+        {
+          "day": 12,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/12/Exness_XAUUSD_2026_11_12.zip",
+          "sha256": "a47c17d32ecac22090c00c222cc7ea6832a7602e4e8c2088dad0d556253e3e66"
+        },
+        {
+          "day": 13,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/13/Exness_XAUUSD_2026_11_13.zip",
+          "sha256": "c6b3c1f377a7357f63e440818ea9e42604cb2803d33ef26e7cefced0421032e9"
+        },
+        {
+          "day": 14,
+          "http": 404,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/14/Exness_XAUUSD_2026_11_14.zip"
+        },
+        {
+          "day": 15,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/15/Exness_XAUUSD_2026_11_15.zip",
+          "sha256": "352477f2040fe01f25906395886e6dc125c181691e81f25155c15bd19211efdb"
+        },
+        {
+          "day": 16,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/16/Exness_XAUUSD_2026_11_16.zip",
+          "sha256": "6530244b9f8ba7760f595e897c88a3ce76c4d5dfdc046d02e2ee86d37eb714ab"
+        },
+        {
+          "day": 17,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/17/Exness_XAUUSD_2026_11_17.zip",
+          "sha256": "441cc2a8dd7a8352f8affffa9e28b77521a5829db805620858196e7bde493071"
+        },
+        {
+          "day": 18,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/18/Exness_XAUUSD_2026_11_18.zip",
+          "sha256": "87231404947ccdbffcaec2644cb865402511159df558f3f09a07200ce9ef8ab7"
+        },
+        {
+          "day": 19,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/19/Exness_XAUUSD_2026_11_19.zip",
+          "sha256": "7207b3b20a87247b9f3f1ea4789d16107910d536146846c10e2faa513caaaaf5"
+        },
+        {
+          "day": 20,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/20/Exness_XAUUSD_2026_11_20.zip",
+          "sha256": "5eeafdebd47f91430fe233e6c19665d88f17115bcca30b1e63617843ac4d042e"
+        },
+        {
+          "day": 21,
+          "http": 404,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/21/Exness_XAUUSD_2026_11_21.zip"
+        },
+        {
+          "day": 22,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/22/Exness_XAUUSD_2026_11_22.zip",
+          "sha256": "f49297e4289dcb5911b385a402428128a161adbf6273965f71d570be7ffc3580"
+        },
+        {
+          "day": 23,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/23/Exness_XAUUSD_2026_11_23.zip",
+          "sha256": "f44d2b3bbe78773adee680099e706528139b81fd272ac8a26c8f9f6400248acc"
+        },
+        {
+          "day": 24,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/24/Exness_XAUUSD_2026_11_24.zip",
+          "sha256": "4cdf8d9ac27e21be74c9b190fa6db7c00284faeb45495692cead8f122d579531"
+        },
+        {
+          "day": 25,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/25/Exness_XAUUSD_2026_11_25.zip",
+          "sha256": "03e93aba03686927b3a88f3854250385da91f395c4c78399937c405d3dcd27ef"
+        },
+        {
+          "day": 26,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/26/Exness_XAUUSD_2026_11_26.zip",
+          "sha256": "41e40fad2e15bf3d1b9990cc1beb84077e8ee407672bfa633d574cd5c856f298"
+        },
+        {
+          "day": 27,
+          "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/27/Exness_XAUUSD_2026_11_27.zip",
+          "sha256": "24f6ec22c4053fb37006dce4ef2ab46d000965546e0dd315d997085a53f18628"
+        }
+      ],
+      "normalized_sha256": "f3cd2934c2cde3b576dcbda8601f867cf000f6a8394fd0eda28a841f9c2454c4",
+      "count": 7983782,
+      "first_utc": "2026-11-01T23:01:30.162000+00:00",
+      "last_utc": "2026-11-27T19:44:59.483000+00:00"
+    }
+  ]
+}

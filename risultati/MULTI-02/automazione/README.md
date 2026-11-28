@@ -1,0 +1,9 @@
+# Prima ricerca della ricorrenza autonoma MULTI-02
+
+La ricorrenza giornaliera dedicata ha formulato un esperimento sul Nasdaq-100. Dalle 15:55:23 UTC del 28 novembre 2026 il registro dello scheduler associa il turno a un avvio cron autonomo. Il progetto ha verificato localmente la corrispondenza tra il turno e la proposta, la catena degli hash e l'ordine proposta → preregistrazione → esecuzione. La proposta è delle 15:56:23 UTC, il calcolo delle 15:56:55 UTC. La ricorrenza è attiva alle 16:57 nominali, ora di Roma, con una possibile variazione dello scheduler. [Ricevuta tecnica con orari e impronte](ricevuta.json)
+
+Il test confronta la prima e la terza chiusura del mese con un placebo di pari durata, il PAC Nasdaq e il PAC VT. È una variante più corta della finestra studiata da McConnell e Xu. I dati sono quelli dello sviluppo 2019–2022. Il vantaggio sul placebo coesiste con una perdita rispetto a entrambi i PAC in tutti e quattro gli scenari. Il protocollo prevedeva in questo caso l'archiviazione. [Lavoro originale](https://docs.lib.purdue.edu/ciberwp/43/) · [Proposta](proposal.json) · [Protocollo](prereg.json) · [Tabella economica](resoconto.md) · [Conti con annualità](risultati.json)
+
+Il timer locale di MULTI-01 produceva varianti programmate. La nuova ricorrenza Codex riceve l'obiettivo di ricerca e sceglie domanda, fonte, regola e controlli. Il primo esperimento è stato riprodotto da un secondo processo. Gli identificativi della sessione e il percorso assoluto dei dati sono rimasti locali. La ricevuta pubblica distingue i digest originali dai digest delle copie portabili. Il registro originale rimane sul Debian.
+
+Per controllare i file eseguire `python3 verifica.py` da questa cartella. Con `python3 verifica.py --dati CARTELLA` il verificatore controlla le impronte dei CSV, ricalcola i 16 conti e confronta ogni scenario e il verdetto.

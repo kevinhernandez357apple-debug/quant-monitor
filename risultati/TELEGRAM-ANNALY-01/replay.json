@@ -1,0 +1,708 @@
+{
+  "signals": 207,
+  "post_count": 212,
+  "published_posts_edited": 84,
+  "instrument": "XAUUSD",
+  "edited": 83,
+  "regime_threshold_august": 0.012734294762844125,
+  "regime_definition": "Descriptive, 24 completed market-hour log returns, square root of summed squares. August median threshold.",
+  "linked_claims": 230,
+  "total_event_claims": 325,
+  "claim_reasons": {
+    "depends_on_entry_or_management": 54,
+    "no_model_fill_before_claim": 41,
+    "ambiguous_management_before_claim": 17,
+    "insufficient_even_from_best_zone_boundary": 14,
+    "claim_original_unobserved": 69,
+    "executable_side_reached_threshold_before_claim": 22,
+    "model_stop_observed_by_claim": 1,
+    "signal_version_later_than_claim": 8,
+    "visual_entry_confirmation_undefined": 3,
+    "no_unique_price_level": 1,
+    "no_unique_trade_link": 95
+  },
+  "scenarios": {
+    "base": {
+      "positional_states": {
+        "resolved": 157,
+        "invalid": 2,
+        "never_entered": 35,
+        "cancelled": 12,
+        "unmodelled_update": 1
+      },
+      "uncertain_quote_path": 13,
+      "discretionary_update": 33,
+      "accounts": {
+        "0": {
+          "ending_usd": 9189.336743600035,
+          "contributed_usd": 10000.0,
+          "net_usd": -810.6632563999647,
+          "executed": 148,
+          "closed": 148,
+          "open_positions": 0,
+          "risk_skips": 9,
+          "win_rate": 0.2972972972972973,
+          "avg_win_over_avg_loss": 1.7127371663790245,
+          "avg_usd": -5.477454435135763,
+          "profit_factor": 0.7246195703911257,
+          "mean_R": -0.1461523471232525,
+          "drawdown_1m": 0.11287811602266828,
+          "TWR": -0.08106632563999461,
+          "worst_losing_streak": 11,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9948886004476667,
+          "commission_usd": 51.58999999999994,
+          "funding_usd": 18.443256399726216,
+          "month_end_usd": {
+            "2026-09": 10223.219501300293,
+            "2026-10": 9896.659743600014,
+            "2026-11": 9189.336743600035
+          },
+          "pac_gold_usd": 8218.515550718685
+        },
+        "500": {
+          "ending_usd": 10120.669743600009,
+          "contributed_usd": 11000.0,
+          "net_usd": -879.3302563999914,
+          "executed": 148,
+          "closed": 148,
+          "open_positions": 0,
+          "risk_skips": 9,
+          "win_rate": 0.2905405405405405,
+          "avg_win_over_avg_loss": 1.731495944114433,
+          "avg_usd": -5.941420651351985,
+          "profit_factor": 0.7090888152087677,
+          "mean_R": -0.14710433153016347,
+          "drawdown_1m": 0.11135867560413826,
+          "TWR": -0.07949239877381153,
+          "worst_losing_streak": 11,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9948886004476667,
+          "commission_usd": 53.68999999999999,
+          "funding_usd": 18.443256399726216,
+          "month_end_usd": {
+            "2026-09": 10223.219501300293,
+            "2026-10": 10373.33574360001,
+            "2026-11": 10120.669743600009
+          },
+          "pac_gold_usd": 9218.515550718685
+        }
+      }
+    },
+    "adverse": {
+      "positional_states": {
+        "resolved": 156,
+        "invalid": 2,
+        "never_entered": 36,
+        "cancelled": 12,
+        "unmodelled_update": 1
+      },
+      "uncertain_quote_path": 14,
+      "discretionary_update": 35,
+      "accounts": {
+        "0": {
+          "ending_usd": 8905.280392361728,
+          "contributed_usd": 10000.0,
+          "net_usd": -1094.7196076382716,
+          "executed": 148,
+          "closed": 148,
+          "open_positions": 0,
+          "risk_skips": 8,
+          "win_rate": 0.2635135135135135,
+          "avg_win_over_avg_loss": 1.7899575982522196,
+          "avg_usd": -7.3967541056641615,
+          "profit_factor": 0.640443544328776,
+          "mean_R": -0.2135224629737825,
+          "drawdown_1m": 0.12684041465571771,
+          "TWR": -0.10947196076384025,
+          "worst_losing_streak": 13,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 3.0019230005206055,
+          "commission_usd": 96.03999999999978,
+          "funding_usd": 33.982607638603696,
+          "month_end_usd": {
+            "2026-09": 9989.408813689386,
+            "2026-10": 9736.908892361682,
+            "2026-11": 8905.280392361728
+          },
+          "pac_gold_usd": 8159.8167811499
+        },
+        "500": {
+          "ending_usd": 9870.386295825134,
+          "contributed_usd": 11000.0,
+          "net_usd": -1129.6137041748661,
+          "executed": 148,
+          "closed": 148,
+          "open_positions": 0,
+          "risk_skips": 8,
+          "win_rate": 0.2635135135135135,
+          "avg_win_over_avg_loss": 1.7895415653286029,
+          "avg_usd": -7.632525028208815,
+          "profit_factor": 0.640294688512069,
+          "mean_R": -0.1980350976746583,
+          "drawdown_1m": 0.12118772038674364,
+          "TWR": -0.1037068259268148,
+          "worst_losing_streak": 13,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.998587705931314,
+          "commission_usd": 103.46000000000004,
+          "funding_usd": 33.11270417522245,
+          "month_end_usd": {
+            "2026-09": 9989.408813689386,
+            "2026-10": 10255.972295825071,
+            "2026-11": 9870.386295825134
+          },
+          "pac_gold_usd": 9159.816781149899
+        }
+      }
+    },
+    "lag60": {
+      "positional_states": {
+        "resolved": 156,
+        "invalid": 2,
+        "never_entered": 35,
+        "cancelled": 13,
+        "unmodelled_update": 1
+      },
+      "uncertain_quote_path": 14,
+      "discretionary_update": 33,
+      "accounts": {
+        "0": {
+          "ending_usd": 9207.141559890253,
+          "contributed_usd": 10000.0,
+          "net_usd": -792.8584401097469,
+          "executed": 148,
+          "closed": 148,
+          "open_positions": 0,
+          "risk_skips": 8,
+          "win_rate": 0.28378378378378377,
+          "avg_win_over_avg_loss": 1.8272799189777014,
+          "avg_usd": -5.357151622364009,
+          "profit_factor": 0.72401657167041,
+          "mean_R": -0.1538848752387339,
+          "drawdown_1m": 0.11250517981827246,
+          "TWR": -0.07928584401097571,
+          "worst_losing_streak": 11,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9975780393515725,
+          "commission_usd": 50.749999999999964,
+          "funding_usd": 20.69544010951403,
+          "month_end_usd": {
+            "2026-09": 10175.15150855559,
+            "2026-10": 9978.028559890225,
+            "2026-11": 9207.141559890253
+          },
+          "pac_gold_usd": 8218.515550718685
+        },
+        "500": {
+          "ending_usd": 10130.361559890236,
+          "contributed_usd": 11000.0,
+          "net_usd": -869.6384401097639,
+          "executed": 148,
+          "closed": 148,
+          "open_positions": 0,
+          "risk_skips": 8,
+          "win_rate": 0.28378378378378377,
+          "avg_win_over_avg_loss": 1.782141780612624,
+          "avg_usd": -5.875935406147801,
+          "profit_factor": 0.706131648921983,
+          "mean_R": -0.15105871712052518,
+          "drawdown_1m": 0.11089594621801857,
+          "TWR": -0.07844572160052932,
+          "worst_losing_streak": 11,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9975780393515725,
+          "commission_usd": 52.640000000000015,
+          "funding_usd": 20.69544010951403,
+          "month_end_usd": {
+            "2026-09": 10175.15150855559,
+            "2026-10": 10464.228559890227,
+            "2026-11": 10130.361559890236
+          },
+          "pac_gold_usd": 9218.515550718685
+        }
+      }
+    },
+    "lag300": {
+      "positional_states": {
+        "resolved": 151,
+        "invalid": 2,
+        "never_entered": 38,
+        "cancelled": 15,
+        "unmodelled_update": 1
+      },
+      "uncertain_quote_path": 13,
+      "discretionary_update": 31,
+      "accounts": {
+        "0": {
+          "ending_usd": 8754.54749404497,
+          "contributed_usd": 10000.0,
+          "net_usd": -1245.4525059550306,
+          "executed": 143,
+          "closed": 143,
+          "open_positions": 0,
+          "risk_skips": 8,
+          "win_rate": 0.2517482517482518,
+          "avg_win_over_avg_loss": 1.6529458038742737,
+          "avg_usd": -8.709458083602652,
+          "profit_factor": 0.5561312984997555,
+          "mean_R": -0.22453060854885512,
+          "drawdown_1m": 0.12502771031604132,
+          "TWR": -0.1245452505955108,
+          "worst_losing_streak": 12,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 3.025185834841965,
+          "commission_usd": 46.689999999999934,
+          "funding_usd": 19.365505954825466,
+          "month_end_usd": {
+            "2026-09": 9776.884400410478,
+            "2026-10": 9517.469494044946,
+            "2026-11": 8754.54749404497
+          },
+          "pac_gold_usd": 8218.515550718685
+        },
+        "500": {
+          "ending_usd": 9730.906451745119,
+          "contributed_usd": 11000.0,
+          "net_usd": -1269.0935482548812,
+          "executed": 144,
+          "closed": 144,
+          "open_positions": 0,
+          "risk_skips": 7,
+          "win_rate": 0.2777777777777778,
+          "avg_win_over_avg_loss": 1.47187634924923,
+          "avg_usd": -8.813149640659661,
+          "profit_factor": 0.5661062881727806,
+          "mean_R": -0.22028485226677377,
+          "drawdown_1m": 0.11885913334656906,
+          "TWR": -0.11837327227269756,
+          "worst_losing_streak": 13,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 3.013379265429428,
+          "commission_usd": 51.38000000000001,
+          "funding_usd": 18.26954825462012,
+          "month_end_usd": {
+            "2026-09": 9776.884400410478,
+            "2026-10": 9991.178451745114,
+            "2026-11": 9730.906451745119
+          },
+          "pac_gold_usd": 9218.515550718685
+        }
+      }
+    },
+    "small_pip": {
+      "positional_states": {
+        "resolved": 157,
+        "invalid": 2,
+        "never_entered": 35,
+        "cancelled": 12,
+        "unmodelled_update": 1
+      },
+      "uncertain_quote_path": 13,
+      "discretionary_update": 33,
+      "accounts": {
+        "0": {
+          "ending_usd": 8883.734577686246,
+          "contributed_usd": 10000.0,
+          "net_usd": -1116.2654223137542,
+          "executed": 153,
+          "closed": 153,
+          "open_positions": 0,
+          "risk_skips": 4,
+          "win_rate": 0.20915032679738563,
+          "avg_win_over_avg_loss": 1.914257127608864,
+          "avg_usd": -7.29585243342404,
+          "profit_factor": 0.5062498188717658,
+          "mean_R": -0.21619816398857497,
+          "drawdown_1m": 0.12228637421650379,
+          "TWR": -0.11162654223136237,
+          "worst_losing_streak": 11,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.992647740204874,
+          "commission_usd": 52.98999999999966,
+          "funding_usd": 17.191422313483915,
+          "month_end_usd": {
+            "2026-09": 9978.777447227738,
+            "2026-10": 9525.05057768624,
+            "2026-11": 8883.734577686246
+          },
+          "pac_gold_usd": 8218.515550718685
+        },
+        "500": {
+          "ending_usd": 9995.430920191353,
+          "contributed_usd": 11000.0,
+          "net_usd": -1004.5690798086471,
+          "executed": 153,
+          "closed": 153,
+          "open_positions": 0,
+          "risk_skips": 4,
+          "win_rate": 0.2222222222222222,
+          "avg_win_over_avg_loss": 1.9435247541267873,
+          "avg_usd": -6.565810979142218,
+          "profit_factor": 0.5552927868933677,
+          "mean_R": -0.1778718732877536,
+          "drawdown_1m": 0.10416815870405471,
+          "TWR": -0.09328828099151465,
+          "worst_losing_streak": 11,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9802360092347593,
+          "commission_usd": 57.2599999999999,
+          "funding_usd": 18.311079808350446,
+          "month_end_usd": {
+            "2026-09": 9978.777447227738,
+            "2026-10": 10043.843920191357,
+            "2026-11": 9995.430920191353
+          },
+          "pac_gold_usd": 9218.515550718685
+        }
+      }
+    },
+    "upper_TP1": {
+      "positional_states": {
+        "resolved": 157,
+        "invalid": 2,
+        "never_entered": 35,
+        "cancelled": 12,
+        "unmodelled_update": 1
+      },
+      "uncertain_quote_path": 13,
+      "discretionary_update": 33,
+      "accounts": {
+        "0": {
+          "ending_usd": 8961.381337302983,
+          "contributed_usd": 10000.0,
+          "net_usd": -1038.6186626970175,
+          "executed": 143,
+          "closed": 143,
+          "open_positions": 0,
+          "risk_skips": 14,
+          "win_rate": 0.2937062937062937,
+          "avg_win_over_avg_loss": 1.6491632512367669,
+          "avg_usd": -7.26306757130877,
+          "profit_factor": 0.6857906589301408,
+          "mean_R": -0.1769912382813734,
+          "drawdown_1m": 0.1353915000642516,
+          "TWR": -0.10386186626969152,
+          "worst_losing_streak": 12,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9980502655920587,
+          "commission_usd": 50.25999999999996,
+          "funding_usd": 17.305662696783024,
+          "month_end_usd": {
+            "2026-09": 10190.157501300297,
+            "2026-10": 9799.082337302958,
+            "2026-11": 8961.381337302983
+          },
+          "pac_gold_usd": 8218.515550718685
+        },
+        "500": {
+          "ending_usd": 9847.139337302948,
+          "contributed_usd": 11000.0,
+          "net_usd": -1152.8606626970522,
+          "executed": 143,
+          "closed": 143,
+          "open_positions": 0,
+          "risk_skips": 14,
+          "win_rate": 0.2867132867132867,
+          "avg_win_over_avg_loss": 1.651628047981573,
+          "avg_usd": -8.061962676203887,
+          "profit_factor": 0.6638897055612206,
+          "mean_R": -0.17853246431094782,
+          "drawdown_1m": 0.13647792263902647,
+          "TWR": -0.10498790736074448,
+          "worst_losing_streak": 12,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 3.0057392597979535,
+          "commission_usd": 52.64000000000002,
+          "funding_usd": 17.305662696783024,
+          "month_end_usd": {
+            "2026-09": 10190.157501300297,
+            "2026-10": 10253.363337302946,
+            "2026-11": 9847.139337302948
+          },
+          "pac_gold_usd": 9218.515550718685
+        }
+      }
+    },
+    "fixed_TP3": {
+      "positional_states": {
+        "resolved": 157,
+        "invalid": 2,
+        "never_entered": 35,
+        "cancelled": 12,
+        "unmodelled_update": 1
+      },
+      "uncertain_quote_path": 11,
+      "discretionary_update": 33,
+      "accounts": {
+        "0": {
+          "ending_usd": 9749.785511567152,
+          "contributed_usd": 10000.0,
+          "net_usd": -250.21448843284816,
+          "executed": 148,
+          "closed": 148,
+          "open_positions": 0,
+          "risk_skips": 9,
+          "win_rate": 0.2972972972972973,
+          "avg_win_over_avg_loss": 2.1677595144426154,
+          "avg_usd": -1.690638435357824,
+          "profit_factor": 0.9171290253411067,
+          "mean_R": -0.040511581862258214,
+          "drawdown_1m": 0.0859235781943456,
+          "TWR": -0.02502144884328683,
+          "worst_losing_streak": 11,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.996243430243126,
+          "commission_usd": 54.45999999999999,
+          "funding_usd": 15.474488432580426,
+          "month_end_usd": {
+            "2026-09": 10450.223269267432,
+            "2026-10": 10473.685511567148,
+            "2026-11": 9749.785511567152
+          },
+          "pac_gold_usd": 8218.515550718685
+        },
+        "500": {
+          "ending_usd": 10629.411511567127,
+          "contributed_usd": 11000.0,
+          "net_usd": -370.5884884328734,
+          "executed": 148,
+          "closed": 148,
+          "open_positions": 0,
+          "risk_skips": 9,
+          "win_rate": 0.2972972972972973,
+          "avg_win_over_avg_loss": 2.08586447555576,
+          "avg_usd": -2.503976273195711,
+          "profit_factor": 0.882481124273591,
+          "mean_R": -0.04033492697884215,
+          "drawdown_1m": 0.08927638268663685,
+          "TWR": -0.029819990691492992,
+          "worst_losing_streak": 11,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.996243430243126,
+          "commission_usd": 56.48999999999995,
+          "funding_usd": 15.474488432580426,
+          "month_end_usd": {
+            "2026-09": 10450.223269267432,
+            "2026-10": 10968.433511567147,
+            "2026-11": 10629.411511567127
+          },
+          "pac_gold_usd": 9218.515550718685
+        }
+      }
+    },
+    "base_per_post": {
+      "positional_states": {
+        "resolved": 161,
+        "invalid": 2,
+        "never_entered": 36,
+        "cancelled": 12,
+        "unmodelled_update": 1
+      },
+      "uncertain_quote_path": 13,
+      "discretionary_update": 33,
+      "accounts": {
+        "0": {
+          "ending_usd": 9193.381743600039,
+          "contributed_usd": 10000.0,
+          "net_usd": -806.618256399961,
+          "executed": 149,
+          "closed": 149,
+          "open_positions": 0,
+          "risk_skips": 12,
+          "win_rate": 0.2953020134228188,
+          "avg_win_over_avg_loss": 1.731585124490665,
+          "avg_usd": -5.413545344967037,
+          "profit_factor": 0.7256166235960881,
+          "mean_R": -0.15035090509001045,
+          "drawdown_1m": 0.11248761906725357,
+          "TWR": -0.08066182563999824,
+          "worst_losing_streak": 11,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9948886004476667,
+          "commission_usd": 51.65999999999994,
+          "funding_usd": 18.443256399726216,
+          "month_end_usd": {
+            "2026-09": 10223.219501300293,
+            "2026-10": 9900.704743600018,
+            "2026-11": 9193.381743600039
+          },
+          "pac_gold_usd": 8218.515550718685
+        },
+        "500": {
+          "ending_usd": 10124.714743600012,
+          "contributed_usd": 11000.0,
+          "net_usd": -875.2852563999877,
+          "executed": 149,
+          "closed": 149,
+          "open_positions": 0,
+          "risk_skips": 12,
+          "win_rate": 0.28859060402684567,
+          "avg_win_over_avg_loss": 1.7503287033834898,
+          "avg_usd": -5.874397693960332,
+          "profit_factor": 0.7100390023159437,
+          "mean_R": -0.15129650033982806,
+          "drawdown_1m": 0.11098757124026104,
+          "TWR": -0.0791079867749328,
+          "worst_losing_streak": 11,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9948886004476667,
+          "commission_usd": 53.75999999999999,
+          "funding_usd": 18.443256399726216,
+          "month_end_usd": {
+            "2026-09": 10223.219501300293,
+            "2026-10": 10377.380743600013,
+            "2026-11": 10124.714743600012
+          },
+          "pac_gold_usd": 9218.515550718685
+        }
+      }
+    },
+    "strict_visual": {
+      "positional_states": {
+        "resolved": 154,
+        "invalid": 2,
+        "never_entered": 35,
+        "cancelled": 12,
+        "unobservable_visual_trigger": 3,
+        "unmodelled_update": 1
+      },
+      "uncertain_quote_path": 13,
+      "discretionary_update": 33,
+      "accounts": {
+        "0": {
+          "ending_usd": 9254.795743600034,
+          "contributed_usd": 10000.0,
+          "net_usd": -745.2042563999657,
+          "executed": 145,
+          "closed": 145,
+          "open_positions": 0,
+          "risk_skips": 9,
+          "win_rate": 0.296551724137931,
+          "avg_win_over_avg_loss": 1.7570050944614262,
+          "avg_usd": -5.139339699310976,
+          "profit_factor": 0.7406982260964834,
+          "mean_R": -0.14212768814488635,
+          "drawdown_1m": 0.10655882301779385,
+          "TWR": -0.07452042563999517,
+          "worst_losing_streak": 14,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9948886004476667,
+          "commission_usd": 50.46999999999996,
+          "funding_usd": 18.443256399726216,
+          "month_end_usd": {
+            "2026-09": 10223.219501300293,
+            "2026-10": 9961.020743600011,
+            "2026-11": 9254.795743600034
+          },
+          "pac_gold_usd": 8218.515550718685
+        },
+        "500": {
+          "ending_usd": 10164.781743600008,
+          "contributed_usd": 11000.0,
+          "net_usd": -835.2182563999922,
+          "executed": 145,
+          "closed": 145,
+          "open_positions": 0,
+          "risk_skips": 9,
+          "win_rate": 0.2896551724137931,
+          "avg_win_over_avg_loss": 1.7625384892592755,
+          "avg_usd": -5.760125906207543,
+          "profit_factor": 0.7187050150377627,
+          "mean_R": -0.14147176951537904,
+          "drawdown_1m": 0.10727640875339839,
+          "TWR": -0.07526374367621691,
+          "worst_losing_streak": 14,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9948886004476667,
+          "commission_usd": 52.50000000000002,
+          "funding_usd": 18.443256399726216,
+          "month_end_usd": {
+            "2026-09": 10223.219501300293,
+            "2026-10": 10426.426743600008,
+            "2026-11": 10164.781743600008
+          },
+          "pac_gold_usd": 9218.515550718685
+        }
+      }
+    }
+  },
+  "groups": {
+    "trailing_volatility": {
+      "higher": {
+        "positions": 81,
+        "net_usd": -508.60564750185466,
+        "wins": 24,
+        "mean_R": -0.21830151260594802
+      },
+      "lower_or_equal": {
+        "positions": 67,
+        "net_usd": -302.0576088982384,
+        "wins": 20,
+        "mean_R": -0.058927236614322115
+      }
+    },
+    "side": {
+      "sell": {
+        "positions": 75,
+        "net_usd": 12.113146201048714,
+        "wins": 27,
+        "mean_R": 0.040797996681986234
+      },
+      "buy": {
+        "positions": 73,
+        "net_usd": -822.7764026011416,
+        "wins": 17,
+        "mean_R": -0.33822461815603205
+      }
+    },
+    "entry_month": {
+      "2026-09": {
+        "positions": 45,
+        "net_usd": 223.21950130024447,
+        "wins": 16,
+        "mean_R": 0.043416381641291524
+      },
+      "2026-10": {
+        "positions": 58,
+        "net_usd": -326.5597577003118,
+        "wins": 18,
+        "mean_R": -0.09577064966285229
+      },
+      "2026-11": {
+        "positions": 45,
+        "net_usd": -707.3230000000256,
+        "wins": 10,
+        "mean_R": -0.40065748594786793
+      }
+    },
+    "management_and_quotes": {
+      "no_detected_ambiguity": {
+        "positions": 106,
+        "net_usd": -1821.2210000002822,
+        "wins": 22,
+        "mean_R": -0.4683446908079806
+      },
+      "conditional": {
+        "positions": 42,
+        "net_usd": 1010.5577436001892,
+        "wins": 22,
+        "mean_R": 0.6669997583667755
+      }
+    }
+  },
+  "claims_by_kind": {
+    "pips": {
+      "unverifiable": 284,
+      "contradicted": 14,
+      "supported": 22
+    },
+    "possible_stop_unconfirmed": {
+      "unverifiable": 2
+    },
+    "stop_hit": {
+      "supported": 1,
+      "unverifiable": 2
+    }
+  }
+}

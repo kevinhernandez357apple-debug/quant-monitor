@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-28T15:56:23.511454+00:00",
+  "origine": "Idea formulata in questo turno Codex",
+  "classe": "storico esplorativo",
+  "idea": "Sul Nasdaq 100 la concentrazione dei rendimenti di inizio mese sopravvive alle frizioni e batte i due PAC?",
+  "metodo": "Acquistare con tutta la cassa alla prima chiusura nativa del mese, liquidare alla terza. Ordini determinati prima della chiusura contando le sedute trascorse. Cassa infruttifera.",
+  "controllo": "Placebo stessa linea, acquisto alla seduta 11 e vendita alla 13, identica durata. PAC Nasdaq e VT investono alla prima chiusura disponibile.",
+  "motivazione": "MULTI-01 Nasdaq: 8 configurazioni battono entrambi i PAC in sviluppo base, zero superano il criterio annuale e rischio. Verificare concentrazione temporale senza stimare un trend. Due intervalli su circa 21 limitano il rischio di mercato. Il placebo pareggia esposizione e numero di ordini.",
+  "fonte": "McConnell e Xu, Equity Returns at the Turn of the Month, https://docs.lib.purdue.edu/ciberwp/43/ . Adattamento limitato al tratto successivo alla prima chiusura.",
+  "dati": "DATASET",
+  "periodo": "2019-01-01/2022-12-31",
+  "criteri": "Proseguire solo con NAV finale strettamente superiore ai tre controlli, TWR annuale strettamente sopra entrambi i PAC ogni anno, massimo DD unitizzato <=35%, in tutti i quattro scenari. Altrimenti archiviare questa regola."
+}

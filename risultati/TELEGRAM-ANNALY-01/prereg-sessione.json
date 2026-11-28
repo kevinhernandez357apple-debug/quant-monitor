@@ -1,0 +1,7 @@
+{
+  "registered_utc": "2026-11-28T15:56:41.590745+00:00",
+  "source": "Four teaching images viewed by the reviewer within the frozen September\u2013November census. The education example specifies NY opening M15, a closed M5 breakout and pullback into a three-bar fair value gap. Does not identify the trader's actual method.",
+  "rule": "Local New York 09:30\u201309:45 M15 initial range from indicative price midpoints. On subsequent M5 close outside, require a same-side three-bar wick gap (low greater than high two bars earlier for long, converse for short) by 12:00 local; all three complete bars observed. Displacement: breakout candle body at least half of high-low. Limit at the gap midpoint on the next eligible quote after 5s; expire at noon local. Stop on the adverse extreme of the three bars. Single target 1.5R, forced close 16:00 NY. One proposed entry/day; no lookahead at the retracement. Sample and split as primary prereg. Match entries vs observed tickets same side within 60m.",
+  "interpretation": "Specific NY opening time, midpoint, swing proxy, 1.5R, displacement filter, cutoff and maximum one are research choices. New hypothesis formulated after reading educational material, prior to any profitability result.",
+  "sha256": "0f08116b3b0e5556c01660243de2f95b5d815998235396ab3f4c3e70a2105395"
+}

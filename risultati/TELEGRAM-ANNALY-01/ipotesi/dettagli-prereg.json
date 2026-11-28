@@ -1,0 +1,28 @@
+{
+  "configs": [
+    {
+      "id": "sma20_100"
+    },
+    {
+      "id": "breakout20"
+    },
+    {
+      "id": "reversion20"
+    },
+    {
+      "id": "ny_m5_gap"
+    }
+  ],
+  "protocol": {
+    "episode": "2026-09-03 00 UTC through last November 27 eligible Exness quote. Use August preceding quotes for warm-up. Sep/Oct development, November chronological historical comparison, frozen on Nov 28 after viewing descriptive channel evidence. Not live.",
+    "bars": "Only completed midpoint OHLC H1/M5. Require first and last tick within 120 seconds of both H1 boundaries or 60 seconds for M5; missing bars never synthetic. ATR14 = arithmetic average previous 14 true ranges incl signal bar. SMA means crossing of SMA20 vs SMA100. Breakout vs previous 20 extremes with last-direction state; mean reversion crosses its own lagged 20-close bands for the first time (cross from inside/other side).",
+    "h1": "First executable quotes >= hour close + applicable latency, at most 1h later. Entry quote side plus slippage. Stop 1 ATR and target 2 ATR from modeled fill. One ounce per alert, each an independent research position; overlap reported, sum of P&L not a deployable equity claim. Max holding 24h.",
+    "ny": "Opening 09:30–09:45 New York requires its three complete M5. Retain first post-opening displacement close outside until a same-direction three-completed-bar wick gap forms, by 12:00; later opposite displacement replaces direction. Displacement candle body >= half of nonzero range. Enter next qualifying side quote after latency, by noon, at gap midpoint limit or better; cap slippage at limit. Stop on adverse extreme. Cancel entry already beyond stop. 1.5R target, latest exit 16:00 local; one candidate/day. Compare alerts and base executable entries separately.",
+    "pnl": "Costs and latency as main prereg; one ounce with side spreads and commission and slippage each way. Funding on original notional per UTC rollover. Target is resting limit, stop executes first observed exit-side quote less adverse slippage, time exit at first quote at or after deadline; terminal lacking quote or gaps over 15min flagged. Show all modeled resolved outcomes and separately gap-free resolved subset. Late gaps even across scheduled market closure count as uncertain. Risk denominator modeled entry-to-stop distance USD/oz.",
+    "matches": "One-to-one maximum count using two chronological pointers by side within each split, symmetric 60 minutes inclusive. Reference clock observed edited version available time; include every published ticket timestamp. Report explained, extra, unexplained. A coincidence alone is not strategy identification.",
+    "source": "Preregistration for sizing, lags and four rules is linked at ../prereg.json and ../prereg-sessione.json. Channel messages stay private. No real fills inferred."
+  },
+  "extra": {},
+  "registered_utc": "2026-11-28T16:00:17.125015+00:00",
+  "sha256": "8f819b4e023c260dfe7bbc0315386f7b8332f85803803a1c8c06d04f3fd4ecd7"
+}
