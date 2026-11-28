@@ -16,3 +16,5 @@ Studi storici sull’oro, sul confronto con il PAC e sui segnali. Le cartelle co
 | [Confronto multi-strumento](universale/README.md) | 7 |
 | [Impulse Marker](impulse-marker/README.md) | 3 |
 | [Segnali dei cinque canali · dati aggregati](segnali-aggregati/README.md) | 6 |
+
+[Grafico dei saldi dei cinque canali](segnali-aggregati/saldi-per-canale-27-novembre-2026.png) · [Registro delle 260 operazioni simulate](segnali-aggregati/operazioni-simulate.md)

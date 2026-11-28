@@ -11,3 +11,5 @@ Il registro storico comprende il conteggio dei messaggi osservati, i candidati i
 | [Ninja](ninja.json) | 2699 | 414 | 2026-10-20 | 2026-11-27 |
 
 [Caratteristiche e obiettivi aggregati](caratteristiche-aggregate.json)
+
+[Grafico dei saldi per canale](saldi-per-canale-27-novembre-2026.png) · [Registro delle 260 operazioni simulate](operazioni-simulate.md)

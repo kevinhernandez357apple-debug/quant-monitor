@@ -9,6 +9,7 @@ Archivio privato della ricerca sull'oro, dei backtest e del codice di Quant Moni
 | Anni vinti e persi, saldo, drawdown e costi di ciascuna | [Indice di tutte le strategie GOLD-01](risultati/GOLD-01/README.md) |
 | I file numerici di ciascuna prova | [Esiti, curve, operazioni e finanziamento](risultati/GOLD-01/jobs/) |
 | Registro dei tentativi e verifiche | [Registro](risultati/GOLD-01/registro-esecuzioni.jsonl) · [Verifiche](risultati/GOLD-01/verifiche/) |
+| Le 260 operazioni simulate dei canali Telegram | [Registro per canale](risultati/ricerche-precedenti/segnali-aggregati/operazioni-simulate.md) · [Grafico dei saldi](risultati/ricerche-precedenti/segnali-aggregati/saldi-per-canale-27-novembre-2026.png) |
 | Strategie precedenti e altri mercati | [Confronti storici](risultati/ricerche-precedenti/) · [FX-01](risultati/FX-01/) · [Controlli LEAN](risultati/LEAN/) |
 | Regole ed esecuzione | [Ricerca GOLD](lean/gold/README.md) · [LEAN](lean/README.md) · [Script TradingView](tradingview/) · [Progetto e bot](PROGETTO.md) |
 
