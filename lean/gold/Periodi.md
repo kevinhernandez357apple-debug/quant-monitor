@@ -26,3 +26,5 @@ Le perturbazioni e i controlli G099–G110 riutilizzano le stesse 15 annualità 
 I due lotti G111–G114 e le prove di allocazione G115–G118 usano le stesse sedute già osservate. Il test temporale sui prefissi verifica che un ordine si possa calcolare con informazioni già disponibili. La valutazione di questi lotti resta esplorativa.
 
 G119–G122 ripetono gli otto genitori del lotto 17 con ritardo di una o due ore. I 16 controlli condividono genitori, feed e periodo, e misurano soltanto la sensibilità al momento dell’esecuzione.
+
+G123–G130 utilizzano il medesimo storico osservato per valutare quattro regole e il contributo delle posizioni corte. Le medesime annualità contribuiscono alla selezione delle famiglie e ai confronti esplorativi.

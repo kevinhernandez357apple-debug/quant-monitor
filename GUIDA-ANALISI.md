@@ -1,6 +1,8 @@
 # Come verificare Quant Monitor
 
-**Ultimo checkpoint verificato, 28 novembre 2026 alle 13:18:50 UTC.** L’appendice porta il totale a **283 configurazioni e 1.698 confronti**. Nel caso base con versamenti, 66 terminano sopra il PAC e 217 sotto. Nessuna supera il PAC in tutti i 15 anni con drawdown giornaliero entro il 35%. I dati coprono uno storico già osservato. [Passaggio di consegne Astra Pro](CONSEGNE-ASTRA.md) · [Esiti aggiuntivi, registri e inferenza dei 283](risultati/GOLD-01-LOTTI-17-20/README.md) · [Lotti 21–22 preregistrati](risultati/GOLD-01-CONTROLLI-21-22/README.md)
+**Ultimo checkpoint economico del 28 novembre 2026.** Tutte le **299 configurazioni** hanno sei risultati pubblicati. Sulle 15 annualità complete nessuna batte ogni anno il PAC rispettando il drawdown giornaliero massimo del 35%. Nel base con 500 USD/mese, **74** hanno saldo finale sopra il PAC e **225** sotto. [Consegne ad Astra](CONSEGNE-ASTRA.md) · [Esiti degli ultimi 16 e registro per job](risultati/GOLD-01-CONTROLLI-21-22/tabella-esiti.md) · [Inferenza su 299 curve](risultati/GOLD-01-CONTROLLI-21-22/inferenza.json)
+
+**Checkpoint dei meccanismi e delle allocazioni, 28 novembre 2026 alle 13:18:50 UTC.** L’appendice porta il totale a **283 configurazioni e 1.698 confronti**. Nel caso base con versamenti, 66 terminano sopra il PAC e 217 sotto. Nessuna supera il PAC in tutti i 15 anni con drawdown giornaliero entro il 35%. I dati coprono uno storico già osservato. [Passaggio di consegne Astra Pro](CONSEGNE-ASTRA.md) · [Esiti aggiuntivi, registri e inferenza dei 283](risultati/GOLD-01-LOTTI-17-20/README.md) · [Lotti 21–22 preregistrati](risultati/GOLD-01-CONTROLLI-21-22/README.md)
 
 <!-- gold-astra:inizio -->
 **[Consegne tecniche a ChatGPT / Astra Pro](CONSEGNE-ASTRA.md)**

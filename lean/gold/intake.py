@@ -164,8 +164,22 @@ def plan_if_low(db,root,grid):
             proposed=wave_execution_delay.configs()
             selection=dict(rule="Ritardi appaiati di una e due ore sugli otto genitori del lotto 17. PAC e scadenze invariati.",review=18)
             record='preparazione-lotti-21-22.json'
+        elif latest<23:
+            from . import wave_next_research
+            if not db.execute("SELECT 1 FROM tranche_reviews WHERE tranche=22").fetchone():
+                return
+            proposed=wave_next_research.configs()
+            selection=dict(rule="Confronti long/flat e long/short su quattro meccanismi in famiglie con poche prove short.",review=22)
+            record='preparazione-lotti-23-24.json'
+        elif latest<25:
+            from . import wave_next_research
+            if not db.execute("SELECT 1 FROM tranche_reviews WHERE tranche=23").fetchone():
+                return
+            proposed=wave_next_research.short_cap_configs()
+            selection=dict(rule="Due limiti all'esposizione short per gli otto genitori LS. Segnale long e date di riesame invariati.",review=23)
+            record='preparazione-lotti-25-26.json'
         else:
-            with db:set_state(db,preparation="Sotto soglia. Il prossimo ciclo richiede nuove ipotesi dopo i controlli 21–22.")
+            with db:set_state(db,preparation="Sotto soglia. Riesaminare le coppie long/flat e long/short per definire il prossimo spazio finito.")
             return
         if not proposed:
             return

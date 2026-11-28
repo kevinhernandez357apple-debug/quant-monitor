@@ -678,6 +678,9 @@ def build_orders(bars,config):
     if 119 <= card <= 122:
         from .wave_execution_delay import build_orders as delayed_orders
         return delayed_orders(bars,config)
+    if 123 <= card <= 130:
+        from .wave_next_research import build_orders as research_orders
+        return research_orders(bars,config)
     if config.get("variant"):
         from .variants import build_variant
         return build_variant(bars, config)
