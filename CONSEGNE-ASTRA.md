@@ -137,6 +137,8 @@ Alle **13:22:45 UTC**, il servizio ha avviato il primo dei 16 controlli di ritar
 
 L’inventario al checkpoint 299 conta 291 configurazioni long/flat, sei long/short e due short/flat. I lotti 23–24 confrontano quattro meccanismi nelle due direzioni. I lotti 25–26 vincolano al 25% o al 50% l’esposizione corta degli otto genitori long/short. Il disegno è stato sottoposto a due tagli causali e al confronto dei calendari con i 299 job prima di qualsiasi risultato delle nuove regole. [Piano e test dei lotti 23–26](risultati/GOLD-01-RICERCA-23-26/README.md)
 
+Il primo campionamento dei lotti 23–24 con worker attivo è del **13:32:29 UTC** del 28 novembre 2026. I 16 job erano registrati. Il job G123-01-LF (`b8806f2cc6a29d1330a70065`, release `6343998e9005c9694556`) era in corso e 15 erano pronti. I controlli di esposizione dei lotti 25–26 diventano registrabili dopo la revisione 23 quando la scorta scende sotto 16. [Istantanea dei lavori in corso](risultati/GOLD-01-RICERCA-23-26/avvio.json)
+
 ## G. Punti da sottoporre alla revisione di ChatGPT
 
 1. **Fase della decisione.** G099-08 e G099-06 emergono su statistiche differenti. La sensibilità alla fase e al finanziamento è compatibile con poche finestre storiche favorevoli? Confronta le quindici differenze annuali e il peggior anno prima di privilegiare una fase.
