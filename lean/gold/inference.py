@@ -1,10 +1,12 @@
 """Fronte storico e bootstrap a blocchi sincronizzati delle configurazioni GOLD concluse."""
 from collections import Counter, defaultdict
+from dataclasses import asdict, dataclass
 from datetime import date
 import fcntl
 import gzip
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import tempfile
@@ -14,9 +16,41 @@ import numpy as np
 B = 999
 BLOCK = 20
 SEED = 28112026
-VERSION = "GOLD-01-selezione-2017-2025-v1"
+VERSION = "GOLD-01-bootstrap-circolare-v2"
 START = date(2017,1,1)
 END = date(2025,12,31)
+
+
+@dataclass(frozen=True)
+class Design:
+    block: int
+    replicates: int
+    seed: int
+    scenario: str
+    start: date
+    end: date
+    method: str = VERSION
+
+    def parameters(self):
+        if (type(self.block) is not int or type(self.replicates) is not int or type(self.seed) is not int
+                or self.seed < 0 or self.block < 1 or self.replicates < 2 or self.end < self.start):
+            raise ValueError("Parametri bootstrap non validi")
+        if self.scenario not in {s+'-'+f for s in ('base','adverse','neutral') for f in ('500','0')}:
+            raise ValueError("Scenario GOLD sconosciuto")
+        return dict(asdict(self), start=self.start.isoformat(), end=self.end.isoformat(), numpy=np.__version__)
+
+
+def design_default():
+    return Design(BLOCK,B,SEED,'base-500',START,END)
+
+
+def signature(value):
+    return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+
+
+def file_sha(path):
+    with path.open('rb') as f:
+        return hashlib.file_digest(f,'sha256').hexdigest()
 
 
 def _atomic(path, write, binary=False):
@@ -36,37 +70,39 @@ def _write(path,obj):
     _atomic(path,lambda f: json.dump(obj,f,ensure_ascii=False,allow_nan=False,indent=2))
 
 
-def weekday_excess(active,pac):
+def weekday_excess(active,pac,design=None):
     """Friday-to-Monday log return retains all weekend accruals and fills."""
+    design=design or design_default()
     if len(active)!=len(pac):
         raise ValueError("Curve a lunghezza diversa")
     previous = None
     dates, diff = [],[]
     for a,p in zip(active,pac,strict=True):
-        if a[0]!=p[0] or not np.isclose(a[2],p[2],rtol=0,atol=1e-8):
+        if a[0]!=p[0] or not math.isclose(a[2],p[2],rel_tol=0,abs_tol=1e-8):
             raise ValueError("Calendario PAC o flusso non corrispondente")
         day = date.fromisoformat(a[0])
         if day.weekday()>=5:
             continue
-        if day>END:
+        if day>design.end:
             break
         if a[3]<=0 or p[3]<=0:
             raise ValueError("Valore unitario non positivo, differenziale log indefinito")
         ratio = np.log(a[3])-np.log(p[3])
-        if previous is not None and day>=START:
+        if previous is not None and day>=design.start:
             dates.append(day.toordinal())
             diff.append(ratio-previous)
         previous=ratio
-    if len(diff)<2*BLOCK or np.any(np.diff(dates)<=0):
-        raise ValueError("Copertura temporale insufficiente o duplicata per blocchi da 20")
+    if len(diff)<2*design.block or np.any(np.diff(dates)<=0):
+        raise ValueError("Copertura temporale insufficiente o duplicata per il blocco richiesto")
     return np.array(dates,dtype=np.int32), np.asarray(diff,dtype=float)
 
 
-def bootstrap(values,starts):
+def bootstrap(values,starts,block=None):
+    block=BLOCK if block is None else block
     n=len(values)
-    full,rem=divmod(n,BLOCK)
-    cumulative=np.r_[0.,np.cumsum(np.r_[values,values[:BLOCK-1]])]
-    fullsum=cumulative[BLOCK:BLOCK+n]-cumulative[:n]
+    full,rem=divmod(n,block)
+    cumulative=np.r_[0.,np.cumsum(np.r_[values,values[:block-1]])]
+    fullsum=cumulative[block:block+n]-cumulative[:n]
     result=fullsum[starts[:,:full]].sum(axis=1)
     if rem:
         tail=cumulative[rem:rem+n]-cumulative[:n]
@@ -74,8 +110,9 @@ def bootstrap(values,starts):
     return result/n
 
 
-def draws(n):
-    return np.random.default_rng(SEED).integers(n,size=(B,(n+BLOCK-1)//BLOCK))
+def draws(n,design=None):
+    design=design or design_default()
+    return np.random.default_rng(design.seed).integers(n,size=(design.replicates,(n+design.block-1)//design.block))
 
 
 def frontier(rows):
@@ -105,14 +142,12 @@ def _summary(path):
                     for tag in ("base-500","adverse-500","neutral-500")))
 
 
-def _job_stat(root,jid,cache,design):
+def _job_stat(root,jid,cache,draw_cache,design,fingerprints):
     job=root/"jobs"/jid
-    curve=job/"base-500.json.gz"
-    result=job/"result.json"
-    data_stat=curve.stat()
-    res_stat=result.stat()
-    stamp=f"{data_stat.st_size}/{data_stat.st_mtime_ns}/{res_stat.st_size}/{res_stat.st_mtime_ns}"
-    cached=cache/(jid+".npz")
+    curve=job/(design.scenario+'.json.gz')
+    result=job/'result.json'
+    stamp=signature(fingerprints)
+    cached=cache/jid/(stamp+'.npz')
     if cached.is_file():
         with np.load(cached,allow_pickle=False) as stored:
             if str(stored["stamp"])==stamp:
@@ -120,11 +155,11 @@ def _job_stat(root,jid,cache,design):
     summary=_summary(result)
     with gzip.open(curve,"rt") as f:
         batch=json.load(f)
-    dates,diff=weekday_excess(batch["strategy"]["curve"],batch["pac"]["curve"])
+    dates,diff=weekday_excess(batch["strategy"]["curve"],batch["pac"]["curve"],design)
     key=hashlib.sha256(dates.astype("<i4").tobytes()).hexdigest()
-    if key not in design:
-        design[key]=draws(len(dates))
-    means=bootstrap(diff,design[key])
+    if key not in draw_cache:
+        draw_cache[key]=draws(len(dates),design)
+    means=bootstrap(diff,draw_cache[key],design.block)
     summary.update(starts=date.fromordinal(int(dates[0])).isoformat(),
                    ends=date.fromordinal(int(dates[-1])).isoformat(),
                    weekday_sessions=len(dates),mean_log_daily=float(np.mean(diff)),
@@ -133,30 +168,39 @@ def _job_stat(root,jid,cache,design):
     return summary,key,means
 
 
-def _update(db,root):
+def _update(db,root,design=None,dest=None):
+    design=design or design_default()
+    parameters=design.parameters()
+    design_key=signature(parameters)
     rows=db.execute("SELECT id FROM jobs WHERE status IN ('completed','rejected') AND artifact IS NOT NULL ORDER BY id").fetchall()
     ids=[r[0] for r in rows]
     pending=db.execute("SELECT COUNT(*) FROM jobs WHERE status IN ('pending','running')").fetchone()[0]
     stamp=hashlib.sha256("|".join(ids).encode()).hexdigest()
-    dest=root/"inferenza.json"
+    dest=dest or root/"inferenza.json"
+    fingerprints={}
+    for jid in ids:
+        job=root/'jobs'/jid
+        files=(job/(design.scenario+'.json.gz'),job/'result.json')
+        fingerprints[jid]=[file_sha(f) if f.is_file() else None for f in files]
+    analysis_key=signature([design_key,sorted(fingerprints.items())])
     previous=json.loads(dest.read_text()) if dest.exists() else {}
-    if previous.get("version")!=VERSION:
+    if previous.get("design_key")!=design_key:
         previous={}
     old=previous.get("completed",0)
-    if previous.get("jobset")==stamp:
+    if previous.get("analysis_key")==analysis_key and previous.get("statistical_scenario")==design.scenario:
         return False
-    if pending and len(ids)-old<8 and len(ids)>=old and old>0:
+    if pending and 0<len(ids)-old<8 and old>0:
         return False
     if pending and not old and 0<len(ids)<8:
         return False
     groups=defaultdict(list)
     valid=[]
     omitted=[]
-    cache=root/".inferenza-cache"/VERSION
-    design={}
+    cache=root/".inferenza-cache"/VERSION/design_key
+    draw_cache={}
     for job_id in ids:
         try:
-            row,grid,means=_job_stat(root,job_id,cache,design)
+            row,grid,means=_job_stat(root,job_id,cache,draw_cache,design,fingerprints[job_id])
             valid.append(row)
             groups[grid].append((row,means))
         except (OSError,ValueError,KeyError) as ex:
@@ -175,11 +219,12 @@ def _update(db,root):
             row["lower_simultaneous_annual_log"]=252*row["lower_simultaneous_log_daily"]
     valid.sort(key=lambda r:(-r["n_wins"],-(r["worst_excess_pp"] if r["worst_excess_pp"] is not None else -1e200),
                              -r["end_delta_usd"],r["id"]))
-    obj=dict(version=VERSION,jobset=stamp,completed=len(ids),analysed=len(valid),
-             families=dict(Counter(r["family"] for r in valid)),replicates=B,seed=SEED,block_weekdays=BLOCK,
-             basis="Scenario base con 500 USD/mese. Differenza log dei rendimenti unitari, chiusura feriale contro chiusura feriale; le variazioni di sabato/domenica confluiscono nella prima chiusura feriale successiva. Inclusi i feriali con un solo evento di finanziamento.",
-             scope="Selezione storica 2017-2025, già osservata. Limite inferiore simultaneo unilaterale al 95% ottenuto dal massimo degli errori bootstrap centrati con blocchi circolari comuni; limiti marginali descrittivi al 95%. Unità annuali = log medio giornaliero moltiplicato per 252.",
-             limitation="La periodicità fissa di 20 sedute non copre ogni dipendenza lunga o cambio strutturale. Le repliche condividono gli indici tra tutte le strategie della stessa griglia. Le precedenti campagne almeno in parte sovrapposte, comprese le 35 configurazioni documentate, non dispongono qui di curve omogenee per una correzione globale. Stime esplorative, non conferma indipendente.",
+    obj=dict(version=design.method,parameters=parameters,design_key=design_key,analysis_key=analysis_key,input_fingerprints=fingerprints,jobset=stamp,completed=len(ids),analysed=len(valid),
+             economic_frontier_scenario="base-500",statistical_scenario=design.scenario,
+             families=dict(Counter(r["family"] for r in valid)),replicates=design.replicates,seed=design.seed,block_weekdays=design.block,
+             basis=f"Scenario {design.scenario}. Differenza log dei rendimenti unitari, chiusura feriale contro chiusura feriale; le variazioni di sabato/domenica confluiscono nella prima chiusura feriale successiva. Inclusi i feriali con un solo evento di finanziamento.",
+             scope=f"Selezione storica {design.start} – {design.end}, già osservata. Limite inferiore simultaneo unilaterale al 95% ottenuto dal massimo degli errori bootstrap centrati con blocchi circolari comuni; limiti marginali descrittivi al 95%. Unità annuali = log medio giornaliero moltiplicato per 252.",
+             limitation=f"La periodicità fissa di {design.block} sedute non copre ogni dipendenza lunga o cambio strutturale. Le repliche condividono gli indici tra tutte le strategie della stessa griglia. Le precedenti campagne almeno in parte sovrapposte, comprese le 35 configurazioni documentate, non dispongono qui di curve omogenee per una correzione globale. Stime esplorative, non conferma indipendente.",
              nondominated_axes=["massimizzare anni vinti","massimizzare peggior differenza annuale","massimizzare delta saldo",
                                 "minimizzare drawdown","minimizzare turnover","minimizzare costi contabilizzati","massimizzare peggior differenza in tutti i sei scenari"],
              nondominated_ids=frontier(valid),groups=cohorts,omitted=omitted,strategies=valid)
@@ -187,11 +232,11 @@ def _update(db,root):
     return True
 
 
-def update(db,root):
+def update(db,root,design=None,dest=None):
     root=Path(root)
     with (root/"inference.lock").open("a") as lock:
         try:
             fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         except BlockingIOError:
             return False
-        return _update(db,root)
+        return _update(db,root,design,dest)

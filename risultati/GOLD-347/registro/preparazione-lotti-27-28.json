@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-28T13:57:10+00:00",
+  "stock": 0,
+  "selection": {
+    "origin": "mandato interattivo successivo al checkpoint 299",
+    "rule": "Prima di un solo approfondimento fuori griglia richiedere DD EOD ≤35% nel base con e senza apporti, anni vinti non inferiori al genitore in entrambi, almeno +1 pp nel peggior eccesso annuale base-500, peggior eccesso con apporti non inferiore al genitore di oltre 1 pp in avverso e neutro, attriti di esecuzione base-500 ≤110% del genitore (tolleranza 0,01 USD). Se nessuno soddisfa le condizioni chiudere questa griglia; continuare solo con una domanda differente. Eventuali superstiti richiedono replica indipendente e il protocollo annuale originale.",
+    "review": 26
+  },
+  "accepted": [
+    "G131-01-LF",
+    "G131-02-LF",
+    "G132-01-LS",
+    "G132-02-LS",
+    "G132-03-LS",
+    "G132-04-LS",
+    "G133-01-LS",
+    "G133-02-LS",
+    "G133-03-LS",
+    "G133-04-LS",
+    "G134-01-LF",
+    "G134-02-LF",
+    "G134-03-LF",
+    "G134-04-LF",
+    "G135-01-LS",
+    "G135-02-LS"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "prereg_sha256": "7454eb069b9386b3441d10829cd732791dd9fccc04662a473a5602bd09917e7d",
+  "prereg_issuer_sha256": "d8e734f2c63feea58bf91bbdbf87a4bc1e1cb8808e4210fc9177a512c8b252c5",
+  "inputs": {
+    "hist_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+    "mirror_m15_gz_sha256": "e8d0638dbbe51ad4e3582ad9331f200aa3fceb342d759d852ddeea44158dc033",
+    "mirror_source": "https://github.com/kevingtlin/Market-Data-Lab/tree/9d19afba6e1a1c2f9c4fbe85cb2fcf2778584dc7",
+    "months": {
+      "2023-01": {
+        "month": "2023-01",
+        "sha_bid": "6e5c929e3088afdce93496722cb862bb0b8691ac1c4ce8d7b5d1a45447036cc7",
+        "sha_ask": "8d90943c55c511a725130f3ea92fb31666da39faba3e4d30861fe36588ce0031",
+        "flat_carried_minutes_excluded": 15846,
+        "bars": 1920,
+        "exness_h1_sha256": "77a2fb2e2ad828806c3e3594107e761089b9b1908f0ffe58de1571bc547fbd7f"
+      },
+      "2023-07": {
+        "month": "2023-07",
+        "sha_bid": "1122aad583132aea088dafe044de16a099ad2bdbcd7e9c3406b7a5e1383336d5",
+        "sha_ask": "155da5cc282c75ae35123a12a906d44963637d7cd26509c99c1a2708d85a1019",
+        "flat_carried_minutes_excluded": 15721,
+        "bars": 1930,
+        "exness_h1_sha256": "a27780b7ccfb2916976a6372a1a4c14dc8d72e33d8c6d5457ba0c4b59105d52b"
+      },
+      "2024-01": {
+        "month": "2024-01",
+        "sha_bid": "7414d1cf6a02cf4fff5347e79602e9109549622cb73b152e5462188cc797135d",
+        "sha_ask": "a4ac5385c164b40a5760890279455228f64646180ea04bb6e45e633cafc024ae",
+        "flat_carried_minutes_excluded": 14372,
+        "bars": 2018,
+        "exness_h1_sha256": "53f760ce24bd09631a00733a0785d86d747d79ffdd30a92d7ba816c036923d2a"
+      },
+      "2024-07": {
+        "month": "2024-07",
+        "sha_bid": "a1c432b64a36118f1934c9c838cee83c1f05181fbfd602452fd3d46acdd4fd52",
+        "sha_ask": "129719740c4a6a034c756fefb3aa8759b00535c05345e60ffb527d75da7bae1b",
+        "flat_carried_minutes_excluded": 13053,
+        "bars": 2106,
+        "exness_h1_sha256": "ed6426964dd4f8fb031eb0c90aaa7e2e756101054a2795b8fd74e9c2375de5bf"
+      }
+    }
+  },
+  "months": {
+    "2023-01": {
+      "common_hours": 434,
+      "aligned_timestamp_sha256": "e4ae360db99f2abdc7e5364845908b12b07b6d5500b0e61e4e93b10f97cc4eb5",
+      "feeds": {
+        "HistData": [
+          {
+            "h": -1,
+            "median_abs_open_usd": 1.7150000000000318,
+            "corr_log_close_open": -0.10148801453969501
+          },
+          {
+            "h": 0,
+            "median_abs_open_usd": 0.0,
+            "corr_log_close_open": 1.0
+          },
+          {
+            "h": 1,
+            "median_abs_open_usd": 1.7439999999999145,
+            "corr_log_close_open": -0.10243131215403509
+          }
+        ],
+        "Exness": [
+          {
+            "h": -1,
+            "median_abs_open_usd": 1.7347499999999627,
+            "corr_log_close_open": -0.1018809596042042
+          },
+          {
+            "h": 0,
+            "median_abs_open_usd": 0.03150000000005093,
+            "corr_log_close_open": 0.9998677456647634
+          },
+          {
+            "h": 1,
+            "median_abs_open_usd": 1.7340000000000373,
+            "corr_log_close_open": -0.10212367649973404
+          }
+        ]
+      }
+    },
+    "2023-07": {
+      "common_hours": 327,
+      "aligned_timestamp_sha256": "10808e685162f8653740ea96b89d0286e431c99a1da1d0d3ea7f79414bd51ce0",
+      "feeds": {
+        "HistData": [
+          {
+            "h": -1,
+            "median_abs_open_usd": 0.0,
+            "corr_log_close_open": 0.9999983509835183
+          },
+          {
+            "h": 0,
+            "median_abs_open_usd": 1.0855000000001382,
+            "corr_log_close_open": -0.09455277034767845
+          },
+          {
+            "h": 1,
+            "median_abs_open_usd": 1.65949999999998,
+            "corr_log_close_open": -0.022739291299439333
+          }
+        ],
+        "Exness": [
+          {
+            "h": -1,
+            "median_abs_open_usd": 1.1140000000000327,
+            "corr_log_close_open": -0.09650016922150455
+          },
+          {
+            "h": 0,
+            "median_abs_open_usd": 0.032000000000152795,
+            "corr_log_close_open": 0.9997247410289062
+          },
+          {
+            "h": 1,
+            "median_abs_open_usd": 1.2145000000000437,
+            "corr_log_close_open": 0.02548741040613398
+          }
+        ]
+      }
+    },
+    "2024-01": {
+      "common_hours": 457,
+      "aligned_timestamp_sha256": "6038fc2330a88ffe70cb02e101f58ab32826ebe179a0ba5b525c17d8b5583033",
+      "feeds": {
+        "HistData": [
+          {
+            "h": -1,
+            "median_abs_open_usd": 1.4149999999999636,
+            "corr_log_close_open": -0.015256799846373778
+          },
+          {
+            "h": 0,
+            "median_abs_open_usd": 0.0,
+            "corr_log_close_open": 0.9999999999999999
+          },
+          {
+            "h": 1,
+            "median_abs_open_usd": 1.4249999999999545,
+            "corr_log_close_open": -0.023703410770637805
+          }
+        ],
+        "Exness": [
+          {
+            "h": -1,
+            "median_abs_open_usd": 1.4214999999999236,
+            "corr_log_close_open": -0.015324332202203231
+          },
+          {
+            "h": 0,
+            "median_abs_open_usd": 0.044499999999970896,
+            "corr_log_close_open": 0.9996745005954268
+          },
+          {
+            "h": 1,
+            "median_abs_open_usd": 1.4294999999999618,
+            "corr_log_close_open": -0.023061724730842635
+          }
+        ]
+      }
+    },
+    "2024-07": {
+      "common_hours": 479,
+      "aligned_timestamp_sha256": "58c4f084e6ce0d2caf991a32e76129696d3af866dd49d072fece6466dbce507a",
+      "feeds": {
+        "HistData": [
+          {
+            "h": -1,
+            "median_abs_open_usd": 0.0,
+            "corr_log_close_open": 1.0
+          },
+          {
+            "h": 0,
+            "median_abs_open_usd": 1.9349999999999454,
+            "corr_log_close_open": -0.008066694525469612
+          },
+          {
+            "h": 1,
+            "median_abs_open_usd": 3.1214999999997417,
+            "corr_log_close_open": 0.012283957167430878
+          }
+        ],
+        "Exness": [
+          {
+            "h": -1,
+            "median_abs_open_usd": 1.9434999999998581,
+            "corr_log_close_open": -0.006494757419042739
+          },
+          {
+            "h": 0,
+            "median_abs_open_usd": 0.03800000000046566,
+            "corr_log_close_open": 0.9997992231943652
+          },
+          {
+            "h": 1,
+            "median_abs_open_usd": 2.068499999999858,
+            "corr_log_close_open": -0.013502144963098537
+          }
+        ]
+      }
+    }
+  },
+  "issuer_samples": {
+    "2023-01-11T12:00:00Z": {
+      "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2023/00/11/12h_ticks.bi5",
+      "effective_url": "http://datafeed.dukascopy.com/datafeed/XAUUSD/2023/00/11/12h_ticks.bi5",
+      "sha256": "d02a0c3735e2fe38f9a5e802a4c407787ccb84dc180f3801847cf189ca4113c4",
+      "ticks": 9868,
+      "midpoints_compared": 8,
+      "midpoints_equal_at_0_001_usd": 8,
+      "median_abs_mid_usd": 0.0,
+      "max_abs_mid_usd": 0.0,
+      "side_prices_compared": 16,
+      "side_prices_equal_at_0_001_usd": 16,
+      "max_abs_side_usd": 0.0
+    },
+    "2023-07-12T12:00:00Z": {
+      "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2023/06/12/12h_ticks.bi5",
+      "effective_url": "http://datafeed.dukascopy.com/datafeed/XAUUSD/2023/06/12/12h_ticks.bi5",
+      "sha256": "eaf34a54b8e4dfb92bed1f3299c4f2f1fb13f529c735515d044d5b891047fc2d",
+      "ticks": 20746,
+      "midpoints_compared": 8,
+      "midpoints_equal_at_0_001_usd": 8,
+      "median_abs_mid_usd": 0.0,
+      "max_abs_mid_usd": 0.0,
+      "side_prices_compared": 16,
+      "side_prices_equal_at_0_001_usd": 16,
+      "max_abs_side_usd": 0.0
+    },
+    "2024-01-10T12:00:00Z": {
+      "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2024/00/10/12h_ticks.bi5",
+      "sha256": "b95ed01bf8418152fbf5bb69de0dd1e75e977a1951e78e8706ee65e7258425ab",
+      "ticks": 4601,
+      "midpoints_compared": 8,
+      "midpoints_equal_at_0_001_usd": 8,
+      "median_abs_mid_usd": 0.0,
+      "max_abs_mid_usd": 0.0,
+      "side_prices_compared": 16,
+      "side_prices_equal_at_0_001_usd": 16,
+      "max_abs_side_usd": 0.0
+    },
+    "2024-07-10T12:00:00Z": {
+      "url": "https://datafeed.dukascopy.com/datafeed/XAUUSD/2024/06/10/12h_ticks.bi5",
+      "effective_url": "http://datafeed.dukascopy.com/datafeed/XAUUSD/2024/06/10/12h_ticks.bi5",
+      "sha256": "787f33574cd974cb92ce32ec1777d8ecc7f9787cd69e409b49e8567b07487be2",
+      "ticks": 12677,
+      "midpoints_compared": 8,
+      "midpoints_equal_at_0_001_usd": 8,
+      "median_abs_mid_usd": 0.0,
+      "max_abs_mid_usd": 0.0,
+      "side_prices_compared": 16,
+      "side_prices_equal_at_0_001_usd": 16,
+      "max_abs_side_usd": 0.0
+    }
+  }
+}

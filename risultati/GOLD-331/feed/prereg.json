@@ -1,0 +1,58 @@
+{
+  "utc": "2026-11-28T13:51:02.725266+00:00",
+  "aliases": [
+    {
+      "alias": "G114-04-LF",
+      "job": "3ec022b0e5b6cef0657dbd93",
+      "release": "0d5ca044472e623f631c"
+    },
+    {
+      "alias": "G124-01-LF",
+      "job": "c2d1270bb41b8118d9d36467",
+      "release": "6343998e9005c9694556"
+    },
+    {
+      "alias": "G124-02-LS",
+      "job": "2a127b8bf960c5fb42fc8d29",
+      "release": "6343998e9005c9694556"
+    },
+    {
+      "alias": "G124-03-LF",
+      "job": "18eb11f9a66ec27d46112f4b",
+      "release": "6343998e9005c9694556"
+    },
+    {
+      "alias": "G124-04-LS",
+      "job": "922ffb65b46cb6520608f0e3",
+      "release": "6343998e9005c9694556"
+    }
+  ],
+  "histdata_h1_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+  "source": "Exness XAUUSD, sans suffixe, Pro indicative bid/ask timestamp UTC; https://www.exness.com/tick-history/",
+  "urls": "https://ticks.ex2archive.com/ticks/XAUUSD/YYYY/MM/Exness_XAUUSD_YYYY_MM.zip",
+  "inputs": "archivi mensili dec 2022–dic 2024, solo locale, hash integrali; prima/ultima quotazione effettiva e min/max di ciascun lato, conteggio, nessun riempimento. Stesse date UTC. Record non validi, non cronologici o archivi mancanti: fermare e documentare. Orari identici mantengono ordine sorgente.",
+  "window": {
+    "warmup": "2022-12-01",
+    "start": "2023-01-01",
+    "end": "2024-12-31",
+    "why": "Anno con lacune già segnalate in HistData e primo anno civile successivo di controllo. Tutti i mesi e i giorni, 10 D1 precedenti per G114."
+  },
+  "scenarios": [
+    "base-500",
+    "base-0",
+    "adverse-500",
+    "adverse-0",
+    "neutral-500",
+    "neutral-0"
+  ],
+  "alignment": "UTC per chiave di richiesta. A: ordini HistData su HistData. B: stessi ordini grezzi HistData e decisione, scadenza e chiave invariati su Exness. C: segnali Exness e prezzi Exness. Ogni conto riparte flat con 10000 USD e flussi GOLD sulla prima quotazione osservata nel mese. Differenze fra B/C isolano il flusso richieste su stessa griglia; B/A comprendono calendario, costo spread ed esecuzioni. Nessun drop di giorni non comuni.",
+  "quality": "H1 con almeno un tick, bid/ask positivi non incrociati. G124 esige sei ore 08–13 complete, con entrambi i bordi entro 120s; G114 come frozen 10 D1. Riportare differenze a ore UTC comuni e scarti/assenze; conteggio per anno: giorno feriale nessun segnale per finestra assente, poi stale, poi sotto soglia. Sul calendario principale tutti i giorni e le richieste 2010–2026, attribuzione esaustiva e riconciliazione al motore. Ritardo chiusura da 17:00 UTC al primo tick ammissibile delle richieste di uscita e agli eseguiti di chiusura; lacune/skip 2023 con comparazione B/C gennaio 2023–dicembre 2024.",
+  "g114_diagnostics": [
+    "base: corpi e coppie H1 adiacenti entro il giorno con bordi entro 120 s",
+    "Aggiungere gap utilizzando log(close_i/close_precedente) soltanto tra H1 valide contigue. Escludere il primo ritorno per segmento.",
+    "Accoppiare H1 valide consecutive nel vettore anche quando separate da buchi (proxy deliberatamente più permissiva).",
+    "Mantenere corpi e adiacenza originali ma usare tutte le barre osservate indipendentemente dai bordi stantii."
+  ],
+  "economic": "Stessa contabilità GOLD, PAC specifico per feed. Effettuare tutti A/B/C × 5 regole × 6 scenari e riconciliare distintamente PAC/cassa; confronto over common interval su due annualità, nessuna promozione o test prospettico; esporre tre ulteriori diagnostiche G114 come differenze di segnale; registrare esiti 2023 e 2024 senza scegliere a posteriori.",
+  "original_archive": "I 331 esiti GOLD già osservati, inclusi G114/G124, sono precedenti. Prima verifica di disponibilità: HEAD 200 Exness. Nessun nuovo P&L di feed calcolato prima della registrazione."
+}

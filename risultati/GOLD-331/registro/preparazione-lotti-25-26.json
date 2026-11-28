@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-28T13:33:07+00:00",
+  "stock": 8,
+  "selection": {
+    "rule": "Due limiti all'esposizione short per gli otto genitori LS. Segnale long e date di riesame invariati.",
+    "review": 23
+  },
+  "accepted": [
+    "G127-01-LS",
+    "G127-02-LS",
+    "G128-01-LS",
+    "G128-02-LS",
+    "G129-01-LS",
+    "G129-02-LS",
+    "G130-01-LS",
+    "G130-02-LS",
+    "G127-03-LS",
+    "G127-04-LS",
+    "G128-03-LS",
+    "G128-04-LS",
+    "G129-03-LS",
+    "G129-04-LS",
+    "G130-03-LS",
+    "G130-04-LS"
+  ]
+}

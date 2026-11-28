@@ -1,0 +1,50 @@
+{
+  "automation_id": "ricerca-continua-gold-quant-monitor",
+  "kind": "heartbeat",
+  "window_utc": {
+    "start_inclusive": "2026-11-28T13:59:00Z",
+    "end_exclusive": "2026-11-28T14:07:00Z"
+  },
+  "observed_at_utc": "2026-11-28T14:08:12Z",
+  "observations": [
+    {
+      "at": "2026-11-28T14:05:47Z",
+      "last_run_at": "2026-11-28T12:04:23.610Z",
+      "next_run_at": "2026-11-28T14:05:23.684Z",
+      "next_run_nominal_at": "2026-11-28T13:59:51.387Z"
+    },
+    {
+      "at": "2026-11-28T14:06:42Z",
+      "last_run_at": "2026-11-28T12:04:23.610Z",
+      "next_run_at": "2026-11-28T18:02:08.000Z",
+      "next_run_nominal_at": "2026-11-28T18:06:00.000Z"
+    }
+  ],
+  "attributed_evidence": {
+    "desktop_log_files_checked": 3,
+    "desktop_log_lines_with_automation_id": 0,
+    "desktop_scheduler_block_lines_for_id_or_target": 0,
+    "desktop_target_thread_reasoning_events_count": 31,
+    "first_target_event": "2026-11-28T13:59:08.688Z",
+    "last_target_event": "2026-11-28T14:06:58.414Z",
+    "app_server_log_rows_with_automation_id": 0,
+    "app_server_scheduler_block_rows_for_id_or_target": 0,
+    "user_journal_lines_with_automation_id": 0,
+    "user_journal_query_exit_status": 1,
+    "automation_runs_rows_created_for_id": 0
+  },
+  "interpretation": {
+    "scheduled_start": "Nessuna partenza dimostrata. Il valore last_run_at è identico nelle due letture. La cronologia automation_runs è solo un riscontro accessorio.",
+    "exact_block_reason": "Indeterminato nei log persistenti esaminati. L’attività documentata del thread è compatibile con un rinvio per thread occupato.",
+    "nominal_schedule_changed": "La seconda lettura contiene anche un nuovo orario nominale e non identifica il motivo del primo rinvio."
+  },
+  "installed_product": {
+    "package": "chatgpt 26.1117.41037",
+    "cli": "codex-cli 0.171.0-alpha.13",
+    "scheduler_implementation": "Nel bundle ufficiale app.asar il ramo scheduled aggiorna solo next_run_at prima di tornare se lo stato renderer è inidoneo, manca la modalità di collaborazione o il thread è occupato. Il blockReason di questi rami viene registrato a livello debug. Anche un thread non trovato può determinare un rinvio. Il prossimo controllo cade al minore tra la prossima cadenza e ora più 60 secondi, o a 60 secondi in assenza di cadenza.",
+    "manual_ui": "Il menu dell’app include Run now (Esegui ora). Il gestore accetta gli heartbeat e controlla il thread prima di marcare la partenza. Se il thread risulta occupato restituisce «Heartbeat thread is busy right now.». Una prova con questo comando a turno terminato dimostra il percorso manuale. Per provare la ricorrenza serve una partenza scheduled.",
+    "manual_cli": "La CLI installata (--help) e le operazioni documentate dal connettore di gestione non espongono un comando esplicito run-now per heartbeat. Nessuna esecuzione manuale tentata.",
+    "overview": "https://developers.openai.com/codex/app/automations"
+  },
+  "method": "SQLite aperto in sola lettura. Archivi log e journal utente interrogati per ID esatto o per il thread ricavato da questa automazione. Pubblicati esclusivamente conteggi, orari e risultati sanificati."
+}

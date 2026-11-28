@@ -28,3 +28,7 @@ I due lotti G111–G114 e le prove di allocazione G115–G118 usano le stesse se
 G119–G122 ripetono gli otto genitori del lotto 17 con ritardo di una o due ore. I 16 controlli condividono genitori, feed e periodo, e misurano soltanto la sensibilità al momento dell’esecuzione.
 
 G123–G130 utilizzano il medesimo storico osservato per valutare quattro regole e il contributo delle posizioni corte. Le medesime annualità contribuiscono alla selezione delle famiglie e ai confronti esplorativi.
+
+## Revisione GOLD-331 e GOLD-347
+
+I 32 job 23–26 e i 16 job 27–28 usano sul conto continuo il periodo storico già esaminato. Le coppie con lato short, il controllo sempre long di G114, le dimensioni di lotto e le sensibilità ai tassi e ai blocchi statistici sono confronti retrospettivi. Il replay Exness su gennaio 2023–dicembre 2024 utilizza prezzi provenienti da un altro fornitore e un periodo già osservato. Nessuna finestra futura è assegnata a una candidata.

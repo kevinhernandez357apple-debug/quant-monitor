@@ -1,0 +1,29 @@
+{
+  "frozen_at_utc": "2026-11-28T14:07:23.252006+00:00",
+  "purpose": "Diagnostica indipendente degli orologi H1 su XAUUSD. I replay pubblicati restano congelati.",
+  "months": [
+    "2023-01",
+    "2023-07",
+    "2024-01",
+    "2024-07"
+  ],
+  "feeds": [
+    "HistData",
+    "Exness"
+  ],
+  "anchor": "Archivio locale attribuibile a Dukascopy, con dati datati in UTC e documentazione della provenienza. In assenza del riferimento richiesto, registrare il limite documentale prima di trarre conclusioni.",
+  "shifts_hours": [
+    -1,
+    0,
+    1
+  ],
+  "definition": "Confrontare ciascun feed H1(t) con il riferimento UTC H1(t+h), solo alle stesse ore t per entrambi i feed e tutti gli h. Tutte le barre t e t+h devono ricadere nello stesso mese. Nessuna interpolazione.",
+  "measures": [
+    "n ore comuni",
+    "mediana del valore assoluto della differenza degli open di metà spread in USD/oncia",
+    "correlazione Pearson sui log(close/open) intrabar"
+  ],
+  "quote_convention": "Preferire prezzi mid bid/ask. Dichiarare se il terzo feed ha un solo lato del book o una convenzione ignota.",
+  "decision": "Esaminare ogni mese e ciascun criterio, senza ottimizzazione dei parametri. Un solo picco di correlazione privo di documentazione UTC del terzo feed non dimostra quale fonte sia spostata.",
+  "publication": "Solo risultati aggregati, codice e impronte digitali. Nessun dato grezzo."
+}

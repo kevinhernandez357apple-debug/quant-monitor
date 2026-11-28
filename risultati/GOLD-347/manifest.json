@@ -1,0 +1,631 @@
+{
+  "read_utc": "2026-11-28T13:59:45.721487+00:00",
+  "total": 347,
+  "increment": 16,
+  "scenarios": {
+    "base-500": {
+      "below": 270,
+      "passed": 0,
+      "above": 77
+    },
+    "base-0": {
+      "below": 334,
+      "passed": 0,
+      "above": 11,
+      "equal": 2
+    },
+    "adverse-500": {
+      "below": 322,
+      "passed": 0,
+      "above": 25
+    },
+    "adverse-0": {
+      "below": 341,
+      "passed": 0,
+      "above": 4,
+      "equal": 2
+    },
+    "neutral-500": {
+      "below": 338,
+      "passed": 0,
+      "above": 9
+    },
+    "neutral-0": {
+      "below": 323,
+      "passed": 0,
+      "above": 22,
+      "equal": 2
+    }
+  },
+  "incremental_scenarios": {
+    "base-500": {
+      "below": 14,
+      "passed": 0,
+      "above": 2
+    },
+    "base-0": {
+      "below": 16,
+      "passed": 0
+    },
+    "adverse-500": {
+      "below": 16,
+      "passed": 0
+    },
+    "adverse-0": {
+      "below": 16,
+      "passed": 0
+    },
+    "neutral-500": {
+      "below": 16,
+      "passed": 0
+    },
+    "neutral-0": {
+      "below": 16,
+      "passed": 0
+    }
+  },
+  "jobset": "b61067458097043f9d282b3f72c4f99bd68b693ae4c3d0fc8f5a68dcaf54f3cf",
+  "base331_sha256": "967cefb87e200396b864cea2c6453abeb6c891d75a5898c754b3b2d0f171f401",
+  "base331_jobset": "8b93a8540692a5d19559be4441101542d509164e4fd7f7b9b370dcd51d4d7a08",
+  "mandate_reference_commit": "8aa2ada85a7db1a593a790eed39da1784d25093e",
+  "release": "379e2fe2149c61913543",
+  "input_grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+  "job_counts": {
+    "blocked_data": 5,
+    "paused": 1,
+    "rejected": 347
+  },
+  "state": {
+    "current": "",
+    "health": "idle",
+    "heartbeat": "2026-11-28T13:59:35+00:00",
+    "paused": "0",
+    "preparation": "Sotto soglia. Valutare le griglie 27–28 coi criteri preregistrati e ammettere un nuovo piano motivato."
+  },
+  "pending_ready": 0,
+  "max_account_error_usd": 2.0372681319713593e-09,
+  "incremental_items": [
+    {
+      "job": "4402189024e25363cb235540",
+      "alias": "G131-01-LF",
+      "release": "379e2fe2149c61913543",
+      "tranche": 27,
+      "kind": "sizing_variant",
+      "stage": "rejected",
+      "config": "specs/4402189024e25363cb235540.json",
+      "directory": "jobs/4402189024e25363cb235540",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:57:27+00:00",
+        "ended": "2026-11-28T13:57:31+00:00"
+      },
+      "result_sha256": "c50fb7ed734141e0ac639839ecd5ab9d9e08d951e26fe6fe5eb94ca0f6f79017",
+      "ledger_sha256": {
+        "base-500": "e26f0f5aab0d3fd2ce1bb012ffc6612f7d766897ad01c46f5da7b70642288da3",
+        "base-0": "f8239f5d5fef2192df126bb2c7bbceca4107e891f52900a86e307eb871a05f5b",
+        "adverse-500": "d853361633233a5607e446e894086da7d63eba971a0effc8a0190804c24f1153",
+        "adverse-0": "31ea3f4dd17bfa2df2f9f9c4e6f71d762b4032644392b0c63a3d57b92e76e1cb",
+        "neutral-500": "a789e2cfdc85050bf086f13204ca43239bf96d5cd3528fe743e2f00acc56f7ec",
+        "neutral-0": "03df4401b6de46619188c127dafb6f9d6a6a44f4534ad96feb40d1551cc8b4ac"
+      }
+    },
+    {
+      "job": "78202796acbb1b17ef834710",
+      "alias": "G132-01-LS",
+      "release": "379e2fe2149c61913543",
+      "tranche": 27,
+      "kind": "variant",
+      "stage": "rejected",
+      "config": "specs/78202796acbb1b17ef834710.json",
+      "directory": "jobs/78202796acbb1b17ef834710",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:57:31+00:00",
+        "ended": "2026-11-28T13:57:36+00:00"
+      },
+      "result_sha256": "713dc1f77b3ffe60a867a22536156860b75e849c469ab7bd2f603d88090d204a",
+      "ledger_sha256": {
+        "base-500": "d61d3cfc823726d40834fa8f926186c2cbc3e0a6afcb40aa83fde832e01299f7",
+        "base-0": "09de7e4b49a79dde1a999db88fa911fd7fc0b89833151d74eaffd5841e320085",
+        "adverse-500": "0f02d150427e5bcd964df8e31562c90835ec115400838f6166169aea483191d6",
+        "adverse-0": "897c758a222cbf392a7139ec4a65e3e6303759666d77a01bc8377e0350f0dc36",
+        "neutral-500": "8c1eaf1280b1044e5ea3b0e34a7a40a57da5df8cbf4bf99991f62a59e42bd0ef",
+        "neutral-0": "394d2b1b92ab647df60a6e697616586b000d1504d58022f0bb7fd6f6d7825ae3"
+      }
+    },
+    {
+      "job": "a439afd5fe8b7d52f0417155",
+      "alias": "G132-02-LS",
+      "release": "379e2fe2149c61913543",
+      "tranche": 27,
+      "kind": "variant",
+      "stage": "rejected",
+      "config": "specs/a439afd5fe8b7d52f0417155.json",
+      "directory": "jobs/a439afd5fe8b7d52f0417155",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:57:50+00:00",
+        "ended": "2026-11-28T13:57:55+00:00"
+      },
+      "result_sha256": "55369771aee8617d1375bc5fa3b764b5fde947ae9065309da25a99f41407abd7",
+      "ledger_sha256": {
+        "base-500": "56754ed6a8ea4626f1f825bb3e2c355ab302a0e78c3cae9fa5cd9834ba20cfb2",
+        "base-0": "cf2bc2cff74fa3b286e3ba389ab314c264f5c687bb323be75439dddb44f5c3a5",
+        "adverse-500": "2e9b8aaa31c77bd1af6d2a28444aacbb29e46e848ce28943a8beb893c89cc122",
+        "adverse-0": "b47304cc63c1bb1070d3ba3689fb25e9c9aae10b8d2d8c29097639d9c882b47f",
+        "neutral-500": "ccd08029d024897a161e9f133a9f52b7ea669009ba0456ae278911dd720949dc",
+        "neutral-0": "6751c3ae0578e116ccef3f8364bcfd268e656e5107c209d25122cd2921467c2f"
+      }
+    },
+    {
+      "job": "9fbed3f3232ac31a168e80ed",
+      "alias": "G133-01-LS",
+      "release": "379e2fe2149c61913543",
+      "tranche": 27,
+      "kind": "execution_control",
+      "stage": "rejected",
+      "config": "specs/9fbed3f3232ac31a168e80ed.json",
+      "directory": "jobs/9fbed3f3232ac31a168e80ed",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:57:37+00:00",
+        "ended": "2026-11-28T13:57:41+00:00"
+      },
+      "result_sha256": "b14e3d427cdbb57d98e9425c4d3a9c37bf22000cfa828c18441914efe50bd6f0",
+      "ledger_sha256": {
+        "base-500": "7af6d974347e49ac29ef121bce54e2c7a20033209e487263d7283f590caefd05",
+        "base-0": "b02e57850518577121146c1cd12dc12446f8292dbb92d1cdce7e1fd7c1858afb",
+        "adverse-500": "e0b8d734dac2119e589304560a02fce0c9fa7348d44b9687e6496227f9d807c3",
+        "adverse-0": "4d98a2c0d55cc64db276e7707d02667c3d0f500045b7fdb461788188463177f5",
+        "neutral-500": "6d105200e3706f645930c11ab81a9bfad41f6348e03c99b6bdc88408e632394e",
+        "neutral-0": "05c03e45635d20acd8307501cce3c10c0a0bdb681262bc5cb0cfc51c1f477eb4"
+      }
+    },
+    {
+      "job": "67d34d3c5554c390f9be38a8",
+      "alias": "G133-02-LS",
+      "release": "379e2fe2149c61913543",
+      "tranche": 27,
+      "kind": "execution_control",
+      "stage": "rejected",
+      "config": "specs/67d34d3c5554c390f9be38a8.json",
+      "directory": "jobs/67d34d3c5554c390f9be38a8",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:57:56+00:00",
+        "ended": "2026-11-28T13:58:00+00:00"
+      },
+      "result_sha256": "c1572ecc5745e46e59fdd311fa3682289b8d1b8eb8f9ff19dfba3e4bc689e583",
+      "ledger_sha256": {
+        "base-500": "6d88d96e23ca5e34b55d6be47797bf13a900265ec164a7528ade18d6238446fd",
+        "base-0": "32acb3613df0ed37d8c9fb634e33939de4af64fb471205ba7d5d08702a54dd3e",
+        "adverse-500": "ca2d7ada4f6092b2f94e623f7d955e3e58a05228e12c0028ef73ac1e2d13a98e",
+        "adverse-0": "6df8a28ded42a4dc0dd10dbdb6125953a3a62310fd7a60aafb87caf52c947198",
+        "neutral-500": "acd56bbe835de1c33ce34eb06fa9b711688431827938e968356a98d152e8ae42",
+        "neutral-0": "f735fc719a986aef6bcc2ed2ba9be07d8266d7005f48b710a251674ae1a00db7"
+      }
+    },
+    {
+      "job": "a5d3812984629aa62aa99af3",
+      "alias": "G134-01-LF",
+      "release": "379e2fe2149c61913543",
+      "tranche": 27,
+      "kind": "variant",
+      "stage": "rejected",
+      "config": "specs/a5d3812984629aa62aa99af3.json",
+      "directory": "jobs/a5d3812984629aa62aa99af3",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:57:41+00:00",
+        "ended": "2026-11-28T13:57:45+00:00"
+      },
+      "result_sha256": "540ff91c9bdd65235eeb40b7114ecbc26ba13b1ebac204299cba4bcdc53d791a",
+      "ledger_sha256": {
+        "base-500": "34d0e13f094cf2044a7ad9dc319f885a16f891409e4410e5379a7340bf16ffcb",
+        "base-0": "b4200d43575566121c5bbad0159c244d880310be087a7ed05dff4bbdeda104ce",
+        "adverse-500": "f3e1f99344d8cde7790fac5368bb4180f0e6bbe185a7ffaf6f3b522607de2b65",
+        "adverse-0": "7655a847f128d03bd5a86a9457b3cbbcec3bbb10372a7b900a64d5319278aad4",
+        "neutral-500": "d1bca1bd99faee41ce68ba4d5433beaab00878768f69855f2918eff8ea19bb1b",
+        "neutral-0": "0e1914d55207fd1bf7c38b23509c5756448531deb9ba22ba6482cf86b4890b1b"
+      }
+    },
+    {
+      "job": "ace7e58257667a2dce022986",
+      "alias": "G134-02-LF",
+      "release": "379e2fe2149c61913543",
+      "tranche": 27,
+      "kind": "variant",
+      "stage": "rejected",
+      "config": "specs/ace7e58257667a2dce022986.json",
+      "directory": "jobs/ace7e58257667a2dce022986",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:58:01+00:00",
+        "ended": "2026-11-28T13:58:05+00:00"
+      },
+      "result_sha256": "9ffa43a532c440f8f38f5a486d421b0df2797d28b056997f873c2da83ee12d04",
+      "ledger_sha256": {
+        "base-500": "b843a903b005e4399d4f3a4a13d6896d5dbc82bd63fa5715c9fb4ed9b246d5bd",
+        "base-0": "7cf46424aeca7c78524814097d0aa851b8ec572b8d3e65b08d964c7f00192094",
+        "adverse-500": "9818b341a365a01d919f2ed8e9a4875c8244b4ecd068087b95f8727b288b96d2",
+        "adverse-0": "2888646ba5c0c87882c1e6058afce9ac5554e788a26f8821cfa6ddfc6bf9ca65",
+        "neutral-500": "d0fbb8e6b8503879228839c50e828a5d3cb755b288f24e81505b5983b5b4fa0a",
+        "neutral-0": "eec8fcaeb68c2727af153094a0392239421b953a9e6fb9fe096e1a172c2e6c0b"
+      }
+    },
+    {
+      "job": "e170d6b17b95867649231fd3",
+      "alias": "G135-01-LS",
+      "release": "379e2fe2149c61913543",
+      "tranche": 27,
+      "kind": "variant",
+      "stage": "rejected",
+      "config": "specs/e170d6b17b95867649231fd3.json",
+      "directory": "jobs/e170d6b17b95867649231fd3",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:57:46+00:00",
+        "ended": "2026-11-28T13:57:50+00:00"
+      },
+      "result_sha256": "3f21b999716cc1d13e483e7130e2b8bf41524d19cd48d63306cc1b2113d8552b",
+      "ledger_sha256": {
+        "base-500": "9e72948b44a2d6bebdaaadf81534b110df3bb758004c0c1db87432511005b983",
+        "base-0": "00e5695ad17a49a2c6c68d67d4d3788cd6a0e18fee20ca27035aa19269eb4781",
+        "adverse-500": "bc73cf1926a3a149cece5492db9663cbecee20fe88d949c0e033195ab6f2a4ea",
+        "adverse-0": "a87a01381249dd06b295b98ab0eb041bd0a4317bd77f77775f2866fedcc3eaf4",
+        "neutral-500": "ad26d85ecb23a5da2b517c01042c4441c3af5a47caba6f2f91999fbae9c7926c",
+        "neutral-0": "45d06245758e09764d44af9a42e07cf5a76ca900bede7661e50e108cb73de561"
+      }
+    },
+    {
+      "job": "6da6f60d49db88e2fbe2c4b2",
+      "alias": "G131-02-LF",
+      "release": "379e2fe2149c61913543",
+      "tranche": 28,
+      "kind": "sizing_variant",
+      "stage": "rejected",
+      "config": "specs/6da6f60d49db88e2fbe2c4b2.json",
+      "directory": "jobs/6da6f60d49db88e2fbe2c4b2",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:58:06+00:00",
+        "ended": "2026-11-28T13:58:11+00:00"
+      },
+      "result_sha256": "789c949ba04d49061f2dbf718468a4032d424ef58a6dbabaf0df0d7cf38ec2a5",
+      "ledger_sha256": {
+        "base-500": "8437c2439b78c36cfd080024393144de3ab87d0d96be97b5ff7845d40383feac",
+        "base-0": "6a92295b1158f966f145cfa67662571fbe1cea62ad39345c74694649a8e6ad16",
+        "adverse-500": "548a363fb2a4b340219e0007f641926801b6b16d560e21b803214d5fe3f3de2e",
+        "adverse-0": "a72a88459bdd223f85b199f8122a14a59c366491e1ddd222686c65b1b7e45b0d",
+        "neutral-500": "4bbb8f6c75243434f240a895622d545a214a9112cdedf6cf645f2fe1cd24b9e4",
+        "neutral-0": "85904f1d97249147ffeda486c692ce1a9b3ad61d5a6a5bd30405a5fb248405b7"
+      }
+    },
+    {
+      "job": "1b4be9140d037433a9955233",
+      "alias": "G132-03-LS",
+      "release": "379e2fe2149c61913543",
+      "tranche": 28,
+      "kind": "variant",
+      "stage": "rejected",
+      "config": "specs/1b4be9140d037433a9955233.json",
+      "directory": "jobs/1b4be9140d037433a9955233",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:58:11+00:00",
+        "ended": "2026-11-28T13:58:16+00:00"
+      },
+      "result_sha256": "59803bd3eb7c058694e01a79f6bd2e206e12b74018458cf2bed3a80784cd05a2",
+      "ledger_sha256": {
+        "base-500": "d0c620cdb8984123d1843770257334bdf36f9c5ad51ca05227c694a69031a27e",
+        "base-0": "ae01df3985bea476676156518b02126983c1da934f88e2b9ae7f8e04ae5d7ab8",
+        "adverse-500": "7dcbddca377b0f6d51fd158a6fcd8d0a93e2c4e23d205a73b0c8ab87078f8819",
+        "adverse-0": "c59fe5a6ae0950627e981107fd7b10b565f0d4a0a56872b611c9977acf85b2e2",
+        "neutral-500": "a31ada9e70b7acd0c781e2a2b1b373679f97cbf9249cd2a1e06ad067b3190986",
+        "neutral-0": "bae60af8da5708931c8c0695e2ae71d4a92287c767830b442097753545bbf842"
+      }
+    },
+    {
+      "job": "528a5f4e8f6bc886eb9289c2",
+      "alias": "G132-04-LS",
+      "release": "379e2fe2149c61913543",
+      "tranche": 28,
+      "kind": "variant",
+      "stage": "rejected",
+      "config": "specs/528a5f4e8f6bc886eb9289c2.json",
+      "directory": "jobs/528a5f4e8f6bc886eb9289c2",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:58:33+00:00",
+        "ended": "2026-11-28T13:58:38+00:00"
+      },
+      "result_sha256": "60b17048e6e40ce0aadc1e863d42d0a14b85e79ab8cd410d4ace95609b025016",
+      "ledger_sha256": {
+        "base-500": "a32c72be18d64d92e58c04fbd087c96206aaa82a32dbf3298c42fb76c01faeb2",
+        "base-0": "f442c8d0de1c591b896eaad4f7fc20faf9d0d1446ed659df47ed35ff624169ed",
+        "adverse-500": "ab5a497fe10459f6dc86ef4cdde63f4c422a06bc09858015c5fbd4d857c4121d",
+        "adverse-0": "9a6e38c3933ea8d873d53185e841627d9a78cbe0d2571da10a38c5a06b1260f6",
+        "neutral-500": "d931f3ef14e9aea7739ed3fab55714450d0b83b6bf89424b060380a179a0d93e",
+        "neutral-0": "a57244cef90ebf1d040fa8b1095f11d00fd66d16f18c73479b3b2f4413bbe89a"
+      }
+    },
+    {
+      "job": "b2f5170a41ba150e042465f2",
+      "alias": "G133-03-LS",
+      "release": "379e2fe2149c61913543",
+      "tranche": 28,
+      "kind": "execution_control",
+      "stage": "rejected",
+      "config": "specs/b2f5170a41ba150e042465f2.json",
+      "directory": "jobs/b2f5170a41ba150e042465f2",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:58:17+00:00",
+        "ended": "2026-11-28T13:58:23+00:00"
+      },
+      "result_sha256": "5ea56d2856b28642a2de712c352f253eb2c4a116a41c56ffdac897d5b4333c4a",
+      "ledger_sha256": {
+        "base-500": "1f39c98529382798b761e34e9334a44c3fd6e98238b5904f85dead148243e025",
+        "base-0": "fd52bde6955b81462cf679009f357c0d48483587b83a0abf94f3c19b66fd6288",
+        "adverse-500": "69cbb910104614f385c02fa70a4c699c257b5c5c83b556ba125210d262641fb8",
+        "adverse-0": "3a3ef74a214a626bb4121c70204965ee2bad4f0a4e12218076cb1b4a6d178a36",
+        "neutral-500": "ebc79883888ee2bd7174d07d777fa0cd14c3ad8b3e2a23b4ba2785c591fcac5a",
+        "neutral-0": "05378487dce77999fea8f2cd23ae6c7597dff7d5482841f05b5d2f6f8972adf7"
+      }
+    },
+    {
+      "job": "ece7b818e2d98d2b7a5da8fd",
+      "alias": "G133-04-LS",
+      "release": "379e2fe2149c61913543",
+      "tranche": 28,
+      "kind": "execution_control",
+      "stage": "rejected",
+      "config": "specs/ece7b818e2d98d2b7a5da8fd.json",
+      "directory": "jobs/ece7b818e2d98d2b7a5da8fd",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:58:38+00:00",
+        "ended": "2026-11-28T13:58:44+00:00"
+      },
+      "result_sha256": "8bc7ba3e9e20be02bdc2cc17cd5cb6c4b7bcbc8b47b2e92d9aa6da1b2c5d0460",
+      "ledger_sha256": {
+        "base-500": "014154c814003a05f887ba9e7ac1a22673588b5112c6536b9eb5fa085c08141c",
+        "base-0": "74ce24a1adc6202395d3360b17cd8fa337fee4d1e1a0641ad537f63b6ab1a473",
+        "adverse-500": "fa50dd271b551aeacac2da8ae2f5b9b19a3570a290c17e07fb53cd1ed8783143",
+        "adverse-0": "a9063092b8463a45c0f84befa0319580313d40725a03b2451640cc805cae08b7",
+        "neutral-500": "13274c61cc7e7a3063f560f98f6bb8312a400f0fff0189b4f00a699c063588d2",
+        "neutral-0": "7989750cbd188e3e0ee30534c9611cd1fbef815d58c1d540734d4c5c33afa5cd"
+      }
+    },
+    {
+      "job": "4700b3077abbc48fb083d1f4",
+      "alias": "G134-03-LF",
+      "release": "379e2fe2149c61913543",
+      "tranche": 28,
+      "kind": "variant",
+      "stage": "rejected",
+      "config": "specs/4700b3077abbc48fb083d1f4.json",
+      "directory": "jobs/4700b3077abbc48fb083d1f4",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:58:23+00:00",
+        "ended": "2026-11-28T13:58:27+00:00"
+      },
+      "result_sha256": "5bad43ff2f61e3b8fefd080fac306fa11a60374f2e0f0070ae5a69dd13d256a5",
+      "ledger_sha256": {
+        "base-500": "02a55ff8afab083978a5c93223937ce4d399187b1523ffdad5add0c7170358f2",
+        "base-0": "806926d2bbeef495a7f769b771509c9f0c9bf43be9481608de5589d61e130fc9",
+        "adverse-500": "ced142bafc330f92198bc50d6f00fed6a93dcb59982cc3f34e0512b433e1c371",
+        "adverse-0": "8a910d3cca30ae4b755702c474895ea920c1afb802b6555ba67eed010285733c",
+        "neutral-500": "bcdbf61ecbb98731ef5e95443e04adf59fcc2ce3229aefb80c2bc0d08fcb3326",
+        "neutral-0": "19e72a4f1d499ab822637241bd92f7b738153732b22b738537879f60d6f9f808"
+      }
+    },
+    {
+      "job": "d60131f23f40e0558f799c4c",
+      "alias": "G134-04-LF",
+      "release": "379e2fe2149c61913543",
+      "tranche": 28,
+      "kind": "variant",
+      "stage": "rejected",
+      "config": "specs/d60131f23f40e0558f799c4c.json",
+      "directory": "jobs/d60131f23f40e0558f799c4c",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:58:45+00:00",
+        "ended": "2026-11-28T13:58:49+00:00"
+      },
+      "result_sha256": "3c38487e8ab73cc7b22de17fb58aec9f9a13cb74fab9cd053712755fdd752dae",
+      "ledger_sha256": {
+        "base-500": "2361483df7fdaa2565c9fde2cad948196bec393a8dad11b5e05cc949a51362d9",
+        "base-0": "36df689b21a2a05154b2d951703212168bb427cb81a52b717a19c9c04d46d8c6",
+        "adverse-500": "a4fea0bb47bf312a9a6a952dadc7b38155c86a4f617c9fa3cb5d1562d2ce0bd5",
+        "adverse-0": "fe4a63964a0b333dbb0be906a90d4882d820a338bad2d3a0740645e23ae1a7da",
+        "neutral-500": "638e0e3ac3a16f3901c69dd41b385ffb04fb90457751ed34f2b09a02d5013a16",
+        "neutral-0": "cb9ffe80db42eeeba12a46dd11e4892a4d38787a19e90ee7249daff84ae77484"
+      }
+    },
+    {
+      "job": "6c222188188c0d14c8bc6921",
+      "alias": "G135-02-LS",
+      "release": "379e2fe2149c61913543",
+      "tranche": 28,
+      "kind": "variant",
+      "stage": "rejected",
+      "config": "specs/6c222188188c0d14c8bc6921.json",
+      "directory": "jobs/6c222188188c0d14c8bc6921",
+      "added": "2026-11-28T13:57:10+00:00",
+      "run": {
+        "started": "2026-11-28T13:58:27+00:00",
+        "ended": "2026-11-28T13:58:32+00:00"
+      },
+      "result_sha256": "eae3eb290266d06f15e0f683d2bacd8010ae69ed1ca530b83c6c3b0f756a93ed",
+      "ledger_sha256": {
+        "base-500": "a382df39f97d4b1ac9e65c6d0d9200cbeef4955de7e043a299eef8b86ab9816e",
+        "base-0": "08c3bfbe8d1e5bd39ab783ca066ca7e79145dcf77d0715482e58e99e0474e8d8",
+        "adverse-500": "531c2c64fcdeb8341fb7667e1f46e91a432d2f6265235f01193e339616b78924",
+        "adverse-0": "af57a25fea5f346dac2305c139dac6c04e455f4892279699b30f6327d4026266",
+        "neutral-500": "25627b63a3c4e356f1c9bbcd676f41c8f4b45d6eae66e172dc57f12a90cc3469",
+        "neutral-0": "77dc4be94f0cb9e849c64b93e9e32e4e4317d1b693db1efa0b34d51c9718f77b"
+      }
+    }
+  ],
+  "prereg": "prereg-d119e362a7f58404.json",
+  "runs_sha256": "5300171b03582c390a48099a4a3e713d99ed97dac459e8700d1b4545f3153f8f",
+  "files": {
+    "README.md": "1c16ad7ef8754c8539a883942c65f68ff1c28469c9c3ac781895f4ab92718b60",
+    "criteri-e-risultati.json": "7ceceb1e71ad85ff045fd0e0739bb75e06be5a16c8c895e74362855dc2b1a91a",
+    "jobs/1b4be9140d037433a9955233/adverse-0.json.gz": "c59fe5a6ae0950627e981107fd7b10b565f0d4a0a56872b611c9977acf85b2e2",
+    "jobs/1b4be9140d037433a9955233/adverse-500.json.gz": "7dcbddca377b0f6d51fd158a6fcd8d0a93e2c4e23d205a73b0c8ab87078f8819",
+    "jobs/1b4be9140d037433a9955233/base-0.json.gz": "ae01df3985bea476676156518b02126983c1da934f88e2b9ae7f8e04ae5d7ab8",
+    "jobs/1b4be9140d037433a9955233/base-500.json.gz": "d0c620cdb8984123d1843770257334bdf36f9c5ad51ca05227c694a69031a27e",
+    "jobs/1b4be9140d037433a9955233/neutral-0.json.gz": "bae60af8da5708931c8c0695e2ae71d4a92287c767830b442097753545bbf842",
+    "jobs/1b4be9140d037433a9955233/neutral-500.json.gz": "a31ada9e70b7acd0c781e2a2b1b373679f97cbf9249cd2a1e06ad067b3190986",
+    "jobs/1b4be9140d037433a9955233/result.json": "59803bd3eb7c058694e01a79f6bd2e206e12b74018458cf2bed3a80784cd05a2",
+    "jobs/4402189024e25363cb235540/adverse-0.json.gz": "31ea3f4dd17bfa2df2f9f9c4e6f71d762b4032644392b0c63a3d57b92e76e1cb",
+    "jobs/4402189024e25363cb235540/adverse-500.json.gz": "d853361633233a5607e446e894086da7d63eba971a0effc8a0190804c24f1153",
+    "jobs/4402189024e25363cb235540/base-0.json.gz": "f8239f5d5fef2192df126bb2c7bbceca4107e891f52900a86e307eb871a05f5b",
+    "jobs/4402189024e25363cb235540/base-500.json.gz": "e26f0f5aab0d3fd2ce1bb012ffc6612f7d766897ad01c46f5da7b70642288da3",
+    "jobs/4402189024e25363cb235540/neutral-0.json.gz": "03df4401b6de46619188c127dafb6f9d6a6a44f4534ad96feb40d1551cc8b4ac",
+    "jobs/4402189024e25363cb235540/neutral-500.json.gz": "a789e2cfdc85050bf086f13204ca43239bf96d5cd3528fe743e2f00acc56f7ec",
+    "jobs/4402189024e25363cb235540/result.json": "c50fb7ed734141e0ac639839ecd5ab9d9e08d951e26fe6fe5eb94ca0f6f79017",
+    "jobs/4700b3077abbc48fb083d1f4/adverse-0.json.gz": "8a910d3cca30ae4b755702c474895ea920c1afb802b6555ba67eed010285733c",
+    "jobs/4700b3077abbc48fb083d1f4/adverse-500.json.gz": "ced142bafc330f92198bc50d6f00fed6a93dcb59982cc3f34e0512b433e1c371",
+    "jobs/4700b3077abbc48fb083d1f4/base-0.json.gz": "806926d2bbeef495a7f769b771509c9f0c9bf43be9481608de5589d61e130fc9",
+    "jobs/4700b3077abbc48fb083d1f4/base-500.json.gz": "02a55ff8afab083978a5c93223937ce4d399187b1523ffdad5add0c7170358f2",
+    "jobs/4700b3077abbc48fb083d1f4/neutral-0.json.gz": "19e72a4f1d499ab822637241bd92f7b738153732b22b738537879f60d6f9f808",
+    "jobs/4700b3077abbc48fb083d1f4/neutral-500.json.gz": "bcdbf61ecbb98731ef5e95443e04adf59fcc2ce3229aefb80c2bc0d08fcb3326",
+    "jobs/4700b3077abbc48fb083d1f4/result.json": "5bad43ff2f61e3b8fefd080fac306fa11a60374f2e0f0070ae5a69dd13d256a5",
+    "jobs/528a5f4e8f6bc886eb9289c2/adverse-0.json.gz": "9a6e38c3933ea8d873d53185e841627d9a78cbe0d2571da10a38c5a06b1260f6",
+    "jobs/528a5f4e8f6bc886eb9289c2/adverse-500.json.gz": "ab5a497fe10459f6dc86ef4cdde63f4c422a06bc09858015c5fbd4d857c4121d",
+    "jobs/528a5f4e8f6bc886eb9289c2/base-0.json.gz": "f442c8d0de1c591b896eaad4f7fc20faf9d0d1446ed659df47ed35ff624169ed",
+    "jobs/528a5f4e8f6bc886eb9289c2/base-500.json.gz": "a32c72be18d64d92e58c04fbd087c96206aaa82a32dbf3298c42fb76c01faeb2",
+    "jobs/528a5f4e8f6bc886eb9289c2/neutral-0.json.gz": "a57244cef90ebf1d040fa8b1095f11d00fd66d16f18c73479b3b2f4413bbe89a",
+    "jobs/528a5f4e8f6bc886eb9289c2/neutral-500.json.gz": "d931f3ef14e9aea7739ed3fab55714450d0b83b6bf89424b060380a179a0d93e",
+    "jobs/528a5f4e8f6bc886eb9289c2/result.json": "60b17048e6e40ce0aadc1e863d42d0a14b85e79ab8cd410d4ace95609b025016",
+    "jobs/67d34d3c5554c390f9be38a8/adverse-0.json.gz": "6df8a28ded42a4dc0dd10dbdb6125953a3a62310fd7a60aafb87caf52c947198",
+    "jobs/67d34d3c5554c390f9be38a8/adverse-500.json.gz": "ca2d7ada4f6092b2f94e623f7d955e3e58a05228e12c0028ef73ac1e2d13a98e",
+    "jobs/67d34d3c5554c390f9be38a8/base-0.json.gz": "32acb3613df0ed37d8c9fb634e33939de4af64fb471205ba7d5d08702a54dd3e",
+    "jobs/67d34d3c5554c390f9be38a8/base-500.json.gz": "6d88d96e23ca5e34b55d6be47797bf13a900265ec164a7528ade18d6238446fd",
+    "jobs/67d34d3c5554c390f9be38a8/neutral-0.json.gz": "f735fc719a986aef6bcc2ed2ba9be07d8266d7005f48b710a251674ae1a00db7",
+    "jobs/67d34d3c5554c390f9be38a8/neutral-500.json.gz": "acd56bbe835de1c33ce34eb06fa9b711688431827938e968356a98d152e8ae42",
+    "jobs/67d34d3c5554c390f9be38a8/result.json": "c1572ecc5745e46e59fdd311fa3682289b8d1b8eb8f9ff19dfba3e4bc689e583",
+    "jobs/6c222188188c0d14c8bc6921/adverse-0.json.gz": "af57a25fea5f346dac2305c139dac6c04e455f4892279699b30f6327d4026266",
+    "jobs/6c222188188c0d14c8bc6921/adverse-500.json.gz": "531c2c64fcdeb8341fb7667e1f46e91a432d2f6265235f01193e339616b78924",
+    "jobs/6c222188188c0d14c8bc6921/base-0.json.gz": "08c3bfbe8d1e5bd39ab783ca066ca7e79145dcf77d0715482e58e99e0474e8d8",
+    "jobs/6c222188188c0d14c8bc6921/base-500.json.gz": "a382df39f97d4b1ac9e65c6d0d9200cbeef4955de7e043a299eef8b86ab9816e",
+    "jobs/6c222188188c0d14c8bc6921/neutral-0.json.gz": "77dc4be94f0cb9e849c64b93e9e32e4e4317d1b693db1efa0b34d51c9718f77b",
+    "jobs/6c222188188c0d14c8bc6921/neutral-500.json.gz": "25627b63a3c4e356f1c9bbcd676f41c8f4b45d6eae66e172dc57f12a90cc3469",
+    "jobs/6c222188188c0d14c8bc6921/result.json": "eae3eb290266d06f15e0f683d2bacd8010ae69ed1ca530b83c6c3b0f756a93ed",
+    "jobs/6da6f60d49db88e2fbe2c4b2/adverse-0.json.gz": "a72a88459bdd223f85b199f8122a14a59c366491e1ddd222686c65b1b7e45b0d",
+    "jobs/6da6f60d49db88e2fbe2c4b2/adverse-500.json.gz": "548a363fb2a4b340219e0007f641926801b6b16d560e21b803214d5fe3f3de2e",
+    "jobs/6da6f60d49db88e2fbe2c4b2/base-0.json.gz": "6a92295b1158f966f145cfa67662571fbe1cea62ad39345c74694649a8e6ad16",
+    "jobs/6da6f60d49db88e2fbe2c4b2/base-500.json.gz": "8437c2439b78c36cfd080024393144de3ab87d0d96be97b5ff7845d40383feac",
+    "jobs/6da6f60d49db88e2fbe2c4b2/neutral-0.json.gz": "85904f1d97249147ffeda486c692ce1a9b3ad61d5a6a5bd30405a5fb248405b7",
+    "jobs/6da6f60d49db88e2fbe2c4b2/neutral-500.json.gz": "4bbb8f6c75243434f240a895622d545a214a9112cdedf6cf645f2fe1cd24b9e4",
+    "jobs/6da6f60d49db88e2fbe2c4b2/result.json": "789c949ba04d49061f2dbf718468a4032d424ef58a6dbabaf0df0d7cf38ec2a5",
+    "jobs/78202796acbb1b17ef834710/adverse-0.json.gz": "897c758a222cbf392a7139ec4a65e3e6303759666d77a01bc8377e0350f0dc36",
+    "jobs/78202796acbb1b17ef834710/adverse-500.json.gz": "0f02d150427e5bcd964df8e31562c90835ec115400838f6166169aea483191d6",
+    "jobs/78202796acbb1b17ef834710/base-0.json.gz": "09de7e4b49a79dde1a999db88fa911fd7fc0b89833151d74eaffd5841e320085",
+    "jobs/78202796acbb1b17ef834710/base-500.json.gz": "d61d3cfc823726d40834fa8f926186c2cbc3e0a6afcb40aa83fde832e01299f7",
+    "jobs/78202796acbb1b17ef834710/neutral-0.json.gz": "394d2b1b92ab647df60a6e697616586b000d1504d58022f0bb7fd6f6d7825ae3",
+    "jobs/78202796acbb1b17ef834710/neutral-500.json.gz": "8c1eaf1280b1044e5ea3b0e34a7a40a57da5df8cbf4bf99991f62a59e42bd0ef",
+    "jobs/78202796acbb1b17ef834710/result.json": "713dc1f77b3ffe60a867a22536156860b75e849c469ab7bd2f603d88090d204a",
+    "jobs/9fbed3f3232ac31a168e80ed/adverse-0.json.gz": "4d98a2c0d55cc64db276e7707d02667c3d0f500045b7fdb461788188463177f5",
+    "jobs/9fbed3f3232ac31a168e80ed/adverse-500.json.gz": "e0b8d734dac2119e589304560a02fce0c9fa7348d44b9687e6496227f9d807c3",
+    "jobs/9fbed3f3232ac31a168e80ed/base-0.json.gz": "b02e57850518577121146c1cd12dc12446f8292dbb92d1cdce7e1fd7c1858afb",
+    "jobs/9fbed3f3232ac31a168e80ed/base-500.json.gz": "7af6d974347e49ac29ef121bce54e2c7a20033209e487263d7283f590caefd05",
+    "jobs/9fbed3f3232ac31a168e80ed/neutral-0.json.gz": "05c03e45635d20acd8307501cce3c10c0a0bdb681262bc5cb0cfc51c1f477eb4",
+    "jobs/9fbed3f3232ac31a168e80ed/neutral-500.json.gz": "6d105200e3706f645930c11ab81a9bfad41f6348e03c99b6bdc88408e632394e",
+    "jobs/9fbed3f3232ac31a168e80ed/result.json": "b14e3d427cdbb57d98e9425c4d3a9c37bf22000cfa828c18441914efe50bd6f0",
+    "jobs/a439afd5fe8b7d52f0417155/adverse-0.json.gz": "b47304cc63c1bb1070d3ba3689fb25e9c9aae10b8d2d8c29097639d9c882b47f",
+    "jobs/a439afd5fe8b7d52f0417155/adverse-500.json.gz": "2e9b8aaa31c77bd1af6d2a28444aacbb29e46e848ce28943a8beb893c89cc122",
+    "jobs/a439afd5fe8b7d52f0417155/base-0.json.gz": "cf2bc2cff74fa3b286e3ba389ab314c264f5c687bb323be75439dddb44f5c3a5",
+    "jobs/a439afd5fe8b7d52f0417155/base-500.json.gz": "56754ed6a8ea4626f1f825bb3e2c355ab302a0e78c3cae9fa5cd9834ba20cfb2",
+    "jobs/a439afd5fe8b7d52f0417155/neutral-0.json.gz": "6751c3ae0578e116ccef3f8364bcfd268e656e5107c209d25122cd2921467c2f",
+    "jobs/a439afd5fe8b7d52f0417155/neutral-500.json.gz": "ccd08029d024897a161e9f133a9f52b7ea669009ba0456ae278911dd720949dc",
+    "jobs/a439afd5fe8b7d52f0417155/result.json": "55369771aee8617d1375bc5fa3b764b5fde947ae9065309da25a99f41407abd7",
+    "jobs/a5d3812984629aa62aa99af3/adverse-0.json.gz": "7655a847f128d03bd5a86a9457b3cbbcec3bbb10372a7b900a64d5319278aad4",
+    "jobs/a5d3812984629aa62aa99af3/adverse-500.json.gz": "f3e1f99344d8cde7790fac5368bb4180f0e6bbe185a7ffaf6f3b522607de2b65",
+    "jobs/a5d3812984629aa62aa99af3/base-0.json.gz": "b4200d43575566121c5bbad0159c244d880310be087a7ed05dff4bbdeda104ce",
+    "jobs/a5d3812984629aa62aa99af3/base-500.json.gz": "34d0e13f094cf2044a7ad9dc319f885a16f891409e4410e5379a7340bf16ffcb",
+    "jobs/a5d3812984629aa62aa99af3/neutral-0.json.gz": "0e1914d55207fd1bf7c38b23509c5756448531deb9ba22ba6482cf86b4890b1b",
+    "jobs/a5d3812984629aa62aa99af3/neutral-500.json.gz": "d1bca1bd99faee41ce68ba4d5433beaab00878768f69855f2918eff8ea19bb1b",
+    "jobs/a5d3812984629aa62aa99af3/result.json": "540ff91c9bdd65235eeb40b7114ecbc26ba13b1ebac204299cba4bcdc53d791a",
+    "jobs/ace7e58257667a2dce022986/adverse-0.json.gz": "2888646ba5c0c87882c1e6058afce9ac5554e788a26f8821cfa6ddfc6bf9ca65",
+    "jobs/ace7e58257667a2dce022986/adverse-500.json.gz": "9818b341a365a01d919f2ed8e9a4875c8244b4ecd068087b95f8727b288b96d2",
+    "jobs/ace7e58257667a2dce022986/base-0.json.gz": "7cf46424aeca7c78524814097d0aa851b8ec572b8d3e65b08d964c7f00192094",
+    "jobs/ace7e58257667a2dce022986/base-500.json.gz": "b843a903b005e4399d4f3a4a13d6896d5dbc82bd63fa5715c9fb4ed9b246d5bd",
+    "jobs/ace7e58257667a2dce022986/neutral-0.json.gz": "eec8fcaeb68c2727af153094a0392239421b953a9e6fb9fe096e1a172c2e6c0b",
+    "jobs/ace7e58257667a2dce022986/neutral-500.json.gz": "d0fbb8e6b8503879228839c50e828a5d3cb755b288f24e81505b5983b5b4fa0a",
+    "jobs/ace7e58257667a2dce022986/result.json": "9ffa43a532c440f8f38f5a486d421b0df2797d28b056997f873c2da83ee12d04",
+    "jobs/b2f5170a41ba150e042465f2/adverse-0.json.gz": "3a3ef74a214a626bb4121c70204965ee2bad4f0a4e12218076cb1b4a6d178a36",
+    "jobs/b2f5170a41ba150e042465f2/adverse-500.json.gz": "69cbb910104614f385c02fa70a4c699c257b5c5c83b556ba125210d262641fb8",
+    "jobs/b2f5170a41ba150e042465f2/base-0.json.gz": "fd52bde6955b81462cf679009f357c0d48483587b83a0abf94f3c19b66fd6288",
+    "jobs/b2f5170a41ba150e042465f2/base-500.json.gz": "1f39c98529382798b761e34e9334a44c3fd6e98238b5904f85dead148243e025",
+    "jobs/b2f5170a41ba150e042465f2/neutral-0.json.gz": "05378487dce77999fea8f2cd23ae6c7597dff7d5482841f05b5d2f6f8972adf7",
+    "jobs/b2f5170a41ba150e042465f2/neutral-500.json.gz": "ebc79883888ee2bd7174d07d777fa0cd14c3ad8b3e2a23b4ba2785c591fcac5a",
+    "jobs/b2f5170a41ba150e042465f2/result.json": "5ea56d2856b28642a2de712c352f253eb2c4a116a41c56ffdac897d5b4333c4a",
+    "jobs/d60131f23f40e0558f799c4c/adverse-0.json.gz": "fe4a63964a0b333dbb0be906a90d4882d820a338bad2d3a0740645e23ae1a7da",
+    "jobs/d60131f23f40e0558f799c4c/adverse-500.json.gz": "a4fea0bb47bf312a9a6a952dadc7b38155c86a4f617c9fa3cb5d1562d2ce0bd5",
+    "jobs/d60131f23f40e0558f799c4c/base-0.json.gz": "36df689b21a2a05154b2d951703212168bb427cb81a52b717a19c9c04d46d8c6",
+    "jobs/d60131f23f40e0558f799c4c/base-500.json.gz": "2361483df7fdaa2565c9fde2cad948196bec393a8dad11b5e05cc949a51362d9",
+    "jobs/d60131f23f40e0558f799c4c/neutral-0.json.gz": "cb9ffe80db42eeeba12a46dd11e4892a4d38787a19e90ee7249daff84ae77484",
+    "jobs/d60131f23f40e0558f799c4c/neutral-500.json.gz": "638e0e3ac3a16f3901c69dd41b385ffb04fb90457751ed34f2b09a02d5013a16",
+    "jobs/d60131f23f40e0558f799c4c/result.json": "3c38487e8ab73cc7b22de17fb58aec9f9a13cb74fab9cd053712755fdd752dae",
+    "jobs/e170d6b17b95867649231fd3/adverse-0.json.gz": "a87a01381249dd06b295b98ab0eb041bd0a4317bd77f77775f2866fedcc3eaf4",
+    "jobs/e170d6b17b95867649231fd3/adverse-500.json.gz": "bc73cf1926a3a149cece5492db9663cbecee20fe88d949c0e033195ab6f2a4ea",
+    "jobs/e170d6b17b95867649231fd3/base-0.json.gz": "00e5695ad17a49a2c6c68d67d4d3788cd6a0e18fee20ca27035aa19269eb4781",
+    "jobs/e170d6b17b95867649231fd3/base-500.json.gz": "9e72948b44a2d6bebdaaadf81534b110df3bb758004c0c1db87432511005b983",
+    "jobs/e170d6b17b95867649231fd3/neutral-0.json.gz": "45d06245758e09764d44af9a42e07cf5a76ca900bede7661e50e108cb73de561",
+    "jobs/e170d6b17b95867649231fd3/neutral-500.json.gz": "ad26d85ecb23a5da2b517c01042c4441c3af5a47caba6f2f91999fbae9c7926c",
+    "jobs/e170d6b17b95867649231fd3/result.json": "3f21b999716cc1d13e483e7130e2b8bf41524d19cd48d63306cc1b2113d8552b",
+    "jobs/ece7b818e2d98d2b7a5da8fd/adverse-0.json.gz": "a9063092b8463a45c0f84befa0319580313d40725a03b2451640cc805cae08b7",
+    "jobs/ece7b818e2d98d2b7a5da8fd/adverse-500.json.gz": "fa50dd271b551aeacac2da8ae2f5b9b19a3570a290c17e07fb53cd1ed8783143",
+    "jobs/ece7b818e2d98d2b7a5da8fd/base-0.json.gz": "74ce24a1adc6202395d3360b17cd8fa337fee4d1e1a0641ad537f63b6ab1a473",
+    "jobs/ece7b818e2d98d2b7a5da8fd/base-500.json.gz": "014154c814003a05f887ba9e7ac1a22673588b5112c6536b9eb5fa085c08141c",
+    "jobs/ece7b818e2d98d2b7a5da8fd/neutral-0.json.gz": "7989750cbd188e3e0ee30534c9611cd1fbef815d58c1d540734d4c5c33afa5cd",
+    "jobs/ece7b818e2d98d2b7a5da8fd/neutral-500.json.gz": "13274c61cc7e7a3063f560f98f6bb8312a400f0fff0189b4f00a699c063588d2",
+    "jobs/ece7b818e2d98d2b7a5da8fd/result.json": "8bc7ba3e9e20be02bdc2cc17cd5cb6c4b7bcbc8b47b2e92d9aa6da1b2c5d0460",
+    "registro/lotti/lotto-27.json": "57dbc88917cb9acf9d841707e0e3a14d4c779dbe632c7766767b474d061a4914",
+    "registro/lotti/lotto-28.json": "00aacfe87a0ec32f10e657166132612641c7ca4ea12d4e6d8a0feace68976a0c",
+    "registro/piano-27-28.json": "37c37dba0b25c055a81a5af161a4894b0563b42b4aa055e148654982e7b179da",
+    "registro/preparazione-lotti-27-28.json": "365abed594d8f22044a1dd8e1a2daa3e46bce832de2a6b09885d63ecc1499f82",
+    "registro/prereg-d119e362a7f58404.json": "b01a979000f20197a04f5a67731816a9d2868932cc428ac174981f6b81cdc45c",
+    "specs/1b4be9140d037433a9955233.json": "9aabc3ae47b0b47854b15bd9ef8a8c222f67f74c7bb0f51845485b10a16c77cf",
+    "specs/4402189024e25363cb235540.json": "73d3c2ffdccd2bfe4558a868c01e22e4b308da5111c79b9eefc79eeea5001298",
+    "specs/4700b3077abbc48fb083d1f4.json": "43c894f030a1a8020f9f61df005ca986f7e59d0034edfa7bea66d922eb81a457",
+    "specs/528a5f4e8f6bc886eb9289c2.json": "cb46fd2202425fc18382d079b60af7604794b861665e9f524ad6f89f57b9159a",
+    "specs/67d34d3c5554c390f9be38a8.json": "e928ce4c7a7a2a80a3b16d6e9a93f62d551b9319d54a02037bc85a0989757b1f",
+    "specs/6c222188188c0d14c8bc6921.json": "9416f15038536f9db5e3846685892707e63415f2e7fb5f557e54f962ed0be648",
+    "specs/6da6f60d49db88e2fbe2c4b2.json": "122a10a214315b9474a6091e259bc8b4ad98bce904b944c0a1d4d80c680a7aba",
+    "specs/78202796acbb1b17ef834710.json": "edfb82926e6e546b0edf01662416c79a2b66b2ac84dd86c6d50c5e036225d9e3",
+    "specs/9fbed3f3232ac31a168e80ed.json": "85431092266ac9d02e8dafa52b508d6846f7d8d586498e89b25af8cfd480cc44",
+    "specs/a439afd5fe8b7d52f0417155.json": "73b9edff51e744f9be3c639dac726b2d8806610cddda3d643495b4bd7b1511e2",
+    "specs/a5d3812984629aa62aa99af3.json": "f45e48862e179777867e34756987fab3ff2db5802fa0bddd1aab3cf7e45525f1",
+    "specs/ace7e58257667a2dce022986.json": "f0f479bd3abcd2fd96766be67fc7dd1fba58bc18ddf1c5bb69ed5ef64b430711",
+    "specs/b2f5170a41ba150e042465f2.json": "0a420935a8e59f9ff874758220bbcb62da934118920d88f6a58be59bd5a7855d",
+    "specs/d60131f23f40e0558f799c4c.json": "996d8a0b46ad14c775d006ff73a9b8fee654ae832568e20f77e5efe27faa6fda",
+    "specs/e170d6b17b95867649231fd3.json": "537836d9615b35a13f1f77309a16077357a429345a5941aa56658518402c979a",
+    "specs/ece7b818e2d98d2b7a5da8fd.json": "bab9f2a7ce1be9c0993bb5a2699746288a8b8ee8ce2a81373ce881dad40ac58f",
+    "versions/379e2fe2149c61913543/freeze.json": "c8dd919f04a354ce492563276111dfc999c61c69c108be5a20658372e98a57f4",
+    "versions/379e2fe2149c61913543/lean/gold/adaptive_program.py": "187a4cfb0dbad3f53583f3774c7378741d25c6f5f13f852b70785e671ea21599",
+    "versions/379e2fe2149c61913543/lean/gold/after_wave.py": "87674cb9d5554945664d65ff207f6ca5ef9e928f687c0175ad0171641b7068fc",
+    "versions/379e2fe2149c61913543/lean/gold/astra_followup.py": "7f172d719dc3621e4b13e5a4de151811baef1003824ade18f5e5d2072dcdd9f0",
+    "versions/379e2fe2149c61913543/lean/gold/astra_wave.py": "86166cd1a08e933d146b7e2aea8e84be1d6441416c165e35dd6c1f756e532912",
+    "versions/379e2fe2149c61913543/lean/gold/catalog.py": "1227b38861f60c58df62a1a8776eb9e7c05bf0bf05bb9c920fd442249d335794",
+    "versions/379e2fe2149c61913543/lean/gold/engine.py": "8f3d7e29067e9962c890cbe40d7afb3d6bb0ec77669665c1df32f8fed8fc7886",
+    "versions/379e2fe2149c61913543/lean/gold/next_batch.py": "1ecd1716dcb517a17dc71069a068b21635890bd0d2dcc56ca2f7e302590b466f",
+    "versions/379e2fe2149c61913543/lean/gold/protocollo.json": "0a9bfd4cc9acaa255266cdd0c5c20f93cc01ebb8c0fcb7f15a2a54bf5d190512",
+    "versions/379e2fe2149c61913543/lean/gold/run_job.py": "ed24cfd744f21f7f0148359b95aaa5b4c89bac600d8e5d9d75a914442300d25a",
+    "versions/379e2fe2149c61913543/lean/gold/signals.py": "79ee1b2df021a379ab08c7d72a3a0b04d330ec5923d68d4017f1e038f07d1333",
+    "versions/379e2fe2149c61913543/lean/gold/variants.py": "0b17ba6f3ddb6d06e140d8c0a0a3e430cda4f635ea7aa12c753922bb6e449df8",
+    "versions/379e2fe2149c61913543/lean/gold/wave_after_331.py": "ea9fd696af559b9f8d981a0cc78b0d0796db620350f6a7bd66f1c2f526609b4a",
+    "versions/379e2fe2149c61913543/lean/gold/wave_after_astra.py": "a7972ab17e2027165c8b05222c0b76a23ed00e9216d73110aedfb97ad41a3753",
+    "versions/379e2fe2149c61913543/lean/gold/wave_alloc.py": "57dcc61d0d7de740aa63f5c59bf229d75aefd1612210fbe6d17e8a0a52a0faac",
+    "versions/379e2fe2149c61913543/lean/gold/wave_controls.py": "4c7dfd29e20eed2d9551f3f5ff3a24e075ed341777c47ea56b73b99eae8cc34c",
+    "versions/379e2fe2149c61913543/lean/gold/wave_execution_delay.py": "b849dc0e793f3f6e1da7f53b5dddedf968f782ee2c31bdf1f3ba8595b87d979c",
+    "versions/379e2fe2149c61913543/lean/gold/wave_next_research.py": "cac8a12890bc8f28700fbf018d3998722b77c5fb1aa77fd32c805d0df03ec23f",
+    "versions/379e2fe2149c61913543/lean/gold/wave_trend.py": "c7e2d0ea3aac006f0bdac9cba9d8b3e3840ae2d835420f9445e02e97872d198a"
+  }
+}

@@ -681,6 +681,9 @@ def build_orders(bars,config):
     if 123 <= card <= 130:
         from .wave_next_research import build_orders as research_orders
         return research_orders(bars,config)
+    if 131 <= card <= 135:
+        from .wave_after_331 import build_orders as post_331_orders
+        return post_331_orders(bars,config)
     if config.get("variant"):
         from .variants import build_variant
         return build_variant(bars, config)

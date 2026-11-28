@@ -178,8 +178,15 @@ def plan_if_low(db,root,grid):
             proposed=wave_next_research.short_cap_configs()
             selection=dict(rule="Due limiti all'esposizione short per gli otto genitori LS. Segnale long e date di riesame invariati.",review=23)
             record='preparazione-lotti-25-26.json'
+        elif latest<27:
+            if not db.execute("SELECT 1 FROM tranche_reviews WHERE tranche=26").fetchone():
+                return
+            from . import wave_after_331
+            proposed=wave_after_331.configs()
+            selection=dict(origin="mandato interattivo successivo al checkpoint 299",rule=wave_after_331.GATE,review=26)
+            record='preparazione-lotti-27-28.json'
         else:
-            with db:set_state(db,preparation="Sotto soglia. Riesaminare le coppie long/flat e long/short per definire il prossimo spazio finito.")
+            with db:set_state(db,preparation="Sotto soglia. Valutare le griglie 27–28 coi criteri preregistrati e ammettere un nuovo piano motivato.")
             return
         if not proposed:
             return

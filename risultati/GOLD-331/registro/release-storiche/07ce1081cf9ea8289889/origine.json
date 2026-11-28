@@ -1,0 +1,10 @@
+{
+  "campagna": "GOLD-01",
+  "release": "07ce1081cf9ea8289889",
+  "nome": "signals.py",
+  "origine": "Copia byte per byte da GOLD-01/versions/07ce1081cf9ea8289889/lean/gold/signals.py, nell’archivio locale delle release congelate.",
+  "manifest_pubblico": "risultati/GOLD-01-CONTROLLI-21-22/freeze.json",
+  "campo": "source_sha256.signals.py",
+  "sha256": "cfa37d9746457d59aff9a0b54ef58f53fac0b3c46065f34b1877ffd29818f751",
+  "byte": 33790
+}

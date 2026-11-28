@@ -1,0 +1,13 @@
+{
+  "frozen_at_utc": "2026-11-28T14:08:34.275162+00:00",
+  "method": "Secondo mercoledì di ciascun mese preregistrato, ore 12:00–12:59 UTC. Confronto diretto con i pacchetti tick inviati dal dominio Dukascopy. Nessun cambio di mese o di ora se il download fallisce.",
+  "hours": [
+    "2023-01-11T12:00:00Z",
+    "2023-07-12T12:00:00Z",
+    "2024-01-10T12:00:00Z",
+    "2024-07-10T12:00:00Z"
+  ],
+  "format": "BI5 LZMA 20 byte big-endian, millisecondi dall’inizio ora, ask e bid interi, volumi. Prezzi XAUUSD in millesimi USD.",
+  "measures": "Per ogni ora, otto confronti sul midpoint, primo e ultimo tick in ciascuno dei quattro quarti d’ora contro l’open/close corrispondente nel mirror locale M15. Riportare errore assoluto mediano e massimo, differenze massime sul bid/ask separati, numero di confronti esatti al millesimo. Contare tutti i campioni senza scelta per esito.",
+  "authority_limit": "Il timestamp del file dipende dalla convenzione oraria del servizio. Annotare documentazione e URL, hash originale e prova di congruenza di bid/ask. Il campione può confermare solo quelle quattro ore."
+}

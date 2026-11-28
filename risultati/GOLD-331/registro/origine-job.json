@@ -1,0 +1,368 @@
+{
+  "prereg": [
+    {
+      "file": "prereg-88fb93f2f076a370.json",
+      "utc": "2026-11-28T13:32:12+00:00",
+      "original_digest": "88fb93f2f076a3701dc1451c9368fcc44c67aa148e1e173178488476bf7dd632"
+    },
+    {
+      "file": "prereg-b5463de96888ed9b.json",
+      "utc": "2026-11-28T13:33:07+00:00",
+      "original_digest": "b5463de96888ed9b0e17634ddbadac569db24f49b523b567beb5876621d87e43"
+    }
+  ],
+  "runs": [
+    {
+      "job": "b8806f2cc6a29d1330a70065",
+      "alias": "G123-01-LF",
+      "tranche": 23,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:32:28+00:00",
+      "ended": "2026-11-28T13:32:32+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "8b1f427ac5bcf1a428a75637",
+      "alias": "G123-02-LS",
+      "tranche": 23,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:32:44+00:00",
+      "ended": "2026-11-28T13:32:48+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "c2d1270bb41b8118d9d36467",
+      "alias": "G124-01-LF",
+      "tranche": 23,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:32:32+00:00",
+      "ended": "2026-11-28T13:32:36+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "2a127b8bf960c5fb42fc8d29",
+      "alias": "G124-02-LS",
+      "tranche": 23,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:32:48+00:00",
+      "ended": "2026-11-28T13:32:53+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "0a4d20dd4ddd2d482e31c13e",
+      "alias": "G125-01-LF",
+      "tranche": 23,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:32:36+00:00",
+      "ended": "2026-11-28T13:32:41+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "4bc4727f97be58ebec8d53c9",
+      "alias": "G125-02-LS",
+      "tranche": 23,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:32:53+00:00",
+      "ended": "2026-11-28T13:32:58+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "2b43b47bd63b4defebcbb5e1",
+      "alias": "G126-01-LF",
+      "tranche": 23,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:32:41+00:00",
+      "ended": "2026-11-28T13:32:44+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "26b43976dfa047de03cd4417",
+      "alias": "G126-02-LS",
+      "tranche": 23,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:32:58+00:00",
+      "ended": "2026-11-28T13:33:02+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "fc7c37ae2baa460331f0067b",
+      "alias": "G123-03-LF",
+      "tranche": 24,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:07+00:00",
+      "ended": "2026-11-28T13:33:11+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "57637dec45400aed3ad7217f",
+      "alias": "G123-04-LS",
+      "tranche": 24,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:23+00:00",
+      "ended": "2026-11-28T13:33:27+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "18eb11f9a66ec27d46112f4b",
+      "alias": "G124-03-LF",
+      "tranche": 24,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:11+00:00",
+      "ended": "2026-11-28T13:33:15+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "922ffb65b46cb6520608f0e3",
+      "alias": "G124-04-LS",
+      "tranche": 24,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:27+00:00",
+      "ended": "2026-11-28T13:33:32+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "bd72859c49533bb78e92e59c",
+      "alias": "G125-03-LF",
+      "tranche": 24,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:15+00:00",
+      "ended": "2026-11-28T13:33:20+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "4ffafb3bf313939ce62c33e0",
+      "alias": "G125-04-LS",
+      "tranche": 24,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:32+00:00",
+      "ended": "2026-11-28T13:33:37+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "6e49f1b422e992b66f1e9518",
+      "alias": "G126-03-LF",
+      "tranche": 24,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:20+00:00",
+      "ended": "2026-11-28T13:33:23+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "d411171bbbc0ec82eb45394b",
+      "alias": "G126-04-LS",
+      "tranche": 24,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:32:12+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:37+00:00",
+      "ended": "2026-11-28T13:33:42+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "ab57b1b9f549227bebf7caee",
+      "alias": "G127-01-LS",
+      "tranche": 25,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:42+00:00",
+      "ended": "2026-11-28T13:33:46+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "04c0bf9e38acd6838e81021b",
+      "alias": "G127-02-LS",
+      "tranche": 25,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:01+00:00",
+      "ended": "2026-11-28T13:34:05+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "707d1f00a7e73d6401ad2804",
+      "alias": "G128-01-LS",
+      "tranche": 25,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:47+00:00",
+      "ended": "2026-11-28T13:33:51+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "0c0939d0582ba66c04e0de0c",
+      "alias": "G128-02-LS",
+      "tranche": 25,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:05+00:00",
+      "ended": "2026-11-28T13:34:10+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "4673b386fdabaa7779af2ab3",
+      "alias": "G129-01-LS",
+      "tranche": 25,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:52+00:00",
+      "ended": "2026-11-28T13:33:56+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "4132131ff8e1c699461262c5",
+      "alias": "G129-02-LS",
+      "tranche": 25,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:10+00:00",
+      "ended": "2026-11-28T13:34:15+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "7b2a9c7052fc4bd2c556ecfd",
+      "alias": "G130-01-LS",
+      "tranche": 25,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:33:57+00:00",
+      "ended": "2026-11-28T13:34:01+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "7ff069ba71e1fe0cc4eb5d54",
+      "alias": "G130-02-LS",
+      "tranche": 25,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:15+00:00",
+      "ended": "2026-11-28T13:34:19+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "808fa705d47050c518abb542",
+      "alias": "G127-03-LS",
+      "tranche": 26,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:20+00:00",
+      "ended": "2026-11-28T13:34:24+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "f6f49fe83d355affe656121a",
+      "alias": "G127-04-LS",
+      "tranche": 26,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:37+00:00",
+      "ended": "2026-11-28T13:34:41+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "fbef58a663ac019b2c482803",
+      "alias": "G128-03-LS",
+      "tranche": 26,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:24+00:00",
+      "ended": "2026-11-28T13:34:29+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "9c59bbcf19d0450cadbd65d3",
+      "alias": "G128-04-LS",
+      "tranche": 26,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:41+00:00",
+      "ended": "2026-11-28T13:34:45+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "e29929bf7fb2f61570e2d2b1",
+      "alias": "G129-03-LS",
+      "tranche": 26,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:29+00:00",
+      "ended": "2026-11-28T13:34:33+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "d8d9b085825830ba4921bb66",
+      "alias": "G129-04-LS",
+      "tranche": 26,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:45+00:00",
+      "ended": "2026-11-28T13:34:50+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "4197131dda14ae4839a89362",
+      "alias": "G130-03-LS",
+      "tranche": 26,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:34+00:00",
+      "ended": "2026-11-28T13:34:37+00:00",
+      "status": "rejected"
+    },
+    {
+      "job": "b3415dcccea9d3027f730c7b",
+      "alias": "G130-04-LS",
+      "tranche": 26,
+      "version": "6343998e9005c9694556",
+      "added": "2026-11-28T13:33:07+00:00",
+      "attempt": 1,
+      "started": "2026-11-28T13:34:50+00:00",
+      "ended": "2026-11-28T13:34:54+00:00",
+      "status": "rejected"
+    }
+  ]
+}

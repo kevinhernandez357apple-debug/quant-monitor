@@ -1,0 +1,10 @@
+{
+  "months_identical": true,
+  "months_canonical_sha256": "5294dca48e83c50106544c5335cc91d41f24d24574c8d045167ffa2d7ee0e861",
+  "issuer_samples_identical": true,
+  "issuer_samples_canonical_sha256": "eed9670061e44298f44c06ccc5331f0ab89e745273f23a764341cdf3d4b5b4bd",
+  "source_csv_sha256_verified": 8,
+  "synthetic_tests_passed": 2,
+  "monthly_feed_shift_cases_compared": 24,
+  "policies": "CSV scaricati nuovamente via HTTPS dalla revisione congelata, quattro mesi aggregati M1 direttamente in M15 e poi H1. Le impronte del contenitore di quattro mesi e di quello originario di quattro anni differiscono."
+}

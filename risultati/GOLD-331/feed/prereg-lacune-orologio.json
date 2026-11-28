@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-28T13:57:59.258919+00:00",
+  "prior_known": "I tre percorsi A/B/C e le coperture sono già stati esaminati. D/E e l’audit degli orologi sono diagnostiche aggiuntive congelate prima del loro calcolo.",
+  "window": [
+    "2023-01-01",
+    "2024-12-31"
+  ],
+  "prereg_sha256": "ecdafac1a324be1603c16d252c48184303f384360e71e9bc7dd8d026a8d3ac16",
+  "removal": "Rimuovere soltanto dall’Exness le H1 del 2023 per cui manca completamente la stessa ora UTC HistData. Nessuna rimozione durante il warm-up o il 2024. D: segnali su Exness mascherato, esecuzione e PAC su Exness completo. E: stessi segnali di D su Exness mascherato anche per esecuzione/PAC. Tutti i 4 G124 e sei scenari, stessi capitali e orari del protocollo. Differenze C→D e D→E separano l’effetto di assenza H1 sul segnale e sulla possibilità di eseguire. Non replicano filtri tick intra-H1, qualità o differenze nel feed.",
+  "clock": "Su ciascuno dei 24 mesi diagnosticare i timestamp con mediana |mid-open HistData(t) − mid-open Exness(t+lag)|, lag −1/0/+1 ore e identiche ore comuni disponibili per tutti e tre i lag. Mediana per mese anche della correlazione dei rendimenti H1 da apertura a chiusura sullo stesso insieme. Confronti A/B/C/D/E mantengono l’UTC originale anche in caso di anomalia. Nessuna scelta ex post di calendario tradabile."
+}

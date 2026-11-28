@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-28T13:32:12+00:00",
+  "stock": 0,
+  "selection": {
+    "rule": "Confronti long/flat e long/short su quattro meccanismi in famiglie con poche prove short.",
+    "review": 22
+  },
+  "accepted": [
+    "G123-01-LF",
+    "G123-02-LS",
+    "G123-03-LF",
+    "G123-04-LS",
+    "G124-01-LF",
+    "G124-02-LS",
+    "G124-03-LF",
+    "G124-04-LS",
+    "G125-01-LF",
+    "G125-02-LS",
+    "G125-03-LF",
+    "G125-04-LS",
+    "G126-01-LF",
+    "G126-02-LS",
+    "G126-03-LF",
+    "G126-04-LS"
+  ]
+}

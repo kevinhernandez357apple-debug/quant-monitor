@@ -1,0 +1,38 @@
+{
+  "utc": "2026-11-28T13:50:07.136876+00:00",
+  "source_job": "3ec022b0e5b6cef0657dbd93",
+  "alias": "G114-04-LF",
+  "release": "0d5ca044472e623f631c",
+  "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+  "start": "2010-05-21",
+  "end": "2026-11-13",
+  "years": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "scope": "Diagnostica sullo storico osservato. Nessuna selezione dei parametri dopo i risultati.",
+  "questions": {
+    "A": "Target eguagliato a uno per ogni richiesta originaria, anche ripetuta, con stessa data, scadenza, rifiuti e disponibilità. Confrontare G114-originale, controllo e PAC nei sei scenari.",
+    "B": "Per le tre regole simulare anche 100000 USD iniziali e 5000 o zero mensili, stesso CFD e lotto minimo 1 oz, tre configurazioni di attrito esistenti. Dividere le grandezze monetarie e le once per dieci. Confrontare intra-scenario NAV, costo, quantità e DD. Misurare la frazione di tempo oltre 100%, cassa e once, prezzo e NAV di liquidazione osservati, e la differenza tra gli acquisti con/senza apporto con conti separati.",
+    "C": "Oltre ai sei scenari, mantenere tutte le componenti base e solo il tasso long annuo 0, 2 o 5%; short sempre 2%, entrambe le serie di flussi. Applicare il tasso a ogni reset e lasciare il nuovo NAV determinare quantità successive per strategia, controllo e PAC. Confrontare col percorso zero a quantità ferme e dinamiche.",
+    "D": "Due figli unicamente moltiplicativi del target del genitore, ×0.50 e ×0.75. Confronto nei sei scenari con il genitore, il controllo long e il PAC. Alias in coda G131-01-LF e G131-02-LF."
+  },
+  "definitions": {
+    "exposure": "Nozionale al midpoint / NAV di liquidazione. Tempo calendariale da prima a ultima osservazione, usando lo stato precedente a ciascun evento, inclusi interruzioni e weekend. Campionamento su open/close H1 e reset osservati.",
+    "deposits": "Misure distinte per acquisti incrementali alla stessa prima apertura con apporto e per acquisti lungo due interi percorsi 0/500. Il confronto ipotetico locale toglie soltanto il versamento contemporaneo prima del sizing e conserva le quantità già detenute.",
+    "annual": "Tutti i 15 anni 2011–2025 e i due segmenti parziali 2010/2026. Ricostruire eccesso monetario annuale e TWR, riconciliare profitto = P&L lordo − costi − variazione riserva."
+  }
+}

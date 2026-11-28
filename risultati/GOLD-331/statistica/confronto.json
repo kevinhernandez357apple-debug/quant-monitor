@@ -1,0 +1,29 @@
+{
+  "identical_reference_rows": 331,
+  "results": [
+    {
+      "block": 10,
+      "positive": 0,
+      "highest_annual_log": -0.12750337892137195,
+      "alias": "G114-04-LF",
+      "critical": 0.0005268904323300678,
+      "analysis_key": "be0f6378bf1f8096e3a2660ca288effbffe5a3773d8fa0b5d9222f67736935b7"
+    },
+    {
+      "block": 20,
+      "positive": 0,
+      "highest_annual_log": -0.12714798030653365,
+      "alias": "G114-04-LF",
+      "critical": 0.0005254801203664238,
+      "analysis_key": "e560adf8d4783079980f7e7f92e0fe18557749015bd7be70fe170ec2f3187bba"
+    },
+    {
+      "block": 60,
+      "positive": 0,
+      "highest_annual_log": -0.13632911009673196,
+      "alias": "G114-04-LF",
+      "critical": 0.0005619131750894329,
+      "analysis_key": "d4d9a6757144da4fe063b0f750a8424129178cf8bc589ed64d30efde698f4898"
+    }
+  ]
+}

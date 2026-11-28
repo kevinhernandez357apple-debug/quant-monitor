@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-28T13:51:51.784785+00:00",
+  "baseline_commit": "8aa2ada85a7db1a593a790eed39da1784d25093e",
+  "jobset": "8b93a8540692a5d19559be4441101542d509164e4fd7f7b9b370dcd51d4d7a08",
+  "n": 331,
+  "scenario": "base-500",
+  "start": "2017-01-01",
+  "end": "2025-12-31",
+  "blocks": [
+    10,
+    20,
+    60
+  ],
+  "replicates": 999,
+  "seed": 28112026,
+  "method": "Circular moving block bootstrap con estrazioni condivise, massimo centrato unilaterale 95%, quantile higher; osservare e pubblicare ogni lunghezza. Confrontare B20 a v1 per ogni configurazione.",
+  "expected_data": "TWR log unitari di chiusura feriale UTC di strategia e PAC, includendo weekend nel prossimo feriale.",
+  "reference_sha256": "9e6617acd95b0532cfc0368155971b4e650bb312fcf903fe838c9653da915d8a"
+}

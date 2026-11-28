@@ -1,0 +1,1882 @@
+{
+  "configs": [
+    {
+      "id": "G127-01-LS",
+      "card": "G127",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "research_group": "G127",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G123-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G123-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G123-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G123-02-LS"
+      ],
+      "paired_control": "G123-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G123-02-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8200,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G127-02-LS",
+      "card": "G127",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "research_group": "G127",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G123-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G123-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G123-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G123-04-LS"
+      ],
+      "paired_control": "G123-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G123-04-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8201,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G128-01-LS",
+      "card": "G128",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "research_group": "G128",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G124-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G124-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione.",
+      "calendar": "Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "rule": "Applicare a ogni target w di G124-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione. Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G124-02-LS"
+      ],
+      "paired_control": "G124-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G124-02-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "H1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8202,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G128-02-LS",
+      "card": "G128",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "research_group": "G128",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G124-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G124-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione.",
+      "calendar": "Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "rule": "Applicare a ogni target w di G124-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione. Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G124-04-LS"
+      ],
+      "paired_control": "G124-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G124-04-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "H1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8203,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G129-01-LS",
+      "card": "G129",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G129",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G125-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G125-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G125-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G125-02-LS"
+      ],
+      "paired_control": "G125-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G125-02-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8204,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G129-02-LS",
+      "card": "G129",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G129",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G125-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G125-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G125-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G125-04-LS"
+      ],
+      "paired_control": "G125-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G125-04-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8205,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G130-01-LS",
+      "card": "G130",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G130",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G126-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G126-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G126-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G126-02-LS"
+      ],
+      "paired_control": "G126-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G126-02-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8206,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G130-02-LS",
+      "card": "G130",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G130",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G126-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G126-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G126-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G126-04-LS"
+      ],
+      "paired_control": "G126-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G126-04-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8207,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G127-03-LS",
+      "card": "G127",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "research_group": "G127",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G123-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G123-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G123-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G123-02-LS"
+      ],
+      "paired_control": "G123-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G123-02-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8208,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G127-04-LS",
+      "card": "G127",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "research_group": "G127",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G123-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G123-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G123-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G123-04-LS"
+      ],
+      "paired_control": "G123-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G123-04-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8209,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G128-03-LS",
+      "card": "G128",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "research_group": "G128",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G124-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G124-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione.",
+      "calendar": "Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "rule": "Applicare a ogni target w di G124-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione. Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G124-02-LS"
+      ],
+      "paired_control": "G124-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G124-02-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "H1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8210,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G128-04-LS",
+      "card": "G128",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "research_group": "G128",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G124-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G124-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione.",
+      "calendar": "Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "rule": "Applicare a ogni target w di G124-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione. Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G124-04-LS"
+      ],
+      "paired_control": "G124-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G124-04-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "H1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8211,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G129-03-LS",
+      "card": "G129",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G129",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G125-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G125-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G125-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G125-02-LS"
+      ],
+      "paired_control": "G125-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G125-02-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8212,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G129-04-LS",
+      "card": "G129",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G129",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G125-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G125-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G125-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G125-04-LS"
+      ],
+      "paired_control": "G125-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G125-04-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8213,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G130-03-LS",
+      "card": "G130",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G130",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G126-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G126-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G126-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G126-02-LS"
+      ],
+      "paired_control": "G126-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G126-02-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8214,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G130-04-LS",
+      "card": "G130",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G130",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G126-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G126-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G126-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G126-04-LS"
+      ],
+      "paired_control": "G126-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G126-04-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8215,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    }
+  ],
+  "screen": {
+    "G127-01-LS": {
+      "requests": "c26baee8d713010674f7288045424f3c9730c6c1168b752f1429ac91c08ad2eb",
+      "calendar": "5dc16c59ff47188f511cd6db4998a94c57575c33c10f7d00e88cbea235313ddc",
+      "assigned": 4250,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G127-02-LS": {
+      "requests": "540d63ba41b59dad71cc956efb5243122ec703ad57d02f2a5caa3c85ac147e35",
+      "calendar": "5b4cad497263a4524cae1bdfeac9a70af297d13f7b730bbad0338b6cf1c8ffae",
+      "assigned": 4252,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G128-01-LS": {
+      "requests": "b11240f674a4b047ae88711de18e1caf39bd1fa2fd6ce75fe53dc5b175a60c7c",
+      "calendar": "74140840241329773f2a81c4aaa6ed491ed6ec326d3e7fc255b6b79ed1395161",
+      "assigned": 6680,
+      "rejected": 240,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G128-02-LS": {
+      "requests": "386fd7157a644286c196379b8ed1f48fd7d1f576777fdf5a47d1831d4709b3e6",
+      "calendar": "329d9da4589333b2062b510a954fd9f5dc6f48a387651ed25eaf65c882c9abd5",
+      "assigned": 5321,
+      "rejected": 205,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G129-01-LS": {
+      "requests": "fa34277149e16b4c806f401c19277792f2c6997466eeef205a69f5861ce6c57a",
+      "calendar": "eaf3933a4222f5255e99276cf166a47934947dee94160116069124bc369b52fc",
+      "assigned": 4234,
+      "rejected": 2,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G129-02-LS": {
+      "requests": "2fd2c21dc0cad089104b21c04fd28e2189b3fc5b684a889bdb8e15954211b64c",
+      "calendar": "fe0b6bed97c624d548f8e5317573f1377bb2ba39a743997d84bb8844ec318ede",
+      "assigned": 4074,
+      "rejected": 2,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G130-01-LS": {
+      "requests": "df7acf8876700f8c70d15cd1086c3f21412b143e69ded3ba0afbca8bea4b236f",
+      "calendar": "f9a993515086c920f82f4b8b63682b188974907200a495823e4720e6837b301f",
+      "assigned": 4245,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G130-02-LS": {
+      "requests": "89edd2c3539ff038ccfa17c63051d8150a53b709f14d38f25da303c4a1ff23ca",
+      "calendar": "fa8afe04d6fcea6c175527a27068c6fe939d8860cd3170c8da911433f79b0795",
+      "assigned": 4245,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G127-03-LS": {
+      "requests": "5b705414507b6d474ebf2462a3afe888de132262d5bd6f6b40537b1ced030aff",
+      "calendar": "7ee543803901e5b5c2661d3ddc09f5769118d8fbbc2231e6ff49278dc5522e3e",
+      "assigned": 4250,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G127-04-LS": {
+      "requests": "a99a6e7d1765bb6effe6b99718ca8c1ba4e404450818ceca0f13e50efb2d778c",
+      "calendar": "8464d8039ced94d69f5404ffc7f44dcb20a222776c26ca4d8a77bfaeeb1c738f",
+      "assigned": 4252,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G128-03-LS": {
+      "requests": "c81d6cd63755a1c8c7d44f1cfcbee61e7a948ff9151e9714e2c0504f750b67b9",
+      "calendar": "85d399f7cdb6f97f30e04428890c7c6d3082010a55f7c3f8e75182786c6df9f8",
+      "assigned": 6680,
+      "rejected": 240,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G128-04-LS": {
+      "requests": "387805dcf8091c24ee0b2d558d7f92033de9c44dd2c1112de958aebcfb4de19e",
+      "calendar": "4dacb402da1ec86a1e282fe16d8cc4797a1b7e2e8cd7cc421d45e2e7f529df98",
+      "assigned": 5321,
+      "rejected": 205,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G129-03-LS": {
+      "requests": "204deced077973cada2a9515dc69df10fa863cacbede35a0a8ba94d454f69cd8",
+      "calendar": "b0a0423dd82d258b6ec49eb2cac7c888abbc22fd7ed35eef9fea571c370e654d",
+      "assigned": 4234,
+      "rejected": 2,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G129-04-LS": {
+      "requests": "c9f5f181e0dfa1231e9ea01ee2532c818b8d0e9db471f893fd5dac2cef3ab13f",
+      "calendar": "f859f10ab85509f18f73e93df17349bcf3e01f9f904d1eaea2d6d4accd45cca7",
+      "assigned": 4074,
+      "rejected": 2,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G130-03-LS": {
+      "requests": "64889f6fd1500a1885a1204c01d1fe08210dfeb3b74826694c3f5c208831647b",
+      "calendar": "89e2d0138f94836cd4aa68b0e398700dd7da67ee7a0955b7de7060e311b836a5",
+      "assigned": 4245,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G130-04-LS": {
+      "requests": "b70a1bc95cba6873001f857b6d87f084322f547bec97f1af10f66c331350fe69",
+      "calendar": "8a1f06943dcb89908c26dd546729b86f76579684cbb13d72e947072751ef32e6",
+      "assigned": 4245,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G099-RES-01-LF": {
+      "requests": "763fa00cdfa72a38667db6f7f58c1a6dfe455f4083f3ee35971d63cc500f45b1",
+      "calendar": "448cea36064486b44cfa4f4fdf3c1cbeb325363d02dfbe1ef141c38036e62d3d",
+      "assigned": 848,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G100-RES-01-LF": {
+      "requests": "b2e5a36045f063a2e67baf54e01891f06e4efa4ddb4251e2dbe94e36cda8130d",
+      "calendar": "9b1c5c45298d1ca0a697ebe9b264f22bc40bedcb9143d90881ff6bf7c7305226",
+      "assigned": 4237,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G101-RES-01-LF": {
+      "requests": "12726dbbc2eb04bff053a90bae919fcfcec8aeb36bfdc3e9f3fc1de591992c65",
+      "calendar": "208e9e9f35812032b7378ae4716b94031da423e762011a3da47702bc0b1e682d",
+      "assigned": 860,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G102-RES-01-LF": {
+      "requests": "5d9640ca8c6888ad1f70e25200bb44f9c77f1c88adacede5536c94b9063fbd90",
+      "calendar": "05e24e0f9c1d79e48aa6c7fe01635f96f06a4c99e6311c14ac9c0d932190c960",
+      "assigned": 4246,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G103-RES-01-LF": {
+      "requests": "3474afd81ffbb65a7018f177eb7751839b955cba9883eb63a67ea72a0f8e8db4",
+      "calendar": "893b27ee50cb9f9fc77fa1ccfdbaea921b0e01002448b9dd01e80a5b651c26ba",
+      "assigned": 4253,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G104-RES-01-LF": {
+      "requests": "6a270ba875149b4f3f46cb1bf5fa555cb3471d451d1400fafc1f08a29734eb15",
+      "calendar": "f2ca9ee594a2a42ab47eb07e59d0a43e2693781e87160c218c27aed4cf280ce6",
+      "assigned": 202,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G106-RES-01-LF": {
+      "requests": "62a1e461f1d8b0f3e38c99b35d68eba51b343ae2779c4726e207b4338bb79be7",
+      "calendar": "7db743b88c9d474718d64e4fb753bd68270f968bca086be29f7c4b934b14116e",
+      "assigned": 4237,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G105-RES-03-LF": {
+      "requests": "d50f4df6ff59685c126df7d67d887ca11d9920448c3e60f733329e47dc9bcbd4",
+      "calendar": "1c9c85bef5988a04033cf0f9b9ecdd614094dbe624e6b84582ef0903cf55fa39",
+      "assigned": 4236,
+      "rejected": 0,
+      "matching_calendars": [
+        "G105-01-LF"
+      ],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    }
+  },
+  "submitted": [
+    {
+      "id": "G127-01-LS",
+      "card": "G127",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "research_group": "G127",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G123-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G123-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G123-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G123-02-LS"
+      ],
+      "paired_control": "G123-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G123-02-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8200,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G127-02-LS",
+      "card": "G127",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "research_group": "G127",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G123-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G123-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G123-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G123-04-LS"
+      ],
+      "paired_control": "G123-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G123-04-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8201,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G128-01-LS",
+      "card": "G128",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "research_group": "G128",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G124-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G124-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione.",
+      "calendar": "Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "rule": "Applicare a ogni target w di G124-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione. Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G124-02-LS"
+      ],
+      "paired_control": "G124-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G124-02-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "H1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8202,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G128-02-LS",
+      "card": "G128",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "research_group": "G128",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G124-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G124-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione.",
+      "calendar": "Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "rule": "Applicare a ogni target w di G124-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione. Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G124-04-LS"
+      ],
+      "paired_control": "G124-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G124-04-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "H1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8203,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G129-01-LS",
+      "card": "G129",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G129",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G125-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G125-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G125-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G125-02-LS"
+      ],
+      "paired_control": "G125-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G125-02-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8204,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G129-02-LS",
+      "card": "G129",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G129",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G125-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G125-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G125-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G125-04-LS"
+      ],
+      "paired_control": "G125-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G125-04-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8205,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G130-01-LS",
+      "card": "G130",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G130",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G126-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G126-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G126-02-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G126-02-LS"
+      ],
+      "paired_control": "G126-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G126-02-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8206,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G130-02-LS",
+      "card": "G130",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G130",
+      "research_batch": 25,
+      "research_kind": "variant",
+      "title": "Limite short al 25% del NAV su G126-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G126-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G126-04-LS il limite max(w, −0.25). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 25% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G126-04-LS"
+      ],
+      "paired_control": "G126-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G126-04-LS",
+        "short_cap": 0.25
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8207,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G127-03-LS",
+      "card": "G127",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "research_group": "G127",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G123-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G123-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G123-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G123-02-LS"
+      ],
+      "paired_control": "G123-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G123-02-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8208,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G127-04-LS",
+      "card": "G127",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "research_group": "G127",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G123-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G123-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G123-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere al raggiungimento o superamento del prezzo pre-shock oppure alla terza D1 successiva alla decisione d'ingresso. Nessun rientro nella stessa revisione di uscita. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G123-04-LS"
+      ],
+      "paired_control": "G123-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G123-04-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8209,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G128-03-LS",
+      "card": "G128",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "research_group": "G128",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G124-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G124-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione.",
+      "calendar": "Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "rule": "Applicare a ogni target w di G124-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione. Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G124-02-LS"
+      ],
+      "paired_control": "G124-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G124-02-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "H1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8210,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G128-04-LS",
+      "card": "G128",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "research_group": "G128",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G124-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G124-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione.",
+      "calendar": "Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "rule": "Applicare a ogni target w di G124-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Chiudere alle 17 UTC. Se manca una H1 o uno dei suoi bordi è stantio, saltare la sessione. Lun–ven UTC. Richiedere le sei H1 08,09,10,11,12,13 dello stesso giorno, primo e ultimo tick entro 120 secondi dai rispettivi bordi. Decisione alle 14:00, prima apertura eseguibile prima delle 15:00, chiusura programmata alle 14:00 per la prima quotazione eseguibile dalle 17:00. Il PAC segue il calendario GOLD.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G124-04-LS"
+      ],
+      "paired_control": "G124-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G124-04-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "H1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8211,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G129-03-LS",
+      "card": "G129",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G129",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G125-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G125-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G125-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G125-02-LS"
+      ],
+      "paired_control": "G125-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G125-02-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8212,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G129-04-LS",
+      "card": "G129",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G129",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G125-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G125-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G125-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Altrimenti flat dopo il warm-up. Target direzionale valido solo fino alla fine del weekday previsto. Se la quotazione manca, un ordine direzionale scade. Un periodo senza nuove decisioni mantiene l'inventario fino alla successiva opportunità. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido fino alla fine del weekday previsto. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G125-04-LS"
+      ],
+      "paired_control": "G125-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G125-04-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8213,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G130-03-LS",
+      "card": "G130",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G130",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G126-02-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G126-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G126-02-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G126-02-LS"
+      ],
+      "paired_control": "G126-02-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G126-02-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8214,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    },
+    {
+      "id": "G130-04-LS",
+      "card": "G130",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G130",
+      "research_batch": 26,
+      "research_kind": "variant",
+      "title": "Limite short al 50% del NAV su G126-04-LS",
+      "hypothesis": "Misurare l'effetto di ridurre il rischio short senza modificare il segnale.",
+      "difference": "Solo il limite del peso negativo cambia rispetto al genitore LS. È una variante di rischio.",
+      "entry": "Applicare a ogni target w di G126-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi.",
+      "exit": "Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up.",
+      "calendar": "D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Applicare a ogni target w di G126-04-LS il limite max(w, −0.5). Conservare ordini e ripetizioni, decisioni e scadenze, lunghi e uscite del genitore. Prima del primo ordine restare liquidi. Flat nella zona centrale, ricalcolo ogni D1 dopo il warm-up. D1 UTC feriali con almeno 12 H1, anche separate da sedute mancanti. Decisione alla mezzanotte successiva. Prima apertura feriale ammissibile, target non nullo valido 72 ore dalla prima data feriale teorica. Target zero in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto USD, once intere, esposizione lorda massima 1× del NAV liquidabile all'ingresso. Per LS il peso −1 è corto, +1 lungo. Margine GOLD iniziale 5% del nozionale e mantenimento 2,5%, con controlli ordinari di liquidazione. Finanziamento short simulato su nozionale assoluto: 2% annuo base, 8% avverso, 0% neutro, calendario GOLD standard. Lato short limitato al 50% del NAV per nuova richiesta.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G126-04-LS"
+      ],
+      "paired_control": "G126-04-LS",
+      "direction": "LS",
+      "params": {
+        "parent": "G126-04-LS",
+        "short_cap": 0.5
+      },
+      "timeframe": "D1",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "extension": true,
+      "status": "pending",
+      "priority": 8215,
+      "reason": "",
+      "next_step": "Confrontare costo di finanziamento short, drawdown, anni vinti e saldo per entrambi i flussi con il genitore LS."
+    }
+  ],
+  "reserves": [
+    {
+      "id": "G099-RES-01-LF",
+      "card": "G099",
+      "research_group": "A",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "title": "Sensibilità della media G088 a finestra, soglia e fase",
+      "hypothesis": "Verificare se la previsione media su blocchi disgiunti sopravvive a piccole variazioni della specifica.",
+      "difference": "G088-01 è il controllo identico salvo una sola perturbazione. La stessa previsione è momentum a medio termine.",
+      "entry": "Long se la media degli ultimi n log-rendimenti a cinque sedute disgiunti supera la soglia. L’ultimo blocco termina cinque sedute prima dell’indice i. Prima revisione i=20+5n+5+phase, poi ogni cinque D1.",
+      "exit": "Flat nelle revisioni con media uguale o inferiore alla soglia.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Long se la media degli ultimi n log-rendimenti a cinque sedute disgiunti supera la soglia. L’ultimo blocco termina cinque sedute prima dell’indice i. Prima revisione i=20+5n+5+phase, poi ogni cinque D1. Flat nelle revisioni con media uguale o inferiore alla soglia. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "controls": [
+        "G088-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "model": "mean",
+        "observations": 32,
+        "horizon": 5,
+        "embargo": 5,
+        "ridge": 8.0,
+        "threshold": 0.002,
+        "phase": 0
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G099-01-LF",
+      "priority": 650
+    },
+    {
+      "id": "G100-RES-01-LF",
+      "card": "G100",
+      "research_group": "B",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "title": "Tetto di volatilità sui target G074 e G077",
+      "hypothesis": "Ridimensionare l’esposizione quando aumenta la variabilità potrebbe migliorare la distribuzione degli eccessi annuali.",
+      "difference": "Il segnale e le sue opportunità rimangono quelli di G074 o G077. G068 dimensiona direttamente sull’inverso della volatilità.",
+      "entry": "Moltiplicare il peso originario per min(1, vol_obiettivo / (std_pop degli ultimi n rendimenti log D1 disponibili × radice di 252)). Con volatilità zero mantenere il peso originale. In assenza di n rendimenti non emettere un target.",
+      "exit": "Aggiornare il peso soltanto alle revisioni originarie. Un segnale flat impone zero.",
+      "calendar": "G074 a ciascuna D1 originaria; G077 alla prima H1 feriale osservata del mese, usando l’ultima D1 conclusa. Si conservano decision_time e scadenze del padre.",
+      "rule": "Moltiplicare il peso originario per min(1, vol_obiettivo / (std_pop degli ultimi n rendimenti log D1 disponibili × radice di 252)). Con volatilità zero mantenere il peso originale. In assenza di n rendimenti non emettere un target. Aggiornare il peso soltanto alle revisioni originarie. Un segnale flat impone zero. G074 a ciascuna D1 originaria; G077 alla prima H1 feriale osservata del mese, usando l’ultima D1 conclusa. Si conservano decision_time e scadenze del padre.",
+      "controls": [
+        "G074-01-LF",
+        "G077-01-LF",
+        "G068-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "parent": "G074",
+        "vol_target": 0.125,
+        "vol_window": 20
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G100-01-LF",
+      "priority": 651
+    },
+    {
+      "id": "G101-RES-01-LF",
+      "card": "G101",
+      "research_group": "C",
+      "family": "A",
+      "family_title": "Trend e persistenza",
+      "title": "Mediana dei rendimenti su revisioni periodiche",
+      "hypothesis": "La direzione tipica delle variazioni può avere un contenuto diverso dal rendimento medio dominato da poche sedute.",
+      "difference": "G006 usa un conteggio di segni e un filtro di momentum. Su 63 osservazioni senza zeri il segno della mediana coincide con la maggioranza dei segni. Il controllo appaiato usa la media con identica finestra e calendario.",
+      "entry": "Long se la mediana degli ultimi n rendimenti logaritmici D1 disponibili è strettamente positiva. Mediana standard, media dei due centrali per n pari.",
+      "exit": "Flat se la statistica è nulla o negativa; mantenere il target fino alla revisione successiva.",
+      "calendar": "Revisione il lunedì 00:00 UTC o il primo giorno lun–ven del mese alle 00:00 UTC. Ultima D1 disponibile prima del confine. Se mancano quotazioni attendere la prima H1 feriale osservata nel periodo; alla nuova settimana/mese ricalcolare dalla nuova informazione.",
+      "rule": "Long se la mediana degli ultimi n rendimenti logaritmici D1 disponibili è strettamente positiva. Mediana standard, media dei due centrali per n pari. Flat se la statistica è nulla o negativa; mantenere il target fino alla revisione successiva. Revisione il lunedì 00:00 UTC o il primo giorno lun–ven del mese alle 00:00 UTC. Ultima D1 disponibile prima del confine. Se mancano quotazioni attendere la prima H1 feriale osservata nel periodo; alla nuova settimana/mese ricalcolare dalla nuova informazione.",
+      "controls": [
+        "G006-01-LF",
+        "G003-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "window": 84,
+        "frequency": "weekly",
+        "statistic": "median"
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G101-01-LF",
+      "priority": 652
+    },
+    {
+      "id": "G102-RES-01-LF",
+      "card": "G102",
+      "research_group": "D",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "title": "Rottura del quantile delle chiusure",
+      "hypothesis": "Superare un quantile delle chiusure può filtrare meglio di massimi determinati da un singolo estremo.",
+      "difference": "G009 osserva massimi/minimi OHLC, G085 aggiunge contrazione. Qui le soglie comprendono soltanto chiusure antecedenti.",
+      "entry": "Dopo n chiusure precedenti, long per close > quantile q della finestra [i-n,i); usare interpolazione lineare.",
+      "exit": "Flat per close < mediana della stessa finestra; conservare lo stato sulle uguaglianze e nella fascia.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Dopo n chiusure precedenti, long per close > quantile q della finestra [i-n,i); usare interpolazione lineare. Flat per close < mediana della stessa finestra; conservare lo stato sulle uguaglianze e nella fascia. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "controls": [
+        "G009-01-LF",
+        "G085-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "window": 60,
+        "quantile": 0.85
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G102-01-LF",
+      "priority": 653
+    },
+    {
+      "id": "G103-RES-01-LF",
+      "card": "G103",
+      "research_group": "E",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "title": "Sconfinamento sotto mediana e MAD",
+      "hypothesis": "La deviazione assoluta mediana può identificare scostamenti temporanei anche con precedenti valori estremi.",
+      "difference": "G017 usa media e deviazione standard con sizing e stop ATR. Il controllo STD appaiato isola lo stimatore con identica finestra, soglia e calendario e uguale sizing senza stop.",
+      "entry": "Long se il close è strettamente sotto la mediana delle n chiusure precedenti di z volte 1,4826 × MAD. Con scala nulla nessun ingresso.",
+      "exit": "Flat al primo close almeno pari alla mediana mobile delle n chiusure precedenti oppure alla quinta D1 dopo il segnale. Non riaprire sulla stessa decisione di uscita.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Long se il close è strettamente sotto la mediana delle n chiusure precedenti di z volte 1,4826 × MAD. Con scala nulla nessun ingresso. Flat al primo close almeno pari alla mediana mobile delle n chiusure precedenti oppure alla quinta D1 dopo il segnale. Non riaprire sulla stessa decisione di uscita. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "controls": [
+        "G017-01-LF",
+        "G017-02-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "window": 20,
+        "z": 2.5,
+        "statistic": "mad",
+        "holding": 5
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G103-01-LF",
+      "priority": 654
+    },
+    {
+      "id": "G104-RES-01-LF",
+      "card": "G104",
+      "research_group": "F",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "title": "Rifiuto dei minimi nella H1 londinese delle 13",
+      "hypothesis": "Una chiusura vicino al massimo dopo il rifiuto di nuovi minimi e una mattina in calo può anticipare un rimbalzo entro poche ore.",
+      "difference": "G022 opera sullo scostamento dal prezzo di sessione, G031 sul tratto londinese iniziale. Qui contano la geometria della H1 13–14 e la direzione 08–13.",
+      "entry": "Lun–ven, 08–13 rendimento negativo fra open delle 08 e open delle 13. Richieste tutte le sei H1 08…13 Londra, entrambe le estremità di ognuna entro 120 secondi. Ombra bassa=min(open,close)-low ≥ multiplo × max(tick 0,001, |close-open|), range positivo, close ≥ low+0,75×range. Ingresso dopo le 14 locali alla successiva apertura effettiva strettamente successiva.",
+      "exit": "Contare dall’H1 di esecuzione n barre osservate con ultimo tick negli ultimi due minuti. Alla chiusura della n-esima decidere flat e attendere la prima apertura eseguibile strettamente successiva; le ore mancanti non contano.",
+      "calendar": "H1 Europe/London con DST IANA; nessun ordine intrabar.",
+      "rule": "Lun–ven, 08–13 rendimento negativo fra open delle 08 e open delle 13. Richieste tutte le sei H1 08…13 Londra, entrambe le estremità di ognuna entro 120 secondi. Ombra bassa=min(open,close)-low ≥ multiplo × max(tick 0,001, |close-open|), range positivo, close ≥ low+0,75×range. Ingresso dopo le 14 locali alla successiva apertura effettiva strettamente successiva. Contare dall’H1 di esecuzione n barre osservate con ultimo tick negli ultimi due minuti. Alla chiusura della n-esima decidere flat e attendere la prima apertura eseguibile strettamente successiva; le ore mancanti non contano. H1 Europe/London con DST IANA; nessun ordine intrabar.",
+      "controls": [
+        "G022-01-LF",
+        "G031-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "H1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "wick": 2.5,
+        "holding": 2
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G104-01-LF",
+      "priority": 655
+    },
+    {
+      "id": "G106-RES-01-LF",
+      "card": "G106",
+      "research_group": "H",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "title": "Bande di non intervento sulla tattica G070",
+      "hypothesis": "Una fascia attorno al peso richiesto può contenere gli attriti da piccole variazioni di peso effettivo.",
+      "difference": "Stesso segnale ed esatto calendario G070, cambio della sola politica di esecuzione rispetto al padre con identico nucleo.",
+      "entry": "Peso originale nucleo+(1−nucleo)×I(SMA20>SMA100). A ciascuna opportunità del padre il motore verifica la distanza assoluta tra peso effettivo e richiesto. Riporta al target solo oltre la banda assoluta in punti di peso.",
+      "exit": "G070 ritorna al nucleo quando cessa il trend. Si applica la stessa banda. I vincoli di rischio e le liquidazioni rimangono prioritari.",
+      "calendar": "Calendario e warm-up di G070. Valutazione al momento dell’ordine nel motore sulla posizione del singolo scenario.",
+      "rule": "Peso originale nucleo+(1−nucleo)×I(SMA20>SMA100). A ciascuna opportunità del padre il motore verifica la distanza assoluta tra peso effettivo e richiesto. Riporta al target solo oltre la banda assoluta in punti di peso. G070 ritorna al nucleo quando cessa il trend. Si applica la stessa banda. I vincoli di rischio e le liquidazioni rimangono prioritari. Calendario e warm-up di G070. Valutazione al momento dell’ordine nel motore sulla posizione del singolo scenario.",
+      "controls": [
+        "G070-01-LF",
+        "G070-02-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "core": 0.5,
+        "band": 0.075
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 2,
+      "paired_control": "G106-01-LF",
+      "priority": 657,
+      "rebalance_band": 0.075
+    },
+    {
+      "id": "G105-RES-03-LF",
+      "card": "G105",
+      "research_group": "G",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "title": "Durata della fase sotto il massimo mobile",
+      "hypothesis": "La durata di un arretramento può giustificare una riduzione di esposizione diversa da quella basata sulla sua profondità.",
+      "difference": "G105 blocca il massimo alla riduzione; questa riserva lo blocca al primo arretramento.",
+      "entry": "Memorizzare il massimo delle precedenti 126 D1 al primo close sotto quel livello. Da allora il riferimento resta fisso. Contare ogni D1 consecutiva sotto lo stesso riferimento; al ventesimo close ridurre dal 100% al 50%.",
+      "exit": "Al primo close che raggiunge il massimo memorizzato, anche prima della riduzione, azzerare il contatore, dimenticare il riferimento e mantenere o ripristinare il 100%.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Memorizzare il massimo delle precedenti 126 D1 al primo close sotto quel livello. Da allora il riferimento resta fisso. Contare ogni D1 consecutiva sotto lo stesso riferimento; al ventesimo close ridurre dal 100% al 50%. Al primo close che raggiunge il massimo memorizzato, anche prima della riduzione, azzerare il contatore, dimenticare il riferimento e mantenere o ripristinare il 100%. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "controls": [
+        "G069-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Misurare l’effetto del congelamento anticipato del massimo.",
+      "params": {
+        "window": 126,
+        "duration": 20,
+        "anchor_at_start": true
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G105-03-LF",
+      "priority": 659
+    }
+  ],
+  "replacements": {},
+  "selection": {
+    "rule": "Due limiti all'esposizione short per gli otto genitori LS. Segnale long e date di riesame invariati.",
+    "review": 23
+  },
+  "code": {
+    "engine.py": "8f3d7e29067e9962c890cbe40d7afb3d6bb0ec77669665c1df32f8fed8fc7886",
+    "signals.py": "5a8e1de9846b5e14532e6c8a0fe0e9321c5ae28dbee7c70c27e8815106a54148",
+    "catalog.py": "1227b38861f60c58df62a1a8776eb9e7c05bf0bf05bb9c920fd442249d335794",
+    "next_batch.py": "1ecd1716dcb517a17dc71069a068b21635890bd0d2dcc56ca2f7e302590b466f",
+    "variants.py": "0b17ba6f3ddb6d06e140d8c0a0a3e430cda4f635ea7aa12c753922bb6e449df8",
+    "wave_trend.py": "c7e2d0ea3aac006f0bdac9cba9d8b3e3840ae2d835420f9445e02e97872d198a",
+    "wave_alloc.py": "57dcc61d0d7de740aa63f5c59bf229d75aefd1612210fbe6d17e8a0a52a0faac",
+    "after_wave.py": "87674cb9d5554945664d65ff207f6ca5ef9e928f687c0175ad0171641b7068fc",
+    "wave_controls.py": "4c7dfd29e20eed2d9551f3f5ff3a24e075ed341777c47ea56b73b99eae8cc34c",
+    "astra_wave.py": "86166cd1a08e933d146b7e2aea8e84be1d6441416c165e35dd6c1f756e532912",
+    "astra_followup.py": "7f172d719dc3621e4b13e5a4de151811baef1003824ade18f5e5d2072dcdd9f0",
+    "adaptive_program.py": "187a4cfb0dbad3f53583f3774c7378741d25c6f5f13f852b70785e671ea21599",
+    "wave_after_astra.py": "a7972ab17e2027165c8b05222c0b76a23ed00e9216d73110aedfb97ad41a3753",
+    "wave_execution_delay.py": "b849dc0e793f3f6e1da7f53b5dddedf968f782ee2c31bdf1f3ba8595b87d979c",
+    "wave_next_research.py": "cac8a12890bc8f28700fbf018d3998722b77c5fb1aa77fd32c805d0df03ec23f",
+    "run_job.py": "ed24cfd744f21f7f0148359b95aaa5b4c89bac600d8e5d9d75a914442300d25a",
+    "protocollo.json": "0a9bfd4cc9acaa255266cdd0c5c20f93cc01ebb8c0fcb7f15a2a54bf5d190512"
+  },
+  "inputs": {
+    "grid": "stato-locale/gold/data/XAUUSD.npz",
+    "inputs": {
+      "stato-locale/gold/data/XAUUSD.npz": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "stato-locale/gold/data/manifest.json": "15f4d19934a27b188691eb5daab592c250e935806a5f1f9b0042ef1f6c77ad59",
+      "stato-locale/forex/fx-h1/EURUSD.csv.gz": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0",
+      "stato-locale/forex/fx-h1/GBPUSD.csv.gz": "f45c5cd9af07e792881e9b91ddec0631e93e1e2d7730b50bd1d8401ed656569f",
+      "stato-locale/forex/fx-h1/USDJPY.csv.gz": "cad62012d0f672a40419afe903ed9b12cef5e9ed840912cfc8e3c23fcb62c994",
+      "stato-locale/forex/data/vt.csv": "f248ffbb8200cf5c94b31eceec11fe5f01c1626fa3594b088a0ddca8122f5124",
+      "stato-locale/gold/data-m15/XAUUSD.npz": "5f6bba46749ec0796393e33b35e2dcbbeb1b677645d4a6a97e1627065bbc2b45",
+      "stato-locale/gold/data-m15/manifest.json": "ae9c8a0bd0a13cc63fcad2316403f40cf7a3a2572bfd99e3a038043016ef9ec6",
+      "stato-locale/gold/external/xagusd/XAGUSD.csv.gz": "904cf0bdd1c7cd1c8c9168e83868ad087859af77dc3916fb4818c21d4333dac4",
+      "stato-locale/gold/external/xagusd/manifest.json": "2cb2b74840078ff358cb182388fc98abc83beec638fec4a9f8b48c08ceb42bb0",
+      "stato-locale/gold/independent-silver-check.json": "d43e6c689f013d18b4479d4387163cb4d9dae7e19d0f0521455b6e29e36f7c0a"
+    },
+    "warmup_epoch": 1243814400,
+    "start": "2010-05-21",
+    "end": "2026-11-13",
+    "full_years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "coverage_missing_years": [],
+    "prefix_cutoff_epoch": 1372636800,
+    "development_until": "2016-12-31",
+    "selection_from": "2017-01-01",
+    "independent_historical_test": null,
+    "forward": "Primo intero anno solare successivo a un congelamento prospettico"
+  },
+  "utc": "2026-11-28T13:33:07+00:00",
+  "digest": "b5463de96888ed9b0e17634ddbadac569db24f49b523b567beb5876621d87e43"
+}

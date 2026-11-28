@@ -1,0 +1,1242 @@
+{
+  "Hist_full": {
+    "frozen": {
+      "2009": {
+        "admitted_days": 153,
+        "observed_hours": 3596,
+        "stale_hours": 156,
+        "nonadjacent_pairs": 105
+      },
+      "2010": {
+        "admitted_days": 259,
+        "observed_hours": 6099,
+        "stale_hours": 313,
+        "nonadjacent_pairs": 156
+      },
+      "2011": {
+        "admitted_days": 259,
+        "observed_hours": 6103,
+        "stale_hours": 276,
+        "nonadjacent_pairs": 204,
+        "unusable_days": 1
+      },
+      "2012": {
+        "admitted_days": 259,
+        "observed_hours": 6071,
+        "stale_hours": 225,
+        "nonadjacent_pairs": 179,
+        "unusable_days": 1
+      },
+      "2013": {
+        "admitted_days": 258,
+        "observed_hours": 6045,
+        "stale_hours": 210,
+        "nonadjacent_pairs": 183,
+        "unusable_days": 1
+      },
+      "2014": {
+        "admitted_days": 257,
+        "observed_hours": 5963,
+        "stale_hours": 147,
+        "nonadjacent_pairs": 199
+      },
+      "2015": {
+        "admitted_days": 258,
+        "observed_hours": 5884,
+        "stale_hours": 45,
+        "nonadjacent_pairs": 204
+      },
+      "2016": {
+        "admitted_days": 258,
+        "observed_hours": 5871,
+        "stale_hours": 57,
+        "nonadjacent_pairs": 207
+      },
+      "2017": {
+        "admitted_days": 257,
+        "observed_hours": 5892,
+        "stale_hours": 68,
+        "nonadjacent_pairs": 206
+      },
+      "2018": {
+        "admitted_days": 258,
+        "observed_hours": 5981,
+        "stale_hours": 133,
+        "nonadjacent_pairs": 204
+      },
+      "2019": {
+        "admitted_days": 257,
+        "observed_hours": 5832,
+        "stale_hours": 12,
+        "nonadjacent_pairs": 204
+      },
+      "2020": {
+        "admitted_days": 258,
+        "observed_hours": 5844,
+        "stale_hours": 4,
+        "nonadjacent_pairs": 207
+      },
+      "2021": {
+        "admitted_days": 257,
+        "observed_hours": 5830,
+        "stale_hours": 3,
+        "nonadjacent_pairs": 204
+      },
+      "2022": {
+        "admitted_days": 258,
+        "observed_hours": 5858,
+        "stale_hours": 10,
+        "nonadjacent_pairs": 209
+      },
+      "2023": {
+        "admitted_days": 257,
+        "observed_hours": 5114,
+        "stale_hours": 14,
+        "nonadjacent_pairs": 670,
+        "unusable_days": 15
+      },
+      "2024": {
+        "admitted_days": 259,
+        "observed_hours": 5874,
+        "stale_hours": 14,
+        "nonadjacent_pairs": 203
+      },
+      "2025": {
+        "admitted_days": 258,
+        "observed_hours": 5846,
+        "stale_hours": 12,
+        "nonadjacent_pairs": 202
+      },
+      "2026": {
+        "admitted_days": 225,
+        "observed_hours": 5109,
+        "stale_hours": 8,
+        "nonadjacent_pairs": 181
+      }
+    },
+    "variants": {
+      "adjacent_close_returns": {
+        "all": {
+          "left": 4351,
+          "right": 4304,
+          "both": 4304,
+          "only_left": 47,
+          "only_right": 0,
+          "different_target": 55,
+          "different_decision_or_expiry": 0
+        },
+        "same_2023_24": {
+          "left": 419,
+          "right": 392,
+          "both": 392,
+          "only_left": 27,
+          "only_right": 0,
+          "different_target": 5,
+          "different_decision_or_expiry": 0
+        },
+        "annual": {
+          "2009": {
+            "left": 142,
+            "right": 142,
+            "both": 142,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2010": {
+            "left": 258,
+            "right": 248,
+            "both": 248,
+            "only_left": 10,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2011": {
+            "left": 249,
+            "right": 249,
+            "both": 249,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2012": {
+            "left": 249,
+            "right": 246,
+            "both": 246,
+            "only_left": 3,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2013": {
+            "left": 255,
+            "right": 248,
+            "both": 248,
+            "only_left": 7,
+            "only_right": 0,
+            "different_target": 10,
+            "different_decision_or_expiry": 0
+          },
+          "2014": {
+            "left": 249,
+            "right": 249,
+            "both": 249,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 7,
+            "different_decision_or_expiry": 0
+          },
+          "2015": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 9,
+            "different_decision_or_expiry": 0
+          },
+          "2016": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2017": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 7,
+            "different_decision_or_expiry": 0
+          },
+          "2018": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 2,
+            "different_decision_or_expiry": 0
+          },
+          "2019": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2020": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 3,
+            "different_decision_or_expiry": 0
+          },
+          "2021": {
+            "left": 254,
+            "right": 254,
+            "both": 254,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 3,
+            "different_decision_or_expiry": 0
+          },
+          "2022": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2023": {
+            "left": 161,
+            "right": 134,
+            "both": 134,
+            "only_left": 27,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2024": {
+            "left": 258,
+            "right": 258,
+            "both": 258,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 4,
+            "different_decision_or_expiry": 0
+          },
+          "2025": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2026": {
+            "left": 224,
+            "right": 224,
+            "both": 224,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 5,
+            "different_decision_or_expiry": 0
+          }
+        },
+        "coverage": {
+          "2009": {
+            "admitted_days": 153,
+            "observed_hours": 3596,
+            "stale_hours": 156,
+            "nonadjacent_pairs": 105
+          },
+          "2010": {
+            "admitted_days": 259,
+            "observed_hours": 6099,
+            "stale_hours": 313,
+            "nonadjacent_pairs": 156,
+            "unusable_days": 1
+          },
+          "2011": {
+            "admitted_days": 259,
+            "observed_hours": 6103,
+            "stale_hours": 276,
+            "nonadjacent_pairs": 204,
+            "unusable_days": 1
+          },
+          "2012": {
+            "admitted_days": 259,
+            "observed_hours": 6071,
+            "stale_hours": 225,
+            "nonadjacent_pairs": 179,
+            "unusable_days": 2
+          },
+          "2013": {
+            "admitted_days": 258,
+            "observed_hours": 6045,
+            "stale_hours": 210,
+            "nonadjacent_pairs": 183,
+            "unusable_days": 1
+          },
+          "2014": {
+            "admitted_days": 257,
+            "observed_hours": 5963,
+            "stale_hours": 147,
+            "nonadjacent_pairs": 199
+          },
+          "2015": {
+            "admitted_days": 258,
+            "observed_hours": 5884,
+            "stale_hours": 45,
+            "nonadjacent_pairs": 204
+          },
+          "2016": {
+            "admitted_days": 258,
+            "observed_hours": 5871,
+            "stale_hours": 57,
+            "nonadjacent_pairs": 207
+          },
+          "2017": {
+            "admitted_days": 257,
+            "observed_hours": 5892,
+            "stale_hours": 68,
+            "nonadjacent_pairs": 206
+          },
+          "2018": {
+            "admitted_days": 258,
+            "observed_hours": 5981,
+            "stale_hours": 133,
+            "nonadjacent_pairs": 204
+          },
+          "2019": {
+            "admitted_days": 257,
+            "observed_hours": 5832,
+            "stale_hours": 12,
+            "nonadjacent_pairs": 204
+          },
+          "2020": {
+            "admitted_days": 258,
+            "observed_hours": 5844,
+            "stale_hours": 4,
+            "nonadjacent_pairs": 207
+          },
+          "2021": {
+            "admitted_days": 257,
+            "observed_hours": 5830,
+            "stale_hours": 3,
+            "nonadjacent_pairs": 204
+          },
+          "2022": {
+            "admitted_days": 258,
+            "observed_hours": 5858,
+            "stale_hours": 10,
+            "nonadjacent_pairs": 209
+          },
+          "2023": {
+            "admitted_days": 257,
+            "observed_hours": 5114,
+            "stale_hours": 14,
+            "nonadjacent_pairs": 670,
+            "unusable_days": 98
+          },
+          "2024": {
+            "admitted_days": 259,
+            "observed_hours": 5874,
+            "stale_hours": 14,
+            "nonadjacent_pairs": 203
+          },
+          "2025": {
+            "admitted_days": 258,
+            "observed_hours": 5846,
+            "stale_hours": 12,
+            "nonadjacent_pairs": 202
+          },
+          "2026": {
+            "admitted_days": 225,
+            "observed_hours": 5109,
+            "stale_hours": 8,
+            "nonadjacent_pairs": 181
+          }
+        }
+      },
+      "bridge_holes": {
+        "all": {
+          "left": 4351,
+          "right": 4446,
+          "both": 4351,
+          "only_left": 0,
+          "only_right": 95,
+          "different_target": 41,
+          "different_decision_or_expiry": 0
+        },
+        "same_2023_24": {
+          "left": 419,
+          "right": 514,
+          "both": 419,
+          "only_left": 0,
+          "only_right": 95,
+          "different_target": 15,
+          "different_decision_or_expiry": 0
+        },
+        "annual": {
+          "2009": {
+            "left": 142,
+            "right": 142,
+            "both": 142,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2010": {
+            "left": 258,
+            "right": 258,
+            "both": 258,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2011": {
+            "left": 249,
+            "right": 249,
+            "both": 249,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2012": {
+            "left": 249,
+            "right": 249,
+            "both": 249,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2013": {
+            "left": 255,
+            "right": 255,
+            "both": 255,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 2,
+            "different_decision_or_expiry": 0
+          },
+          "2014": {
+            "left": 249,
+            "right": 249,
+            "both": 249,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 4,
+            "different_decision_or_expiry": 0
+          },
+          "2015": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 4,
+            "different_decision_or_expiry": 0
+          },
+          "2016": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2017": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 6,
+            "different_decision_or_expiry": 0
+          },
+          "2018": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2019": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2020": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 3,
+            "different_decision_or_expiry": 0
+          },
+          "2021": {
+            "left": 254,
+            "right": 254,
+            "both": 254,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 3,
+            "different_decision_or_expiry": 0
+          },
+          "2022": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2023": {
+            "left": 161,
+            "right": 256,
+            "both": 161,
+            "only_left": 0,
+            "only_right": 95,
+            "different_target": 14,
+            "different_decision_or_expiry": 0
+          },
+          "2024": {
+            "left": 258,
+            "right": 258,
+            "both": 258,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2025": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2026": {
+            "left": 224,
+            "right": 224,
+            "both": 224,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 2,
+            "different_decision_or_expiry": 0
+          }
+        },
+        "coverage": {
+          "2009": {
+            "admitted_days": 153,
+            "observed_hours": 3596,
+            "stale_hours": 156,
+            "nonadjacent_pairs": 105
+          },
+          "2010": {
+            "admitted_days": 259,
+            "observed_hours": 6099,
+            "stale_hours": 313,
+            "nonadjacent_pairs": 156
+          },
+          "2011": {
+            "admitted_days": 259,
+            "observed_hours": 6103,
+            "stale_hours": 276,
+            "nonadjacent_pairs": 204,
+            "unusable_days": 1
+          },
+          "2012": {
+            "admitted_days": 259,
+            "observed_hours": 6071,
+            "stale_hours": 225,
+            "nonadjacent_pairs": 179,
+            "unusable_days": 1
+          },
+          "2013": {
+            "admitted_days": 258,
+            "observed_hours": 6045,
+            "stale_hours": 210,
+            "nonadjacent_pairs": 183,
+            "unusable_days": 1
+          },
+          "2014": {
+            "admitted_days": 257,
+            "observed_hours": 5963,
+            "stale_hours": 147,
+            "nonadjacent_pairs": 199
+          },
+          "2015": {
+            "admitted_days": 258,
+            "observed_hours": 5884,
+            "stale_hours": 45,
+            "nonadjacent_pairs": 204
+          },
+          "2016": {
+            "admitted_days": 258,
+            "observed_hours": 5871,
+            "stale_hours": 57,
+            "nonadjacent_pairs": 207
+          },
+          "2017": {
+            "admitted_days": 257,
+            "observed_hours": 5892,
+            "stale_hours": 68,
+            "nonadjacent_pairs": 206
+          },
+          "2018": {
+            "admitted_days": 258,
+            "observed_hours": 5981,
+            "stale_hours": 133,
+            "nonadjacent_pairs": 204
+          },
+          "2019": {
+            "admitted_days": 257,
+            "observed_hours": 5832,
+            "stale_hours": 12,
+            "nonadjacent_pairs": 204
+          },
+          "2020": {
+            "admitted_days": 258,
+            "observed_hours": 5844,
+            "stale_hours": 4,
+            "nonadjacent_pairs": 207
+          },
+          "2021": {
+            "admitted_days": 257,
+            "observed_hours": 5830,
+            "stale_hours": 3,
+            "nonadjacent_pairs": 204
+          },
+          "2022": {
+            "admitted_days": 258,
+            "observed_hours": 5858,
+            "stale_hours": 10,
+            "nonadjacent_pairs": 209
+          },
+          "2023": {
+            "admitted_days": 257,
+            "observed_hours": 5114,
+            "stale_hours": 14,
+            "nonadjacent_pairs": 670
+          },
+          "2024": {
+            "admitted_days": 259,
+            "observed_hours": 5874,
+            "stale_hours": 14,
+            "nonadjacent_pairs": 203
+          },
+          "2025": {
+            "admitted_days": 258,
+            "observed_hours": 5846,
+            "stale_hours": 12,
+            "nonadjacent_pairs": 202
+          },
+          "2026": {
+            "admitted_days": 225,
+            "observed_hours": 5109,
+            "stale_hours": 8,
+            "nonadjacent_pairs": 181
+          }
+        }
+      },
+      "accept_stale": {
+        "all": {
+          "left": 4351,
+          "right": 4381,
+          "both": 4351,
+          "only_left": 0,
+          "only_right": 30,
+          "different_target": 14,
+          "different_decision_or_expiry": 0
+        },
+        "same_2023_24": {
+          "left": 419,
+          "right": 419,
+          "both": 419,
+          "only_left": 0,
+          "only_right": 0,
+          "different_target": 0,
+          "different_decision_or_expiry": 0
+        },
+        "annual": {
+          "2009": {
+            "left": 142,
+            "right": 142,
+            "both": 142,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2010": {
+            "left": 258,
+            "right": 258,
+            "both": 258,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2011": {
+            "left": 249,
+            "right": 259,
+            "both": 249,
+            "only_left": 0,
+            "only_right": 10,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2012": {
+            "left": 249,
+            "right": 259,
+            "both": 249,
+            "only_left": 0,
+            "only_right": 10,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2013": {
+            "left": 255,
+            "right": 258,
+            "both": 255,
+            "only_left": 0,
+            "only_right": 3,
+            "different_target": 6,
+            "different_decision_or_expiry": 0
+          },
+          "2014": {
+            "left": 249,
+            "right": 256,
+            "both": 249,
+            "only_left": 0,
+            "only_right": 7,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2015": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 2,
+            "different_decision_or_expiry": 0
+          },
+          "2016": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2017": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 2,
+            "different_decision_or_expiry": 0
+          },
+          "2018": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2019": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2020": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2021": {
+            "left": 254,
+            "right": 254,
+            "both": 254,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          },
+          "2022": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2023": {
+            "left": 161,
+            "right": 161,
+            "both": 161,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2024": {
+            "left": 258,
+            "right": 258,
+            "both": 258,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2025": {
+            "left": 257,
+            "right": 257,
+            "both": 257,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2026": {
+            "left": 224,
+            "right": 224,
+            "both": 224,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          }
+        },
+        "coverage": {
+          "2009": {
+            "admitted_days": 153,
+            "observed_hours": 3596,
+            "stale_hours": 156,
+            "nonadjacent_pairs": 2
+          },
+          "2010": {
+            "admitted_days": 259,
+            "observed_hours": 6099,
+            "stale_hours": 313,
+            "nonadjacent_pairs": 9
+          },
+          "2011": {
+            "admitted_days": 259,
+            "observed_hours": 6103,
+            "stale_hours": 276,
+            "nonadjacent_pairs": 8
+          },
+          "2012": {
+            "admitted_days": 259,
+            "observed_hours": 6071,
+            "stale_hours": 225,
+            "nonadjacent_pairs": 14
+          },
+          "2013": {
+            "admitted_days": 258,
+            "observed_hours": 6045,
+            "stale_hours": 210,
+            "nonadjacent_pairs": 10
+          },
+          "2014": {
+            "admitted_days": 257,
+            "observed_hours": 5963,
+            "stale_hours": 147,
+            "nonadjacent_pairs": 69
+          },
+          "2015": {
+            "admitted_days": 258,
+            "observed_hours": 5884,
+            "stale_hours": 45,
+            "nonadjacent_pairs": 176
+          },
+          "2016": {
+            "admitted_days": 258,
+            "observed_hours": 5871,
+            "stale_hours": 57,
+            "nonadjacent_pairs": 195
+          },
+          "2017": {
+            "admitted_days": 257,
+            "observed_hours": 5892,
+            "stale_hours": 68,
+            "nonadjacent_pairs": 149
+          },
+          "2018": {
+            "admitted_days": 258,
+            "observed_hours": 5981,
+            "stale_hours": 133,
+            "nonadjacent_pairs": 77
+          },
+          "2019": {
+            "admitted_days": 257,
+            "observed_hours": 5832,
+            "stale_hours": 12,
+            "nonadjacent_pairs": 204
+          },
+          "2020": {
+            "admitted_days": 258,
+            "observed_hours": 5844,
+            "stale_hours": 4,
+            "nonadjacent_pairs": 206
+          },
+          "2021": {
+            "admitted_days": 257,
+            "observed_hours": 5830,
+            "stale_hours": 3,
+            "nonadjacent_pairs": 205
+          },
+          "2022": {
+            "admitted_days": 258,
+            "observed_hours": 5858,
+            "stale_hours": 10,
+            "nonadjacent_pairs": 206
+          },
+          "2023": {
+            "admitted_days": 257,
+            "observed_hours": 5114,
+            "stale_hours": 14,
+            "nonadjacent_pairs": 666,
+            "unusable_days": 15
+          },
+          "2024": {
+            "admitted_days": 259,
+            "observed_hours": 5874,
+            "stale_hours": 14,
+            "nonadjacent_pairs": 205
+          },
+          "2025": {
+            "admitted_days": 258,
+            "observed_hours": 5846,
+            "stale_hours": 12,
+            "nonadjacent_pairs": 203
+          },
+          "2026": {
+            "admitted_days": 225,
+            "observed_hours": 5109,
+            "stale_hours": 8,
+            "nonadjacent_pairs": 177
+          }
+        }
+      }
+    }
+  },
+  "Exness": {
+    "frozen": {
+      "2022": {
+        "admitted_days": 21,
+        "observed_hours": 478,
+        "stale_hours": 21,
+        "nonadjacent_pairs": 16
+      },
+      "2023": {
+        "admitted_days": 257,
+        "observed_hours": 5804,
+        "stale_hours": 257,
+        "nonadjacent_pairs": 205
+      },
+      "2024": {
+        "admitted_days": 259,
+        "observed_hours": 5833,
+        "stale_hours": 275,
+        "nonadjacent_pairs": 200
+      }
+    },
+    "variants": {
+      "adjacent_close_returns": {
+        "all": {
+          "left": 525,
+          "right": 525,
+          "both": 525,
+          "only_left": 0,
+          "only_right": 0,
+          "different_target": 4,
+          "different_decision_or_expiry": 0
+        },
+        "same_2023_24": {
+          "left": 514,
+          "right": 514,
+          "both": 514,
+          "only_left": 0,
+          "only_right": 0,
+          "different_target": 4,
+          "different_decision_or_expiry": 0
+        },
+        "annual": {
+          "2022": {
+            "left": 11,
+            "right": 11,
+            "both": 11,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2023": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 3,
+            "different_decision_or_expiry": 0
+          },
+          "2024": {
+            "left": 258,
+            "right": 258,
+            "both": 258,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          }
+        },
+        "coverage": {
+          "2022": {
+            "admitted_days": 21,
+            "observed_hours": 478,
+            "stale_hours": 21,
+            "nonadjacent_pairs": 16
+          },
+          "2023": {
+            "admitted_days": 257,
+            "observed_hours": 5804,
+            "stale_hours": 257,
+            "nonadjacent_pairs": 205
+          },
+          "2024": {
+            "admitted_days": 259,
+            "observed_hours": 5833,
+            "stale_hours": 275,
+            "nonadjacent_pairs": 200
+          }
+        }
+      },
+      "bridge_holes": {
+        "all": {
+          "left": 525,
+          "right": 525,
+          "both": 525,
+          "only_left": 0,
+          "only_right": 0,
+          "different_target": 2,
+          "different_decision_or_expiry": 0
+        },
+        "same_2023_24": {
+          "left": 514,
+          "right": 514,
+          "both": 514,
+          "only_left": 0,
+          "only_right": 0,
+          "different_target": 2,
+          "different_decision_or_expiry": 0
+        },
+        "annual": {
+          "2022": {
+            "left": 11,
+            "right": 11,
+            "both": 11,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2023": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2024": {
+            "left": 258,
+            "right": 258,
+            "both": 258,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 2,
+            "different_decision_or_expiry": 0
+          }
+        },
+        "coverage": {
+          "2022": {
+            "admitted_days": 21,
+            "observed_hours": 478,
+            "stale_hours": 21,
+            "nonadjacent_pairs": 16
+          },
+          "2023": {
+            "admitted_days": 257,
+            "observed_hours": 5804,
+            "stale_hours": 257,
+            "nonadjacent_pairs": 205
+          },
+          "2024": {
+            "admitted_days": 259,
+            "observed_hours": 5833,
+            "stale_hours": 275,
+            "nonadjacent_pairs": 200
+          }
+        }
+      },
+      "accept_stale": {
+        "all": {
+          "left": 525,
+          "right": 525,
+          "both": 525,
+          "only_left": 0,
+          "only_right": 0,
+          "different_target": 1,
+          "different_decision_or_expiry": 0
+        },
+        "same_2023_24": {
+          "left": 514,
+          "right": 514,
+          "both": 514,
+          "only_left": 0,
+          "only_right": 0,
+          "different_target": 1,
+          "different_decision_or_expiry": 0
+        },
+        "annual": {
+          "2022": {
+            "left": 11,
+            "right": 11,
+            "both": 11,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2023": {
+            "left": 256,
+            "right": 256,
+            "both": 256,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 0,
+            "different_decision_or_expiry": 0
+          },
+          "2024": {
+            "left": 258,
+            "right": 258,
+            "both": 258,
+            "only_left": 0,
+            "only_right": 0,
+            "different_target": 1,
+            "different_decision_or_expiry": 0
+          }
+        },
+        "coverage": {
+          "2022": {
+            "admitted_days": 21,
+            "observed_hours": 478,
+            "stale_hours": 21,
+            "nonadjacent_pairs": 16
+          },
+          "2023": {
+            "admitted_days": 257,
+            "observed_hours": 5804,
+            "stale_hours": 257,
+            "nonadjacent_pairs": 205
+          },
+          "2024": {
+            "admitted_days": 259,
+            "observed_hours": 5833,
+            "stale_hours": 275,
+            "nonadjacent_pairs": 203
+          }
+        }
+      }
+    }
+  }
+}

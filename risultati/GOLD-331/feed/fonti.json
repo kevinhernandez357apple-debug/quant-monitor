@@ -1,0 +1,206 @@
+{
+  "source": "Exness XAUUSD (Pro), orari UTC",
+  "reducer_sha256": "f62d02496a4b5f89ad124b7b350baa9e83d17a616c07aa7469710cee912b278a",
+  "archives": [
+    {
+      "month": "2022-12",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2022/12/Exness_XAUUSD_2022_12.zip",
+      "zip_sha256": "f2a935d8f3dadae5e578798787bd3c9b5e93e135cb15ac4aa19305aaed3cf7c9",
+      "hourly_sha256": "ec955be90147bbcfd406d3b83cce9328140fce5fae4483477c5cb0d9be73fe59",
+      "hours": 482,
+      "ticks": 2139341
+    },
+    {
+      "month": "2023-01",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/01/Exness_XAUUSD_2023_01.zip",
+      "zip_sha256": "bcac818fa669db92167975cc116856f32dd963f3eefcb8ebd2713b91d4319d70",
+      "hourly_sha256": "77a2fb2e2ad828806c3e3594107e761089b9b1908f0ffe58de1571bc547fbd7f",
+      "hours": 482,
+      "ticks": 2293960
+    },
+    {
+      "month": "2023-02",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/02/Exness_XAUUSD_2023_02.zip",
+      "zip_sha256": "b0390f245508bf9b56b86e0c581991506b96401b707f0d099677257be9565e9f",
+      "hourly_sha256": "c03ba4ec79e8c02304c216afc440cf961a7f1f780dd96bfcb833e9e1f900e9f8",
+      "hours": 458,
+      "ticks": 2249437
+    },
+    {
+      "month": "2023-03",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/03/Exness_XAUUSD_2023_03.zip",
+      "zip_sha256": "5b06bed49eb5759e05d38846c38fbfecf0a51679a6dd0646a80d18000bddda0f",
+      "hourly_sha256": "67e5792b216b53d535c3b381ba82298adf53605c75d7c6ee0ca9a3347ead7aa0",
+      "hours": 528,
+      "ticks": 3059008
+    },
+    {
+      "month": "2023-04",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/04/Exness_XAUUSD_2023_04.zip",
+      "zip_sha256": "8072fbe279c30d67e24cc5f497e93bcd55d12453a2bb731804332930c309ce80",
+      "hourly_sha256": "af2ba3d501da07daf12e7329afe0da88cbed39c4d374cc3036cc00e0fd69f44d",
+      "hours": 439,
+      "ticks": 2165611
+    },
+    {
+      "month": "2023-05",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/05/Exness_XAUUSD_2023_05.zip",
+      "zip_sha256": "a6ed8c0b7f32ab991390621a93078a3decc6c1bea9c16e91590c3d8151a23ec6",
+      "hourly_sha256": "e85d77e18b6758fb76678b2c397b867464de78aeb6b3757dce4fb26a361119e9",
+      "hours": 526,
+      "ticks": 2563243
+    },
+    {
+      "month": "2023-06",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/06/Exness_XAUUSD_2023_06.zip",
+      "zip_sha256": "8a404b0be009cc9b716db8f7e631f6305a11036acbd632be3d223d1190aff0ab",
+      "hourly_sha256": "8dcf4cb8279c0d787936b8b8bcebc0b887e44e91d84b510044a29e2307331f69",
+      "hours": 501,
+      "ticks": 2096063
+    },
+    {
+      "month": "2023-07",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/07/Exness_XAUUSD_2023_07.zip",
+      "zip_sha256": "ed5e31759abbbb89877670ec8f1c6db6cb5a3fa71191e288fa1d517af75c43b9",
+      "hourly_sha256": "a27780b7ccfb2916976a6372a1a4c14dc8d72e33d8c6d5457ba0c4b59105d52b",
+      "hours": 483,
+      "ticks": 1872433
+    },
+    {
+      "month": "2023-08",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/08/Exness_XAUUSD_2023_08.zip",
+      "zip_sha256": "dce1b17670592217d1c110876ae55cd239e7dfff0a619dbda74f55276d1f6de9",
+      "hourly_sha256": "fa0c392d00effddf34c4944a913728cb2e876e0205431b805b03bd67f9445623",
+      "hours": 529,
+      "ticks": 1839504
+    },
+    {
+      "month": "2023-09",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/09/Exness_XAUUSD_2023_09.zip",
+      "zip_sha256": "ca7a2e1b6ae96344a49471dbc5ad7e53f2f65db85f09343dd676b8d25f2b680a",
+      "hourly_sha256": "9af5bfd8859f37713fe76aac9c9b5d42b84e8c47c61cf752c6b700cfa89850e1",
+      "hours": 478,
+      "ticks": 1542770
+    },
+    {
+      "month": "2023-10",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/10/Exness_XAUUSD_2023_10.zip",
+      "zip_sha256": "4a795b5a326ad209af6b1a9cce9c8bad601c8d6b6b7627463c1c00c81a22afe6",
+      "hourly_sha256": "aaefbd7b255e45b9043a833188abd540918acb77631e5599c718cff9a2022bdd",
+      "hours": 508,
+      "ticks": 2205434
+    },
+    {
+      "month": "2023-11",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/11/Exness_XAUUSD_2023_11.zip",
+      "zip_sha256": "d17a038e5fa5c6de312d7ea3a0b9f528ba7e3464bb6b4d849eeb60ff7c90fa5e",
+      "hourly_sha256": "f067169c87dc9857d36207f6315fb77579c8d5f9a51699cbc60f1d9075e39808",
+      "hours": 499,
+      "ticks": 1992707
+    },
+    {
+      "month": "2023-12",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2023/12/Exness_XAUUSD_2023_12.zip",
+      "zip_sha256": "a07cfb2257d16b09f77ae5b625df40f84a609261d36b3810a7b72f8d633fb719",
+      "hourly_sha256": "dd082d95767cdc77d6c965cb8d7f2194a8373ca91563bc5e0d7a2928f9a3f19a",
+      "hours": 459,
+      "ticks": 2235046
+    },
+    {
+      "month": "2024-01",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/01/Exness_XAUUSD_2024_01.zip",
+      "zip_sha256": "26968ddeb879c346fa37d3b4ab17e30d87412a3019fb9af3bb4c2d96fa5ba4af",
+      "hourly_sha256": "53f760ce24bd09631a00733a0785d86d747d79ffdd30a92d7ba816c036923d2a",
+      "hours": 505,
+      "ticks": 2346248
+    },
+    {
+      "month": "2024-02",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/02/Exness_XAUUSD_2024_02.zip",
+      "zip_sha256": "ee81b1cdaf2ed6a3ec658fb3707fb7ae636fed88a8054147de00a0444792b08c",
+      "hourly_sha256": "139d47de42c89a2cec0c30e41e6297723f892cb682de8be87d4eae50d5795960",
+      "hours": 481,
+      "ticks": 1852902
+    },
+    {
+      "month": "2024-03",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/03/Exness_XAUUSD_2024_03.zip",
+      "zip_sha256": "ba1db65a729e89a26d92a841d57ea296c58d2dc16ebf74c726e51f881f04f796",
+      "hourly_sha256": "97ac14a1356d321f22cafbc428b93499e2c4d020f302812365376ec948646a49",
+      "hours": 461,
+      "ticks": 2285939
+    },
+    {
+      "month": "2024-04",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/04/Exness_XAUUSD_2024_04.zip",
+      "zip_sha256": "59baafc0a3630cf1c1a64ac582a3bcd2da9709f4b1086e0480b72eea590c2270",
+      "hourly_sha256": "f9ce4c3381168e9fbc008fe58440ba59c8cfa3b47fff85864e0fbf796c7e93b1",
+      "hours": 495,
+      "ticks": 4121056
+    },
+    {
+      "month": "2024-05",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/05/Exness_XAUUSD_2024_05.zip",
+      "zip_sha256": "b1c590948cba99c8eaec1353a41e4552b9bdeb578d1f1a1838eb00286e2ddad4",
+      "hourly_sha256": "d11c07171b55bcc624b97194c73ae36d4703e147352904d19563abea8c4f9a68",
+      "hours": 524,
+      "ticks": 3447901
+    },
+    {
+      "month": "2024-06",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/06/Exness_XAUUSD_2024_06.zip",
+      "zip_sha256": "2ec7faaeb2bc11592c4aa0bafd564594bf1bf26ad19ca2ac32d0d9903fa395e7",
+      "hourly_sha256": "56e82be2b3df2d20a1b334c9a7659d6b1132d88ca8dd592d54608f387b0306a5",
+      "hours": 459,
+      "ticks": 2647735
+    },
+    {
+      "month": "2024-07",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/07/Exness_XAUUSD_2024_07.zip",
+      "zip_sha256": "186a7039de5c7c8192ac86b1c489aca6b5c6b1fe1e8da24d9ec7782a06fb6bc4",
+      "hourly_sha256": "ed6426964dd4f8fb031eb0c90aaa7e2e756101054a2795b8fd74e9c2375de5bf",
+      "hours": 526,
+      "ticks": 3245940
+    },
+    {
+      "month": "2024-08",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/08/Exness_XAUUSD_2024_08.zip",
+      "zip_sha256": "6b67a325262b2647d362a052d3452a05e092366ea9553d468bf5f1a00d062d7b",
+      "hourly_sha256": "7dac20d2cd0374a72d01aa32cf7605a38aebc949ba95c3217fd1d1b1736429f2",
+      "hours": 504,
+      "ticks": 3962660
+    },
+    {
+      "month": "2024-09",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/09/Exness_XAUUSD_2024_09.zip",
+      "zip_sha256": "f89b331b3244b71601c447ebbe1deea5aff4913db2759afc0f5783c2f29245cb",
+      "hourly_sha256": "194b4a885be373874e3adc77a52ccdd5aad6c7de249584b40ecde3344acb99b1",
+      "hours": 482,
+      "ticks": 3909233
+    },
+    {
+      "month": "2024-10",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/10/Exness_XAUUSD_2024_10.zip",
+      "zip_sha256": "454874ec05c019aff8406a2280de013ca274efb662a993e36b16facf87a67458",
+      "hourly_sha256": "031c063e7927d162667c97b0a72865238f83aba792b5a723ce4ef9e609b1a2c5",
+      "hours": 529,
+      "ticks": 4264299
+    },
+    {
+      "month": "2024-11",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/11/Exness_XAUUSD_2024_11.zip",
+      "zip_sha256": "1babef24359a8d7e792a2962972b563c3d5cb3da1938f125878f0ca646b5dcae",
+      "hourly_sha256": "86b2baa1476df40f37396917a1369c7985a7220572ab9210ea21f6450aa88dcf",
+      "hours": 475,
+      "ticks": 4437043
+    },
+    {
+      "month": "2024-12",
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2024/12/Exness_XAUUSD_2024_12.zip",
+      "zip_sha256": "e8b05c08afa9ce62f7b5ec0fdbab46a5a833c6b1cbfe9a8d63eb1fb0ad85ec95",
+      "hourly_sha256": "918f0ea302bd133484a06f39d30fd2fda506805701bf4ff934ec6df14d562d44",
+      "hours": 478,
+      "ticks": 3270565
+    }
+  ]
+}
