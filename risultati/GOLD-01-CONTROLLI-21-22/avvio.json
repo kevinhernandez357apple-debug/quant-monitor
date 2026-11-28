@@ -1,0 +1,234 @@
+{
+  "utc": "2026-11-28T13:22:45.534916+00:00",
+  "campaign": "GOLD-01",
+  "known_checkpoint": 283,
+  "source": "Lettura SQLite in una sola transazione senza modificare la coda",
+  "state": {
+    "current": "2fb1fb65e31b64affd5a9b63",
+    "health": "running",
+    "heartbeat": "2026-11-28T13:22:45+00:00",
+    "paused": "0",
+    "preparation": "16 varianti preparate a bassa scorta"
+  },
+  "job_counts": {
+    "blocked_data": 5,
+    "paused": 1,
+    "pending": 15,
+    "rejected": 283,
+    "running": 1
+  },
+  "tranches": [
+    {
+      "tranche": 21,
+      "alias": "G119-01-LF",
+      "job": "2fb1fb65e31b64affd5a9b63",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "running",
+      "attempts": 1,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 21,
+      "alias": "G119-02-LF",
+      "job": "8f681d79ea19c2946ad5cbe6",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 21,
+      "alias": "G120-01-LF",
+      "job": "f7f9611907a8aaeb6347b5af",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 21,
+      "alias": "G120-02-LF",
+      "job": "de56c64c719ab4823e8cc4ba",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 21,
+      "alias": "G121-01-LF",
+      "job": "5438a1d0b0f1aa590186fa3d",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 21,
+      "alias": "G121-02-LF",
+      "job": "b08701bdbbb2423b4c5fcf4a",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 21,
+      "alias": "G122-01-LF",
+      "job": "17e4b956d1e92f147a44a6ed",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 21,
+      "alias": "G122-02-LF",
+      "job": "3701770232e7a2852d04c4d1",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 22,
+      "alias": "G119-03-LF",
+      "job": "928b5e05f7691fadac118c7b",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 22,
+      "alias": "G119-04-LF",
+      "job": "79aa4e76947393ba7a5686e9",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 22,
+      "alias": "G120-03-LF",
+      "job": "e59ca2e3cd922b22d32889f4",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 22,
+      "alias": "G120-04-LF",
+      "job": "cb1acbc8d18ad70e2e361efb",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 22,
+      "alias": "G121-03-LF",
+      "job": "4eb64e3dac803bd7c8bc6428",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 22,
+      "alias": "G121-04-LF",
+      "job": "7e93da07989476a7e9a4906f",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 22,
+      "alias": "G122-03-LF",
+      "job": "2be85229c3d81fed70ad0fb1",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    },
+    {
+      "tranche": 22,
+      "alias": "G122-04-LF",
+      "job": "f3e325b84c7be7331964af8c",
+      "stage": "released",
+      "version": "07ce1081cf9ea8289889",
+      "status": "pending",
+      "attempts": 0,
+      "ready_at": 0.0
+    }
+  ],
+  "automatic_preparation": {
+    "utc": "2026-11-28T13:22:29+00:00",
+    "stock": 0,
+    "selection": {
+      "rule": "Ritardi appaiati di una e due ore sugli otto genitori del lotto 17. PAC e scadenze invariati.",
+      "review": 18
+    },
+    "accepted": [
+      "G119-01-LF",
+      "G119-02-LF",
+      "G120-01-LF",
+      "G120-02-LF",
+      "G121-01-LF",
+      "G121-02-LF",
+      "G122-01-LF",
+      "G122-02-LF",
+      "G119-03-LF",
+      "G119-04-LF",
+      "G120-03-LF",
+      "G120-04-LF",
+      "G121-03-LF",
+      "G121-04-LF",
+      "G122-03-LF",
+      "G122-04-LF"
+    ]
+  },
+  "intake_events": [
+    {
+      "utc": "2026-11-28T13:22:45+00:00",
+      "tranche": 21,
+      "before_count": 0,
+      "added": 8,
+      "after_count": 8
+    },
+    {
+      "utc": "2026-11-28T13:22:45+00:00",
+      "tranche": 22,
+      "before_count": 8,
+      "added": 8,
+      "after_count": 16
+    }
+  ],
+  "running": [
+    {
+      "job": "2fb1fb65e31b64affd5a9b63",
+      "alias": "G119-01-LF",
+      "started": "2026-11-28T13:22:45+00:00",
+      "attempt": 1,
+      "version": "07ce1081cf9ea8289889"
+    }
+  ],
+  "unique_new_registrations": 16
+}

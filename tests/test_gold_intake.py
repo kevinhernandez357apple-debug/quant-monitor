@@ -5,11 +5,26 @@ from pathlib import Path
 from unittest.mock import patch
 from lean.gold import coordinator as q, intake
 from lean.gold import adaptive_program
+from lean.gold import order_screen
+import numpy as np
 from lean.gold.engine import evaluate
 from tests.test_gold_engine import tiny
 
 
 class IntakeTests(unittest.TestCase):
+    def test_named_preview_does_not_make_its_own_calendar_a_duplicate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            folder=root/'verifiche/astra'
+            folder.mkdir(parents=True)
+            (folder/'baseline-ordini.json').write_text('{}')
+            for alias,file in [('prior','prereg-1234567890abcdef.json'),('next','prereg-controlli-21-22.json')]:
+                (folder/file).write_text(json.dumps(dict(configs=[dict(id=alias)],screen={alias:dict(calendar='same')})))
+            mock_grid=({'time':np.array([],dtype=int)},None,{'prefix_cutoff_epoch':1000})
+            with patch.object(order_screen,'grid',return_value=mock_grid), patch.object(order_screen,'fingerprint',return_value={'calendar':'same'}):
+                result=order_screen.screen(root,[dict(id='next')],lambda bars,config:{})
+            self.assertEqual(result['next']['matching_calendars'],['prior'])
+
     def test_followup_gates_use_completed_batch_review_and_keep_bounded_inventory(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)

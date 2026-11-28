@@ -1,0 +1,1912 @@
+{
+  "configs": [
+    {
+      "card": "G115",
+      "id": "G115-01-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G115",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G111-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G111-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G111-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G111-01-LF"
+      ],
+      "paired_control": "G111-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G111-01-LF",
+        "core": 0.125
+      },
+      "priority": 8152,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G115",
+      "id": "G115-02-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G115",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G111-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G111-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G111-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G111-02-LF"
+      ],
+      "paired_control": "G111-02-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G111-02-LF",
+        "core": 0.125
+      },
+      "priority": 8153,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G116",
+      "id": "G116-01-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G116",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G112-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G112-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Alle esatte opportunità di G112-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G112-01-LF"
+      ],
+      "paired_control": "G112-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G112-01-LF",
+        "core": 0.125
+      },
+      "priority": 8154,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G116",
+      "id": "G116-02-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G116",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G112-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G112-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Alle esatte opportunità di G112-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G112-02-LF"
+      ],
+      "paired_control": "G112-02-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G112-02-LF",
+        "core": 0.125
+      },
+      "priority": 8155,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G117",
+      "id": "G117-01-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G117",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G113-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G113-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G113-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G113-01-LF"
+      ],
+      "paired_control": "G113-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G113-01-LF",
+        "core": 0.125
+      },
+      "priority": 8156,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G117",
+      "id": "G117-02-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G117",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G113-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G113-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G113-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G113-02-LF"
+      ],
+      "paired_control": "G113-02-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G113-02-LF",
+        "core": 0.125
+      },
+      "priority": 8157,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G118",
+      "id": "G118-01-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G118",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G114-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G114-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G114-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G114-01-LF"
+      ],
+      "paired_control": "G114-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G114-01-LF",
+        "core": 0.125
+      },
+      "priority": 8158,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G118",
+      "id": "G118-02-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G118",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G114-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G114-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G114-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G114-02-LF"
+      ],
+      "paired_control": "G114-02-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G114-02-LF",
+        "core": 0.125
+      },
+      "priority": 8159,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G115",
+      "id": "G115-03-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G115",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G111-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G111-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G111-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G111-01-LF"
+      ],
+      "paired_control": "G111-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G111-01-LF",
+        "core": 0.25
+      },
+      "priority": 8160,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G115",
+      "id": "G115-04-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G115",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G111-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G111-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G111-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G111-02-LF"
+      ],
+      "paired_control": "G111-02-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G111-02-LF",
+        "core": 0.25
+      },
+      "priority": 8161,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G116",
+      "id": "G116-03-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G116",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G112-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G112-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Alle esatte opportunità di G112-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G112-01-LF"
+      ],
+      "paired_control": "G112-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G112-01-LF",
+        "core": 0.25
+      },
+      "priority": 8162,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G116",
+      "id": "G116-04-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G116",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G112-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G112-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Alle esatte opportunità di G112-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G112-02-LF"
+      ],
+      "paired_control": "G112-02-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G112-02-LF",
+        "core": 0.25
+      },
+      "priority": 8163,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G117",
+      "id": "G117-03-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G117",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G113-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G113-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G113-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G113-01-LF"
+      ],
+      "paired_control": "G113-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G113-01-LF",
+        "core": 0.25
+      },
+      "priority": 8164,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G117",
+      "id": "G117-04-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G117",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G113-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G113-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G113-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G113-02-LF"
+      ],
+      "paired_control": "G113-02-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G113-02-LF",
+        "core": 0.25
+      },
+      "priority": 8165,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G118",
+      "id": "G118-03-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G118",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G114-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G114-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G114-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G114-01-LF"
+      ],
+      "paired_control": "G114-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G114-01-LF",
+        "core": 0.25
+      },
+      "priority": 8166,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G118",
+      "id": "G118-04-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G118",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G114-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G114-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G114-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G114-02-LF"
+      ],
+      "paired_control": "G114-02-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G114-02-LF",
+        "core": 0.25
+      },
+      "priority": 8167,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    }
+  ],
+  "screen": {
+    "G115-01-LF": {
+      "requests": "ebd1c203466bcf96012f938745b284dc80823a87be75726d17dcf9371fa969a0",
+      "calendar": "cfc05d5daf267075dfef41dfa06568be7177fdf0b8e78c7b38cd10053430216b",
+      "assigned": 847,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G115-02-LF": {
+      "requests": "0976150c2dd31062259c25a12290c02669245124885cd34b1a9d18baa4cd63c3",
+      "calendar": "106f104469d8b5cb0fbfdc747047a78c391a649cc03a7696d717e500a98765f0",
+      "assigned": 847,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G116-01-LF": {
+      "requests": "7de3e38fc6a9052ee31290e9bee4008f7290d348ea473f3877ec3a768dc36ae4",
+      "calendar": "581d8d484c4e944c1d3f5cadd7c2584d326817ec1133f7501b5fb4195fc07359",
+      "assigned": 395,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G116-02-LF": {
+      "requests": "a5b00c9e22f7e1766f94887fbcec33199bf18b0190e18743d787412760c38c97",
+      "calendar": "7623855e01cf56801e7ffb77c7b1a9bad3c1c0e5623872a0aad699e66c3d8ad1",
+      "assigned": 395,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G117-01-LF": {
+      "requests": "90b91d27e2fc2cd74b444b41c1caf0256c4d67437a6184324afa436a375087ec",
+      "calendar": "0d3eb37205558bc94264c5bf9094487a219c82d7026e2205c757e64796b9f00b",
+      "assigned": 4246,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G117-02-LF": {
+      "requests": "ecaa02c256e041a484f17a0481e541fc913db1e325db05c6f0c1c565312ba4c0",
+      "calendar": "0c64fab1462fbae40a79dc4f556f3593f4d31741b3620907af01538e6052970b",
+      "assigned": 4246,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G118-01-LF": {
+      "requests": "0562331c651f59d28124e991e16907c41e37c951d30f8f76b53b2974b049f436",
+      "calendar": "455022e9b00bad17918838e0a2fe648cf9ec79f203638507413ce952f74b897d",
+      "assigned": 4158,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G118-02-LF": {
+      "requests": "c928b000cc76862f4c8ea5336646af6200d90c8d0a49a7e215ce146631c5fb23",
+      "calendar": "f1a46bff448122a796fabb9afaede36fcf6e392b7996fcfcd0d810d8bea263c7",
+      "assigned": 4158,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G115-03-LF": {
+      "requests": "35945b5a35fc09562c0f40db0db6feb5e9b91ec3d20ade4390ab4fa3ffb623cd",
+      "calendar": "0557ab1d06d67e16f7412703b7879949c8adebedcd247e1d01db3d854c883353",
+      "assigned": 847,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G115-04-LF": {
+      "requests": "a7a71dd80c034f73a3d3f16976e8fb3766ac474176f881a58952d41ebbea4c42",
+      "calendar": "41ff6fa9d439f439f8281b93b6d892418ee5e1805e0e8f64a855c9c9b173bb59",
+      "assigned": 847,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G116-03-LF": {
+      "requests": "c3433578a46ddb826682e7cfcff8871da84bca7a8ed764604f9eeb1566766bc3",
+      "calendar": "49b07759af03845fb81f43fb04f3d43d5b2379f460da065656bf8081119d6887",
+      "assigned": 395,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G116-04-LF": {
+      "requests": "29a2a27196d2f22848682a09d1d1b22682edd9c1fc5ae411480dd21c0af58f1c",
+      "calendar": "72eb4be687865dfe019bdb296a1276873a84ca1dfd6cbe1b0cdc327b399070bf",
+      "assigned": 395,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G117-03-LF": {
+      "requests": "c75f26671f887cadcca77ca8b4c229ecc8a047299e4e8f6cea39e330f55ef80d",
+      "calendar": "919e6a08709a593585dcfde6e8a49d306fcfd2b92e210575ad74dfdce438b5bf",
+      "assigned": 4246,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G117-04-LF": {
+      "requests": "42015a4dc8d771844e46963a7b4b8074aae16f2ee3b2a9027787d8b7ad92397c",
+      "calendar": "1affab2c07bfc9b4581ed70b4b81fa7c7c1ec81f4a66f495ba42ad1c1f137a67",
+      "assigned": 4246,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G118-03-LF": {
+      "requests": "6c8e70b21730ecb7a221ac1c0c0e3538a5c2cdff2c1cc6c19528cbb0cdfb142e",
+      "calendar": "6417b468cff66f51890333658cffc079a959931caa6ccc55d770a6a7c52c7091",
+      "assigned": 4158,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G118-04-LF": {
+      "requests": "f422aeb3483716126759eaa4cb023677c613b4e3ae64d0b674057eb3f2262864",
+      "calendar": "a828962ff66d6484b95c28b117a36f008134af3866ac6093d07c36f350251759",
+      "assigned": 4158,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G099-RES-01-LF": {
+      "requests": "763fa00cdfa72a38667db6f7f58c1a6dfe455f4083f3ee35971d63cc500f45b1",
+      "calendar": "448cea36064486b44cfa4f4fdf3c1cbeb325363d02dfbe1ef141c38036e62d3d",
+      "assigned": 848,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G100-RES-01-LF": {
+      "requests": "b2e5a36045f063a2e67baf54e01891f06e4efa4ddb4251e2dbe94e36cda8130d",
+      "calendar": "9b1c5c45298d1ca0a697ebe9b264f22bc40bedcb9143d90881ff6bf7c7305226",
+      "assigned": 4237,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G101-RES-01-LF": {
+      "requests": "12726dbbc2eb04bff053a90bae919fcfcec8aeb36bfdc3e9f3fc1de591992c65",
+      "calendar": "208e9e9f35812032b7378ae4716b94031da423e762011a3da47702bc0b1e682d",
+      "assigned": 860,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G102-RES-01-LF": {
+      "requests": "5d9640ca8c6888ad1f70e25200bb44f9c77f1c88adacede5536c94b9063fbd90",
+      "calendar": "05e24e0f9c1d79e48aa6c7fe01635f96f06a4c99e6311c14ac9c0d932190c960",
+      "assigned": 4246,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G103-RES-01-LF": {
+      "requests": "3474afd81ffbb65a7018f177eb7751839b955cba9883eb63a67ea72a0f8e8db4",
+      "calendar": "893b27ee50cb9f9fc77fa1ccfdbaea921b0e01002448b9dd01e80a5b651c26ba",
+      "assigned": 4253,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G104-RES-01-LF": {
+      "requests": "6a270ba875149b4f3f46cb1bf5fa555cb3471d451d1400fafc1f08a29734eb15",
+      "calendar": "f2ca9ee594a2a42ab47eb07e59d0a43e2693781e87160c218c27aed4cf280ce6",
+      "assigned": 202,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G106-RES-01-LF": {
+      "requests": "62a1e461f1d8b0f3e38c99b35d68eba51b343ae2779c4726e207b4338bb79be7",
+      "calendar": "7db743b88c9d474718d64e4fb753bd68270f968bca086be29f7c4b934b14116e",
+      "assigned": 4237,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G105-RES-03-LF": {
+      "requests": "d50f4df6ff59685c126df7d67d887ca11d9920448c3e60f733329e47dc9bcbd4",
+      "calendar": "1c9c85bef5988a04033cf0f9b9ecdd614094dbe624e6b84582ef0903cf55fa39",
+      "assigned": 4236,
+      "rejected": 0,
+      "matching_calendars": [
+        "G105-01-LF"
+      ],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    }
+  },
+  "submitted": [
+    {
+      "card": "G115",
+      "id": "G115-01-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G115",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G111-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G111-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G111-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G111-01-LF"
+      ],
+      "paired_control": "G111-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G111-01-LF",
+        "core": 0.125
+      },
+      "priority": 8152,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G115",
+      "id": "G115-02-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G115",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G111-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G111-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G111-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G111-02-LF"
+      ],
+      "paired_control": "G111-02-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G111-02-LF",
+        "core": 0.125
+      },
+      "priority": 8153,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G116",
+      "id": "G116-01-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G116",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G112-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G112-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Alle esatte opportunità di G112-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G112-01-LF"
+      ],
+      "paired_control": "G112-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G112-01-LF",
+        "core": 0.125
+      },
+      "priority": 8154,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G116",
+      "id": "G116-02-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G116",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G112-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G112-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Alle esatte opportunità di G112-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G112-02-LF"
+      ],
+      "paired_control": "G112-02-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G112-02-LF",
+        "core": 0.125
+      },
+      "priority": 8155,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G117",
+      "id": "G117-01-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G117",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G113-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G113-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G113-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G113-01-LF"
+      ],
+      "paired_control": "G113-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G113-01-LF",
+        "core": 0.125
+      },
+      "priority": 8156,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G117",
+      "id": "G117-02-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G117",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G113-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G113-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G113-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G113-02-LF"
+      ],
+      "paired_control": "G113-02-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G113-02-LF",
+        "core": 0.125
+      },
+      "priority": 8157,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G118",
+      "id": "G118-01-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G118",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G114-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G114-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G114-01-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G114-01-LF"
+      ],
+      "paired_control": "G114-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G114-01-LF",
+        "core": 0.125
+      },
+      "priority": 8158,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G118",
+      "id": "G118-02-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G118",
+      "research_batch": 19,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 12.5% con G114-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G114-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G114-02-LF, trasformare il target w del genitore in 0.125 + (1 − 0.125) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G114-02-LF"
+      ],
+      "paired_control": "G114-02-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G114-02-LF",
+        "core": 0.125
+      },
+      "priority": 8159,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G115",
+      "id": "G115-03-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G115",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G111-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G111-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G111-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G111-01-LF"
+      ],
+      "paired_control": "G111-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G111-01-LF",
+        "core": 0.25
+      },
+      "priority": 8160,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G115",
+      "id": "G115-04-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G115",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G111-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G111-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G111-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G111-02-LF"
+      ],
+      "paired_control": "G111-02-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G111-02-LF",
+        "core": 0.25
+      },
+      "priority": 8161,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G116",
+      "id": "G116-03-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G116",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G112-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G112-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Alle esatte opportunità di G112-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G112-01-LF"
+      ],
+      "paired_control": "G112-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G112-01-LF",
+        "core": 0.25
+      },
+      "priority": 8162,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G116",
+      "id": "G116-04-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G116",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G112-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G112-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Alle esatte opportunità di G112-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G112-02-LF"
+      ],
+      "paired_control": "G112-02-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "parent": "G112-02-LF",
+        "core": 0.25
+      },
+      "priority": 8163,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G117",
+      "id": "G117-03-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G117",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G113-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G113-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G113-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G113-01-LF"
+      ],
+      "paired_control": "G113-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G113-01-LF",
+        "core": 0.25
+      },
+      "priority": 8164,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G117",
+      "id": "G117-04-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G117",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G113-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G113-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G113-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G113-02-LF"
+      ],
+      "paired_control": "G113-02-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G113-02-LF",
+        "core": 0.25
+      },
+      "priority": 8165,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G118",
+      "id": "G118-03-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G118",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G114-01-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G114-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G114-01-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G114-01-LF"
+      ],
+      "paired_control": "G114-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G114-01-LF",
+        "core": 0.25
+      },
+      "priority": 8166,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    },
+    {
+      "card": "G118",
+      "id": "G118-04-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G118",
+      "research_batch": 20,
+      "research_kind": "variant",
+      "hypothesis": "Una quota persistente può ridurre gli anni di rialzo persi dal genitore.",
+      "title": "Nucleo oro del 25% con G114-02-LF",
+      "difference": "Varia solo il peso assegnato al segnale disponibile del genitore.",
+      "entry": "Alle esatte opportunità di G114-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore.",
+      "exit": "A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle esatte opportunità di G114-02-LF, trasformare il target w del genitore in 0.25 + (1 − 0.25) × w. Partire liquidi anche durante il warm-up. Conservare orario decisionale, scadenze, ripetizioni e quote del genitore. A ogni riduzione del genitore mantenere il nucleo calcolato sul NAV del conto. In assenza di una decisione del genitore mantenere le once senza ribilanciamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G114-02-LF"
+      ],
+      "paired_control": "G114-02-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "parent": "G114-02-LF",
+        "core": 0.25
+      },
+      "priority": 8167,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare ogni nucleo con il proprio genitore e con il PAC nei sei scenari.",
+      "risk": "Il nucleo aumenta l'esposizione in ribasso, il finanziamento e il possibile drawdown."
+    }
+  ],
+  "reserves": [
+    {
+      "id": "G099-RES-01-LF",
+      "card": "G099",
+      "research_group": "A",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "title": "Sensibilità della media G088 a finestra, soglia e fase",
+      "hypothesis": "Verificare se la previsione media su blocchi disgiunti sopravvive a piccole variazioni della specifica.",
+      "difference": "G088-01 è il controllo identico salvo una sola perturbazione. La stessa previsione è momentum a medio termine.",
+      "entry": "Long se la media degli ultimi n log-rendimenti a cinque sedute disgiunti supera la soglia. L’ultimo blocco termina cinque sedute prima dell’indice i. Prima revisione i=20+5n+5+phase, poi ogni cinque D1.",
+      "exit": "Flat nelle revisioni con media uguale o inferiore alla soglia.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Long se la media degli ultimi n log-rendimenti a cinque sedute disgiunti supera la soglia. L’ultimo blocco termina cinque sedute prima dell’indice i. Prima revisione i=20+5n+5+phase, poi ogni cinque D1. Flat nelle revisioni con media uguale o inferiore alla soglia. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "controls": [
+        "G088-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "model": "mean",
+        "observations": 32,
+        "horizon": 5,
+        "embargo": 5,
+        "ridge": 8.0,
+        "threshold": 0.002,
+        "phase": 0
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G099-01-LF",
+      "priority": 650
+    },
+    {
+      "id": "G100-RES-01-LF",
+      "card": "G100",
+      "research_group": "B",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "title": "Tetto di volatilità sui target G074 e G077",
+      "hypothesis": "Ridimensionare l’esposizione quando aumenta la variabilità potrebbe migliorare la distribuzione degli eccessi annuali.",
+      "difference": "Il segnale e le sue opportunità rimangono quelli di G074 o G077. G068 dimensiona direttamente sull’inverso della volatilità.",
+      "entry": "Moltiplicare il peso originario per min(1, vol_obiettivo / (std_pop degli ultimi n rendimenti log D1 disponibili × radice di 252)). Con volatilità zero mantenere il peso originale. In assenza di n rendimenti non emettere un target.",
+      "exit": "Aggiornare il peso soltanto alle revisioni originarie. Un segnale flat impone zero.",
+      "calendar": "G074 a ciascuna D1 originaria; G077 alla prima H1 feriale osservata del mese, usando l’ultima D1 conclusa. Si conservano decision_time e scadenze del padre.",
+      "rule": "Moltiplicare il peso originario per min(1, vol_obiettivo / (std_pop degli ultimi n rendimenti log D1 disponibili × radice di 252)). Con volatilità zero mantenere il peso originale. In assenza di n rendimenti non emettere un target. Aggiornare il peso soltanto alle revisioni originarie. Un segnale flat impone zero. G074 a ciascuna D1 originaria; G077 alla prima H1 feriale osservata del mese, usando l’ultima D1 conclusa. Si conservano decision_time e scadenze del padre.",
+      "controls": [
+        "G074-01-LF",
+        "G077-01-LF",
+        "G068-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "parent": "G074",
+        "vol_target": 0.125,
+        "vol_window": 20
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G100-01-LF",
+      "priority": 651
+    },
+    {
+      "id": "G101-RES-01-LF",
+      "card": "G101",
+      "research_group": "C",
+      "family": "A",
+      "family_title": "Trend e persistenza",
+      "title": "Mediana dei rendimenti su revisioni periodiche",
+      "hypothesis": "La direzione tipica delle variazioni può avere un contenuto diverso dal rendimento medio dominato da poche sedute.",
+      "difference": "G006 usa un conteggio di segni e un filtro di momentum. Su 63 osservazioni senza zeri il segno della mediana coincide con la maggioranza dei segni. Il controllo appaiato usa la media con identica finestra e calendario.",
+      "entry": "Long se la mediana degli ultimi n rendimenti logaritmici D1 disponibili è strettamente positiva. Mediana standard, media dei due centrali per n pari.",
+      "exit": "Flat se la statistica è nulla o negativa; mantenere il target fino alla revisione successiva.",
+      "calendar": "Revisione il lunedì 00:00 UTC o il primo giorno lun–ven del mese alle 00:00 UTC. Ultima D1 disponibile prima del confine. Se mancano quotazioni attendere la prima H1 feriale osservata nel periodo; alla nuova settimana/mese ricalcolare dalla nuova informazione.",
+      "rule": "Long se la mediana degli ultimi n rendimenti logaritmici D1 disponibili è strettamente positiva. Mediana standard, media dei due centrali per n pari. Flat se la statistica è nulla o negativa; mantenere il target fino alla revisione successiva. Revisione il lunedì 00:00 UTC o il primo giorno lun–ven del mese alle 00:00 UTC. Ultima D1 disponibile prima del confine. Se mancano quotazioni attendere la prima H1 feriale osservata nel periodo; alla nuova settimana/mese ricalcolare dalla nuova informazione.",
+      "controls": [
+        "G006-01-LF",
+        "G003-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "window": 84,
+        "frequency": "weekly",
+        "statistic": "median"
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G101-01-LF",
+      "priority": 652
+    },
+    {
+      "id": "G102-RES-01-LF",
+      "card": "G102",
+      "research_group": "D",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "title": "Rottura del quantile delle chiusure",
+      "hypothesis": "Superare un quantile delle chiusure può filtrare meglio di massimi determinati da un singolo estremo.",
+      "difference": "G009 osserva massimi/minimi OHLC, G085 aggiunge contrazione. Qui le soglie comprendono soltanto chiusure antecedenti.",
+      "entry": "Dopo n chiusure precedenti, long per close > quantile q della finestra [i-n,i); usare interpolazione lineare.",
+      "exit": "Flat per close < mediana della stessa finestra; conservare lo stato sulle uguaglianze e nella fascia.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Dopo n chiusure precedenti, long per close > quantile q della finestra [i-n,i); usare interpolazione lineare. Flat per close < mediana della stessa finestra; conservare lo stato sulle uguaglianze e nella fascia. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "controls": [
+        "G009-01-LF",
+        "G085-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "window": 60,
+        "quantile": 0.85
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G102-01-LF",
+      "priority": 653
+    },
+    {
+      "id": "G103-RES-01-LF",
+      "card": "G103",
+      "research_group": "E",
+      "family": "C",
+      "family_title": "Ritorno alla media",
+      "title": "Sconfinamento sotto mediana e MAD",
+      "hypothesis": "La deviazione assoluta mediana può identificare scostamenti temporanei anche con precedenti valori estremi.",
+      "difference": "G017 usa media e deviazione standard con sizing e stop ATR. Il controllo STD appaiato isola lo stimatore con identica finestra, soglia e calendario e uguale sizing senza stop.",
+      "entry": "Long se il close è strettamente sotto la mediana delle n chiusure precedenti di z volte 1,4826 × MAD. Con scala nulla nessun ingresso.",
+      "exit": "Flat al primo close almeno pari alla mediana mobile delle n chiusure precedenti oppure alla quinta D1 dopo il segnale. Non riaprire sulla stessa decisione di uscita.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Long se il close è strettamente sotto la mediana delle n chiusure precedenti di z volte 1,4826 × MAD. Con scala nulla nessun ingresso. Flat al primo close almeno pari alla mediana mobile delle n chiusure precedenti oppure alla quinta D1 dopo il segnale. Non riaprire sulla stessa decisione di uscita. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "controls": [
+        "G017-01-LF",
+        "G017-02-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "window": 20,
+        "z": 2.5,
+        "statistic": "mad",
+        "holding": 5
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G103-01-LF",
+      "priority": 654
+    },
+    {
+      "id": "G104-RES-01-LF",
+      "card": "G104",
+      "research_group": "F",
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "title": "Rifiuto dei minimi nella H1 londinese delle 13",
+      "hypothesis": "Una chiusura vicino al massimo dopo il rifiuto di nuovi minimi e una mattina in calo può anticipare un rimbalzo entro poche ore.",
+      "difference": "G022 opera sullo scostamento dal prezzo di sessione, G031 sul tratto londinese iniziale. Qui contano la geometria della H1 13–14 e la direzione 08–13.",
+      "entry": "Lun–ven, 08–13 rendimento negativo fra open delle 08 e open delle 13. Richieste tutte le sei H1 08…13 Londra, entrambe le estremità di ognuna entro 120 secondi. Ombra bassa=min(open,close)-low ≥ multiplo × max(tick 0,001, |close-open|), range positivo, close ≥ low+0,75×range. Ingresso dopo le 14 locali alla successiva apertura effettiva strettamente successiva.",
+      "exit": "Contare dall’H1 di esecuzione n barre osservate con ultimo tick negli ultimi due minuti. Alla chiusura della n-esima decidere flat e attendere la prima apertura eseguibile strettamente successiva; le ore mancanti non contano.",
+      "calendar": "H1 Europe/London con DST IANA; nessun ordine intrabar.",
+      "rule": "Lun–ven, 08–13 rendimento negativo fra open delle 08 e open delle 13. Richieste tutte le sei H1 08…13 Londra, entrambe le estremità di ognuna entro 120 secondi. Ombra bassa=min(open,close)-low ≥ multiplo × max(tick 0,001, |close-open|), range positivo, close ≥ low+0,75×range. Ingresso dopo le 14 locali alla successiva apertura effettiva strettamente successiva. Contare dall’H1 di esecuzione n barre osservate con ultimo tick negli ultimi due minuti. Alla chiusura della n-esima decidere flat e attendere la prima apertura eseguibile strettamente successiva; le ore mancanti non contano. H1 Europe/London con DST IANA; nessun ordine intrabar.",
+      "controls": [
+        "G022-01-LF",
+        "G031-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "H1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "wick": 2.5,
+        "holding": 2
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G104-01-LF",
+      "priority": 655
+    },
+    {
+      "id": "G106-RES-01-LF",
+      "card": "G106",
+      "research_group": "H",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "title": "Bande di non intervento sulla tattica G070",
+      "hypothesis": "Una fascia attorno al peso richiesto può contenere gli attriti da piccole variazioni di peso effettivo.",
+      "difference": "Stesso segnale ed esatto calendario G070, cambio della sola politica di esecuzione rispetto al padre con identico nucleo.",
+      "entry": "Peso originale nucleo+(1−nucleo)×I(SMA20>SMA100). A ciascuna opportunità del padre il motore verifica la distanza assoluta tra peso effettivo e richiesto. Riporta al target solo oltre la banda assoluta in punti di peso.",
+      "exit": "G070 ritorna al nucleo quando cessa il trend. Si applica la stessa banda. I vincoli di rischio e le liquidazioni rimangono prioritari.",
+      "calendar": "Calendario e warm-up di G070. Valutazione al momento dell’ordine nel motore sulla posizione del singolo scenario.",
+      "rule": "Peso originale nucleo+(1−nucleo)×I(SMA20>SMA100). A ciascuna opportunità del padre il motore verifica la distanza assoluta tra peso effettivo e richiesto. Riporta al target solo oltre la banda assoluta in punti di peso. G070 ritorna al nucleo quando cessa il trend. Si applica la stessa banda. I vincoli di rischio e le liquidazioni rimangono prioritari. Calendario e warm-up di G070. Valutazione al momento dell’ordine nel motore sulla posizione del singolo scenario.",
+      "controls": [
+        "G070-01-LF",
+        "G070-02-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Sostituzione soltanto in caso di duplicato economico verificato nel gruppo.",
+      "params": {
+        "core": 0.5,
+        "band": 0.075
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 2,
+      "paired_control": "G106-01-LF",
+      "priority": 657,
+      "rebalance_band": 0.075
+    },
+    {
+      "id": "G105-RES-03-LF",
+      "card": "G105",
+      "research_group": "G",
+      "family": "I",
+      "family_title": "PAC e allocazione",
+      "title": "Durata della fase sotto il massimo mobile",
+      "hypothesis": "La durata di un arretramento può giustificare una riduzione di esposizione diversa da quella basata sulla sua profondità.",
+      "difference": "G105 blocca il massimo alla riduzione; questa riserva lo blocca al primo arretramento.",
+      "entry": "Memorizzare il massimo delle precedenti 126 D1 al primo close sotto quel livello. Da allora il riferimento resta fisso. Contare ogni D1 consecutiva sotto lo stesso riferimento; al ventesimo close ridurre dal 100% al 50%.",
+      "exit": "Al primo close che raggiunge il massimo memorizzato, anche prima della riduzione, azzerare il contatore, dimenticare il riferimento e mantenere o ripristinare il 100%.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Memorizzare il massimo delle precedenti 126 D1 al primo close sotto quel livello. Da allora il riferimento resta fisso. Contare ogni D1 consecutiva sotto lo stesso riferimento; al ventesimo close ridurre dal 100% al 50%. Al primo close che raggiunge il massimo memorizzato, anche prima della riduzione, azzerare il contatore, dimenticare il riferimento e mantenere o ripristinare il 100%. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "controls": [
+        "G069-01-LF"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 XAUUSD sorgente congelata"
+      ],
+      "timeframe": "D1",
+      "direction": "LF",
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Misurare l’effetto del congelamento anticipato del massimo.",
+      "params": {
+        "window": 126,
+        "duration": 20,
+        "anchor_at_start": true
+      },
+      "research_kind": "reserve_variant",
+      "research_batch": 1,
+      "paired_control": "G105-03-LF",
+      "priority": 659
+    }
+  ],
+  "replacements": {},
+  "selection": {
+    "rule": "Due nuclei fissi per gli otto genitori del lotto 17, inclusi tutti gli scarti.",
+    "review": 17
+  },
+  "code": {
+    "engine.py": "8f3d7e29067e9962c890cbe40d7afb3d6bb0ec77669665c1df32f8fed8fc7886",
+    "signals.py": "51a2e95209637af99b5846ee04f8bc3e2abe2ae0c50f2bc4ff4307a1f6788b18",
+    "catalog.py": "1227b38861f60c58df62a1a8776eb9e7c05bf0bf05bb9c920fd442249d335794",
+    "next_batch.py": "1ecd1716dcb517a17dc71069a068b21635890bd0d2dcc56ca2f7e302590b466f",
+    "variants.py": "0b17ba6f3ddb6d06e140d8c0a0a3e430cda4f635ea7aa12c753922bb6e449df8",
+    "wave_trend.py": "c7e2d0ea3aac006f0bdac9cba9d8b3e3840ae2d835420f9445e02e97872d198a",
+    "wave_alloc.py": "57dcc61d0d7de740aa63f5c59bf229d75aefd1612210fbe6d17e8a0a52a0faac",
+    "after_wave.py": "87674cb9d5554945664d65ff207f6ca5ef9e928f687c0175ad0171641b7068fc",
+    "wave_controls.py": "4c7dfd29e20eed2d9551f3f5ff3a24e075ed341777c47ea56b73b99eae8cc34c",
+    "astra_wave.py": "86166cd1a08e933d146b7e2aea8e84be1d6441416c165e35dd6c1f756e532912",
+    "astra_followup.py": "7f172d719dc3621e4b13e5a4de151811baef1003824ade18f5e5d2072dcdd9f0",
+    "adaptive_program.py": "187a4cfb0dbad3f53583f3774c7378741d25c6f5f13f852b70785e671ea21599",
+    "wave_after_astra.py": "a7972ab17e2027165c8b05222c0b76a23ed00e9216d73110aedfb97ad41a3753",
+    "run_job.py": "ed24cfd744f21f7f0148359b95aaa5b4c89bac600d8e5d9d75a914442300d25a",
+    "protocollo.json": "0a9bfd4cc9acaa255266cdd0c5c20f93cc01ebb8c0fcb7f15a2a54bf5d190512"
+  },
+  "inputs": {
+    "grid": "stato-locale/gold/data/XAUUSD.npz",
+    "inputs": {
+      "stato-locale/gold/data/XAUUSD.npz": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "stato-locale/gold/data/manifest.json": "15f4d19934a27b188691eb5daab592c250e935806a5f1f9b0042ef1f6c77ad59",
+      "stato-locale/forex/fx-h1/EURUSD.csv.gz": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0",
+      "stato-locale/forex/fx-h1/GBPUSD.csv.gz": "f45c5cd9af07e792881e9b91ddec0631e93e1e2d7730b50bd1d8401ed656569f",
+      "stato-locale/forex/fx-h1/USDJPY.csv.gz": "cad62012d0f672a40419afe903ed9b12cef5e9ed840912cfc8e3c23fcb62c994",
+      "stato-locale/forex/data/vt.csv": "f248ffbb8200cf5c94b31eceec11fe5f01c1626fa3594b088a0ddca8122f5124",
+      "stato-locale/gold/data-m15/XAUUSD.npz": "5f6bba46749ec0796393e33b35e2dcbbeb1b677645d4a6a97e1627065bbc2b45",
+      "stato-locale/gold/data-m15/manifest.json": "ae9c8a0bd0a13cc63fcad2316403f40cf7a3a2572bfd99e3a038043016ef9ec6",
+      "stato-locale/gold/external/xagusd/XAGUSD.csv.gz": "904cf0bdd1c7cd1c8c9168e83868ad087859af77dc3916fb4818c21d4333dac4",
+      "stato-locale/gold/external/xagusd/manifest.json": "2cb2b74840078ff358cb182388fc98abc83beec638fec4a9f8b48c08ceb42bb0",
+      "stato-locale/gold/independent-silver-check.json": "d43e6c689f013d18b4479d4387163cb4d9dae7e19d0f0521455b6e29e36f7c0a"
+    },
+    "warmup_epoch": 1243814400,
+    "start": "2010-05-21",
+    "end": "2026-11-13",
+    "full_years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "coverage_missing_years": [],
+    "prefix_cutoff_epoch": 1372636800,
+    "development_until": "2016-12-31",
+    "selection_from": "2017-01-01",
+    "independent_historical_test": null,
+    "forward": "Primo intero anno solare successivo a un congelamento prospettico"
+  },
+  "utc": "2026-11-28T13:17:03+00:00",
+  "digest": "5df9c96ae1a57ef7cd11d47c7d592fba3b5e572e081ce98c5b4e6942e0bcd1b2"
+}

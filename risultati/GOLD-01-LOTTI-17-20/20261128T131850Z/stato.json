@@ -1,0 +1,3261 @@
+{
+  "utc": "2026-11-28T13:18:50+00:00",
+  "timestamp_basis": "Ultima transizione o heartbeat nella transazione SQLite congelata.",
+  "service_state": {
+    "health": "ready",
+    "heartbeat": "2026-11-28T13:18:50+00:00",
+    "coordinator_pid": "4062372",
+    "current": "",
+    "current_version": "0d5ca044472e623f631c",
+    "preparation": "Sotto soglia. Occorre formulare il prossimo spazio finito dopo i lotti 19–20."
+  },
+  "counts": {
+    "rejected": 32
+  },
+  "pending_ready": 0,
+  "completed_cumulative": 283,
+  "missing_tranches": [],
+  "proposals": [
+    {
+      "tranche": 17,
+      "alias": "G111-01-LF",
+      "job": "cc0e5f3ffec7bc72d8474717",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:16:28+00:00",
+      "reason": "Anni non superati: [2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -38840.37. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 17,
+      "alias": "G111-02-LF",
+      "job": "b81a658e4068a6bd6dacb8bf",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:16:46+00:00",
+      "reason": "Anni non superati: [2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -37656.21. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 17,
+      "alias": "G112-01-LF",
+      "job": "449c160f144ba49ef33102b2",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:16:33+00:00",
+      "reason": "Anni non superati: [2011, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -42756.33. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 17,
+      "alias": "G112-02-LF",
+      "job": "646047a2ce7b784de5266c99",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:16:50+00:00",
+      "reason": "Anni non superati: [2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -42145.54. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 17,
+      "alias": "G113-01-LF",
+      "job": "bb5e4726263218db8f1d3fb5",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:16:37+00:00",
+      "reason": "Anni non superati: [2012, 2017, 2019, 2020, 2021, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 19330.98. Vincolo rischio superato."
+    },
+    {
+      "tranche": 17,
+      "alias": "G113-02-LF",
+      "job": "377718044cd978f67c7de800",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:16:54+00:00",
+      "reason": "Anni non superati: [2012, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 2337.47. Vincolo rischio superato."
+    },
+    {
+      "tranche": 17,
+      "alias": "G114-01-LF",
+      "job": "5d2c3bfa1b712f00b666d320",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:16:42+00:00",
+      "reason": "Anni non superati: [2011, 2012, 2014, 2018, 2019, 2020, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 5311.09. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 17,
+      "alias": "G114-02-LF",
+      "job": "b9a6bf1580a4d0de5409430c",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:16:58+00:00",
+      "reason": "Anni non superati: [2011, 2012, 2014, 2018, 2019, 2020, 2023, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 17727.84. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 18,
+      "alias": "G111-03-LF",
+      "job": "6184ee1db76a70a057f4714c",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:07+00:00",
+      "reason": "Anni non superati: [2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -35757.91. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 18,
+      "alias": "G111-04-LF",
+      "job": "529843390ef7deedaec2b12e",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:24+00:00",
+      "reason": "Anni non superati: [2014, 2016, 2017, 2019, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -34981.38. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 18,
+      "alias": "G112-03-LF",
+      "job": "4a8fc32272d85a9e3cf9720c",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:11+00:00",
+      "reason": "Anni non superati: [2011, 2014, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -52960.00. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 18,
+      "alias": "G112-04-LF",
+      "job": "6bc4f797806febcf871f6147",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:28+00:00",
+      "reason": "Anni non superati: [2011, 2017, 2019, 2020, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -44718.79. Vincolo rischio superato."
+    },
+    {
+      "tranche": 18,
+      "alias": "G113-03-LF",
+      "job": "1167ba7934d25b43683516ec",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:15+00:00",
+      "reason": "Anni non superati: [2012, 2014, 2017, 2019, 2020, 2021, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 10390.29. Vincolo rischio superato."
+    },
+    {
+      "tranche": 18,
+      "alias": "G113-04-LF",
+      "job": "59ad238191c287cf4f2bdec0",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:33+00:00",
+      "reason": "Anni non superati: [2012, 2014, 2016, 2017, 2019, 2020, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -478.53. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 18,
+      "alias": "G114-03-LF",
+      "job": "730a6ba05c48bde10223a847",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:20+00:00",
+      "reason": "Anni non superati: [2012, 2016, 2018, 2019, 2020, 2022, 2024]. Anni mancanti/incompleti: []. Differenza saldo USD 10391.15. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 18,
+      "alias": "G114-04-LF",
+      "job": "3ec022b0e5b6cef0657dbd93",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:16:08+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:37+00:00",
+      "reason": "Anni non superati: [2012, 2020, 2021, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 28070.20. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 19,
+      "alias": "G115-01-LF",
+      "job": "0d341c0c7fe2423dbe4ace33",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:42+00:00",
+      "reason": "Anni non superati: [2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -34082.56. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 19,
+      "alias": "G115-02-LF",
+      "job": "f50c565c756e214a9cced63f",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:00+00:00",
+      "reason": "Anni non superati: [2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -32293.23. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 19,
+      "alias": "G116-01-LF",
+      "job": "9b7ef80379165df2b92e6938",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:46+00:00",
+      "reason": "Anni non superati: [2011, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024]. Anni mancanti/incompleti: []. Differenza saldo USD -37105.59. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 19,
+      "alias": "G116-02-LF",
+      "job": "ac31aafd6913d38924e9dcff",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:04+00:00",
+      "reason": "Anni non superati: [2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -36310.81. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 19,
+      "alias": "G117-01-LF",
+      "job": "7a09beba098084213ba058fb",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:51+00:00",
+      "reason": "Anni non superati: [2012, 2017, 2019, 2020, 2021, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 20385.94. Vincolo rischio superato."
+    },
+    {
+      "tranche": 19,
+      "alias": "G117-02-LF",
+      "job": "c19699e6e63e8315c71646ed",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:09+00:00",
+      "reason": "Anni non superati: [2012, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 3399.89. Vincolo rischio superato."
+    },
+    {
+      "tranche": 19,
+      "alias": "G118-01-LF",
+      "job": "544111205295c8b501888a0a",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:17:56+00:00",
+      "reason": "Anni non superati: [2011, 2012, 2014, 2018, 2019, 2020, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 5582.36. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 19,
+      "alias": "G118-02-LF",
+      "job": "26f4b5c28e0effd4d5313bb6",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:13+00:00",
+      "reason": "Anni non superati: [2011, 2012, 2014, 2018, 2019, 2020, 2023]. Anni mancanti/incompleti: []. Differenza saldo USD 15403.42. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 20,
+      "alias": "G115-03-LF",
+      "job": "829c5c470de67938380328d4",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:18+00:00",
+      "reason": "Anni non superati: [2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -29735.40. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 20,
+      "alias": "G115-04-LF",
+      "job": "fb116422cad9e79a4f8b854b",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:37+00:00",
+      "reason": "Anni non superati: [2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -28912.95. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 20,
+      "alias": "G116-03-LF",
+      "job": "be8931b454e13f928c4fde3f",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:23+00:00",
+      "reason": "Anni non superati: [2011, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -33763.29. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 20,
+      "alias": "G116-04-LF",
+      "job": "89ae801d1c62f0e8e99f8804",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:41+00:00",
+      "reason": "Anni non superati: [2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD -30504.61. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 20,
+      "alias": "G117-03-LF",
+      "job": "76044dff855aea36b9bac013",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:27+00:00",
+      "reason": "Anni non superati: [2012, 2017, 2019, 2020, 2021, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 16405.96. Vincolo rischio superato."
+    },
+    {
+      "tranche": 20,
+      "alias": "G117-04-LF",
+      "job": "ec54a803e3658b287f44cbba",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:45+00:00",
+      "reason": "Anni non superati: [2012, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 4763.08. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 20,
+      "alias": "G118-03-LF",
+      "job": "9f4bf0a6075113f4b907b9a0",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:32+00:00",
+      "reason": "Anni non superati: [2011, 2012, 2014, 2018, 2019, 2020, 2023, 2024, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 6623.43. Vincolo rischio fallito."
+    },
+    {
+      "tranche": 20,
+      "alias": "G118-04-LF",
+      "job": "6a55527951403ef13ec1400e",
+      "stage": "released",
+      "version": "0d5ca044472e623f631c",
+      "added": "2026-11-28T13:17:03+00:00",
+      "status": "rejected",
+      "attempts": 1,
+      "ready_at": 0.0,
+      "updated": "2026-11-28T13:18:50+00:00",
+      "reason": "Anni non superati: [2012, 2014, 2018, 2019, 2020, 2023, 2025]. Anni mancanti/incompleti: []. Differenza saldo USD 13756.26. Vincolo rischio fallito."
+    }
+  ],
+  "runs": [
+    {
+      "job": "cc0e5f3ffec7bc72d8474717",
+      "attempt": 1,
+      "batch": 35,
+      "started": "2026-11-28T13:16:24+00:00",
+      "ended": "2026-11-28T13:16:28+00:00",
+      "pid": 4062691,
+      "status": "rejected"
+    },
+    {
+      "job": "449c160f144ba49ef33102b2",
+      "attempt": 1,
+      "batch": 35,
+      "started": "2026-11-28T13:16:29+00:00",
+      "ended": "2026-11-28T13:16:33+00:00",
+      "pid": 4062763,
+      "status": "rejected"
+    },
+    {
+      "job": "bb5e4726263218db8f1d3fb5",
+      "attempt": 1,
+      "batch": 35,
+      "started": "2026-11-28T13:16:33+00:00",
+      "ended": "2026-11-28T13:16:37+00:00",
+      "pid": 4062822,
+      "status": "rejected"
+    },
+    {
+      "job": "5d2c3bfa1b712f00b666d320",
+      "attempt": 1,
+      "batch": 35,
+      "started": "2026-11-28T13:16:37+00:00",
+      "ended": "2026-11-28T13:16:42+00:00",
+      "pid": 4062894,
+      "status": "rejected"
+    },
+    {
+      "job": "b81a658e4068a6bd6dacb8bf",
+      "attempt": 1,
+      "batch": 35,
+      "started": "2026-11-28T13:16:42+00:00",
+      "ended": "2026-11-28T13:16:46+00:00",
+      "pid": 4062971,
+      "status": "rejected"
+    },
+    {
+      "job": "646047a2ce7b784de5266c99",
+      "attempt": 1,
+      "batch": 35,
+      "started": "2026-11-28T13:16:46+00:00",
+      "ended": "2026-11-28T13:16:50+00:00",
+      "pid": 4063049,
+      "status": "rejected"
+    },
+    {
+      "job": "377718044cd978f67c7de800",
+      "attempt": 1,
+      "batch": 35,
+      "started": "2026-11-28T13:16:50+00:00",
+      "ended": "2026-11-28T13:16:54+00:00",
+      "pid": 4063114,
+      "status": "rejected"
+    },
+    {
+      "job": "b9a6bf1580a4d0de5409430c",
+      "attempt": 1,
+      "batch": 35,
+      "started": "2026-11-28T13:16:54+00:00",
+      "ended": "2026-11-28T13:16:58+00:00",
+      "pid": 4063178,
+      "status": "rejected"
+    },
+    {
+      "job": "6184ee1db76a70a057f4714c",
+      "attempt": 1,
+      "batch": 36,
+      "started": "2026-11-28T13:17:03+00:00",
+      "ended": "2026-11-28T13:17:07+00:00",
+      "pid": 4063325,
+      "status": "rejected"
+    },
+    {
+      "job": "4a8fc32272d85a9e3cf9720c",
+      "attempt": 1,
+      "batch": 36,
+      "started": "2026-11-28T13:17:07+00:00",
+      "ended": "2026-11-28T13:17:11+00:00",
+      "pid": 4063386,
+      "status": "rejected"
+    },
+    {
+      "job": "1167ba7934d25b43683516ec",
+      "attempt": 1,
+      "batch": 36,
+      "started": "2026-11-28T13:17:11+00:00",
+      "ended": "2026-11-28T13:17:15+00:00",
+      "pid": 4063445,
+      "status": "rejected"
+    },
+    {
+      "job": "730a6ba05c48bde10223a847",
+      "attempt": 1,
+      "batch": 36,
+      "started": "2026-11-28T13:17:15+00:00",
+      "ended": "2026-11-28T13:17:20+00:00",
+      "pid": 4063509,
+      "status": "rejected"
+    },
+    {
+      "job": "529843390ef7deedaec2b12e",
+      "attempt": 1,
+      "batch": 36,
+      "started": "2026-11-28T13:17:20+00:00",
+      "ended": "2026-11-28T13:17:24+00:00",
+      "pid": 4063579,
+      "status": "rejected"
+    },
+    {
+      "job": "6bc4f797806febcf871f6147",
+      "attempt": 1,
+      "batch": 36,
+      "started": "2026-11-28T13:17:24+00:00",
+      "ended": "2026-11-28T13:17:28+00:00",
+      "pid": 4063657,
+      "status": "rejected"
+    },
+    {
+      "job": "59ad238191c287cf4f2bdec0",
+      "attempt": 1,
+      "batch": 36,
+      "started": "2026-11-28T13:17:28+00:00",
+      "ended": "2026-11-28T13:17:33+00:00",
+      "pid": 4063728,
+      "status": "rejected"
+    },
+    {
+      "job": "3ec022b0e5b6cef0657dbd93",
+      "attempt": 1,
+      "batch": 36,
+      "started": "2026-11-28T13:17:33+00:00",
+      "ended": "2026-11-28T13:17:37+00:00",
+      "pid": 4063791,
+      "status": "rejected"
+    },
+    {
+      "job": "0d341c0c7fe2423dbe4ace33",
+      "attempt": 1,
+      "batch": 37,
+      "started": "2026-11-28T13:17:38+00:00",
+      "ended": "2026-11-28T13:17:42+00:00",
+      "pid": 4063871,
+      "status": "rejected"
+    },
+    {
+      "job": "9b7ef80379165df2b92e6938",
+      "attempt": 1,
+      "batch": 37,
+      "started": "2026-11-28T13:17:42+00:00",
+      "ended": "2026-11-28T13:17:46+00:00",
+      "pid": 4063934,
+      "status": "rejected"
+    },
+    {
+      "job": "7a09beba098084213ba058fb",
+      "attempt": 1,
+      "batch": 37,
+      "started": "2026-11-28T13:17:46+00:00",
+      "ended": "2026-11-28T13:17:51+00:00",
+      "pid": 4063995,
+      "status": "rejected"
+    },
+    {
+      "job": "544111205295c8b501888a0a",
+      "attempt": 1,
+      "batch": 37,
+      "started": "2026-11-28T13:17:51+00:00",
+      "ended": "2026-11-28T13:17:56+00:00",
+      "pid": 4064063,
+      "status": "rejected"
+    },
+    {
+      "job": "f50c565c756e214a9cced63f",
+      "attempt": 1,
+      "batch": 37,
+      "started": "2026-11-28T13:17:56+00:00",
+      "ended": "2026-11-28T13:18:00+00:00",
+      "pid": 4064145,
+      "status": "rejected"
+    },
+    {
+      "job": "ac31aafd6913d38924e9dcff",
+      "attempt": 1,
+      "batch": 37,
+      "started": "2026-11-28T13:18:00+00:00",
+      "ended": "2026-11-28T13:18:04+00:00",
+      "pid": 4064206,
+      "status": "rejected"
+    },
+    {
+      "job": "c19699e6e63e8315c71646ed",
+      "attempt": 1,
+      "batch": 37,
+      "started": "2026-11-28T13:18:04+00:00",
+      "ended": "2026-11-28T13:18:09+00:00",
+      "pid": 4064265,
+      "status": "rejected"
+    },
+    {
+      "job": "26f4b5c28e0effd4d5313bb6",
+      "attempt": 1,
+      "batch": 37,
+      "started": "2026-11-28T13:18:09+00:00",
+      "ended": "2026-11-28T13:18:13+00:00",
+      "pid": 4064341,
+      "status": "rejected"
+    },
+    {
+      "job": "829c5c470de67938380328d4",
+      "attempt": 1,
+      "batch": 38,
+      "started": "2026-11-28T13:18:14+00:00",
+      "ended": "2026-11-28T13:18:18+00:00",
+      "pid": 4064419,
+      "status": "rejected"
+    },
+    {
+      "job": "be8931b454e13f928c4fde3f",
+      "attempt": 1,
+      "batch": 38,
+      "started": "2026-11-28T13:18:18+00:00",
+      "ended": "2026-11-28T13:18:23+00:00",
+      "pid": 4064508,
+      "status": "rejected"
+    },
+    {
+      "job": "76044dff855aea36b9bac013",
+      "attempt": 1,
+      "batch": 38,
+      "started": "2026-11-28T13:18:23+00:00",
+      "ended": "2026-11-28T13:18:27+00:00",
+      "pid": 4064576,
+      "status": "rejected"
+    },
+    {
+      "job": "9f4bf0a6075113f4b907b9a0",
+      "attempt": 1,
+      "batch": 38,
+      "started": "2026-11-28T13:18:27+00:00",
+      "ended": "2026-11-28T13:18:32+00:00",
+      "pid": 4064651,
+      "status": "rejected"
+    },
+    {
+      "job": "fb116422cad9e79a4f8b854b",
+      "attempt": 1,
+      "batch": 38,
+      "started": "2026-11-28T13:18:32+00:00",
+      "ended": "2026-11-28T13:18:37+00:00",
+      "pid": 4064729,
+      "status": "rejected"
+    },
+    {
+      "job": "89ae801d1c62f0e8e99f8804",
+      "attempt": 1,
+      "batch": 38,
+      "started": "2026-11-28T13:18:37+00:00",
+      "ended": "2026-11-28T13:18:41+00:00",
+      "pid": 4064807,
+      "status": "rejected"
+    },
+    {
+      "job": "ec54a803e3658b287f44cbba",
+      "attempt": 1,
+      "batch": 38,
+      "started": "2026-11-28T13:18:41+00:00",
+      "ended": "2026-11-28T13:18:45+00:00",
+      "pid": 4064873,
+      "status": "rejected"
+    },
+    {
+      "job": "6a55527951403ef13ec1400e",
+      "attempt": 1,
+      "batch": 38,
+      "started": "2026-11-28T13:18:45+00:00",
+      "ended": "2026-11-28T13:18:50+00:00",
+      "pid": 4064941,
+      "status": "rejected"
+    }
+  ],
+  "intake_events": [
+    {
+      "id": 15,
+      "utc": "2026-11-28T13:16:24+00:00",
+      "tranche": 17,
+      "before_count": 0,
+      "added": 8,
+      "after_count": 8,
+      "aliases": [
+        "G111-01-LF",
+        "G111-02-LF",
+        "G112-01-LF",
+        "G112-02-LF",
+        "G113-01-LF",
+        "G113-02-LF",
+        "G114-01-LF",
+        "G114-02-LF"
+      ]
+    },
+    {
+      "id": 16,
+      "utc": "2026-11-28T13:16:24+00:00",
+      "tranche": 18,
+      "before_count": 8,
+      "added": 8,
+      "after_count": 16,
+      "aliases": [
+        "G111-03-LF",
+        "G111-04-LF",
+        "G112-03-LF",
+        "G112-04-LF",
+        "G113-03-LF",
+        "G113-04-LF",
+        "G114-03-LF",
+        "G114-04-LF"
+      ]
+    },
+    {
+      "id": 17,
+      "utc": "2026-11-28T13:17:07+00:00",
+      "tranche": 19,
+      "before_count": 7,
+      "added": 8,
+      "after_count": 15,
+      "aliases": [
+        "G115-01-LF",
+        "G115-02-LF",
+        "G116-01-LF",
+        "G116-02-LF",
+        "G117-01-LF",
+        "G117-02-LF",
+        "G118-01-LF",
+        "G118-02-LF"
+      ]
+    },
+    {
+      "id": 18,
+      "utc": "2026-11-28T13:17:07+00:00",
+      "tranche": 20,
+      "before_count": 15,
+      "added": 8,
+      "after_count": 23,
+      "aliases": [
+        "G115-03-LF",
+        "G115-04-LF",
+        "G116-03-LF",
+        "G116-04-LF",
+        "G117-03-LF",
+        "G117-04-LF",
+        "G118-03-LF",
+        "G118-04-LF"
+      ]
+    }
+  ],
+  "tranche_reviews": [
+    {
+      "tranche": 17,
+      "utc": "2026-11-28T13:16:58+00:00",
+      "review": "Conservare gli scarti, confrontare gli anni negativi con i controlli appaiati e proseguire con il prossimo lotto misto."
+    },
+    {
+      "tranche": 18,
+      "utc": "2026-11-28T13:17:37+00:00",
+      "review": "Conservare gli scarti, confrontare gli anni negativi con i controlli appaiati e proseguire con il prossimo lotto misto."
+    },
+    {
+      "tranche": 19,
+      "utc": "2026-11-28T13:18:13+00:00",
+      "review": "Conservare gli scarti, confrontare gli anni negativi con i controlli appaiati e proseguire con il prossimo lotto misto."
+    },
+    {
+      "tranche": 20,
+      "utc": "2026-11-28T13:18:50+00:00",
+      "review": "Conservare gli scarti, confrontare gli anni negativi con i controlli appaiati e proseguire con il prossimo lotto misto."
+    }
+  ],
+  "accounts": {
+    "cc0e5f3ffec7bc72d8474717": {
+      "base-500": {
+        "difference": -38840.36794287678,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -7738.026071438395,
+        "max_account_error_usd": 7.275957614183426e-12,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -76435.61805347938,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -12770.945888794504,
+        "max_account_error_usd": 3.319655661471188e-11,
+        "wins": [
+          2012,
+          2013,
+          2021
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -102951.46800000002,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -13518.60300000005,
+        "max_account_error_usd": 1.1823431123048067e-11,
+        "wins": [
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      }
+    },
+    "b81a658e4068a6bd6dacb8bf": {
+      "base-500": {
+        "difference": -37656.214948698616,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -7787.005438013766,
+        "max_account_error_usd": 5.4569682106375694e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -75640.83085493156,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -11640.14181649315,
+        "max_account_error_usd": 1.0913936421275139e-11,
+        "wins": [
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -102576.28300000014,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -12293.307000000048,
+        "max_account_error_usd": 3.637978807091713e-12,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      }
+    },
+    "449c160f144ba49ef33102b2": {
+      "base-500": {
+        "difference": -42756.32941773966,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2018
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -9079.949352739763,
+        "max_account_error_usd": 7.275957614183426e-12,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -84549.14679465757,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2012,
+          2013,
+          2015,
+          2018
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -13279.003423369875,
+        "max_account_error_usd": 2.3646862246096134e-11,
+        "wins": [
+          2012,
+          2013,
+          2015,
+          2018
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -117958.96100000016,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -16376.046999999993,
+        "max_account_error_usd": 3.8198777474462986e-11,
+        "wins": [
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      }
+    },
+    "646047a2ce7b784de5266c99": {
+      "base-500": {
+        "difference": -42145.536758424685,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -9765.636387808276,
+        "max_account_error_usd": 2.2794210963184014e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -90233.3587059452,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -16318.91529997261,
+        "max_account_error_usd": 3.637978807091713e-12,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -131303.49099999998,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -20156.33100000002,
+        "max_account_error_usd": 1.2050804798491299e-11,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      }
+    },
+    "bb5e4726263218db8f1d3fb5": {
+      "base-500": {
+        "difference": 19330.97562335618,
+        "max_account_error_usd": 1.0040821507573128e-09,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": 366.6379570547833,
+        "max_account_error_usd": 2.000888343900442e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -11942.803077506862,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -3284.9477180547874,
+        "max_account_error_usd": 4.001776687800884e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -39602.68199999997,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -3604.4989999999743,
+        "max_account_error_usd": 1.5643308870494366e-10,
+        "wins": [
+          2011,
+          2013,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      }
+    },
+    "377718044cd978f67c7de800": {
+      "base-500": {
+        "difference": 2337.4731055479497,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -3042.691222054811,
+        "max_account_error_usd": 5.820766091346741e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -33528.29603394517,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -7523.342029479456,
+        "max_account_error_usd": 4.3655745685100555e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -65742.42599999998,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -8351.643999999993,
+        "max_account_error_usd": 4.3655745685100555e-11,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      }
+    },
+    "5d2c3bfa1b712f00b666d320": {
+      "base-500": {
+        "difference": 5311.093161780824,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -4069.2848932191773,
+        "max_account_error_usd": 9.731593308970332e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -7113.578367342445,
+        "max_account_error_usd": 2.1245796233415604e-09,
+        "wins": [
+          2013,
+          2015,
+          2017,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -4562.94933386302,
+        "max_account_error_usd": 1.0186340659856796e-10,
+        "wins": [
+          2013,
+          2015,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -7449.047999999719,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -636.6749999998829,
+        "max_account_error_usd": 2.9103830456733704e-11,
+        "wins": [
+          2013,
+          2015,
+          2017,
+          2022
+        ],
+        "passed": false
+      }
+    },
+    "b9a6bf1580a4d0de5409430c": {
+      "base-500": {
+        "difference": 17727.83886417802,
+        "max_account_error_usd": 7.421476766467094e-10,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -3393.626271780835,
+        "max_account_error_usd": 6.639311322942376e-11,
+        "wins": [
+          2011,
+          2013,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": 16770.143147671217,
+        "max_account_error_usd": 2.153683453798294e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024,
+          2025
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -1268.167007452048,
+        "max_account_error_usd": 3.2741809263825417e-11,
+        "wins": [
+          2013,
+          2015,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": 21808.151000000013,
+        "max_account_error_usd": 1.979060471057892e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024,
+          2025
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": 2650.0840000000644,
+        "max_account_error_usd": 5.093170329928398e-11,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024
+        ],
+        "passed": false
+      }
+    },
+    "6184ee1db76a70a057f4714c": {
+      "base-500": {
+        "difference": -35757.9139763015,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -8384.861963082229,
+        "max_account_error_usd": 5.547917680814862e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -70782.60894668495,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -12766.588712630131,
+        "max_account_error_usd": 1.4097167877480388e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -96404.60899999994,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -12978.306999999979,
+        "max_account_error_usd": 9.094947017729282e-12,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      }
+    },
+    "529843390ef7deedaec2b12e": {
+      "base-500": {
+        "difference": -34981.38481458917,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015,
+          2018,
+          2020,
+          2021
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -6898.953299863037,
+        "max_account_error_usd": 3.54702933691442e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -72084.37435167123,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -11406.458104739711,
+        "max_account_error_usd": 3.183231456205249e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -98647.305,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -12247.481000000007,
+        "max_account_error_usd": 7.275957614183426e-12,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      }
+    },
+    "4a8fc32272d85a9e3cf9720c": {
+      "base-500": {
+        "difference": -52960.00079671224,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2012,
+          2013,
+          2015,
+          2016
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -9829.214481301395,
+        "max_account_error_usd": 7.275957614183426e-12,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -93289.40273054795,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -14924.484983589062,
+        "max_account_error_usd": 5.820766091346741e-11,
+        "wins": [
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -125812.56799999985,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -17460.80099999995,
+        "max_account_error_usd": 7.003109203651547e-11,
+        "wins": [
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      }
+    },
+    "6bc4f797806febcf871f6147": {
+      "base-500": {
+        "difference": -44718.79338739731,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -9096.91156623289,
+        "max_account_error_usd": 1.745092959026806e-11,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -95240.84015454807,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -15482.918896547953,
+        "max_account_error_usd": 2.000888343900442e-11,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -138112.88100000008,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -18741.74499999998,
+        "max_account_error_usd": 2.8194335754960775e-11,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      }
+    },
+    "1167ba7934d25b43683516ec": {
+      "base-500": {
+        "difference": 10390.288943630061,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2013,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -3691.033873082224,
+        "max_account_error_usd": 1.6370904631912708e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -17858.29395701387,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2018
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -6761.472621616456,
+        "max_account_error_usd": 2.3646862246096134e-11,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -43832.84000000011,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2018
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -7640.342000000008,
+        "max_account_error_usd": 1.1459633242338896e-10,
+        "wins": [
+          2013,
+          2015,
+          2018
+        ],
+        "passed": false
+      }
+    },
+    "59ad238191c287cf4f2bdec0": {
+      "base-500": {
+        "difference": -478.53364657540806,
+        "max_account_error_usd": 6.548361852765083e-10,
+        "wins": [
+          2011,
+          2013,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -5152.177236849349,
+        "max_account_error_usd": 3.2741809263825417e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -32622.127062959014,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -8727.830268000009,
+        "max_account_error_usd": 1.0913936421275139e-11,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -62621.85100000005,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2018
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -11060.225000000013,
+        "max_account_error_usd": 1.4551915228366852e-11,
+        "wins": [
+          2013,
+          2015,
+          2018
+        ],
+        "passed": false
+      }
+    },
+    "730a6ba05c48bde10223a847": {
+      "base-500": {
+        "difference": 10391.151907260151,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2017,
+          2021,
+          2023,
+          2025
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -1701.3271102739782,
+        "max_account_error_usd": 1.064108801074326e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": 2959.4183610136097,
+        "max_account_error_usd": 1.949956640601158e-09,
+        "wins": [
+          2011,
+          2013,
+          2015,
+          2017,
+          2023,
+          2025
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -1693.5640015616773,
+        "max_account_error_usd": 6.548361852765083e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2021,
+          2023
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": 3380.3180000000866,
+        "max_account_error_usd": 2.9685907065868378e-09,
+        "wins": [
+          2011,
+          2013,
+          2015,
+          2017,
+          2023,
+          2025
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": 2072.827999999976,
+        "max_account_error_usd": 5.4569682106375694e-11,
+        "wins": [
+          2011,
+          2013,
+          2015,
+          2017,
+          2023
+        ],
+        "passed": false
+      }
+    },
+    "3ec022b0e5b6cef0657dbd93": {
+      "base-500": {
+        "difference": 28070.199126232823,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2022,
+          2023,
+          2024
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -42.62893034246008,
+        "max_account_error_usd": 9.458744898438454e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": 33703.37032008218,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2019,
+          2022,
+          2023,
+          2025
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": 425.49187199999506,
+        "max_account_error_usd": 1.0550138540565968e-10,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": 40748.898999999976,
+        "max_account_error_usd": 1.8044374883174896e-09,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2019,
+          2022,
+          2023,
+          2024
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": 7288.528000000009,
+        "max_account_error_usd": 2.3646862246096134e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2019,
+          2022,
+          2023
+        ],
+        "passed": false
+      }
+    },
+    "0d341c0c7fe2423dbe4ace33": {
+      "base-500": {
+        "difference": -34082.55522520575,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -8165.352745342534,
+        "max_account_error_usd": 1.8189894035458565e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -68306.39047098634,
+        "max_account_error_usd": 1.520675141364336e-09,
+        "wins": [
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -12486.14483221919,
+        "max_account_error_usd": 3.637978807091713e-11,
+        "wins": [
+          2012,
+          2013,
+          2021
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -93726.61000000002,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -13347.948000000095,
+        "max_account_error_usd": 1.4551915228366852e-11,
+        "wins": [
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      }
+    },
+    "f50c565c756e214a9cced63f": {
+      "base-500": {
+        "difference": -32293.232939588954,
+        "max_account_error_usd": 7.021299097687006e-10,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -7986.371041164442,
+        "max_account_error_usd": 2.091837814077735e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -68317.8963465755,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -11696.090355479417,
+        "max_account_error_usd": 7.457856554538012e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -94239.68900000007,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -12050.655000000104,
+        "max_account_error_usd": 7.275957614183426e-12,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      }
+    },
+    "9b7ef80379165df2b92e6938": {
+      "base-500": {
+        "difference": -37105.58684630148,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2025
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -9068.867187876787,
+        "max_account_error_usd": 4.9396930990042165e-11,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -76051.99732084971,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2012,
+          2013,
+          2015,
+          2018
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -13328.61004446578,
+        "max_account_error_usd": 2.546585164964199e-11,
+        "wins": [
+          2012,
+          2013,
+          2015,
+          2018
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -108499.30599999995,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -16258.796999999997,
+        "max_account_error_usd": 5.3660187404602766e-11,
+        "wins": [
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      }
+    },
+    "ac31aafd6913d38924e9dcff": {
+      "base-500": {
+        "difference": -36310.80754643824,
+        "max_account_error_usd": 5.493347998708487e-10,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -9705.76994739732,
+        "max_account_error_usd": 2.802380549837835e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -81878.97104161675,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -16305.033000520569,
+        "max_account_error_usd": 9.663381206337363e-12,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -120107.19,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -18602.690000000024,
+        "max_account_error_usd": 1.1823431123048067e-11,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      }
+    },
+    "7a09beba098084213ba058fb": {
+      "base-500": {
+        "difference": 20385.936820136965,
+        "max_account_error_usd": 6.548361852765083e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -371.0298185616739,
+        "max_account_error_usd": 6.184563972055912e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -8946.783856548049,
+        "max_account_error_usd": 1.8480932340025902e-09,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -3145.516742575357,
+        "max_account_error_usd": 9.822542779147625e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -34201.07699999993,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -2299.5199999999822,
+        "max_account_error_usd": 1.0913936421275139e-10,
+        "wins": [
+          2011,
+          2013,
+          2015,
+          2016,
+          2022
+        ],
+        "passed": false
+      }
+    },
+    "c19699e6e63e8315c71646ed": {
+      "base-500": {
+        "difference": 3399.8886430136627,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -2943.0130967123696,
+        "max_account_error_usd": 2.000888343900442e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -28587.202405698743,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -6828.603837342474,
+        "max_account_error_usd": 1.0913936421275139e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -56952.216999999975,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -8272.063000000016,
+        "max_account_error_usd": 7.09405867382884e-11,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      }
+    },
+    "544111205295c8b501888a0a": {
+      "base-500": {
+        "difference": 5582.359311643726,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -4442.2569949315275,
+        "max_account_error_usd": 4.638422979041934e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -6883.90004383566,
+        "max_account_error_usd": 2.6921043172478676e-09,
+        "wins": [
+          2013,
+          2015,
+          2017,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -4777.018985232873,
+        "max_account_error_usd": 1.6189005691558123e-10,
+        "wins": [
+          2013,
+          2015,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -6955.625000000116,
+        "max_account_error_usd": 3.055902197957039e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -970.0419999998558,
+        "max_account_error_usd": 7.275957614183426e-12,
+        "wins": [
+          2013,
+          2015,
+          2017,
+          2022
+        ],
+        "passed": false
+      }
+    },
+    "26f4b5c28e0effd4d5313bb6": {
+      "base-500": {
+        "difference": 15403.417865547788,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024,
+          2025
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -3350.955989794553,
+        "max_account_error_usd": 5.820766091346741e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": 14865.932125369814,
+        "max_account_error_usd": 2.1973391994833946e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024,
+          2025
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -2000.3097645753369,
+        "max_account_error_usd": 4.001776687800884e-11,
+        "wins": [
+          2013,
+          2015,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": 19349.38400000008,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": 2650.0840000000644,
+        "max_account_error_usd": 5.093170329928398e-11,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024
+        ],
+        "passed": false
+      }
+    },
+    "829c5c470de67938380328d4": {
+      "base-500": {
+        "difference": -29735.395742945315,
+        "max_account_error_usd": 4.765752237290144e-10,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -6996.9506633561905,
+        "max_account_error_usd": 3.637978807091713e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -60417.30508991811,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -11568.398879424662,
+        "max_account_error_usd": 4.18367562815547e-11,
+        "wins": [
+          2012,
+          2013,
+          2021
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -81910.5360000002,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -10834.268000000076,
+        "max_account_error_usd": 8.185452315956354e-11,
+        "wins": [
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      }
+    },
+    "fb116422cad9e79a4f8b854b": {
+      "base-500": {
+        "difference": -28912.94843876714,
+        "max_account_error_usd": 5.347828846424818e-10,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020,
+          2021
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -7193.851996164432,
+        "max_account_error_usd": 4.547473508864641e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -58710.82426394572,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -9712.405094438393,
+        "max_account_error_usd": 1.0913936421275139e-10,
+        "wins": [
+          2011,
+          2012,
+          2013
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -81613.0290000001,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -10133.676000000047,
+        "max_account_error_usd": 2.3646862246096134e-11,
+        "wins": [
+          2011,
+          2012,
+          2013,
+          2020
+        ],
+        "passed": false
+      }
+    },
+    "be8931b454e13f928c4fde3f": {
+      "base-500": {
+        "difference": -33763.29209089061,
+        "max_account_error_usd": 4.511093720793724e-10,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2018
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -7792.336503219205,
+        "max_account_error_usd": 3.637978807091713e-11,
+        "wins": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -68456.19046147945,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2012,
+          2013,
+          2015,
+          2018
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -12205.892661561647,
+        "max_account_error_usd": 4.547473508864641e-11,
+        "wins": [
+          2012,
+          2013,
+          2015,
+          2018
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -94647.68500000006,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -13207.888000000046,
+        "max_account_error_usd": 3.8198777474462986e-11,
+        "wins": [
+          2012,
+          2013,
+          2015
+        ],
+        "passed": false
+      }
+    },
+    "89ae801d1c62f0e8e99f8804": {
+      "base-500": {
+        "difference": -30504.61417369856,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -9105.354237876736,
+        "max_account_error_usd": 1.6370904631912708e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -72138.29369676721,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -13955.48041547945,
+        "max_account_error_usd": 2.2737367544323206e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -106824.82499999998,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -17077.741,
+        "max_account_error_usd": 9.094947017729282e-12,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021
+        ],
+        "passed": false
+      }
+    },
+    "76044dff855aea36b9bac013": {
+      "base-500": {
+        "difference": 16405.95998315062,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -1268.0927320547744,
+        "max_account_error_usd": 9.822542779147625e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -6949.498371068388,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -2701.8009839725746,
+        "max_account_error_usd": 1.0186340659856796e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -28256.045999999944,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2016,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -2411.615000000016,
+        "max_account_error_usd": 1.5643308870494366e-10,
+        "wins": [
+          2011,
+          2013,
+          2015,
+          2016,
+          2018,
+          2022
+        ],
+        "passed": false
+      }
+    },
+    "ec54a803e3658b287f44cbba": {
+      "base-500": {
+        "difference": 4763.082933904399,
+        "max_account_error_usd": 4.43833414465189e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -3282.632928013678,
+        "max_account_error_usd": 2.000888343900442e-10,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -24340.51799142454,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -6822.9039491780895,
+        "max_account_error_usd": 4.001776687800884e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -47682.9059999999,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -7215.0570000000225,
+        "max_account_error_usd": 5.820766091346741e-11,
+        "wins": [
+          2013,
+          2015,
+          2018,
+          2022
+        ],
+        "passed": false
+      }
+    },
+    "9f4bf0a6075113f4b907b9a0": {
+      "base-500": {
+        "difference": 6623.425160068582,
+        "max_account_error_usd": 4.2928149923682213e-10,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -5443.55812102741,
+        "max_account_error_usd": 2.4556356947869062e-11,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": -4671.002164410893,
+        "max_account_error_usd": 1.0913936421275139e-09,
+        "wins": [
+          2013,
+          2015,
+          2017,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -4065.8243326027477,
+        "max_account_error_usd": 2.1464074961841106e-10,
+        "wins": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": -5826.051000000036,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": -516.2590000000528,
+        "max_account_error_usd": 1.3096723705530167e-10,
+        "wins": [
+          2013,
+          2015,
+          2017,
+          2022
+        ],
+        "passed": false
+      }
+    },
+    "6a55527951403ef13ec1400e": {
+      "base-500": {
+        "difference": 13756.256755205482,
+        "max_account_error_usd": 7.8580342233181e-10,
+        "wins": [
+          2011,
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024
+        ],
+        "passed": false
+      },
+      "base-0": {
+        "difference": -4012.1699363698954,
+        "max_account_error_usd": 1.8189894035458565e-11,
+        "wins": [
+          2011,
+          2013,
+          2014,
+          2015,
+          2018,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "adverse-500": {
+        "difference": 11227.557817205496,
+        "max_account_error_usd": 1.1496013030409813e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024
+        ],
+        "passed": false
+      },
+      "adverse-0": {
+        "difference": -1169.269332383552,
+        "max_account_error_usd": 1.2732925824820995e-11,
+        "wins": [
+          2013,
+          2015,
+          2021,
+          2022
+        ],
+        "passed": false
+      },
+      "neutral-500": {
+        "difference": 17617.620999999985,
+        "max_account_error_usd": 1.6589183360338211e-09,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024
+        ],
+        "passed": false
+      },
+      "neutral-0": {
+        "difference": 1987.5629999999837,
+        "max_account_error_usd": 2.546585164964199e-11,
+        "wins": [
+          2013,
+          2015,
+          2016,
+          2017,
+          2021,
+          2022,
+          2024
+        ],
+        "passed": false
+      }
+    }
+  }
+}

@@ -3,6 +3,7 @@ from collections import defaultdict
 import hashlib
 import json
 from pathlib import Path
+import re
 import sqlite3
 
 import numpy as np
@@ -61,6 +62,9 @@ def screen(root,configs,builder):
     latest=folder/'ordini-cumulativi.json'
     old=json.loads((latest if latest.exists() else folder/'baseline-ordini.json').read_text())
     for prereg in sorted(folder.glob('prereg-*.json')):
+        # Named previews do not reserve their own calendars before registration.
+        if not re.fullmatch(r'prereg-[0-9a-f]{16}',prereg.stem):
+            continue
         doc=json.loads(prereg.read_text())
         for cfg in doc['configs']:
             old.setdefault(cfg['id'],doc['screen'][cfg['id']])

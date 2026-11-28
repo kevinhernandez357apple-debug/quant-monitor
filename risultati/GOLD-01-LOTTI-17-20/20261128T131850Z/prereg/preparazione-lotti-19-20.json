@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-28T13:17:03+00:00",
+  "stock": 8,
+  "selection": {
+    "rule": "Due nuclei fissi per gli otto genitori del lotto 17, inclusi tutti gli scarti.",
+    "review": 17
+  },
+  "accepted": [
+    "G115-01-LF",
+    "G115-02-LF",
+    "G116-01-LF",
+    "G116-02-LF",
+    "G117-01-LF",
+    "G117-02-LF",
+    "G118-01-LF",
+    "G118-02-LF",
+    "G115-03-LF",
+    "G115-04-LF",
+    "G116-03-LF",
+    "G116-04-LF",
+    "G117-03-LF",
+    "G117-04-LF",
+    "G118-03-LF",
+    "G118-04-LF"
+  ]
+}

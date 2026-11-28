@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-28T13:16:08+00:00",
+  "stock": 0,
+  "selection": {
+    "rule": "Quattro meccanismi H/F/B/E definiti dopo il primo ciclo di conferme.",
+    "review": 13
+  },
+  "accepted": [
+    "G111-01-LF",
+    "G111-02-LF",
+    "G111-03-LF",
+    "G111-04-LF",
+    "G112-01-LF",
+    "G112-02-LF",
+    "G112-03-LF",
+    "G112-04-LF",
+    "G113-01-LF",
+    "G113-02-LF",
+    "G113-03-LF",
+    "G113-04-LF",
+    "G114-01-LF",
+    "G114-02-LF",
+    "G114-03-LF",
+    "G114-04-LF"
+  ]
+}

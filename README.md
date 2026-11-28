@@ -1,5 +1,7 @@
 # Quant Monitor
 
+**Ultimo checkpoint verificato, 28 novembre 2026 alle 13:18:50 UTC.** L’appendice porta il totale a **283 configurazioni e 1.698 confronti**. Nel caso base con versamenti, 66 terminano sopra il PAC e 217 sotto. Nessuna supera il PAC in tutti i 15 anni con drawdown giornaliero entro il 35%. I dati coprono uno storico già osservato. [Passaggio di consegne Astra Pro](CONSEGNE-ASTRA.md) · [Esiti aggiuntivi, registri e inferenza dei 283](risultati/GOLD-01-LOTTI-17-20/README.md) · [Lotti 21–22 preregistrati](risultati/GOLD-01-CONTROLLI-21-22/README.md)
+
 <!-- gold-astra:inizio -->
 **[Consegne tecniche a ChatGPT / Astra Pro](CONSEGNE-ASTRA.md)**
 
