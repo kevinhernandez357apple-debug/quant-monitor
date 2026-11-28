@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-28T18:02:40.167478+00:00",
+  "protocol": {
+    "local_clock": "17:30 Europe/Berlin; 14:00 on last Xetra day of December, diagnostic clock (no actual auction timestamps)",
+    "rate": "latest HistData fixed UTC-5 EURUSD bid/ask at/before clock. Maximum 60s old, range .6–1.8. Exclude dates without accepted ticks from execution, carry last mark. Whole VT and Xetra units. Mark at mid, buy EUR at ask, sell at bid, add frozen tariffs. Original rotation signals kept fixed to isolate execution. Two windows x four profiles.",
+    "hypothesis": "After first daily-FX check, isolate time-of-day and spread of currency conversion."
+  }
+}

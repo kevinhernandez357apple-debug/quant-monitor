@@ -1,0 +1,1089 @@
+[
+  {
+    "name": "Bear 2h",
+    "pine": "6",
+    "tipo": "indicatore",
+    "famiglia": "regime BTC, ADX e persistenza su più timeframe",
+    "mercato": "BTC / 2H nel nome; regime HTF",
+    "ordini": [],
+    "blocchi": [
+      "la copia termina dentro la chiamata HTF con parentesi aperta",
+      "nessuna gestione di portafoglio automatica",
+      "allineamento e conferma esplicita della barra superiore da verificare su aggiornamenti live"
+    ],
+    "indicatori": [
+      "dmi",
+      "ema",
+      "sma"
+    ],
+    "revisione_visibile": "10-20 giu, 17:54",
+    "sha256": "c10aff30daae03a767b1a95b67b7be4c4acfe5e02a8c4abacdcf9fc5bcd0bb20",
+    "n_inputs": 8,
+    "input_senza_riferimenti": 5,
+    "versione_piu_simile": "Bull 1h",
+    "righe_aggiunte": 51,
+    "righe_rimosse": 772,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "escluso: copia incompleta"
+  },
+  {
+    "name": "Bull 1h",
+    "pine": "6",
+    "tipo": "strategia",
+    "famiglia": "BTC long con filtro di regime, gestione e uscite multiple",
+    "mercato": "BTC / 1H",
+    "ordini": [
+      "close",
+      "entry",
+      "exit"
+    ],
+    "blocchi": [
+      "allineamento e conferma esplicita della barra superiore da verificare su aggiornamenti live",
+      "ordini alla chiusura, barra superiore corrente utilizzata; data filtro 2021–2030. Per promuoverlo serve parità realtime della conferma 4H su BTC 1H"
+    ],
+    "indicatori": [
+      "atr",
+      "dmi",
+      "ema",
+      "lowest",
+      "rsi",
+      "sma"
+    ],
+    "revisione_visibile": "17-10 mag, 14:03",
+    "sha256": "9887d9bd2676eacb33f32ab570632ef5a9e3b8c0355697522699ce858235f3c0",
+    "n_inputs": 37,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Bear 2h",
+    "righe_aggiunte": 777,
+    "righe_rimosse": 56,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "chiusura barra abilitata",
+    "dimensionamento": "sorgente definisce quantità/tipo esplicito",
+    "stop_obiettivi": "chiamata/e di uscita condizionata; stop/limit/trailing ed eventuale quantità riportati nell’archivio privato",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "esclusa dalla promozione: data di conferma HTF live da provare"
+  },
+  {
+    "name": "Improved TeamUnderground Strategy with Signals",
+    "pine": "5",
+    "tipo": "indicatore",
+    "famiglia": "etichette trend, RSI e volume",
+    "mercato": "BTC nel titolo/nome, timeframe libero",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica"
+    ],
+    "indicatori": [
+      "ema",
+      "rsi",
+      "sma"
+    ],
+    "revisione_visibile": "53 - 3 dic 2024, 00:34",
+    "sha256": "3bdb9ded25f00017678001a1cfd9928f41f54128278ed9cfd3a9c7f8894e05f4",
+    "n_inputs": 7,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Best so far 4.1 Strategy",
+    "righe_aggiunte": 1,
+    "righe_rimosse": 3,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: indicatore senza politica di portafoglio"
+  },
+  {
+    "name": "ETH Swing 1D - Trend + Pullback (Long Only)",
+    "pine": "5",
+    "tipo": "strategia",
+    "famiglia": "ETH daily, ritracciamento in trend",
+    "mercato": "ETH / 1D",
+    "ordini": [
+      "close",
+      "entry",
+      "exit"
+    ],
+    "blocchi": [
+      "il marker SELL non equivale a ogni uscita",
+      "due chiamate di uscita competono per la stessa quantità"
+    ],
+    "indicatori": [
+      "atr",
+      "crossover",
+      "crossunder",
+      "ema",
+      "lowest",
+      "rsi"
+    ],
+    "revisione_visibile": "1-27 dic 2025, 15:05",
+    "sha256": "7efbedb586e632161b53d4bfd5044ca77a3827b477b999aa914652f1fdbcebca",
+    "n_inputs": 9,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "GOD STRATEGY 7.1",
+    "righe_aggiunte": 65,
+    "righe_rimosse": 58,
+    "duplicato_identico": null,
+    "provenienza": "firma nel sorgente; titolarità intellettuale non verificata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "chiamata/e di uscita condizionata; stop/limit/trailing ed eventuale quantità riportati nell’archivio privato",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "parità e backtest eseguiti"
+  },
+  {
+    "name": "Best so far 4.1 Strategy",
+    "pine": "5",
+    "tipo": "indicatore",
+    "famiglia": "etichette trend, RSI e volume",
+    "mercato": "BTC nel titolo/nome, timeframe libero",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica"
+    ],
+    "indicatori": [
+      "ema",
+      "rsi",
+      "sma"
+    ],
+    "revisione_visibile": "14-3 dic 2024, 00:57",
+    "sha256": "de66b4eda036cbe73b8dbeb36d7bacc4e4db0794b8fe09f601c5bb9da4af2027",
+    "n_inputs": 7,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Improved TeamUnderground Strategy with Signals",
+    "righe_aggiunte": 3,
+    "righe_rimosse": 1,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: indicatore senza politica di portafoglio"
+  },
+  {
+    "name": "Study 1.35",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "incrocio medie semplici",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [
+      "close",
+      "entry"
+    ],
+    "blocchi": [],
+    "indicatori": [
+      "SMA",
+      "crossover",
+      "crossunder",
+      "sma"
+    ],
+    "revisione_visibile": "14 - 23 nov 2024, 22:50",
+    "sha256": "8ac5059011f7e643efa0d0ca4041c9de114e468d87044bba38eed26fd847ec32",
+    "n_inputs": 2,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "test 1",
+    "righe_aggiunte": 19,
+    "righe_rimosse": 12,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: famiglia trend/oscillatori già coperta o costi short/intraday da verificare"
+  },
+  {
+    "name": "test 1",
+    "pine": "4",
+    "tipo": "indicatore",
+    "famiglia": "visualizzazione di medie",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica"
+    ],
+    "indicatori": [
+      "sma"
+    ],
+    "revisione_visibile": "12-5 lug 2024, 10:00",
+    "sha256": "abaf1b3e5c71ecc9ccac32480f002cdd889b620320cb25c7c3cff374485044ef",
+    "n_inputs": 0,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Study 1.35",
+    "righe_aggiunte": 12,
+    "righe_rimosse": 19,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: indicatore senza politica di portafoglio"
+  },
+  {
+    "name": "FULL GOD 7.2",
+    "pine": "5",
+    "tipo": "indicatore",
+    "famiglia": "confluenza trend, oscillatori e volume",
+    "mercato": "BTC nel titolo/nome, timeframe libero",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica",
+      "allineamento e conferma esplicita della barra superiore da verificare su aggiornamenti live"
+    ],
+    "indicatori": [
+      "atr",
+      "crossover",
+      "crossunder",
+      "ema",
+      "macd",
+      "rsi",
+      "sma",
+      "stoch",
+      "vwap"
+    ],
+    "revisione_visibile": "22-5 lug 2024, 09:53",
+    "sha256": "f94a8ca70feec00310b0e8da8d3403d39471ff1303074f1e3e783501b62992b5",
+    "n_inputs": 3,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Study 2.83",
+    "righe_aggiunte": 61,
+    "righe_rimosse": 37,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: indicatore senza politica di portafoglio"
+  },
+  {
+    "name": "Best so far 4.1 Study",
+    "pine": "4",
+    "tipo": "indicatore",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica",
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "14 - 16 apr 2024, 23:40",
+    "sha256": "715fd598ada6de1a80844f9b6a9cf49c5d256fb4e6011c735e35baceae4890fc",
+    "n_inputs": 6,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Study 6.0",
+    "righe_aggiunte": 9,
+    "righe_rimosse": 8,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "TeamUndergroundIndicator",
+    "pine": "5",
+    "tipo": "indicatore",
+    "famiglia": "bande di prezzo ricavate da livelli RSI con smoothing EMA",
+    "mercato": "grafico corrente; risoluzione interna fissata a 420 minuti",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica"
+    ],
+    "indicatori": [
+      "ema"
+    ],
+    "revisione_visibile": "2-16 apr 2024, 23:36",
+    "sha256": "f36633c232c633c67f6aa07189dc9f9b15ca36744df23f463140d11f95cc757c",
+    "n_inputs": 3,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "FULL GOD 7.2",
+    "righe_aggiunte": 12,
+    "righe_rimosse": 70,
+    "duplicato_identico": null,
+    "provenienza": "intestazione Opensource indicator; autore originario e licenza specifica non dichiarati",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: indicatore senza politica di portafoglio"
+  },
+  {
+    "name": "test shorts",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "rientro da ipercomprato short SOL",
+    "mercato": "SOL/USDT, timeframe libero",
+    "ordini": [
+      "close",
+      "entry"
+    ],
+    "blocchi": [],
+    "indicatori": [
+      "rsi",
+      "sma"
+    ],
+    "revisione_visibile": "66 - 26 dic 2023, 15:44",
+    "sha256": "650665eb21dc63e500a2eb808fdad6e2379f90129e1cdcc2df9a23127d16a33a",
+    "n_inputs": 0,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Study 1.35",
+    "righe_aggiunte": 27,
+    "righe_rimosse": 18,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: famiglia trend/oscillatori già coperta o costi short/intraday da verificare"
+  },
+  {
+    "name": "test gartley",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "variante scalping con ipotesi armonica incompleta",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [],
+    "blocchi": [
+      "nessun ordine e identificatore finale incompleto",
+      "dichiarazione strategy senza ordini"
+    ],
+    "indicatori": [
+      "ema",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "1-8 dic 2023, 00:24",
+    "sha256": "f60ab6a688c0335ff031f06239bff0f991925b83461e96397b1387877af2791a",
+    "n_inputs": 17,
+    "input_senza_riferimenti": 5,
+    "versione_piu_simile": "Ξ HALF GOD",
+    "righe_aggiunte": 17,
+    "righe_rimosse": 38,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "escluso: copia incompleta"
+  },
+  {
+    "name": "test alfa",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "BTC nel titolo/nome, timeframe libero",
+    "ordini": [
+      "entry",
+      "exit"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "119 - 2 ott 2023, 14:54",
+    "sha256": "7d8bf068be44b4fae83797f33f9406c4d83cbafd3144eb4611987b21384b6c7c",
+    "n_inputs": 13,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "₿ HALF GOD",
+    "righe_aggiunte": 0,
+    "righe_rimosse": 0,
+    "duplicato_identico": "₿ HALF GOD",
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "chiamata/e di uscita condizionata; stop/limit/trailing ed eventuale quantità riportati nell’archivio privato",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "stessa impronta di ₿ HALF GOD"
+  },
+  {
+    "name": "BTC HALF GOD BTC 1min",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "BTC / 1 minuto nel nome",
+    "ordini": [
+      "entry",
+      "exit"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "1 - 25 ago 2023, 02:02",
+    "sha256": "8406347db7e6290bdeb9da79ddf39c58febee17a9262e23a2b51789693431751",
+    "n_inputs": 13,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "GOD STRATEGY 7.2",
+    "righe_aggiunte": 7,
+    "righe_rimosse": 4,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "chiamata/e di uscita condizionata; stop/limit/trailing ed eventuale quantità riportati nell’archivio privato",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "GOD STRATEGY 7.2",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "BTC nel titolo/nome, timeframe libero",
+    "ordini": [
+      "entry",
+      "exit"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "395 - 25 ago 2023, 00:43",
+    "sha256": "14d6c3c28d6ae4f17a4711e457d80e872cf7ebd4195920aa66335989543fae7d",
+    "n_inputs": 13,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "BTC HALF GOD BTC 1min",
+    "righe_aggiunte": 4,
+    "righe_rimosse": 7,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "chiamata/e di uscita condizionata; stop/limit/trailing ed eventuale quantità riportati nell’archivio privato",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "GOD STUDY 7.2",
+    "pine": "4",
+    "tipo": "indicatore",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica",
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "40 - 18 ago 2023, 17:51",
+    "sha256": "1dc4d0c187b60d4c1d1a8b553c9b6f6785e9c4e6fab38b53ae28d6f0d135daf5",
+    "n_inputs": 13,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "₿ HALF GOD STUDY",
+    "righe_aggiunte": 56,
+    "righe_rimosse": 20,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "GOD STRATEGY 7.1",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [
+      "entry"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici",
+      "nessuno stop o obiettivo esplicito negli ordini; eventuali inversioni"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "25 -5 ago 2023, 07:47",
+    "sha256": "562784461870a61b09d56164bd52d6525fc31982cb50b90e096f069d00dce976",
+    "n_inputs": 11,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "GOD STUDY 7.1",
+    "righe_aggiunte": 3,
+    "righe_rimosse": 7,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "GOD STUDY 7.1",
+    "pine": "4",
+    "tipo": "indicatore",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica",
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "14-9 giu 2023, 01:40",
+    "sha256": "c7aaca01b9d046a67bc5eaf0fc54e8de6798a9b7481367a231b614a98ec6a239",
+    "n_inputs": 11,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "GOD STRATEGY 7.1",
+    "righe_aggiunte": 7,
+    "righe_rimosse": 3,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "test D",
+    "pine": "5",
+    "tipo": "strategia",
+    "famiglia": "incroci MACD e stocastico",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [
+      "entry"
+    ],
+    "blocchi": [
+      "nessuno stop o obiettivo esplicito negli ordini; eventuali inversioni",
+      "ordini MACD e stocastico con priorità condizionale; esposizione e inversioni dipendono dallo stato precedente"
+    ],
+    "indicatori": [
+      "crossover",
+      "crossunder",
+      "ema",
+      "sma",
+      "stoch"
+    ],
+    "revisione_visibile": "3-31 mag 2023, 00:04",
+    "sha256": "e3786acd392a31c6a02be4861a51fe4e6cdeaadbc6bce80363d10b5835906aba",
+    "n_inputs": 3,
+    "input_senza_riferimenti": 1,
+    "versione_piu_simile": "test shorts",
+    "righe_aggiunte": 45,
+    "righe_rimosse": 26,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: famiglia trend/oscillatori già coperta o costi short/intraday da verificare"
+  },
+  {
+    "name": "TEST ALEX",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "modulo pivots con filtri lunari e alert aggiuntivi",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [
+      "entry"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici",
+      "allineamento e conferma esplicita della barra superiore da verificare su aggiornamenti live",
+      "nessuno stop o obiettivo esplicito negli ordini; eventuali inversioni",
+      "l’alert ausiliario e l’ordine di strategia possono appartenere a logiche diverse"
+    ],
+    "indicatori": [
+      "atr",
+      "crossover",
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "4-10 mag 2023, 00:11",
+    "sha256": "343dbff063e657bf84e97ec415c88ff5f556dba1d815e017d9f9705bb3a0ac54",
+    "n_inputs": 19,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "TEST Z",
+    "righe_aggiunte": 92,
+    "righe_rimosse": 30,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "TEST Z",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [
+      "entry"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici",
+      "nessuno stop o obiettivo esplicito negli ordini; eventuali inversioni"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "rsi",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "171-10 mag 2023, 00:09",
+    "sha256": "cdc97beda20e362b5aad5800d3a404340e67aaf55b5dda284e6aa1acaf6dcb5a",
+    "n_inputs": 15,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "GOD STRATEGY 7.1",
+    "righe_aggiunte": 30,
+    "righe_rimosse": 27,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "Strategy 5.6",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [
+      "entry"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici",
+      "nessuno stop o obiettivo esplicito negli ordini; eventuali inversioni"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "3-1 mag 2023, 17:13",
+    "sha256": "95f9bd09eccc17c1d604a5a5fb5a544c7cf9f77fed5b3e40ad0ad5d3dbd47987",
+    "n_inputs": 5,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Study 6.0",
+    "righe_aggiunte": 5,
+    "righe_rimosse": 4,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "Study 6.0",
+    "pine": "4",
+    "tipo": "indicatore",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica",
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "4-1mag 2023,17:12",
+    "sha256": "9ed9ac402538a43a2af9cf955ffae6ddda07e5e0ce79c684a4544724fd44ed6f",
+    "n_inputs": 5,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Strategy 5.6",
+    "righe_aggiunte": 4,
+    "righe_rimosse": 5,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "Study 4.5",
+    "pine": "4",
+    "tipo": "indicatore",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica",
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc"
+    ],
+    "revisione_visibile": "12 - 30 apr 2023, 18:47",
+    "sha256": "251af1d286784a4743f5290e93cf6abd2f049910949cf80af2bb1ad84c12c8d0",
+    "n_inputs": 3,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "strategy 4.5",
+    "righe_aggiunte": 6,
+    "righe_rimosse": 4,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "strategy 4.5",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [
+      "entry"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici",
+      "nessuno stop o obiettivo esplicito negli ordini; eventuali inversioni"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc"
+    ],
+    "revisione_visibile": "10 - 30 apr 2023, 16:52",
+    "sha256": "59d51e35d92e5301176c6a1772d520a4c9580236d8dbdf456163cf7353e94654",
+    "n_inputs": 3,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Study 4.5",
+    "righe_aggiunte": 4,
+    "righe_rimosse": 6,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "Study 2.83",
+    "pine": "4",
+    "tipo": "indicatore",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica",
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow"
+    ],
+    "revisione_visibile": "8 - 30 apr 2023, 14:04",
+    "sha256": "99cbe41c89bc73585a3f754ce8a3389b50a9234a81f38e0bd1d1ed9e6757877f",
+    "n_inputs": 2,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Strategy 2.83",
+    "righe_aggiunte": 10,
+    "righe_rimosse": 6,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "Strategy 2.83",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [
+      "entry"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici",
+      "nessuno stop o obiettivo esplicito negli ordini; eventuali inversioni"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow"
+    ],
+    "revisione_visibile": "2-30 apr 2023, 10:41",
+    "sha256": "6734b839d0241fc308cdd1c2fbc1e9f0993d3f28fc110366d8bec1884fbf1f4b",
+    "n_inputs": 2,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "strategy 4.5",
+    "righe_aggiunte": 4,
+    "righe_rimosse": 6,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "Strategy 1.35",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "grafico corrente, mercato/timeframe indeterminati",
+    "ordini": [
+      "entry"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici",
+      "nessuno stop o obiettivo esplicito negli ordini; eventuali inversioni"
+    ],
+    "indicatori": [
+      "pivothigh",
+      "pivotlow"
+    ],
+    "revisione_visibile": "9 - 30 apr 2023, 10:24",
+    "sha256": "2e9c1b28b9827a062dd1d8284fa45d312df794d0431ac39606b984e9c20e3ff0",
+    "n_inputs": 1,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "Strategy 2.83",
+    "righe_aggiunte": 3,
+    "righe_rimosse": 7,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "₿ HALF GOD ₿/BUSD 1min",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "BTC / 1 minuto nel nome",
+    "ordini": [
+      "entry"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici",
+      "nessuno stop o obiettivo esplicito negli ordini; eventuali inversioni"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "22 - 11 dic 2023, 21:46",
+    "sha256": "a422e900714cd8b0a7635d186146520d144bd2286850e107e774d9ffc4ef46a8",
+    "n_inputs": 12,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "GOD STRATEGY 7.2",
+    "righe_aggiunte": 29,
+    "righe_rimosse": 9,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "₿ HALF GOD STUDY",
+    "pine": "4",
+    "tipo": "indicatore",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "BTC nel titolo/nome, timeframe libero",
+    "ordini": [],
+    "blocchi": [
+      "nessuna gestione di portafoglio automatica",
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "61 - 25 ago 2023, 01:55",
+    "sha256": "711539730bee6018527afe4218a05ac959b8450a7cf6be430f70b79ab77fa31f",
+    "n_inputs": 13,
+    "input_senza_riferimenti": 1,
+    "versione_piu_simile": "GOD STRATEGY 7.2",
+    "righe_aggiunte": 5,
+    "righe_rimosse": 7,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "nessun ordine applicabile",
+    "dimensionamento": "non applicabile",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  },
+  {
+    "name": "₿ HALF GOD",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "BTC nel titolo/nome, timeframe libero",
+    "ordini": [
+      "entry",
+      "exit"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "60 - 23 set 2023, 19:28",
+    "sha256": "7d8bf068be44b4fae83797f33f9406c4d83cbafd3144eb4611987b21384b6c7c",
+    "n_inputs": 13,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "test alfa",
+    "righe_aggiunte": 0,
+    "righe_rimosse": 0,
+    "duplicato_identico": "test alfa",
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "chiamata/e di uscita condizionata; stop/limit/trailing ed eventuale quantità riportati nell’archivio privato",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "stessa impronta di test alfa"
+  },
+  {
+    "name": "Ξ HALF GOD",
+    "pine": "4",
+    "tipo": "strategia",
+    "famiglia": "scalping a pivot e filtri di direzione",
+    "mercato": "ETH, timeframe libero",
+    "ordini": [
+      "close",
+      "entry"
+    ],
+    "blocchi": [
+      "disponibilità dopo le barre di conferma del pivot; verificare offset grafici"
+    ],
+    "indicatori": [
+      "ema",
+      "pivothigh",
+      "pivotlow",
+      "roc",
+      "sma",
+      "stdev"
+    ],
+    "revisione_visibile": "24 - 20 set 2023, 20:29",
+    "sha256": "7131dd60b84cacc95e37be0b3f45ecc1ad5b180967e63051a8b98c8630345433",
+    "n_inputs": 13,
+    "input_senza_riferimenti": 0,
+    "versione_piu_simile": "₿ HALF GOD STUDY",
+    "righe_aggiunte": 12,
+    "righe_rimosse": 9,
+    "duplicato_identico": null,
+    "provenienza": "salvato nella raccolta personale, origine intellettuale non documentata",
+    "esecuzione": "fill ordinario dal tick successivo secondo emulatore Pine; possibili ordini condizionati",
+    "dimensionamento": "default della strategia, dipende anche dalle proprietà TradingView",
+    "stop_obiettivi": "nessun ordine protettivo automatico",
+    "stime_sviluppo": "revisione salvata indicata nel footer, intervalli di ottimizzazione effettivi sconosciuti",
+    "decisione": "archiviato: variante scalping/pivot correlata, mancano parità intrabar e costi verificati a questa frequenza"
+  }
+]

@@ -1,0 +1,4 @@
+[
+  {"id":"BREADTH-VT","not_before":"2026-11-28T00:00:00+00:00","method":"breadth","source":"Systematic Trading, Robert Carver (2015), adaptation de diversification des signaux; contrôle VT seul","rule":"Voir ipotesi.json, queue_next. Dates et coûts identiques au lot initial."},
+  {"id":"BTC-VAR-MONTH","not_before":"2026-11-29T00:00:00+00:00","method":"variance","source":"https://www.nber.org/papers/w22208","original":"Moreira & Muir, Volatility-Managed Portfolios, exposition inverse à la variance du mois précédent","rule":"BTC spot. Au premier close natif du mois, poids min(1, 0.40^2/(365.25*variance des rendements log quotidiens du mois civil précédent, ddof=1)). Garde espèces USD sans intérêt. Aucune vente à découvert. Les apports sont alloués au poids courant par le simulateur. Base/stress, 0/500, 2022–25 et 2023–25; PAC BTC et VT. Frais gelés MULTI-02. Hypothèse: compenser les épisodes volatils sans emprunt; historique exploratoire."}
+]

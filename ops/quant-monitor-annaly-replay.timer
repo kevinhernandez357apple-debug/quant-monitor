@@ -1,0 +1,7 @@
+[Unit]
+Description=Verifica nuove istruzioni Annaly e disponibilità tick
+[Timer]
+OnCalendar=*:12,42
+Persistent=true
+[Install]
+WantedBy=timers.target

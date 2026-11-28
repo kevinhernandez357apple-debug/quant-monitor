@@ -375,6 +375,8 @@ async def serve():
         client = personal(data,catch_up=True,sequential_updates=True)
         monitor = Monitor(db,client,bot,data["owner"],data["bot_id"])
         await monitor.refresh()
+        from lean.annaly.arrival import attach
+        attach(client,monitor.error)
         client.add_event_handler(monitor.live,events.NewMessage(incoming=True))
         client.add_event_handler(monitor.live,events.MessageEdited(incoming=True))
         client.add_event_handler(monitor.room_event,events.NewMessage(incoming=True))

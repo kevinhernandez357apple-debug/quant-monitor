@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-28T18:10:52.047217+00:00",
+  "versions": {},
+  "tickets": 0,
+  "states": {},
+  "censored_edits": 0,
+  "measured_delay_seconds": {
+    "n": 0
+  },
+  "bounds": "Telegram timestamps are second-granular. Local receipt is binding; no synthetic 5s added. Polling may miss intermediate versions during disconnects."
+}

@@ -1,0 +1,18 @@
+{
+  "observed_utc": "2026-11-28T17:56:37.763013+00:00",
+  "manifest_sha": "709c772481012c906d15a9a445ff173ca459d615bfcd1abff2b368c0cf8c1072",
+  "jobs": [
+    {
+      "id": "BREADTH-VT",
+      "state": "completed",
+      "not_before": "2026-11-28T00:00:00+00:00",
+      "sha256": "58e6ec3dacd0a05c80b1e772bf8810241ce6a8158976d11076d08e44570e9e06"
+    },
+    {
+      "id": "BTC-VAR-MONTH",
+      "state": "scheduled",
+      "not_before": "2026-11-29T00:00:00+00:00",
+      "sha256": null
+    }
+  ]
+}

@@ -42,8 +42,10 @@ def gaps(times, start, end):
 
 
 def path(
-    signal, feed, cost, pip=0.1, tp1=50, closed_third=False, ignore_discretion=False
+    signal, feed, cost, pip=0.1, tp1=50, closed_third=False, ignore_discretion=False,
+    *, entry_hours=4, hold_hours=24, market_end=None
 ):
+    cutoff = END if market_end is None else market_end
     sign = 1 if signal["side"] == "buy" else -1
     start = ms(signal["available"]) + cost["latency_s"] * 1000
     low, high, stop = signal["low"], signal["high"], signal["stop"]
@@ -59,7 +61,7 @@ def path(
     if not signal["valid_stop"] or not signal["target_template_valid"]:
         outcome["state"] = "invalid"
         return outcome
-    expires = start + 4 * HOUR
+    expires = start + entry_hours * HOUR
     events = sorted(
         (ms(x["available"]) + cost["latency_s"] * 1000, x["id"], x["operations"])
         for x in signal["updates"]
@@ -70,7 +72,7 @@ def path(
     for until, _, ops in events + [(10**15, 0, [])]:
         if until < scan:
             continue
-        right = min(expires + 1, until, END + 1)
+        right = min(expires + 1, until, cutoff + 1)
         seg = feed.interval(scan, right)
         b, a = sides(seg, cost)
         px = a if sign == 1 else b
@@ -82,7 +84,7 @@ def path(
             outcome["gap"] |= gaps(seg["ms"][: hit + 1], scan, entry)
             break
         outcome["gap"] |= gaps(seg["ms"], scan, right)
-        if until > expires or until > END:
+        if until > expires or until > cutoff:
             break
         for op in ops:
             if op["kind"] in ("close", "cancel"):
@@ -102,7 +104,7 @@ def path(
     if entry is None:
         outcome["state"] = (
             "never_entered"
-            if not outcome["gap"] and expires <= END
+            if not outcome["gap"] and expires <= cutoff
             else "unresolved_entry"
         )
         return outcome
@@ -117,8 +119,8 @@ def path(
         zone_high=high,
         uncertainty_times=[],
     )
-    expiry = entry + DAY
-    seg = feed.interval(entry, min(expiry + 4 * DAY, END + 1))[ordinal:]
+    expiry = entry + hold_hours * HOUR
+    seg = feed.interval(entry, min(expiry + 4 * DAY, cutoff + 1))[ordinal:]
     b, a = sides(seg, cost)
     px = b if sign == 1 else a
     times = seg["ms"]
@@ -243,7 +245,7 @@ def path(
         outcome["state"] = "resolved"
         end = outcome["exits"][-1]["t"]
     else:
-        end = min(END, expiry)
+        end = min(cutoff, expiry)
     outcome["gap"] |= gaps(times[: times.searchsorted(end, side="right")], entry, end)
     return outcome
 
@@ -273,7 +275,7 @@ def timelines(feed):
     return ends
 
 
-def account(paths, feed, cost, deposit, minutes):
+def account(paths, feed, cost, deposit, minutes, *, early_residue=False):
     schedule = defaultdict(list)
     for p in paths:
         if "entry" not in p:
@@ -369,7 +371,11 @@ def account(paths, feed, cost, deposit, minutes):
                 cash -= fee
                 fees += fee
                 qty = [n // 3, n // 3, n - 2 * (n // 3)]
+                if early_residue:
+                    q, rem = divmod(n, 3)
+                    qty = [q + int(i < rem) for i in range(3)]
                 positions[id_] = {
+                    "entry_oz": n, "initial_legs": qty.copy(), "nav_before": eq,
                     "qty": qty,
                     "p": p,
                     "pnl": -fee,
@@ -396,6 +402,8 @@ def account(paths, feed, cost, deposit, minutes):
                             "id": id_,
                             "entry": p["entry"],
                             "closed": t,
+                            "entry_oz": v["entry_oz"], "initial_legs": v["initial_legs"],
+                            "nav_before": v["nav_before"],
                             "pnl": v["pnl"],
                             "R": v["pnl"] / v["risk"],
                             "gap": p["gap"],

@@ -1,0 +1,250 @@
+[
+  {
+    "cost": "base",
+    "tp1": 50,
+    "deposit": 0,
+    "account": {
+      "ending_usd": 10357.632999999825,
+      "contributed_usd": 10000.0,
+      "net_usd": 357.6329999998252,
+      "executed": 92,
+      "closed": 92,
+      "open_positions": 0,
+      "risk_skips": 4,
+      "win_rate": 0.6521739130434783,
+      "avg_win_over_avg_loss": 0.6709418130195933,
+      "avg_usd": 3.887315217388503,
+      "profit_factor": 1.2580158994117374,
+      "mean_R": 0.07509776326350595,
+      "drawdown_1m": 0.02957123501449399,
+      "TWR": 0.03576329999998262,
+      "worst_losing_streak": 5,
+      "max_simultaneous": 2,
+      "peak_gross_to_NAV": 2.9870550769772035,
+      "commission_usd": 37.45000000000006,
+      "funding_usd": 0.0,
+      "month_end_usd": {
+        "2026-09": 9973.53599999986,
+        "2026-10": 9971.762999999852,
+        "2026-11": 10357.632999999825
+      }
+    }
+  },
+  {
+    "cost": "base",
+    "tp1": 50,
+    "deposit": 500,
+    "account": {
+      "ending_usd": 11403.353999999807,
+      "contributed_usd": 11000.0,
+      "net_usd": 403.35399999980655,
+      "executed": 92,
+      "closed": 92,
+      "open_positions": 0,
+      "risk_skips": 4,
+      "win_rate": 0.6521739130434783,
+      "avg_win_over_avg_loss": 0.6848894831838905,
+      "avg_usd": 4.384282608692797,
+      "profit_factor": 1.284167780969795,
+      "mean_R": 0.07509776326350595,
+      "drawdown_1m": 0.02957123501449399,
+      "TWR": 0.036381038975494606,
+      "worst_losing_streak": 5,
+      "max_simultaneous": 2,
+      "peak_gross_to_NAV": 2.9870550769772035,
+      "commission_usd": 38.85000000000006,
+      "funding_usd": 0.0,
+      "month_end_usd": {
+        "2026-09": 9973.53599999986,
+        "2026-10": 10465.224999999848,
+        "2026-11": 11403.353999999807
+      }
+    }
+  },
+  {
+    "cost": "base",
+    "tp1": 100,
+    "deposit": 0,
+    "account": {
+      "ending_usd": 10017.09899999981,
+      "contributed_usd": 10000.0,
+      "net_usd": 17.098999999809166,
+      "executed": 88,
+      "closed": 88,
+      "open_positions": 0,
+      "risk_skips": 8,
+      "win_rate": 0.4318181818181818,
+      "avg_win_over_avg_loss": 1.326302194685117,
+      "avg_usd": 0.19430681817866177,
+      "profit_factor": 1.0079896679606888,
+      "mean_R": 0.019151320291758638,
+      "drawdown_1m": 0.04031227566045947,
+      "TWR": 0.0017098999999829445,
+      "worst_losing_streak": 5,
+      "max_simultaneous": 2,
+      "peak_gross_to_NAV": 3.000501834577273,
+      "commission_usd": 35.35000000000007,
+      "funding_usd": 0.0,
+      "month_end_usd": {
+        "2026-09": 9912.681999999866,
+        "2026-10": 9970.583999999822,
+        "2026-11": 10017.09899999981
+      }
+    }
+  },
+  {
+    "cost": "base",
+    "tp1": 100,
+    "deposit": 500,
+    "account": {
+      "ending_usd": 11002.511999999795,
+      "contributed_usd": 11000.0,
+      "net_usd": 2.51199999979508,
+      "executed": 88,
+      "closed": 88,
+      "open_positions": 0,
+      "risk_skips": 8,
+      "win_rate": 0.4318181818181818,
+      "avg_win_over_avg_loss": 1.3172888169096362,
+      "avg_usd": 0.028545454542280725,
+      "profit_factor": 1.0011395008513233,
+      "mean_R": 0.019151320291758627,
+      "drawdown_1m": 0.04031227566045947,
+      "TWR": -0.000346599926471014,
+      "worst_losing_streak": 5,
+      "max_simultaneous": 2,
+      "peak_gross_to_NAV": 3.000501834577273,
+      "commission_usd": 36.26000000000008,
+      "funding_usd": 0.0,
+      "month_end_usd": {
+        "2026-09": 9912.681999999866,
+        "2026-10": 10464.170999999817,
+        "2026-11": 11002.511999999795
+      }
+    }
+  },
+  {
+    "cost": "adverse",
+    "tp1": 50,
+    "deposit": 0,
+    "account": {
+      "ending_usd": 10255.2410000002,
+      "contributed_usd": 10000.0,
+      "net_usd": 255.24100000020007,
+      "executed": 92,
+      "closed": 92,
+      "open_positions": 0,
+      "risk_skips": 3,
+      "win_rate": 0.6521739130434783,
+      "avg_win_over_avg_loss": 0.6332705522424377,
+      "avg_usd": 2.7743586956544806,
+      "profit_factor": 1.1873822854545706,
+      "mean_R": 0.041812556236190256,
+      "drawdown_1m": 0.03142029651304501,
+      "TWR": 0.025524100000024807,
+      "worst_losing_streak": 5,
+      "max_simultaneous": 2,
+      "peak_gross_to_NAV": 2.9986883856081255,
+      "commission_usd": 71.82000000000015,
+      "funding_usd": 0.0,
+      "month_end_usd": {
+        "2026-09": 9864.341500000117,
+        "2026-10": 9919.365500000184,
+        "2026-11": 10255.2410000002
+      }
+    }
+  },
+  {
+    "cost": "adverse",
+    "tp1": 50,
+    "deposit": 500,
+    "account": {
+      "ending_usd": 11269.613000000203,
+      "contributed_usd": 11000.0,
+      "net_usd": 269.6130000002031,
+      "executed": 91,
+      "closed": 91,
+      "open_positions": 0,
+      "risk_skips": 4,
+      "win_rate": 0.6593406593406593,
+      "avg_win_over_avg_loss": 0.6158542967703653,
+      "avg_usd": 2.9627802197825615,
+      "profit_factor": 1.1919760582652232,
+      "mean_R": 0.05405359213467759,
+      "drawdown_1m": 0.03142029651304501,
+      "TWR": 0.02350684754339194,
+      "worst_losing_streak": 5,
+      "max_simultaneous": 2,
+      "peak_gross_to_NAV": 2.967901954875891,
+      "commission_usd": 74.20000000000017,
+      "funding_usd": 0.0,
+      "month_end_usd": {
+        "2026-09": 9864.341500000117,
+        "2026-10": 10425.392000000185,
+        "2026-11": 11269.613000000203
+      }
+    }
+  },
+  {
+    "cost": "adverse",
+    "tp1": 100,
+    "deposit": 0,
+    "account": {
+      "ending_usd": 9975.45700000022,
+      "contributed_usd": 10000.0,
+      "net_usd": -24.542999999779568,
+      "executed": 89,
+      "closed": 89,
+      "open_positions": 0,
+      "risk_skips": 6,
+      "win_rate": 0.43820224719101125,
+      "avg_win_over_avg_loss": 1.2671190471289828,
+      "avg_usd": -0.2757640449412029,
+      "profit_factor": 0.9883528567606065,
+      "mean_R": -0.003366251569151607,
+      "drawdown_1m": 0.04494190081942595,
+      "TWR": -0.0024542999999753734,
+      "worst_losing_streak": 5,
+      "max_simultaneous": 2,
+      "peak_gross_to_NAV": 2.9939941975410203,
+      "commission_usd": 68.04000000000016,
+      "funding_usd": 0.0,
+      "month_end_usd": {
+        "2026-09": 9826.310500000109,
+        "2026-10": 9984.635000000186,
+        "2026-11": 9975.45700000022
+      }
+    }
+  },
+  {
+    "cost": "adverse",
+    "tp1": 100,
+    "deposit": 500,
+    "account": {
+      "ending_usd": 10967.81550000023,
+      "contributed_usd": 11000.0,
+      "net_usd": -32.184499999770196,
+      "executed": 88,
+      "closed": 88,
+      "open_positions": 0,
+      "risk_skips": 7,
+      "win_rate": 0.4431818181818182,
+      "avg_win_over_avg_loss": 1.2378850226181364,
+      "avg_usd": -0.36573295454276394,
+      "profit_factor": 0.9852554261654557,
+      "mean_R": 0.008778696828087098,
+      "drawdown_1m": 0.04494190081942595,
+      "TWR": -0.0038825111508825616,
+      "worst_losing_streak": 5,
+      "max_simultaneous": 2,
+      "peak_gross_to_NAV": 2.9939705273753794,
+      "commission_usd": 70.14000000000016,
+      "funding_usd": 0.0,
+      "month_end_usd": {
+        "2026-09": 9826.310500000109,
+        "2026-10": 10472.68300000019,
+        "2026-11": 10967.81550000023
+      }
+    }
+  }
+]

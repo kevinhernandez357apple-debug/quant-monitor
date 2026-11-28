@@ -1,0 +1,52 @@
+{
+  "utc": "2026-11-28T17:49:26.399635+00:00",
+  "protocol": {
+    "common": "One parameterization per hypothesis. USD 10000, 0/500 monthly, frozen base/stress, no leverage. Prior native close drives next native close at earliest. Full matched period Jan 2022–Dec 2025 and Jan 2023–Dec 2025. Historical exploratory only. Compare native PAC & VT, TWR/CAGR, years, fees, carry, exposure, DD. No best-variant selection.",
+    "studies": [
+      {
+        "id": "H52-SP",
+        "asset": "SP500",
+        "source": "https://www.bauer.uh.edu/tgeorge/papers/gh4-paper.pdf",
+        "original": "Rank individual stocks by proximity to 52-week high",
+        "adaptation": "Single ETF long at >=95% of maximum of last 252 native closes, cash otherwise, trade target transitions",
+        "reason": "Anchoring to past highs may induce continuation"
+      },
+      {
+        "id": "HVR-GOLD",
+        "asset": "GOLD_ETC",
+        "source": "Ernest Chan, Algorithmic Trading (2013), Mean Reversion of Currencies and Futures; variance ratio as statistical diagnostic",
+        "original": "Distinguish serial dependence and mean reversion using variance ratios",
+        "adaptation": "Regime from 63 one-day log returns. If variance of 62 overlapping two-day sums / (2 times daily variance) < 1 and latest five-day log return negative, long; cash otherwise. No fitted parameters.",
+        "reason": "Transitory dislocations may reverse in an antipersistent regime"
+      },
+      {
+        "id": "HVR-FX",
+        "asset": "EURUSD",
+        "source": "Same Chan diagnostic as HVR-GOLD",
+        "adaptation": "Same prescribed rule on EUR/USD long-only spot proxy with original daily financing; same family",
+        "reason": "Test whether short-horizon bounce transfers to currency market"
+      },
+      {
+        "id": "H52-BTC",
+        "asset": "BTC",
+        "source": "Same George & Hwang anchor",
+        "adaptation": "Same .95 threshold but last 365 native daily closes; USD spot long/cash",
+        "reason": "Test transfer to continuous-market BTC; same family"
+      },
+      {
+        "id": "TV-ETH",
+        "asset": "ETH",
+        "source_file_sha256": "7efbedb586e632161b53d4bfd5044ca77a3827b477b999aa914652f1fdbcebca",
+        "private_spec_sha256": "22a8e4881a405da3b5286a02219228fc12343539b14457cb956df36a560e0d87",
+        "venue_data_sha256": "63f81fbd846bf54f7a55e4ac98e8da42bd419ebbf70227fbf15272add46cec63",
+        "stage": "Platform parity of existing daily long strategy; no publication of personal rules",
+        "no_promotion": "Historical development period unknown"
+      }
+    ],
+    "queue_next": {
+      "id": "BREADTH-VT",
+      "source": "Breadth/adaptation of trend diversification in Carver, Systematic Trading (2015)",
+      "rule": "Each month use last available closes strictly before first day: hold VT if at least two of VT, SP500, NASDAQ100 exceed own trailing 200-native-close SMA; otherwise USD cash. Execute first native close; same costs/cases/benchmarks; panel correlated; compare with VT own 200-day rule for attribution."
+    }
+  }
+}

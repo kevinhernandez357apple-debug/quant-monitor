@@ -1,0 +1,54 @@
+{
+  "type": "Diagnostic chosen after seeing outcomes. Circular block bootstrap centered on null; small n, repeated periods, no unobserved test data.",
+  "count": "347 GOLD + 118 MULTI-01 + 52 MULTI-02 + one previous scheduled research + 7 current runs including SMA and ETH = 525 counted configurations. Sensitivities, candidate adaptive screening, and unknown private trials add multiplicity.",
+  "tests": [
+    {
+      "benchmark": "flows50",
+      "block_months": 6,
+      "n_months": 36,
+      "mean_monthly_log_excess": 0.0032920795694028164,
+      "one_sided_centered_p": 0.1260873912608739,
+      "bonferroni_min_525": 1.0
+    },
+    {
+      "benchmark": "flows50",
+      "block_months": 12,
+      "n_months": 36,
+      "mean_monthly_log_excess": 0.0032920795694028164,
+      "one_sided_centered_p": 0.14458554144585542,
+      "bonferroni_min_525": 1.0
+    },
+    {
+      "benchmark": "gold",
+      "block_months": 6,
+      "n_months": 36,
+      "mean_monthly_log_excess": -0.0006939468268061527,
+      "one_sided_centered_p": 0.7064293570642936,
+      "bonferroni_min_525": 1.0
+    },
+    {
+      "benchmark": "gold",
+      "block_months": 12,
+      "n_months": 36,
+      "mean_monthly_log_excess": -0.0006939468268061527,
+      "one_sided_centered_p": 0.7077292270772922,
+      "bonferroni_min_525": 1.0
+    },
+    {
+      "benchmark": "matched_weight",
+      "block_months": 6,
+      "n_months": 36,
+      "mean_monthly_log_excess": 0.0016860828382935487,
+      "one_sided_centered_p": 0.23227677232276772,
+      "bonferroni_min_525": 1.0
+    },
+    {
+      "benchmark": "matched_weight",
+      "block_months": 12,
+      "n_months": 36,
+      "mean_monthly_log_excess": 0.0016860828382935487,
+      "one_sided_centered_p": 0.24347565243475652,
+      "bonferroni_min_525": 1.0
+    }
+  ]
+}

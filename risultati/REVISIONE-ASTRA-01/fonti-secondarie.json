@@ -1,0 +1,32 @@
+{
+  "checked_utc": "2026-11-28T17:59:38.055127+00:00",
+  "sources": [
+    {
+      "asset": "VT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VT?period1=1546300800&period2=1767312000&interval=1d&events=div%2Csplits",
+      "sha256": "8f840d83789b86fa1ad6251b1ff3893ca674f7627eda91bc70277e77729319cb",
+      "currency": "USD",
+      "timezone": "America/New_York",
+      "exchange": "PCX",
+      "market_data_points": 1760
+    },
+    {
+      "asset": "4GLD.DE",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/4GLD.DE?period1=1546300800&period2=1767312000&interval=1d&events=div%2Csplits",
+      "sha256": "e3b027c31bffa3234148b8190230c2dd0b3ef88ec8a8e50e50141c459b94c4e8",
+      "currency": "EUR",
+      "timezone": "Europe/Berlin",
+      "exchange": "GER",
+      "market_data_points": 1779
+    },
+    {
+      "asset": "EURUSD=X",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD%3DX?period1=1546300800&period2=1767312000&interval=1d&events=div%2Csplits",
+      "sha256": "0354d480ff103bf40e164a7779fb0b316336f07452d5bf9144d4da48b0b48dbb",
+      "currency": "USD",
+      "timezone": "Europe/London",
+      "exchange": "CCY",
+      "market_data_points": 1829
+    }
+  ]
+}
