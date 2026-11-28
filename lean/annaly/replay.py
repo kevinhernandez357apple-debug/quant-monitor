@@ -266,16 +266,18 @@ def fractions(order, remaining):
     return out
 
 
-def timelines(feed):
+def timelines(feed, start=START, end=END):
     ends = []
-    for q in feed.parts(START, END + 1):
+    for q in feed.parts(start, end + 1):
         t = q["ms"]
         pick = np.r_[np.flatnonzero(t[1:] // 60000 != t[:-1] // 60000), len(t) - 1]
         ends.extend(t[pick].tolist())
     return ends
 
 
-def account(paths, feed, cost, deposit, minutes, *, early_residue=False):
+def account(paths, feed, cost, deposit, minutes, *, early_residue=False, start=START, end=END):
+    if end < start:
+        raise ValueError("Fine del conto precedente all'inizio")
     schedule = defaultdict(list)
     for p in paths:
         if "entry" not in p:
@@ -299,12 +301,11 @@ def account(paths, feed, cost, deposit, minutes, *, early_residue=False):
     max_gross = 0.0
     monthly = {}
     counts = Counter()
-    flows = {
-        ms(s): deposit
-        for s in ("2026-10-01T00:00:00+00:00", "2026-11-01T00:00:00+00:00")
-    }
-    roll = set(range((START // DAY + 1) * DAY, END + 1, DAY))
-    times = sorted(set(minutes) | set(schedule) | set(flows) | roll | {START, END})
+    roll = set(range((start // DAY + 1) * DAY, end + 1, DAY))
+    flows = {t: deposit for t in roll if datetime.fromtimestamp(t/1000, timezone.utc).day == 1}
+    times = sorted(set(minutes) | set(schedule) | set(flows) | roll | {start, end})
+    if times[0] != start or times[-1] != end:
+        raise ValueError("Evento estraneo alla finestra del conto")
     # Fetch all as-of marks per month in one search, preserving individual event timestamps.
     idx = np.asarray(times)
     bid = np.full(len(idx), np.nan)

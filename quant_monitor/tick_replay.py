@@ -135,7 +135,7 @@ def replay(signal, read_minute, horizon_minutes=WINDOW, *, trades=None):
     buy = signal["side"] == "BUY"
     if signal["side"] not in ("BUY","SELL") or not (stop<low<=high<target if buy else target<low<=high<stop):
         return "invalid_levels",None
-    entry, entered_at, last_exits, last_seen = None, None, None, start
+    entry, entered_at, last_seen = None, None, start
 
     def close_trade(reason, prices, at):
         bounds = tick_r_bounds(buy, entry, stop, prices)
@@ -177,12 +177,24 @@ def replay(signal, read_minute, horizon_minutes=WINDOW, *, trades=None):
                 return close_trade("tp1_first", (target,), stamp)
             if stops:
                 return close_trade("sl_first", (min(stops),max(stops)), stamp)
-            last_exits = exits
     if end-last_seen > 60000:
         return ("stale_at_horizon" if entry is not None else "gap_before_entry"),None
     if entry is None:
         return "no_entry",None
-    return close_trade("time_exit", (min(last_exits),max(last_exits)), end)
+    # The time order is sent at expiry. The last quote before expiry may no longer trade.
+    for minute in range(end//60000, (end+60000)//60000+1):
+        ticks = read_minute(minute)
+        if not ticks:
+            return "stale_at_horizon",None
+        for offset, grouped in groupby(ticks,key=lambda q:q[0]):
+            at = minute*60000+offset
+            if at < end:
+                continue
+            if at-last_seen > 60000:
+                return "stale_at_horizon",None
+            exits = [bid if buy else ask for _,bid,ask in grouped]
+            return close_trade("time_exit",(min(exits),max(exits)),at)
+    return "stale_at_horizon",None
 
 
 async def symbol_sources(con,symbol):

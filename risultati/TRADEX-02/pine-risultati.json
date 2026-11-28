@@ -1,0 +1,984 @@
+{
+  "eth_independent": {
+    "source_bars": 4126,
+    "native": 42,
+    "local": 41,
+    "same_entry_and_exit_dates": 41,
+    "same_dates_and_both_prices_within_002": 41,
+    "observed_missing": [
+      "2016-11-23"
+    ],
+    "local_extra": [],
+    "same_exit_reason": 41,
+    "max_price_error_matched": 0.01999999999998181
+  },
+  "eth_market_sha256": {
+    "ETHUSD_1440.csv": "63f81fbd846bf54f7a55e4ac98e8da42bd419ebbf70227fbf15272add46cec63",
+    "recent.json": "67acd69c199bc7b940967878e3bd7fe4b50a8ce96f226403fec97343a9b7e7be"
+  },
+  "native": [
+    {
+      "name": "GOD STRATEGY 7.1",
+      "chart": "KRAKEN:BTCUSD 1H",
+      "start": "2026-01-01",
+      "end": "2026-11-28",
+      "starting_cash": 100000,
+      "currency": "USD",
+      "closed": 23,
+      "winners": 13,
+      "net_emulator_pnl": -33075.1,
+      "reported_max_dd_pct": 38.05,
+      "pf": 0.738,
+      "image_sha256": "4b03cb5f0d3766c7836d403d9d2b808eb593c0a28665a1afb54e1a28d5c0eb50",
+      "fee_pct_per_side": 0,
+      "slippage_ticks": 0,
+      "variant": "originale"
+    },
+    {
+      "name": "Strategy 1.35",
+      "chart": "KRAKEN:BTCUSD 1H",
+      "start": "2026-01-01",
+      "end": "2026-11-28",
+      "starting_cash": 150,
+      "currency": "USD",
+      "closed": 42,
+      "winners": 21,
+      "net_emulator_pnl": -10691.4,
+      "reported_max_dd_pct": 2871.93,
+      "pf": 0.824,
+      "image_sha256": "ff26ce0e305a76d6f757be27c94537660f3cb71483a5aa0bd04963c35d4be36f",
+      "fee_pct_per_side": 0,
+      "slippage_ticks": 0,
+      "variant": "originale"
+    },
+    {
+      "name": "BTC HALF GOD BTC 1min",
+      "chart": "KRAKEN:BTCUSD 1m",
+      "start": "2026-11-23",
+      "end": "2026-11-28",
+      "starting_cash": 100000,
+      "currency": "USD",
+      "closed": 280,
+      "winners": 229,
+      "net_emulator_pnl": 7285.8,
+      "reported_max_dd_pct": 2.48,
+      "pf": 2.257,
+      "image_sha256": "5afd5ab0c5431e728f649a4217b50653111ecf933592535b26743c1b66c03add",
+      "fee_pct_per_side": 0,
+      "slippage_ticks": 0,
+      "variant": "originale"
+    },
+    {
+      "name": "Study 1.35",
+      "chart": "KRAKEN:BTCUSD 1D",
+      "start": "2013-10-06",
+      "end": "2026-11-28",
+      "starting_cash": 100000,
+      "currency": "USD",
+      "closed": 11,
+      "winners": 6,
+      "net_emulator_pnl": 29707.3,
+      "reported_max_dd_pct": 24.57,
+      "pf": 2.867,
+      "image_sha256": "ef86eb17cc951b95c22815a144b24946f57b10189cdb3f51ffe37af03b9a4234",
+      "fee_pct_per_side": 0,
+      "slippage_ticks": 0,
+      "variant": "originale"
+    },
+    {
+      "name": "test shorts",
+      "chart": "KRAKEN:SOLUSDT 1D",
+      "start": "2022-10-13",
+      "end": "2026-11-28",
+      "starting_cash": 100000,
+      "currency": "USDT",
+      "closed": 4,
+      "winners": 3,
+      "net_emulator_pnl": -22.55,
+      "reported_max_dd_pct": 0.27,
+      "pf": 0.794,
+      "image_sha256": "16136ebb24925375eb9d57a90a801f008c3ff9bc501dfadd18dc794c1314bc1f",
+      "fee_pct_per_side": 0,
+      "slippage_ticks": 0,
+      "variant": "originale"
+    },
+    {
+      "name": "Bull 1h",
+      "chart": "KRAKEN:BTCUSD 1H",
+      "start": "2026-01-01",
+      "end": "2026-11-28",
+      "starting_cash": 1000,
+      "currency": "USD",
+      "closed": 12,
+      "winners": 5,
+      "net_emulator_pnl": 6.02,
+      "reported_max_dd_pct": 0.71,
+      "pf": 1.4,
+      "image_sha256": "7c495d1e831e5d44553b423bf7629b71f334290d1ced4051626b3e4943b8988e",
+      "fee_pct_per_side": 0.05,
+      "slippage_ticks": 3,
+      "variant": "originale"
+    },
+    {
+      "name": "Bear 2h",
+      "chart": "KRAKEN:BTCUSD 2H",
+      "start": "2025-01-01",
+      "end": "2026-11-28",
+      "starting_cash": 1000,
+      "currency": "USD",
+      "closed": 18,
+      "winners": 5,
+      "net_emulator_pnl": -16.59,
+      "reported_max_dd_pct": 2.02,
+      "pf": 0.665,
+      "image_sha256": "7e42943eeeda075180c84981b345f371eabd0d2247efd8614d30f761e87bd1dc",
+      "fee_pct_per_side": 0.05,
+      "slippage_ticks": 3,
+      "variant": "copia della revisione nativa 2"
+    },
+    {
+      "name": "ETH Swing 1D",
+      "chart": "KRAKEN:ETHUSD 1D",
+      "start": "2015-08-07",
+      "end": "2026-11-28",
+      "starting_cash": 10000,
+      "currency": "USD",
+      "closed": 42,
+      "winners": 14,
+      "net_emulator_pnl": -3572.6,
+      "reported_max_dd_pct": 36.87,
+      "pf": 0.503,
+      "image_sha256": "3000b40a30d6e192496f11828630fd46ee7926c23a0e40f547592d86077baa46",
+      "fee_pct_per_side": 0.1,
+      "slippage_ticks": 2,
+      "variant": "originale"
+    }
+  ],
+  "families": {
+    "regime BTC multitimeframe": [
+      "Bear 2h",
+      "Bull 1h"
+    ],
+    "trend EMA con RSI e volume": [
+      "Improved TeamUnderground Strategy with Signals",
+      "Best so far 4.1 Strategy"
+    ],
+    "pullback ETH": [
+      "ETH Swing 1D - Trend + Pullback (Long Only)"
+    ],
+    "medie mobili, visualizzazione e incrocio": [
+      "Study 1.35",
+      "test 1"
+    ],
+    "confluenza di oscillatori e volume": [
+      "FULL GOD 7.2"
+    ],
+    "scalping a pivot e pattern": [
+      "Best so far 4.1 Study",
+      "GOD STRATEGY 7.1",
+      "GOD STUDY 7.1",
+      "TEST Z",
+      "Strategy 5.6",
+      "Study 6.0",
+      "Study 4.5",
+      "strategy 4.5",
+      "Study 2.83",
+      "Strategy 2.83",
+      "Strategy 1.35"
+    ],
+    "bande RSI proiettate": [
+      "TeamUndergroundIndicator"
+    ],
+    "ritorno alla media short SOL": [
+      "test shorts"
+    ],
+    "prototipo Gartley incompleto": [
+      "test gartley"
+    ],
+    "pivot e ordini trailing": [
+      "test alfa",
+      "BTC HALF GOD BTC 1min",
+      "GOD STRATEGY 7.2",
+      "GOD STUDY 7.2",
+      "₿ HALF GOD ₿/BUSD 1min",
+      "₿ HALF GOD STUDY",
+      "₿ HALF GOD",
+      "Ξ HALF GOD"
+    ],
+    "MACD e stocastico": [
+      "test D"
+    ],
+    "pivot con calendario lunare e alert UT": [
+      "TEST ALEX"
+    ]
+  },
+  "local_funded": [
+    {
+      "representative": "TeamUndergroundIndicator",
+      "monthly": 0,
+      "strategy": {
+        "final": 20761.588454612112,
+        "contributed": 10000.0,
+        "twr": 1.0761588454612112,
+        "mdd": 0.24516930509441115,
+        "exposure": 0.36956769156398384,
+        "fees_paid": 4001.2555945952067,
+        "liquidation_reserve": 99.63726699096,
+        "executions": 45,
+        "signal_closes": 599,
+        "annual": {
+          "2023": 0.5260392688388955,
+          "2024": 0.3377323581124547,
+          "2025": 0.01701096775178068
+        }
+      },
+      "pac_asset": {
+        "final": 52411.533526814565,
+        "contributed": 10000.0,
+        "twr": 4.241153352681456,
+        "mdd": 0.3300198722655522,
+        "exposure": 0.999999995974221,
+        "fees_paid": 49.75124320031,
+        "liquidation_reserve": 251.52901998711002,
+        "executions": 1,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 1.5301923473721262,
+          "2024": 1.2104277531621568,
+          "2025": -0.06287612080151295
+        }
+      },
+      "pac_vt": {
+        "final": 17358.001456735365,
+        "contributed": 10000.0,
+        "twr": 0.7358001456735364,
+        "mdd": 0.1651376043831827,
+        "exposure": 0.9999999999244115,
+        "fees_paid": 9.990009989025676,
+        "liquidation_reserve": 18.657270276044223,
+        "executions": 1,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 0.21707973901208444,
+          "2024": 0.16492247967206097,
+          "2025": 0.22428819472152117
+        }
+      }
+    },
+    {
+      "representative": "TeamUndergroundIndicator",
+      "monthly": 500,
+      "strategy": {
+        "final": 42199.97173682149,
+        "contributed": 27500.0,
+        "twr": 1.0734654798730237,
+        "mdd": 0.24529658681618738,
+        "exposure": 0.36956769322153066,
+        "fees_paid": 6567.9771439193355,
+        "liquidation_reserve": 202.52255181093,
+        "executions": 54,
+        "signal_closes": 599,
+        "annual": {
+          "2023": 0.526039269712326,
+          "2024": 0.3368224330098304,
+          "2025": 0.016382959474099623
+        }
+      },
+      "pac_asset": {
+        "final": 83120.76452014934,
+        "contributed": 27500.0,
+        "twr": 4.217153204910949,
+        "mdd": 0.3300520847158024,
+        "exposure": 0.9999999935228667,
+        "fees_paid": 136.8159162806,
+        "liquidation_reserve": 398.90617335281996,
+        "executions": 36,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 1.5231833931685905,
+          "2024": 1.207856138907872,
+          "2025": -0.06348658939076857
+        }
+      },
+      "pac_vt": {
+        "final": 40605.932051347634,
+        "contributed": 27500.0,
+        "twr": 0.732890298483114,
+        "mdd": 0.1651941714185946,
+        "exposure": 0.999999999933669,
+        "fees_paid": 27.472527472193008,
+        "liquidation_reserve": 43.645338492322196,
+        "executions": 36,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 0.21611415459970873,
+          "2024": 0.1643155197329058,
+          "2025": 0.22384393674751113
+        }
+      }
+    },
+    {
+      "representative": "Study 1.35",
+      "monthly": 0,
+      "strategy": {
+        "final": 17991.71818611067,
+        "contributed": 10000.0,
+        "twr": 0.799171818611067,
+        "mdd": 0.37779241064317604,
+        "exposure": 0.7680365180509093,
+        "fees_paid": 658.025850882345,
+        "liquidation_reserve": 0.0,
+        "executions": 8,
+        "signal_closes": 8,
+        "annual": {
+          "2023": 0.3329331522949126,
+          "2024": 0.9079550909066683,
+          "2025": -0.29254939549773407
+        }
+      },
+      "pac_asset": {
+        "final": 52411.533526814565,
+        "contributed": 10000.0,
+        "twr": 4.241153352681456,
+        "mdd": 0.32129297477594343,
+        "exposure": 0.9999999959773462,
+        "fees_paid": 49.75124320031,
+        "liquidation_reserve": 251.52901998711002,
+        "executions": 1,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 1.5301923473721262,
+          "2024": 1.2104277531621568,
+          "2025": -0.06287612080151295
+        }
+      },
+      "pac_vt": {
+        "final": 17358.001456735365,
+        "contributed": 10000.0,
+        "twr": 0.7358001456735364,
+        "mdd": 0.1651376043831827,
+        "exposure": 0.9999999999244115,
+        "fees_paid": 9.990009989025676,
+        "liquidation_reserve": 18.657270276044223,
+        "executions": 1,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 0.21707973901208444,
+          "2024": 0.16492247967206097,
+          "2025": 0.22428819472152117
+        }
+      }
+    },
+    {
+      "representative": "Study 1.35",
+      "monthly": 500,
+      "strategy": {
+        "final": 37222.75210327196,
+        "contributed": 27500.0,
+        "twr": 0.7886873800794307,
+        "mdd": 0.3784490155828364,
+        "exposure": 0.768036521689906,
+        "fees_paid": 1198.07116283404,
+        "liquidation_reserve": 0.0,
+        "executions": 37,
+        "signal_closes": 8,
+        "annual": {
+          "2023": 0.3288705505518379,
+          "2024": 0.9048412195945579,
+          "2025": -0.29336851282054743
+        }
+      },
+      "pac_asset": {
+        "final": 83120.76452014934,
+        "contributed": 27500.0,
+        "twr": 4.217153204910949,
+        "mdd": 0.3213256068340995,
+        "exposure": 0.9999999935302819,
+        "fees_paid": 136.8159162806,
+        "liquidation_reserve": 398.90617335281996,
+        "executions": 36,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 1.5231833931685905,
+          "2024": 1.207856138907872,
+          "2025": -0.06348658939076857
+        }
+      },
+      "pac_vt": {
+        "final": 40605.932051347634,
+        "contributed": 27500.0,
+        "twr": 0.732890298483114,
+        "mdd": 0.1651941714185946,
+        "exposure": 0.999999999933669,
+        "fees_paid": 27.472527472193008,
+        "liquidation_reserve": 43.645338492322196,
+        "executions": 36,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 0.21611415459970873,
+          "2024": 0.1643155197329058,
+          "2025": 0.22384393674751113
+        }
+      }
+    },
+    {
+      "representative": "test 1",
+      "monthly": 0,
+      "strategy": {
+        "final": 18754.507713685864,
+        "contributed": 10000.0,
+        "twr": 0.8754507713685864,
+        "mdd": 0.261384472403025,
+        "exposure": 0.41278538221163374,
+        "fees_paid": 2991.8485623111255,
+        "liquidation_reserve": 0.0,
+        "executions": 40,
+        "signal_closes": 40,
+        "annual": {
+          "2023": 0.2147205207952081,
+          "2024": 0.686516041422133,
+          "2025": -0.08454115688108998
+        }
+      },
+      "pac_asset": {
+        "final": 52411.533526814565,
+        "contributed": 10000.0,
+        "twr": 4.241153352681456,
+        "mdd": 0.32129297477594343,
+        "exposure": 0.9999999959773462,
+        "fees_paid": 49.75124320031,
+        "liquidation_reserve": 251.52901998711002,
+        "executions": 1,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 1.5301923473721262,
+          "2024": 1.2104277531621568,
+          "2025": -0.06287612080151295
+        }
+      },
+      "pac_vt": {
+        "final": 17358.001456735365,
+        "contributed": 10000.0,
+        "twr": 0.7358001456735364,
+        "mdd": 0.1651376043831827,
+        "exposure": 0.9999999999244115,
+        "fees_paid": 9.990009989025676,
+        "liquidation_reserve": 18.657270276044223,
+        "executions": 1,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 0.21707973901208444,
+          "2024": 0.16492247967206097,
+          "2025": 0.22428819472152117
+        }
+      }
+    },
+    {
+      "representative": "test 1",
+      "monthly": 500,
+      "strategy": {
+        "final": 42619.368394572026,
+        "contributed": 27500.0,
+        "twr": 0.869373128173837,
+        "mdd": 0.26165424026332695,
+        "exposure": 0.41278538342700877,
+        "fees_paid": 5467.757316036965,
+        "liquidation_reserve": 0.0,
+        "executions": 54,
+        "signal_closes": 40,
+        "annual": {
+          "2023": 0.21234166645956942,
+          "2024": 0.685102571856044,
+          "2025": -0.08495042725034185
+        }
+      },
+      "pac_asset": {
+        "final": 83120.76452014934,
+        "contributed": 27500.0,
+        "twr": 4.217153204910949,
+        "mdd": 0.3213256068340995,
+        "exposure": 0.9999999935302819,
+        "fees_paid": 136.8159162806,
+        "liquidation_reserve": 398.90617335281996,
+        "executions": 36,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 1.5231833931685905,
+          "2024": 1.207856138907872,
+          "2025": -0.06348658939076857
+        }
+      },
+      "pac_vt": {
+        "final": 40605.932051347634,
+        "contributed": 27500.0,
+        "twr": 0.732890298483114,
+        "mdd": 0.1651941714185946,
+        "exposure": 0.999999999933669,
+        "fees_paid": 27.472527472193008,
+        "liquidation_reserve": 43.645338492322196,
+        "executions": 36,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 0.21611415459970873,
+          "2024": 0.1643155197329058,
+          "2025": 0.22384393674751113
+        }
+      }
+    },
+    {
+      "representative": "Improved TeamUnderground",
+      "monthly": 0,
+      "strategy": {
+        "final": 19173.09494117591,
+        "contributed": 10000.0,
+        "twr": 0.917309494117591,
+        "mdd": 0.4083755623516274,
+        "exposure": 0.642922359481598,
+        "fees_paid": 1322.378202953085,
+        "liquidation_reserve": 0.0,
+        "executions": 20,
+        "signal_closes": 65,
+        "annual": {
+          "2023": 0.2355667453514363,
+          "2024": 0.3989289301226726,
+          "2025": 0.1092523571875803
+        }
+      },
+      "pac_asset": {
+        "final": 52411.533526814565,
+        "contributed": 10000.0,
+        "twr": 4.241153352681456,
+        "mdd": 0.32129297477594343,
+        "exposure": 0.9999999959773462,
+        "fees_paid": 49.75124320031,
+        "liquidation_reserve": 251.52901998711002,
+        "executions": 1,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 1.5301923473721262,
+          "2024": 1.2104277531621568,
+          "2025": -0.06287612080151295
+        }
+      },
+      "pac_vt": {
+        "final": 17358.001456735365,
+        "contributed": 10000.0,
+        "twr": 0.7358001456735364,
+        "mdd": 0.1651376043831827,
+        "exposure": 0.9999999999244115,
+        "fees_paid": 9.990009989025676,
+        "liquidation_reserve": 18.657270276044223,
+        "executions": 1,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 0.21707973901208444,
+          "2024": 0.16492247967206097,
+          "2025": 0.22428819472152117
+        }
+      }
+    },
+    {
+      "representative": "Improved TeamUnderground",
+      "monthly": 500,
+      "strategy": {
+        "final": 44751.54128429847,
+        "contributed": 27500.0,
+        "twr": 0.9063223367884616,
+        "mdd": 0.40882365231135953,
+        "exposure": 0.6429223674036514,
+        "fees_paid": 2442.889720012545,
+        "liquidation_reserve": 0.0,
+        "executions": 44,
+        "signal_closes": 65,
+        "annual": {
+          "2023": 0.2315119912915844,
+          "2024": 0.39680626842446665,
+          "2025": 0.10820860066208282
+        }
+      },
+      "pac_asset": {
+        "final": 83120.76452014934,
+        "contributed": 27500.0,
+        "twr": 4.217153204910949,
+        "mdd": 0.3213256068340995,
+        "exposure": 0.9999999935302819,
+        "fees_paid": 136.8159162806,
+        "liquidation_reserve": 398.90617335281996,
+        "executions": 36,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 1.5231833931685905,
+          "2024": 1.207856138907872,
+          "2025": -0.06348658939076857
+        }
+      },
+      "pac_vt": {
+        "final": 40605.932051347634,
+        "contributed": 27500.0,
+        "twr": 0.732890298483114,
+        "mdd": 0.1651941714185946,
+        "exposure": 0.999999999933669,
+        "fees_paid": 27.472527472193008,
+        "liquidation_reserve": 43.645338492322196,
+        "executions": 36,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 0.21611415459970873,
+          "2024": 0.1643155197329058,
+          "2025": 0.22384393674751113
+        }
+      }
+    },
+    {
+      "representative": "Strategy 1.35",
+      "monthly": 0,
+      "strategy": {
+        "final": 11898.908160183142,
+        "contributed": 10000.0,
+        "twr": 0.18989081601831415,
+        "mdd": 0.4152937756540065,
+        "exposure": 0.540318577243598,
+        "fees_paid": 6211.843780650863,
+        "liquidation_reserve": 0.0,
+        "executions": 104,
+        "signal_closes": 105,
+        "annual": {
+          "2023": 0.170451742017788,
+          "2024": 0.256851209766795,
+          "2025": -0.19114675406829895
+        }
+      },
+      "pac_asset": {
+        "final": 52411.533526814565,
+        "contributed": 10000.0,
+        "twr": 4.241153352681456,
+        "mdd": 0.3487986745173015,
+        "exposure": 0.9999999959735434,
+        "fees_paid": 49.75124320031,
+        "liquidation_reserve": 251.52901998711002,
+        "executions": 1,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 1.5301923473721262,
+          "2024": 1.2104277531621568,
+          "2025": -0.06287612080151295
+        }
+      },
+      "pac_vt": {
+        "final": 17358.001456735365,
+        "contributed": 10000.0,
+        "twr": 0.7358001456735364,
+        "mdd": 0.1651376043831827,
+        "exposure": 0.9999999999244115,
+        "fees_paid": 9.990009989025676,
+        "liquidation_reserve": 18.657270276044223,
+        "executions": 1,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 0.21707973901208444,
+          "2024": 0.16492247967206097,
+          "2025": 0.22428819472152117
+        }
+      }
+    },
+    {
+      "representative": "Strategy 1.35",
+      "monthly": 500,
+      "strategy": {
+        "final": 29657.224864151878,
+        "contributed": 27500.0,
+        "twr": 0.1840491624188858,
+        "mdd": 0.4157259672165371,
+        "exposure": 0.5403185859366935,
+        "fees_paid": 11322.158906920175,
+        "liquidation_reserve": 0.0,
+        "executions": 124,
+        "signal_closes": 105,
+        "annual": {
+          "2023": 0.1680566461557158,
+          "2024": 0.25504126591309384,
+          "2025": -0.19230420039489982
+        }
+      },
+      "pac_asset": {
+        "final": 83120.76452014934,
+        "contributed": 27500.0,
+        "twr": 4.217153204910949,
+        "mdd": 0.34882998404599297,
+        "exposure": 0.9999999935222099,
+        "fees_paid": 136.8159162806,
+        "liquidation_reserve": 398.90617335281996,
+        "executions": 36,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 1.5231833931685905,
+          "2024": 1.207856138907872,
+          "2025": -0.06348658939076857
+        }
+      },
+      "pac_vt": {
+        "final": 40605.932051347634,
+        "contributed": 27500.0,
+        "twr": 0.732890298483114,
+        "mdd": 0.1651941714185946,
+        "exposure": 0.999999999933669,
+        "fees_paid": 27.472527472193008,
+        "liquidation_reserve": 43.645338492322196,
+        "executions": 36,
+        "signal_closes": 0,
+        "annual": {
+          "2023": 0.21611415459970873,
+          "2024": 0.1643155197329058,
+          "2025": 0.22384393674751113
+        }
+      }
+    }
+  ],
+  "markets": {
+    "at": "2026-11-28T21:58:00.867698+00:00",
+    "archive_manifest_sha256": "2b9be0b727fe0ca453ac0a425700e2e77679a8c6146d3302ced7d0416b1db0d3",
+    "files": {
+      "XBTUSD_1440.csv": "27fd91e9528d421c606ff7cd37bf3b8a4eed3b39631beb09ac8aec36a9b69266",
+      "XBTUSD_1.json": "6bba6d6d84a297fd579a69bc50c2711555d9fb8784e31ba6fa7b1e4c91085b19",
+      "SOLUSDT_1440.csv": "028b66cd85612982502cee2facdbdd337dc493c849323eab502f217281d7d910",
+      "XBTUSD_60.csv": "8e223ba40708314039ed95dfdff9c833d8f5341b43b59a95d73bc8aba132baed",
+      "assetpairs.json": "f71253e3be1ca38cde48ce0810f930587fbd3191513930288909fc5596dcc7d7",
+      "SOLUSDT_60.csv": "c860e45cca7d75dfbf3ee4712b3c0fe3722cfe75f027cebadde73ab9be1b7903",
+      "XBTUSD_1440_recent.json": "7dabbc465b25929f85c24c5254fef0ceb72342f274e8b4dab7569e251e1b5324"
+    }
+  },
+  "mtf": {
+    "full_four_hour_blocks": 6565,
+    "incomplete_blocks": 9,
+    "closed_hours_by_ordinal": [
+      6565,
+      6565,
+      6565,
+      6565
+    ],
+    "regime_disagreements_by_ordinal": [
+      260,
+      288,
+      301,
+      0
+    ],
+    "bullish_developing": 10002,
+    "bullish_historical": 9988,
+    "method": "BTC/USD Kraken UTC, partial 4h built only from hourly bars already closed; previous fully closed regime carried on historical child hours 1–3, new regime on 4; finite warmup from 2020. Entire gate reconstructed, not claim of changed order unless all remaining entry predicates and account also agree."
+  },
+  "latest_recaptured": [
+    {
+      "name": "Bear 2h",
+      "bytes": 2381,
+      "lines": 86,
+      "sha256": "c10aff30daae03a767b1a95b67b7be4c4acfe5e02a8c4abacdcf9fc5bcd0bb20",
+      "at": "2026-11-28T21:54:11.037664+00:00"
+    },
+    {
+      "name": "test gartley",
+      "bytes": 2519,
+      "lines": 51,
+      "sha256": "f60ab6a688c0335ff031f06239bff0f991925b83461e96397b1387877af2791a",
+      "at": "2026-11-28T21:54:14.173323+00:00"
+    }
+  ],
+  "bear_history": [
+    {
+      "version": 10,
+      "copied": true,
+      "bytes": 2381,
+      "lines": 86,
+      "sha256": "c10aff30daae03a767b1a95b67b7be4c4acfe5e02a8c4abacdcf9fc5bcd0bb20"
+    },
+    {
+      "version": 9,
+      "copied": true,
+      "bytes": 12020,
+      "lines": 444,
+      "sha256": "00ff66db187a8888ac4e8953d47f91695b0d4a97fcdae7c1dedac99e1b453e03"
+    },
+    {
+      "version": 8,
+      "copied": true,
+      "bytes": 12020,
+      "lines": 444,
+      "sha256": "00ff66db187a8888ac4e8953d47f91695b0d4a97fcdae7c1dedac99e1b453e03"
+    },
+    {
+      "version": 7,
+      "copied": true,
+      "bytes": 12020,
+      "lines": 444,
+      "sha256": "00ff66db187a8888ac4e8953d47f91695b0d4a97fcdae7c1dedac99e1b453e03"
+    },
+    {
+      "version": 6,
+      "copied": true,
+      "bytes": 12020,
+      "lines": 444,
+      "sha256": "00ff66db187a8888ac4e8953d47f91695b0d4a97fcdae7c1dedac99e1b453e03"
+    },
+    {
+      "version": 5,
+      "copied": true,
+      "bytes": 12020,
+      "lines": 444,
+      "sha256": "00ff66db187a8888ac4e8953d47f91695b0d4a97fcdae7c1dedac99e1b453e03"
+    },
+    {
+      "version": 4,
+      "copied": true,
+      "bytes": 12020,
+      "lines": 444,
+      "sha256": "00ff66db187a8888ac4e8953d47f91695b0d4a97fcdae7c1dedac99e1b453e03"
+    },
+    {
+      "version": 3,
+      "copied": true,
+      "bytes": 12020,
+      "lines": 444,
+      "sha256": "00ff66db187a8888ac4e8953d47f91695b0d4a97fcdae7c1dedac99e1b453e03"
+    },
+    {
+      "version": 2,
+      "copied": true,
+      "bytes": 19411,
+      "lines": 808,
+      "sha256": "468b1a2188911d6772940007ad17e67aa1c809081ad8048f07d8e5ac31d344fa"
+    },
+    {
+      "version": 1,
+      "copied": true,
+      "bytes": 195,
+      "lines": 6,
+      "sha256": "656c034d04462fd2f5af07ad5044a640a1601a479f70be4e79d503540dab8e3a"
+    }
+  ],
+  "eth_native_reasons": {
+    "checked": 42,
+    "counts": {
+      "SLTP": 40,
+      "Trend flip": 2
+    },
+    "source_images_sha256": [
+      "2759b0c86ea818c97ee5e17a59e416bf02a265b19d4b006feb29617397e5e203",
+      "20e50de0f341d3daa6d0b1b313db72ec25b28dfc64f7b675363c6a1bc711e112",
+      "bbe5a1631df75fc4312c460d3313ce6fdc6bb5ccafcfa8b51b9726292d87fc84",
+      "436de3f8ca60991afb779cb0bdbffd482666738cb80b1fbe2f8df62c83e45ec0",
+      "2e0441584e75bc3316ce294c01261981473c3b2b6fa700c2fb2d1badbe77115b",
+      "c3540033ec0f4d2d63997045c23f44cd88d6581acb5f1fe77aeb7c8af15a9162",
+      "ce529fbc305078fa2f5a0ef5231ca8d250af192cf0e236503130db2085714ae6",
+      "6cc87b7e101ef49ee307c225dd324e41fd09a772a357631a162006c20762a4fc",
+      "86a04011ec46a6e6780ae10294d6a636061b8cceec5d07a597aa0c2dd748ff52",
+      "c15c6f67edd0d40d43401d695f2777448244cc3030b8857a97c9a44f84c2f471",
+      "166d57403091808b60c985bab890ee95b175884a39e91591408dccacc093b517",
+      "9f262a87ee663ac0dd1ffc85e46c521bca2bcc61aa8ab9171cc211be97334474",
+      "e012a26c54e1cac171fcb372a6860385ccd6908c22d7abfda5edd402abd5cc11",
+      "399654241d742722328869f189c7715006bfa9db53cc2a3299bda0607a792967",
+      "399654241d742722328869f189c7715006bfa9db53cc2a3299bda0607a792967",
+      "399654241d742722328869f189c7715006bfa9db53cc2a3299bda0607a792967"
+    ]
+  },
+  "pivot_scan": [
+    {
+      "sha256": "8406347db7e6290bdeb9da79ddf39c58febee17a9262e23a2b51789693431751",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "715fd598ada6de1a80844f9b6a9cf49c5d256fb4e6011c735e35baceae4890fc",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "562784461870a61b09d56164bd52d6525fc31982cb50b90e096f069d00dce976",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "14d6c3c28d6ae4f17a4711e457d80e872cf7ebd4195920aa66335989543fae7d",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "c7aaca01b9d046a67bc5eaf0fc54e8de6798a9b7481367a231b614a98ec6a239",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "1dc4d0c187b60d4c1d1a8b553c9b6f6785e9c4e6fab38b53ae28d6f0d135daf5",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "2e9c1b28b9827a062dd1d8284fa45d312df794d0431ac39606b984e9c20e3ff0",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "6734b839d0241fc308cdd1c2fbc1e9f0993d3f28fc110366d8bec1884fbf1f4b",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "95f9bd09eccc17c1d604a5a5fb5a544c7cf9f77fed5b3e40ad0ad5d3dbd47987",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "99cbe41c89bc73585a3f754ce8a3389b50a9234a81f38e0bd1d1ed9e6757877f",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "251af1d286784a4743f5290e93cf6abd2f049910949cf80af2bb1ad84c12c8d0",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "9ed9ac402538a43a2af9cf955ffae6ddda07e5e0ce79c684a4544724fd44ed6f",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "343dbff063e657bf84e97ec415c88ff5f556dba1d815e017d9f9705bb3a0ac54",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "cdc97beda20e362b5aad5800d3a404340e67aaf55b5dda284e6aa1acaf6dcb5a",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "7d8bf068be44b4fae83797f33f9406c4d83cbafd3144eb4611987b21384b6c7c",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "711539730bee6018527afe4218a05ac959b8450a7cf6be430f70b79ab77fa31f",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "a422e900714cd8b0a7635d186146520d144bd2286850e107e774d9ffc4ef46a8",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "59d51e35d92e5301176c6a1772d520a4c9580236d8dbdf456163cf7353e94654",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "7d8bf068be44b4fae83797f33f9406c4d83cbafd3144eb4611987b21384b6c7c",
+      "negative_draw_offset": false
+    },
+    {
+      "sha256": "7131dd60b84cacc95e37be0b3f45ecc1ad5b180967e63051a8b98c8630345433",
+      "negative_draw_offset": false
+    }
+  ],
+  "half_god_cost_sensitivity": {
+    "assumption": "Ipotizzando un BTC per ciascuno dei 280 round trip chiusi e prezzi almeno pari al minimo giornaliero Kraken. Eseguiti congelati. Il saldo di una nuova simulazione con vincoli di capitale può differire.",
+    "minimum_observed_daily_low": 57210.7,
+    "minimum_turnover_usd": 32037992.0,
+    "break_even_upper_bound_bps_side": 2.2741125598633025,
+    "cost_lower_bound_at_3bps": 9611.397599999998
+  },
+  "private_drivers_sha256": {
+    "closed4h.py": "5d33c4a151661f67161213a4569cbc5c70fe4107eb11a8c05ad9c83e447f391f",
+    "local_tests.py": "8a8496b29758fb2864a0b9136ece5b02efaa72555ccc4f5b0c9a675ed287af68",
+    "protocol.json": "a5956c33e301debafca7f05ff07831402560d216568d7871521e832cb6578d24",
+    "acquire.py": "d334622cad7bb4fc824870ad163a0de5bdd25d4e68f25160778bc76ac74400bb",
+    "eth_independent.py": "8e5678b8e4307ab647b75dacff07debb9484d2f09ab4c7519093c8bc04f8d5ed"
+  },
+  "primary_sources": [
+    "https://www.tradingview.com/pine-script-docs/concepts/strategies/",
+    "https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/",
+    "https://assets.kraken.com/marketing/institutions/OHLCVT_Full_PARTS_SHA256SUMS.txt",
+    "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440"
+  ]
+}

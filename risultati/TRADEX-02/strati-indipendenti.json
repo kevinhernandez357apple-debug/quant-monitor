@@ -1,0 +1,11 @@
+{
+  "attempted": 97,
+  "counts": {
+    "confirms_both_signs": 97
+  },
+  "matches_both_amounts": 97,
+  "primary_set_sha256": "c763e9a14915e7c9ea2f3fe71ebeb8aca0ed8a08c119b28c362848febba953e7",
+  "private_details_sha256": "c25059a03adc130422e3a2205b9c67eac43a872391995ef05c1a4dbb985b90ee",
+  "sources": "Original Telegram messages and reply chains, native raw Exness archive prices, no primary price, event or per-leg profit used to build the orders.",
+  "conditional": "One-risk-budget vs two equal risk budgets is a research variant. Primary admission and actual number of tradable steps per leg are held fixed. Zero-admission legs contribute zero. This does not establish that a user actually traded either endpoint."
+}

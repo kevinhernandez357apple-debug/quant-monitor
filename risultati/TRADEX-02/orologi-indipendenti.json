@@ -1,0 +1,830 @@
+{
+  "hypothesis": {
+    "utc": "2026-11-28T22:01:21.086976+00:00",
+    "weeks": {
+      "before_europe": [
+        "2026-10-19",
+        "2026-10-23"
+      ],
+      "europe_changed": [
+        "2026-10-26",
+        "2026-10-30"
+      ],
+      "us_changed": [
+        "2026-11-02",
+        "2026-11-06"
+      ]
+    },
+    "symbols": [
+      "XAUUSD",
+      "EURUSD"
+    ],
+    "method": "Midpoint of last raw bid/ask of UTC minute on each feed, adjacent non-imputed one-minute returns. Test shifts of HistData UTC series to Exness from -300 to +300 minutes in 30-minute steps plus -2,-1,0,1,2. Rank positive Pearson correlation among overlaps >=400. Require lag 0 in all three workweeks to support same clock in these windows. This tests feed-to-feed time only."
+  },
+  "protocol_sha256": "83011e6b00af67a3160f08af3ab15d77ff5f3df5d8c9a5db6c13076f74de0e67",
+  "ranking": {
+    "XAUUSD": {
+      "before_europe": {
+        "best_shift_minutes": -60,
+        "all_scores": {
+          "-300": {
+            "n": 6283,
+            "correlation": 0.009021004693347554,
+            "median_abs_difference_bps": 2.3745783956030664
+          },
+          "-270": {
+            "n": 6313,
+            "correlation": -0.005937681497950646,
+            "median_abs_difference_bps": 2.4017819338872926
+          },
+          "-240": {
+            "n": 6343,
+            "correlation": 0.017853592029830972,
+            "median_abs_difference_bps": 2.410834780341986
+          },
+          "-210": {
+            "n": 6373,
+            "correlation": 0.00514703885802968,
+            "median_abs_difference_bps": 2.4236945177769087
+          },
+          "-180": {
+            "n": 6403,
+            "correlation": 0.010697899963974359,
+            "median_abs_difference_bps": 2.4086236232534475
+          },
+          "-150": {
+            "n": 6433,
+            "correlation": -0.01439041654359246,
+            "median_abs_difference_bps": 2.407039478686812
+          },
+          "-120": {
+            "n": 6475,
+            "correlation": 0.011180578866085153,
+            "median_abs_difference_bps": 2.3222814171930395
+          },
+          "-90": {
+            "n": 6625,
+            "correlation": -0.022886087033164297,
+            "median_abs_difference_bps": 2.2942086632404823
+          },
+          "-60": {
+            "n": 6765,
+            "correlation": 0.9916955049302935,
+            "median_abs_difference_bps": 0.23922553141986214
+          },
+          "-30": {
+            "n": 6645,
+            "correlation": -0.019978924899031407,
+            "median_abs_difference_bps": 2.3101981513917735
+          },
+          "-2": {
+            "n": 6533,
+            "correlation": 0.0022817392924155723,
+            "median_abs_difference_bps": 2.3541803444793175
+          },
+          "-1": {
+            "n": 6529,
+            "correlation": -0.02430844241414381,
+            "median_abs_difference_bps": 2.4141276719369387
+          },
+          "0": {
+            "n": 6525,
+            "correlation": 0.00886660658096735,
+            "median_abs_difference_bps": 2.3173539388388065
+          },
+          "1": {
+            "n": 6521,
+            "correlation": 0.011318910001345274,
+            "median_abs_difference_bps": 2.3742530351000823
+          },
+          "2": {
+            "n": 6520,
+            "correlation": -0.014862901309958376,
+            "median_abs_difference_bps": 2.4188220715171127
+          },
+          "30": {
+            "n": 6492,
+            "correlation": -0.011797819215439865,
+            "median_abs_difference_bps": 2.4491820737360115
+          },
+          "60": {
+            "n": 6462,
+            "correlation": 0.013559672616311132,
+            "median_abs_difference_bps": 2.4232266578305683
+          },
+          "90": {
+            "n": 6432,
+            "correlation": 0.0029137848687654966,
+            "median_abs_difference_bps": 2.416538072793628
+          },
+          "120": {
+            "n": 6402,
+            "correlation": 0.02018616191481542,
+            "median_abs_difference_bps": 2.40073550322073
+          },
+          "150": {
+            "n": 6372,
+            "correlation": -0.009429486313925142,
+            "median_abs_difference_bps": 2.403500839758266
+          },
+          "180": {
+            "n": 6342,
+            "correlation": 0.010818069901222574,
+            "median_abs_difference_bps": 2.3375272637782274
+          },
+          "210": {
+            "n": 6312,
+            "correlation": -0.011849565821769978,
+            "median_abs_difference_bps": 2.43532982860728
+          },
+          "240": {
+            "n": 6282,
+            "correlation": 0.0008532021543192516,
+            "median_abs_difference_bps": 2.4027876442644924
+          },
+          "270": {
+            "n": 6252,
+            "correlation": -0.0020115400987230033,
+            "median_abs_difference_bps": 2.378042090214194
+          },
+          "300": {
+            "n": 6222,
+            "correlation": 0.013220382457362644,
+            "median_abs_difference_bps": 2.384075360692961
+          }
+        }
+      },
+      "europe_changed": {
+        "best_shift_minutes": 0,
+        "all_scores": {
+          "-300": {
+            "n": 6220,
+            "correlation": 0.005027371548079139,
+            "median_abs_difference_bps": 2.408570981273783
+          },
+          "-270": {
+            "n": 6250,
+            "correlation": -0.01661175555631395,
+            "median_abs_difference_bps": 2.4370370208792735
+          },
+          "-240": {
+            "n": 6280,
+            "correlation": 0.01798179534470892,
+            "median_abs_difference_bps": 2.363951329105163
+          },
+          "-210": {
+            "n": 6310,
+            "correlation": -0.0007235737442337029,
+            "median_abs_difference_bps": 2.422506165098426
+          },
+          "-180": {
+            "n": 6340,
+            "correlation": -0.001529344237007045,
+            "median_abs_difference_bps": 2.4378457380436203
+          },
+          "-150": {
+            "n": 6370,
+            "correlation": 0.011365277431870975,
+            "median_abs_difference_bps": 2.39054119117732
+          },
+          "-120": {
+            "n": 6400,
+            "correlation": 0.025402553934739055,
+            "median_abs_difference_bps": 2.4453004425506464
+          },
+          "-90": {
+            "n": 6430,
+            "correlation": 0.02762353320378044,
+            "median_abs_difference_bps": 2.40789449222234
+          },
+          "-60": {
+            "n": 6472,
+            "correlation": -0.022713541809456023,
+            "median_abs_difference_bps": 2.3592812180694978
+          },
+          "-30": {
+            "n": 6622,
+            "correlation": -0.0116364548444475,
+            "median_abs_difference_bps": 2.3393345644873165
+          },
+          "-2": {
+            "n": 6762,
+            "correlation": -0.024175716220266964,
+            "median_abs_difference_bps": 2.2986704727401275
+          },
+          "-1": {
+            "n": 6762,
+            "correlation": -0.018117412432922295,
+            "median_abs_difference_bps": 2.267811551988075
+          },
+          "0": {
+            "n": 6762,
+            "correlation": 0.9914183236367216,
+            "median_abs_difference_bps": 0.26700663095624577
+          },
+          "1": {
+            "n": 6758,
+            "correlation": -0.010087598607771114,
+            "median_abs_difference_bps": 2.2967161504183764
+          },
+          "2": {
+            "n": 6753,
+            "correlation": -0.020023667480129646,
+            "median_abs_difference_bps": 2.30983994461198
+          },
+          "30": {
+            "n": 6613,
+            "correlation": -0.016707459431512018,
+            "median_abs_difference_bps": 2.355785202485805
+          },
+          "60": {
+            "n": 6463,
+            "correlation": -0.020505048816363954,
+            "median_abs_difference_bps": 2.384781703739236
+          },
+          "90": {
+            "n": 6429,
+            "correlation": 0.026826169734950413,
+            "median_abs_difference_bps": 2.383030576496026
+          },
+          "120": {
+            "n": 6402,
+            "correlation": 0.026059917831246306,
+            "median_abs_difference_bps": 2.4652859173546204
+          },
+          "150": {
+            "n": 6372,
+            "correlation": 0.011767219609605124,
+            "median_abs_difference_bps": 2.369729151032729
+          },
+          "180": {
+            "n": 6342,
+            "correlation": 0.0015626771932200998,
+            "median_abs_difference_bps": 2.414772448808833
+          },
+          "210": {
+            "n": 6309,
+            "correlation": -0.002314716287280742,
+            "median_abs_difference_bps": 2.4438674026328044
+          },
+          "240": {
+            "n": 6279,
+            "correlation": 0.015883527802387942,
+            "median_abs_difference_bps": 2.384713771963476
+          },
+          "270": {
+            "n": 6249,
+            "correlation": -0.01646086849905378,
+            "median_abs_difference_bps": 2.4305739378682745
+          },
+          "300": {
+            "n": 6219,
+            "correlation": 0.0070529866662718465,
+            "median_abs_difference_bps": 2.410436997877241
+          }
+        }
+      },
+      "us_changed": {
+        "best_shift_minutes": 0,
+        "all_scores": {
+          "-300": {
+            "n": 6283,
+            "correlation": -0.023214926055699848,
+            "median_abs_difference_bps": 3.085225656853652
+          },
+          "-270": {
+            "n": 6313,
+            "correlation": 0.010577856791503895,
+            "median_abs_difference_bps": 3.0738139943942144
+          },
+          "-240": {
+            "n": 6343,
+            "correlation": -0.008765548855185403,
+            "median_abs_difference_bps": 3.101306516501978
+          },
+          "-210": {
+            "n": 6373,
+            "correlation": 0.013508112183385315,
+            "median_abs_difference_bps": 3.031425706350177
+          },
+          "-180": {
+            "n": 6403,
+            "correlation": -0.0007026693050940262,
+            "median_abs_difference_bps": 3.002499152255922
+          },
+          "-150": {
+            "n": 6433,
+            "correlation": 0.0014658307092617576,
+            "median_abs_difference_bps": 2.936122405081676
+          },
+          "-120": {
+            "n": 6463,
+            "correlation": -0.010614178445484547,
+            "median_abs_difference_bps": 2.9763664905146925
+          },
+          "-90": {
+            "n": 6493,
+            "correlation": 0.04259498912316337,
+            "median_abs_difference_bps": 2.9490128989095865
+          },
+          "-60": {
+            "n": 6535,
+            "correlation": 0.017045189095029577,
+            "median_abs_difference_bps": 2.965484435026866
+          },
+          "-30": {
+            "n": 6685,
+            "correlation": -0.005365113282882956,
+            "median_abs_difference_bps": 2.8618832559601515
+          },
+          "-2": {
+            "n": 6825,
+            "correlation": 0.015420170724773065,
+            "median_abs_difference_bps": 2.7904273718348804
+          },
+          "-1": {
+            "n": 6825,
+            "correlation": 0.0024936970738835508,
+            "median_abs_difference_bps": 2.7969793954696343
+          },
+          "0": {
+            "n": 6825,
+            "correlation": 0.9938828959963512,
+            "median_abs_difference_bps": 0.271825818067839
+          },
+          "1": {
+            "n": 6821,
+            "correlation": 0.011794442378865044,
+            "median_abs_difference_bps": 2.833629548106842
+          },
+          "2": {
+            "n": 6816,
+            "correlation": 0.019017606887941,
+            "median_abs_difference_bps": 2.7968050014504087
+          },
+          "30": {
+            "n": 6676,
+            "correlation": -0.006063602785476301,
+            "median_abs_difference_bps": 2.873589197172066
+          },
+          "60": {
+            "n": 6526,
+            "correlation": 0.018177668276072083,
+            "median_abs_difference_bps": 2.967805660114564
+          },
+          "90": {
+            "n": 6492,
+            "correlation": 0.04249976450822725,
+            "median_abs_difference_bps": 2.986957143109592
+          },
+          "120": {
+            "n": 6462,
+            "correlation": -0.009196860127058764,
+            "median_abs_difference_bps": 2.9521593341552688
+          },
+          "150": {
+            "n": 6432,
+            "correlation": 0.0019960226841226588,
+            "median_abs_difference_bps": 2.9585387489383663
+          },
+          "180": {
+            "n": 6402,
+            "correlation": -0.0006209983992308614,
+            "median_abs_difference_bps": 3.02079100020336
+          },
+          "210": {
+            "n": 6372,
+            "correlation": 0.009833677472821977,
+            "median_abs_difference_bps": 3.048112798342828
+          },
+          "240": {
+            "n": 6342,
+            "correlation": -0.00918768600537283,
+            "median_abs_difference_bps": 3.1217379265946477
+          },
+          "270": {
+            "n": 6312,
+            "correlation": 0.010776118653467138,
+            "median_abs_difference_bps": 3.0643751620207382
+          },
+          "300": {
+            "n": 6282,
+            "correlation": -0.02507881380639434,
+            "median_abs_difference_bps": 3.0829172291024776
+          }
+        }
+      }
+    },
+    "EURUSD": {
+      "before_europe": {
+        "best_shift_minutes": -60,
+        "all_scores": {
+          "-300": {
+            "n": 6713,
+            "correlation": -0.002031269607011228,
+            "median_abs_difference_bps": 0.6676245845202433
+          },
+          "-270": {
+            "n": 6743,
+            "correlation": 0.026005651757186554,
+            "median_abs_difference_bps": 0.6242559094518652
+          },
+          "-240": {
+            "n": 6773,
+            "correlation": -0.006713729817102109,
+            "median_abs_difference_bps": 0.625056207182173
+          },
+          "-210": {
+            "n": 6803,
+            "correlation": -0.03268225147936979,
+            "median_abs_difference_bps": 0.6243113133791445
+          },
+          "-180": {
+            "n": 6833,
+            "correlation": 0.015139020931731771,
+            "median_abs_difference_bps": 0.6239192828735862
+          },
+          "-150": {
+            "n": 6863,
+            "correlation": 0.014210890476432245,
+            "median_abs_difference_bps": 0.6234124484134906
+          },
+          "-120": {
+            "n": 6894,
+            "correlation": 0.006532345165238923,
+            "median_abs_difference_bps": 0.6233373056308
+          },
+          "-90": {
+            "n": 6924,
+            "correlation": 0.0018471263800230763,
+            "median_abs_difference_bps": 0.6232867554670923
+          },
+          "-60": {
+            "n": 6960,
+            "correlation": 0.9834452761467781,
+            "median_abs_difference_bps": 0.08910313244049617
+          },
+          "-30": {
+            "n": 6952,
+            "correlation": 0.00042117713237539744,
+            "median_abs_difference_bps": 0.6233362001564074
+          },
+          "-2": {
+            "n": 6951,
+            "correlation": 0.015897899265536822,
+            "median_abs_difference_bps": 0.6235846177071735
+          },
+          "-1": {
+            "n": 6950,
+            "correlation": -0.009824127439500086,
+            "median_abs_difference_bps": 0.6233898448428088
+          },
+          "0": {
+            "n": 6951,
+            "correlation": 0.006881722169185514,
+            "median_abs_difference_bps": 0.6230207485087569
+          },
+          "1": {
+            "n": 6952,
+            "correlation": 0.011045024205485554,
+            "median_abs_difference_bps": 0.6234616247303287
+          },
+          "2": {
+            "n": 6951,
+            "correlation": 0.0080807143697843,
+            "median_abs_difference_bps": 0.6227731035569894
+          },
+          "30": {
+            "n": 6921,
+            "correlation": 0.01791118820175573,
+            "median_abs_difference_bps": 0.6235600078263737
+          },
+          "60": {
+            "n": 6891,
+            "correlation": 0.019808741275018308,
+            "median_abs_difference_bps": 0.6241807629517315
+          },
+          "90": {
+            "n": 6861,
+            "correlation": -0.03253960616901187,
+            "median_abs_difference_bps": 0.6246543667876026
+          },
+          "120": {
+            "n": 6831,
+            "correlation": -0.0021159459663585753,
+            "median_abs_difference_bps": 0.624426112570825
+          },
+          "150": {
+            "n": 6801,
+            "correlation": 0.021857427202792778,
+            "median_abs_difference_bps": 0.6243855496967932
+          },
+          "180": {
+            "n": 6771,
+            "correlation": -0.004245079673471897,
+            "median_abs_difference_bps": 0.6275510269478091
+          },
+          "210": {
+            "n": 6741,
+            "correlation": 0.007346459110834523,
+            "median_abs_difference_bps": 0.6672976127289343
+          },
+          "240": {
+            "n": 6711,
+            "correlation": -0.007586994895784526,
+            "median_abs_difference_bps": 0.6677831263232625
+          },
+          "270": {
+            "n": 6681,
+            "correlation": -0.006762126243561585,
+            "median_abs_difference_bps": 0.6249885613515693
+          },
+          "300": {
+            "n": 6651,
+            "correlation": 0.010411587993350251,
+            "median_abs_difference_bps": 0.6674005254417303
+          }
+        }
+      },
+      "europe_changed": {
+        "best_shift_minutes": 0,
+        "all_scores": {
+          "-300": {
+            "n": 6632,
+            "correlation": -0.006660296985381818,
+            "median_abs_difference_bps": 0.7157705875687759
+          },
+          "-270": {
+            "n": 6662,
+            "correlation": -0.013043840266758673,
+            "median_abs_difference_bps": 0.7155286239031444
+          },
+          "-240": {
+            "n": 6690,
+            "correlation": -0.0033625788006898917,
+            "median_abs_difference_bps": 0.7157960561179899
+          },
+          "-210": {
+            "n": 6720,
+            "correlation": 0.007943736268120458,
+            "median_abs_difference_bps": 0.7160646986256736
+          },
+          "-180": {
+            "n": 6750,
+            "correlation": 0.009794921618083261,
+            "median_abs_difference_bps": 0.7156501900008883
+          },
+          "-150": {
+            "n": 6780,
+            "correlation": 0.006894703833470191,
+            "median_abs_difference_bps": 0.6747803353032017
+          },
+          "-120": {
+            "n": 6812,
+            "correlation": 0.028801890070740483,
+            "median_abs_difference_bps": 0.7128607900619421
+          },
+          "-90": {
+            "n": 6840,
+            "correlation": 0.0215171412477395,
+            "median_abs_difference_bps": 0.671581977036359
+          },
+          "-60": {
+            "n": 6870,
+            "correlation": -0.012461058182640794,
+            "median_abs_difference_bps": 0.6712213281389462
+          },
+          "-30": {
+            "n": 6900,
+            "correlation": 0.00010222402842877073,
+            "median_abs_difference_bps": 0.6716411911426162
+          },
+          "-2": {
+            "n": 6932,
+            "correlation": -0.023166247272312628,
+            "median_abs_difference_bps": 0.6704371086063005
+          },
+          "-1": {
+            "n": 6934,
+            "correlation": 0.02092857557582258,
+            "median_abs_difference_bps": 0.669218127941143
+          },
+          "0": {
+            "n": 6935,
+            "correlation": 0.9863364777991347,
+            "median_abs_difference_bps": 0.08954434787461496
+          },
+          "1": {
+            "n": 6932,
+            "correlation": 0.00710051503439567,
+            "median_abs_difference_bps": 0.6694949125880811
+          },
+          "2": {
+            "n": 6928,
+            "correlation": -0.028375151134221108,
+            "median_abs_difference_bps": 0.6684205040088237
+          },
+          "30": {
+            "n": 6902,
+            "correlation": 0.005231416072661249,
+            "median_abs_difference_bps": 0.6712482506694706
+          },
+          "60": {
+            "n": 6870,
+            "correlation": -0.013904497755802414,
+            "median_abs_difference_bps": 0.6717710969514346
+          },
+          "90": {
+            "n": 6840,
+            "correlation": 0.02268110186897875,
+            "median_abs_difference_bps": 0.671730661307296
+          },
+          "120": {
+            "n": 6810,
+            "correlation": 0.029847488417614948,
+            "median_abs_difference_bps": 0.7145201207321011
+          },
+          "150": {
+            "n": 6780,
+            "correlation": 0.0047615870803906744,
+            "median_abs_difference_bps": 0.7126455593228775
+          },
+          "180": {
+            "n": 6750,
+            "correlation": 0.016365098729073203,
+            "median_abs_difference_bps": 0.7149317346318712
+          },
+          "210": {
+            "n": 6720,
+            "correlation": 0.01011928415558862,
+            "median_abs_difference_bps": 0.715432623075718
+          },
+          "240": {
+            "n": 6690,
+            "correlation": -0.001498729948891931,
+            "median_abs_difference_bps": 0.7154570134184496
+          },
+          "270": {
+            "n": 6660,
+            "correlation": -0.015340093723905032,
+            "median_abs_difference_bps": 0.7141451614602057
+          },
+          "300": {
+            "n": 6632,
+            "correlation": -0.004578363128115756,
+            "median_abs_difference_bps": 0.7149234909765989
+          }
+        }
+      },
+      "us_changed": {
+        "best_shift_minutes": 0,
+        "all_scores": {
+          "-300": {
+            "n": 6739,
+            "correlation": 0.003131592811691334,
+            "median_abs_difference_bps": 0.884240739911224
+          },
+          "-270": {
+            "n": 6769,
+            "correlation": 0.0005491259215386106,
+            "median_abs_difference_bps": 0.8487324918311778
+          },
+          "-240": {
+            "n": 6799,
+            "correlation": -4.441341890217551e-05,
+            "median_abs_difference_bps": 0.8484061362248885
+          },
+          "-210": {
+            "n": 6829,
+            "correlation": -0.014209809737196639,
+            "median_abs_difference_bps": 0.8485381702118266
+          },
+          "-180": {
+            "n": 6859,
+            "correlation": 0.00022600365813960202,
+            "median_abs_difference_bps": 0.8451149027695337
+          },
+          "-150": {
+            "n": 6889,
+            "correlation": -0.028695132164769415,
+            "median_abs_difference_bps": 0.84411083988295
+          },
+          "-120": {
+            "n": 6919,
+            "correlation": -0.006332310561147333,
+            "median_abs_difference_bps": 0.8072725011167015
+          },
+          "-90": {
+            "n": 6949,
+            "correlation": 0.0004981129063267058,
+            "median_abs_difference_bps": 0.8041039182557497
+          },
+          "-60": {
+            "n": 6979,
+            "correlation": 0.016962966618981144,
+            "median_abs_difference_bps": 0.8018034548698538
+          },
+          "-30": {
+            "n": 7009,
+            "correlation": 0.009541103382321132,
+            "median_abs_difference_bps": 0.7597916207569
+          },
+          "-2": {
+            "n": 7041,
+            "correlation": 0.0034749395436943944,
+            "median_abs_difference_bps": 0.7611134750627746
+          },
+          "-1": {
+            "n": 7043,
+            "correlation": 0.0185224104271286,
+            "median_abs_difference_bps": 0.7593224902241458
+          },
+          "0": {
+            "n": 7043,
+            "correlation": 0.9875517481638083,
+            "median_abs_difference_bps": 0.08932758659319084
+          },
+          "1": {
+            "n": 7042,
+            "correlation": 0.009962034830388803,
+            "median_abs_difference_bps": 0.7594363154009298
+          },
+          "2": {
+            "n": 7039,
+            "correlation": 0.0014871435934315082,
+            "median_abs_difference_bps": 0.7606561279219215
+          },
+          "30": {
+            "n": 7011,
+            "correlation": 0.012727603449845902,
+            "median_abs_difference_bps": 0.759217047276578
+          },
+          "60": {
+            "n": 6980,
+            "correlation": 0.01787318309077675,
+            "median_abs_difference_bps": 0.800123510880657
+          },
+          "90": {
+            "n": 6949,
+            "correlation": 0.002198987950105831,
+            "median_abs_difference_bps": 0.8038692912855361
+          },
+          "120": {
+            "n": 6919,
+            "correlation": -0.010450514862587119,
+            "median_abs_difference_bps": 0.8070091827315495
+          },
+          "150": {
+            "n": 6889,
+            "correlation": -0.02384627570970543,
+            "median_abs_difference_bps": 0.8450887368077753
+          },
+          "180": {
+            "n": 6859,
+            "correlation": 0.004483036299761376,
+            "median_abs_difference_bps": 0.8049085918887533
+          },
+          "210": {
+            "n": 6829,
+            "correlation": -0.012656491905449319,
+            "median_abs_difference_bps": 0.8484880353143431
+          },
+          "240": {
+            "n": 6799,
+            "correlation": -0.0011512895180932738,
+            "median_abs_difference_bps": 0.850143883506238
+          },
+          "270": {
+            "n": 6769,
+            "correlation": 0.0013079158070312621,
+            "median_abs_difference_bps": 0.8512086124920493
+          },
+          "300": {
+            "n": 6739,
+            "correlation": 0.0030479280143004155,
+            "median_abs_difference_bps": 0.8882342396494824
+          }
+        }
+      }
+    }
+  },
+  "raw_zip_sha256": {
+    "DAT_ASCII_XAUUSD_T_202610.zip": "feb3b05031db23ec7c9eea706cd050e32656b5771ba01fe734c39ce2a95285e1",
+    "DAT_ASCII_XAUUSD_T_202611.zip": "34cfc9f2412e88ba345692077e952b4c34f17a011af0eb7b2fbac34165ec075f",
+    "Exness_XAUUSD_2026_11_02.zip": "d78f89b96b32e5ad662d33490fad2ce68f34e8dd8f364be08f2b47fef2960c08",
+    "Exness_XAUUSD_2026_11_03.zip": "dcdee3f60e527b0ad5db8e568f418de6e73fd463075c6227141ff8fa5f06f072",
+    "Exness_XAUUSD_2026_11_04.zip": "47f37eeaf7db47b66f11ba50f191fcdf9aac3aae022495cffc3ec2f438982032",
+    "Exness_XAUUSD_2026_11_05.zip": "142e5c96cd78be8ddeb8bff4552829e69d097f712946bbd1d7c6ad9f4aedbfd5",
+    "Exness_XAUUSD_2026_11_06.zip": "55a48a89ab4dd8aa4f5b368683b1e01b6151a1534e4b613e60a0595d0362c48c",
+    "Exness_XAUUSD_2026_10.zip": "5f0d3751320641e1595cb019e349ae58cb7b93bdf7b50df23885ae82664fa4d2",
+    "DAT_ASCII_EURUSD_T_202610-27c2a6612ac230086ccbc40fe8127db036f93eed0831f84559463c63aa8268f0.zip": "27c2a6612ac230086ccbc40fe8127db036f93eed0831f84559463c63aa8268f0",
+    "DAT_ASCII_EURUSD_T_202611-e917737a27cdc963bc767a4cc3d14ab9d5ec59520349b93a2364921eaea4b608.zip": "e917737a27cdc963bc767a4cc3d14ab9d5ec59520349b93a2364921eaea4b608",
+    "Exness_EURUSD_2026_11_02.zip": "3d4fb21ee7799297fe0f3ccd1d48cf7dc947edaf73d82c123149fcc615a41973",
+    "Exness_EURUSD_2026_11_03.zip": "89229bd0abfbc047bca582c9fda242c3f3faa8cac8ce55b62d1752dfd31ea809",
+    "Exness_EURUSD_2026_11_04.zip": "c71e8249c998215d6fea61d8c15ad85a8cb2ee99fe080a69e31dcadeeb801541",
+    "Exness_EURUSD_2026_11_05.zip": "82891c1a645c964be501d80e2fc0a97b4f16e2736f589da8b19f39d78797a523",
+    "Exness_EURUSD_2026_11_06.zip": "8646b7630e93f1b8b86971a8238a7c66fbb2619dd1b616b0b0f667a45c8a070b",
+    "Exness_EURUSD_2026_10.zip": "43229b754eac1dc42d695cf6b92a12a223a431e101451823c82cefb4b9309ad1"
+  },
+  "limits": "UTC conversions evaluated against another provider. Tests neither the true exchange tick nor an individual broker fill, and gaps outside sampled sessions remain unresolved."
+}

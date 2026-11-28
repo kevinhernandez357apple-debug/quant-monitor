@@ -1,0 +1,76 @@
+{
+  "APEX": {
+    "counts": {
+      "tickets": 137,
+      "priced_before": 68,
+      "priced_after": 68
+    },
+    "changes": [],
+    "r_difference": [
+      0.0,
+      0.0
+    ]
+  },
+  "AURUM": {
+    "counts": {
+      "tickets": 5,
+      "priced_before": 0,
+      "priced_after": 0
+    },
+    "changes": [],
+    "r_difference": [
+      0.0,
+      0.0
+    ]
+  },
+  "NINJA": {
+    "counts": {
+      "tickets": 414,
+      "priced_before": 181,
+      "priced_after": 181
+    },
+    "changes": [],
+    "r_difference": [
+      0.0,
+      0.0
+    ]
+  },
+  "SNIPER": {
+    "counts": {
+      "tickets": 17,
+      "priced_before": 3,
+      "priced_after": 3
+    },
+    "changes": [],
+    "r_difference": [
+      0.0,
+      0.0
+    ]
+  },
+  "TITAN": {
+    "counts": {
+      "tickets": 34,
+      "priced_before": 8,
+      "priced_after": 8
+    },
+    "changes": [
+      {
+        "before": "time_exit",
+        "after": "time_exit",
+        "r_before": [
+          0.23529411764705882,
+          0.23529411764705882
+        ],
+        "r_after": [
+          0.22941176470588234,
+          0.22941176470588234
+        ],
+        "time_difference_ms": 7000
+      }
+    ],
+    "r_difference": [
+      -0.0058823529411764705,
+      -0.0058823529411764705
+    ]
+  }
+}

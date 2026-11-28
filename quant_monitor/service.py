@@ -377,6 +377,8 @@ async def serve():
         await monitor.refresh()
         from lean.annaly.arrival import attach
         attach(client,monitor.error)
+        from lean.tradex_audit.arrival import attach as attach_room_research
+        recover_research = await attach_room_research(client,monitor)
         client.add_event_handler(monitor.live,events.NewMessage(incoming=True))
         client.add_event_handler(monitor.live,events.MessageEdited(incoming=True))
         client.add_event_handler(monitor.room_event,events.NewMessage(incoming=True))
@@ -386,6 +388,8 @@ async def serve():
             if not me or me.id != monitor.owner:
                 raise RuntimeError("Sessione personale non valida")
             async with asyncio.TaskGroup() as group:
+                if recover_research:
+                    group.create_task(recover_research())
                 for fn in (monitor.delivery,monitor.commands,monitor.recover,monitor.registrations):
                     group.create_task(fn())
                 group.create_task(monitor.delivery("media"))

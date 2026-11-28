@@ -1,0 +1,185 @@
+{
+  "protocol": {
+    "created": "2026-11-28T21:52:31.270953+00:00",
+    "prior_information": "Old published aggregate summaries known; no selected ticket outcomes inspected.",
+    "salt": "TRADEX02-INDEPENDENT-V1-62441da",
+    "channels": [
+      "TITAN",
+      "AURUM",
+      "SNIPER",
+      "APEX",
+      "NINJA"
+    ],
+    "sample": "For each channel independently enumerate visible messages with explicit, internally consistent side, price zone, first target and stop. Deterministic SHA256(salt|channel|decimal_message_id), 3 per edited-state stratum or all when fewer. Add most recent complete message for each channel to assess extended coverage. Add every sign change reported by primary after extraction as separate outcome-selected verification cohort.",
+    "mode": "Full liquidation at TP1; wait for explicit complete version. When only final edited text survives, conditional replay starts strictly after final edit + 1 second (>= floor(second)+1); never infer earlier trade. HistData legacy tick data and Exness XAUUSD primary extension separated, timestamped bid/ask. Buy enters ask in closed zone, sells bid in closed zone; exit opposite side, at observed executable quote for risk stops/time, TP limit price as main scenario with quote improvement a separate sensitivity. Two distinct deadlines legacy 4h whole signal and 4h entry + 24h holding if requested, with no extrapolation beyond coverage. Unordered conflicting same-time events unresolved. Long/short pip convention or cash effects do not enter independent sign of per-unit gross P&L.",
+    "prospective": "No fills inferred from reported results. Exclude future levels from estimates. This raw sample verifies static full-TP1 only. Reconstruct explicit linked instructions separately when identifiable.",
+    "edge_checks": [
+      "revision after entry",
+      "partial TP1 then residual stop",
+      "move stop before/after hit",
+      "multiple fills and whole units",
+      "redelivery",
+      "same timestamp",
+      "update after close",
+      "gap worse than trigger",
+      "minimum size and fees at price breakeven"
+    ]
+  },
+  "protocol_sha256": "c6e9c666b509ff861df04e4067bcb39f0d5533f34466b91667a69c6e66629363",
+  "private_sample_sha256": "bae9350a814e32b2e7ff0a7af763c905ccf3b1655986b3c2f60b8e2550fa4bde",
+  "inputs": {
+    "TITAN": {
+      "messages": 113,
+      "snapshot_sha256": "deb1cac888fd61c0c1359157b78dcf6fa8311f76bc8fb91e3977c6c22c06f890",
+      "parsed": 23,
+      "sample": 6
+    },
+    "AURUM": {
+      "messages": 63,
+      "snapshot_sha256": "0bcf9436dc7b47f7e30b6e04540a9e75df9b49635afb83ac26a429bb6ccf8a5e",
+      "parsed": 5,
+      "sample": 3
+    },
+    "SNIPER": {
+      "messages": 386,
+      "snapshot_sha256": "21803ab047005aca73a82f676df3866b2a93f267d6a76a8fe0b0faf718c23388",
+      "parsed": 20,
+      "sample": 7
+    },
+    "APEX": {
+      "messages": 1013,
+      "snapshot_sha256": "61f757c67007049325f41f8d1e9ccd1390626d386d997476afed1ddf22b8f782",
+      "parsed": 141,
+      "sample": 4
+    },
+    "NINJA": {
+      "messages": 2788,
+      "snapshot_sha256": "52b8c681f9f7c27c3aef65e9e426d2463040710172b5b3b2b3de97470103dfec",
+      "parsed": 434,
+      "sample": 7
+    }
+  },
+  "private_result_sha256": "2ab75a6931f322cf29935dc6ef68ea4390339e399b01b4c009dee6cc3a34ca8d",
+  "raw_market_archive_sha256": {
+    "histdata": {
+      "DAT_ASCII_EURUSD_T_202611-e917737a27cdc963bc767a4cc3d14ab9d5ec59520349b93a2364921eaea4b608.zip": "e917737a27cdc963bc767a4cc3d14ab9d5ec59520349b93a2364921eaea4b608",
+      "DAT_ASCII_GBPUSD_T_202611-f3a0761ef937c930563c6c760d942d72eaebe845a1884a4bbf0ad0176af8b429.zip": "f3a0761ef937c930563c6c760d942d72eaebe845a1884a4bbf0ad0176af8b429",
+      "DAT_ASCII_XAUUSD_T_202610.zip": "feb3b05031db23ec7c9eea706cd050e32656b5771ba01fe734c39ce2a95285e1",
+      "DAT_ASCII_XAUUSD_T_202611.zip": "34cfc9f2412e88ba345692077e952b4c34f17a011af0eb7b2fbac34165ec075f"
+    },
+    "exness": {
+      "Exness_EURUSD_2026_11_05.zip": "82891c1a645c964be501d80e2fc0a97b4f16e2736f589da8b19f39d78797a523",
+      "Exness_EURUSD_2026_11_06.zip": "8646b7630e93f1b8b86971a8238a7c66fbb2619dd1b616b0b0f667a45c8a070b",
+      "Exness_EURUSD_2026_11_12.zip": "0aa8e9262463b3bd28aeb1dbeb7b85433658f93b8111d30911dcddb03871c740",
+      "Exness_EURUSD_2026_11_13.zip": "69d269e2639eb658d1bbf078a801d61e1ac4265d4c5648174e00fadca2e0d8cf",
+      "Exness_EURUSD_2026_11_15.zip": "efe83b0b051fcf5b3e7c28bca69469e4ee5c71c6acc0b73da3016070918fde10",
+      "Exness_EURUSD_2026_11_23.zip": "e2a8f1c20f48b8b8339f012151ed5f5652cabaefcb87fb1e474f60b03c8d8318",
+      "Exness_EURUSD_2026_11_24.zip": "ba90405a6af5c994feb0a5736bf38e0548b330d4c920227ccffe4f93b0d2dc17",
+      "Exness_EURUSD_2026_11_25.zip": "d92e785b20a31390ba8a6c535e89b7ba8f926ac8a53f634f2e2cbb9a9110cafe",
+      "Exness_GBPUSD_2026_11_19.zip": "8e93939e78af0b35481cb9aa5ba5fd0e77c3a0b2d0b4a8c2619b288a83d8f0ec",
+      "Exness_GBPUSD_2026_11_20.zip": "28665e8dd18df3681ed66e8cb482438058a31d12993dad523c78a693f9e896bc",
+      "Exness_GBPUSD_2026_11_25.zip": "6d14e555d411a9576768e2b1ee9c1c9f9ea61251dfdb2113672882660021d589",
+      "Exness_GBPUSD_2026_11_26.zip": "12665bbef232feb039d61006379024dad91e73b51e196c040be2d5767c8ab0bd",
+      "Exness_GBPUSD_2026_11_27.zip": "b95fce0ea1281680a25fec21d0d65c69bae8d00a0ee4cf857a531b87d4b885ae",
+      "Exness_XAUUSD_2026_11_01.zip": "d3ec855a13654fc129c3e18429746e973b57345351b8f4ed5d05608c03f792fe",
+      "Exness_XAUUSD_2026_11_03.zip": "dcdee3f60e527b0ad5db8e568f418de6e73fd463075c6227141ff8fa5f06f072",
+      "Exness_XAUUSD_2026_11_04.zip": "47f37eeaf7db47b66f11ba50f191fcdf9aac3aae022495cffc3ec2f438982032",
+      "Exness_XAUUSD_2026_11_05.zip": "142e5c96cd78be8ddeb8bff4552829e69d097f712946bbd1d7c6ad9f4aedbfd5",
+      "Exness_XAUUSD_2026_11_06.zip": "55a48a89ab4dd8aa4f5b368683b1e01b6151a1534e4b613e60a0595d0362c48c",
+      "Exness_XAUUSD_2026_11_09.zip": "333a60acfee111e1a870555b413d0d210a0e69c04d2ecda64c659e827a333678",
+      "Exness_XAUUSD_2026_11_10.zip": "d69c1cf075966de665f72f526bbc68c154db01cdf15c49d278d0bbd4f899066b",
+      "Exness_XAUUSD_2026_11_11.zip": "255cde58dc1583666ab2717b255fe6a46678a31a360fcf1f177301aa5ab625b5",
+      "Exness_XAUUSD_2026_11_12.zip": "a47c17d32ecac22090c00c222cc7ea6832a7602e4e8c2088dad0d556253e3e66",
+      "Exness_XAUUSD_2026_11_13.zip": "c6b3c1f377a7357f63e440818ea9e42604cb2803d33ef26e7cefced0421032e9",
+      "Exness_XAUUSD_2026_11_16.zip": "6530244b9f8ba7760f595e897c88a3ce76c4d5dfdc046d02e2ee86d37eb714ab",
+      "Exness_XAUUSD_2026_11_17.zip": "441cc2a8dd7a8352f8affffa9e28b77521a5829db805620858196e7bde493071",
+      "Exness_XAUUSD_2026_11_18.zip": "87231404947ccdbffcaec2644cb865402511159df558f3f09a07200ce9ef8ab7",
+      "Exness_XAUUSD_2026_11_19.zip": "7207b3b20a87247b9f3f1ea4789d16107910d536146846c10e2faa513caaaaf5",
+      "Exness_XAUUSD_2026_11_20.zip": "5eeafdebd47f91430fe233e6c19665d88f17115bcca30b1e63617843ac4d042e",
+      "Exness_XAUUSD_2026_11_22.zip": "f49297e4289dcb5911b385a402428128a161adbf6273965f71d570be7ffc3580",
+      "Exness_XAUUSD_2026_11_24.zip": "4cdf8d9ac27e21be74c9b190fa6db7c00284faeb45495692cead8f122d579531",
+      "Exness_XAUUSD_2026_11_25.zip": "03e93aba03686927b3a88f3854250385da91f395c4c78399937c405d3dcd27ef",
+      "Exness_XAUUSD_2026_11_26.zip": "41e40fad2e15bf3d1b9990cc1beb84077e8ee407672bfa633d574cd5c856f298",
+      "Exness_XAUUSD_2026_11_27.zip": "24f6ec22c4053fb37006dce4ef2ab46d000965546e0dd315d997085a53f18628",
+      "Exness_XAUUSD_2026_10.zip": "5f0d3751320641e1595cb019e349ae58cb7b93bdf7b50df23885ae82664fa4d2",
+      "Exness_XAUUSD_2026_11.zip": "c4914d04fef174e6e282814c46aebaca766c623afe8aa02f39e36c02ce2a10c3"
+    }
+  },
+  "selection": {
+    "TITAN": {
+      "histdata": {
+        "no_entry": 1,
+        "no_quotes": 3,
+        "sl_first": 2
+      },
+      "exness": {
+        "no_entry": 2,
+        "sl_first": 3,
+        "time_exit": 1
+      }
+    },
+    "AURUM": {
+      "histdata": {
+        "no_quotes": 3
+      },
+      "exness": {
+        "tp1_first": 1,
+        "no_entry": 1,
+        "sl_first": 1
+      }
+    },
+    "SNIPER": {
+      "histdata": {
+        "no_entry": 1,
+        "no_quotes": 4,
+        "tp1_first": 2
+      },
+      "exness": {
+        "no_entry": 3,
+        "sl_first": 3,
+        "tp1_first": 1
+      }
+    },
+    "APEX": {
+      "histdata": {
+        "no_quotes": 2,
+        "tp1_first": 1,
+        "gap_before_entry": 1
+      },
+      "exness": {
+        "tp1_first": 2,
+        "no_entry": 1,
+        "no_quotes": 1
+      }
+    },
+    "NINJA": {
+      "histdata": {
+        "no_quotes": 4,
+        "tp1_first": 2,
+        "sl_first": 1
+      },
+      "exness": {
+        "no_entry": 1,
+        "tp1_first": 4,
+        "sl_first": 2
+      }
+    }
+  },
+  "explicit_point_limits": {
+    "histdata": {
+      "no_quotes": 1
+    },
+    "exness": {
+      "no_entry": 1
+    }
+  },
+  "limits_price_assumption": "Explicit one-price limit order is separately modelled when first marketable, with a conservative fill at the specified limit and four-hour total horizon; exact-zone replay includes it only as a conditional diagnostic.",
+  "additional_requested": 0,
+  "additional_unparsed": 0,
+  "limits": [
+    "Explicit numeric levels, unambiguous symbol on the original post, and a long or short direction required.",
+    "Extra tickets are audited separately. Sign of tradable per-unit gross return excludes account sizing and fees.",
+    "An edited snapshot can support only the conditional post-edit replay. Grouped millisecond conflicts and gaps over 60 seconds remain indeterminate.",
+    "Both feeds use bid/ask ticks and full liquidation at TP1. HistData uses the archives available to the legacy replay. Exness coverage is restricted to the dated ZIPs available for each requested instrument."
+  ]
+}

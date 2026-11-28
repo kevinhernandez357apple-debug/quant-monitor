@@ -1,0 +1,8 @@
+{
+  "version": "pine-audit-2",
+  "as_of_utc": "2026-11-28",
+  "test": "Historical 2023-01-01 through 2025-12-31, all available observations from Kraken; 1m pilot last 720 candles from Kraken excluding current minute, exploratory only. Fallback ETH hour where BTC unavailable labeled transfer only.",
+  "sizing": "Tactic for comparison on spot: start 10k USD, flat, long/all or cash as specified, no pyramiding, buy/sell only at next observed open, 50bp fees+execution per side independently of native Pine. Equal capital PAC same asset and VT; monthly cash 0 or 500 for daily tests. Short uses separately labelled synthetic market path when historical cost/borrow unavailable. All original Pine emulator sizes recorded separately from this added capital model.",
+  "scope": "Bear & Gartley history; Bull 4H in-progress versus closed, daily full equivalence; ETH reservation one coin; native pivot trade/report; EMA/RSI volume representative, moving average regime, MACD/stochastic (compiler dependent), SOL/USDT short, pivot and exceptional moon variant. No infrastructure changes outside study.",
+  "choice_before_performance": "Earliest named complete representative with explicit decisions or added long-flat rule, test all, no ranking; compare gates on fully closed bars. Within historical windows source creation dates may overlap."
+}

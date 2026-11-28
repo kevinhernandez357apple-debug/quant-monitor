@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "same_status": 26,
+    "resolved_both": 8,
+    "legacy_parser_excluded": 1
+  },
+  "legacy_commit": "62441da72d20651900c016e559be04090b308114",
+  "private_report_sha256": "8ea6fcf7a44899bc6f3c3bf8a2c3ecfd63a977ca6ad6b293d326db59d559a3f2",
+  "method": "The independent parser and raw-CSV simulator were run first. The second pass invokes the old parser, SQL minute whitelist and original replay on those same posts. No primary ledger is passed to the oracle."
+}

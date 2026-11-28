@@ -1,0 +1,5 @@
+{
+  "utc": "2026-11-28T22:09:51.230642+00:00",
+  "version_rule": "Only fields explicitly present in dated 27 November extraction can be known at earlier last-edit. Update on same root, compare Saturday-last-only versus earlier verified economic version. Both now and zone, managed TP1 and static.",
+  "sizing": "Sensitivity for minimum lots: 10000 USD initial rather than 1000 USD, otherwise identical percentage risk, position step and execution."
+}

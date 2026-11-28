@@ -22,15 +22,16 @@ int main(int argc,char** argv) {
     const long long month_start=std::atoll(argv[2]);
     const int days=std::atoi(argv[3]);
     const char header[]="\"Exness\",\"Symbol\",\"Timestamp\",\"Bid\",\"Ask\"";
-    const char prefix[]="\"exness\",\"XAUUSD\",\"";
+    const char* symbol = std::getenv("QM_QUOTE_SYMBOL");
+    const std::string prefix = std::string("\"exness\",\"") + (symbol ? symbol : "XAUUSD") + "\",\"";
     char line[1024];
     if (!std::fgets(line,sizeof(line),stdin) || std::strncmp(line,header,sizeof(header)-1)!=0) return 2;
     long long last=-1, count=0;
     static_assert(sizeof(double)==8 && sizeof(long long)==8);
     while (std::fgets(line,sizeof(line),stdin)) {
         const size_t length=std::strlen(line);
-        if (length<sizeof(prefix)-1+30 || std::strncmp(line,prefix,sizeof(prefix)-1)) { std::fprintf(stderr,"row=%lld error=3: %.87s",count+1,line); return 3; }
-        char* stamp=line+sizeof(prefix)-1;
+        if (length<prefix.size()+30 || std::strncmp(line,prefix.c_str(),prefix.size())) { std::fprintf(stderr,"row=%lld error=3: %.87s",count+1,line); return 3; }
+        char* stamp=line+prefix.size();
         if (std::strncmp(stamp,ym,7) || stamp[7]!='-' || stamp[10]!=' ' || stamp[13]!=':' ||
             stamp[16]!=':' || stamp[19]!='.' || std::strncmp(stamp+23,"Z\",",3)) { std::fprintf(stderr,"row=%lld error=4: %.87s",count+1,line); return 4; }
         int d=digits(stamp+8,2), h=digits(stamp+11,2), m=digits(stamp+14,2);

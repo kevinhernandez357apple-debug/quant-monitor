@@ -1,0 +1,7 @@
+[Unit]
+Description=Quant Monitor, aggiornamento del replay prospettico TradeX
+[Timer]
+OnCalendar=hourly
+Persistent=true
+[Install]
+WantedBy=timers.target

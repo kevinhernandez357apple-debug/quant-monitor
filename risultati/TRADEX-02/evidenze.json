@@ -1,0 +1,321 @@
+{
+  "TITAN": {
+    "messages": 113,
+    "first": "2026-10-20T19:52:06+00:00",
+    "last": "2026-11-28T17:30:30+00:00",
+    "snapshot_sha256": "deb1cac888fd61c0c1359157b78dcf6fa8311f76bc8fb91e3977c6c22c06f890",
+    "native_replies": 10,
+    "pinned": 1,
+    "photos": 17,
+    "last_version_edited": 22,
+    "signal_candidates": 34,
+    "strict_at_old_extraction_published_count": 34,
+    "current_strict_under_old_date": 34,
+    "old_evidence_sha": "caa2241b907b3030ef9a79853b4df101de3f99a263996c8740cd5541888186a0",
+    "old_extraction_utc": "2026-11-27T10:11:35.768522+00:00",
+    "old_latest_message": "2026-11-25T18:19:28+00:00",
+    "second_extraction": "2026-11-27T14:23:34.909035+01:00",
+    "second_extraction_sha": "5b95f9a99b4be602b2210de490b9ff6a63c74123df50a7ccb8cdfa125f85dc99",
+    "second_parser_sha": "48730279f1e00c435ab849d7305ddfebdcf4b5ec75f960e2cddd540244affa7b",
+    "old_parser_current_sha": "de736b60723738bcd93059e285eee8975044ad9b0eb0343bc3c5e714651ec830",
+    "ids_comparison": {
+      "both": 22,
+      "strict_only_removed": 12
+    },
+    "second_extraction_candidates": 22,
+    "second_parser_counts": {
+      "all": 110,
+      "legacy_strict": 34,
+      "dup24": 12
+    },
+    "exclusions": {
+      "entry_missing_or_ambiguous": 2,
+      "no_direction": 56,
+      "no_recognized_symbol": 4,
+      "direction_ambiguous": 1,
+      "ambiguous_or_unsupported_symbol": 2
+    },
+    "operations_by_link": {
+      "stop_context": 2,
+      "stop_unlinked": 2,
+      "stop_reply": 1
+    },
+    "signal_styles": {
+      "zone": 34
+    },
+    "symbols": {
+      "EURUSD": 20,
+      "GBPUSD": 13,
+      "USDCAD": 1
+    },
+    "other_language": {
+      "reentry_language": 2
+    },
+    "claimed_TP1_messages": 1,
+    "claimed_TP1_distinct_linked_tickets": 1,
+    "signed_pip_posts": 0
+  },
+  "AURUM": {
+    "messages": 63,
+    "first": "2026-11-19T16:39:37+00:00",
+    "last": "2026-11-28T17:30:32+00:00",
+    "snapshot_sha256": "0bcf9436dc7b47f7e30b6e04540a9e75df9b49635afb83ac26a429bb6ccf8a5e",
+    "native_replies": 1,
+    "pinned": 1,
+    "photos": 0,
+    "last_version_edited": 5,
+    "signal_candidates": 5,
+    "strict_at_old_extraction_published_count": 5,
+    "current_strict_under_old_date": 5,
+    "old_evidence_sha": "ab308462c320d74f5d0077e9a5e6d6279ee5c4b9cb52ed332361dee9388fc71b",
+    "old_extraction_utc": "2026-11-27T10:11:37.795277+00:00",
+    "old_latest_message": "2026-11-26T07:21:04+00:00",
+    "second_extraction": "2026-11-27T14:23:34.909035+01:00",
+    "second_extraction_sha": "9cd1bc42691ffbd9dc4061977bf7dca08c37a3f6347a3dc9e8f56e9e0190053d",
+    "second_parser_sha": "48730279f1e00c435ab849d7305ddfebdcf4b5ec75f960e2cddd540244affa7b",
+    "old_parser_current_sha": "de736b60723738bcd93059e285eee8975044ad9b0eb0343bc3c5e714651ec830",
+    "ids_comparison": {
+      "both": 5
+    },
+    "second_extraction_candidates": 5,
+    "second_parser_counts": {
+      "all": 60,
+      "legacy_strict": 5
+    },
+    "exclusions": {
+      "no_direction": 47,
+      "no_recognized_symbol": 5,
+      "stop_missing_or_ambiguous": 2,
+      "entry_missing_or_ambiguous": 1
+    },
+    "operations_by_link": {
+      "target_context": 1,
+      "be_context": 1,
+      "partial_context": 1,
+      "close_unlinked": 1
+    },
+    "signal_styles": {
+      "zone": 5
+    },
+    "symbols": {
+      "XAUUSD": 5
+    },
+    "other_language": {
+      "report_language": 1,
+      "prealert_incomplete": 1
+    },
+    "claimed_TP1_messages": 6,
+    "claimed_TP1_distinct_linked_tickets": 4,
+    "signed_pip_posts": 1
+  },
+  "SNIPER": {
+    "messages": 386,
+    "first": "2026-10-26T20:05:33+00:00",
+    "last": "2026-11-28T17:30:32+00:00",
+    "snapshot_sha256": "21803ab047005aca73a82f676df3866b2a93f267d6a76a8fe0b0faf718c23388",
+    "native_replies": 1,
+    "pinned": 1,
+    "photos": 15,
+    "last_version_edited": 14,
+    "signal_candidates": 52,
+    "strict_at_old_extraction_published_count": 17,
+    "current_strict_under_old_date": 17,
+    "old_evidence_sha": "a40332ecf9788372f04741326b7b0b1cc661a893bdc36939f639d83345efe5b1",
+    "old_extraction_utc": "2026-11-27T10:11:32.758541+00:00",
+    "old_latest_message": "2026-11-26T10:32:44+00:00",
+    "second_extraction": "2026-11-27T14:23:34.909035+01:00",
+    "second_extraction_sha": "db300209da66135a78c8ec675fa1e30c85bfceae0fa26f5a2230b3a011d64e48",
+    "second_parser_sha": "48730279f1e00c435ab849d7305ddfebdcf4b5ec75f960e2cddd540244affa7b",
+    "old_parser_current_sha": "de736b60723738bcd93059e285eee8975044ad9b0eb0343bc3c5e714651ec830",
+    "ids_comparison": {
+      "abbreviated_new_parser": 26,
+      "both": 15,
+      "strict_only_removed": 2
+    },
+    "second_extraction_candidates": 41,
+    "second_parser_counts": {
+      "all": 382,
+      "legacy_strict": 17,
+      "scale_non_decifrabile": 1,
+      "dup24": 5
+    },
+    "exclusions": {
+      "no_recognized_symbol": 18,
+      "stop_missing_or_ambiguous": 22,
+      "no_direction": 272,
+      "pending_order": 5,
+      "entry_missing_or_ambiguous": 2,
+      "inconsistent_levels": 6,
+      "result_or_update": 4,
+      "direction_ambiguous": 2
+    },
+    "operations_by_link": {
+      "stop_context": 3,
+      "be_context": 8,
+      "be_unlinked": 24,
+      "stop_unlinked": 4,
+      "close_unlinked": 7,
+      "cancel_unlinked": 2,
+      "cancel_context": 1,
+      "partial_unlinked": 1
+    },
+    "signal_styles": {
+      "now": 47,
+      "limit": 5
+    },
+    "symbols": {
+      "XAUUSD": 52
+    },
+    "other_language": {
+      "prealert_incomplete": 28,
+      "pending_mentions": 13,
+      "reentry_language": 3,
+      "report_language": 2
+    },
+    "claimed_TP1_messages": 8,
+    "claimed_TP1_distinct_linked_tickets": 3,
+    "signed_pip_posts": 85
+  },
+  "APEX": {
+    "messages": 1013,
+    "first": "2026-10-20T19:51:02+00:00",
+    "last": "2026-11-28T17:30:31+00:00",
+    "snapshot_sha256": "61f757c67007049325f41f8d1e9ccd1390626d386d997476afed1ddf22b8f782",
+    "native_replies": 744,
+    "pinned": 1,
+    "photos": 0,
+    "last_version_edited": 141,
+    "signal_candidates": 141,
+    "strict_at_old_extraction_published_count": 137,
+    "current_strict_under_old_date": 137,
+    "old_evidence_sha": "dda8d564da6f9280f1ebe32229950ae2b183c94099e624c0c420ce09f9f28e63",
+    "old_extraction_utc": "2026-11-27T10:11:49.335034+00:00",
+    "old_latest_message": "2026-11-27T09:04:52+00:00",
+    "second_extraction": "2026-11-27T14:23:34.909035+01:00",
+    "second_extraction_sha": "fbea7ce45b92d1cbd06853e51a6d6b2ed29c389fd2fcc4ac368b2fee5e736f45",
+    "second_parser_sha": "48730279f1e00c435ab849d7305ddfebdcf4b5ec75f960e2cddd540244affa7b",
+    "old_parser_current_sha": "de736b60723738bcd93059e285eee8975044ad9b0eb0343bc3c5e714651ec830",
+    "ids_comparison": {
+      "both": 134,
+      "strict_only_removed": 3,
+      "later_observation_or_filter": 1
+    },
+    "second_extraction_candidates": 135,
+    "second_parser_counts": {
+      "all": 987,
+      "legacy_strict": 138,
+      "scale_non_decifrabile": 1,
+      "dup24": 3
+    },
+    "exclusions": {
+      "no_direction": 86,
+      "no_recognized_symbol": 20,
+      "direction_ambiguous": 10,
+      "entry_missing_or_ambiguous": 2,
+      "inconsistent_levels": 6,
+      "stop_missing_or_ambiguous": 1,
+      "result_or_update": 1
+    },
+    "operations_by_link": {
+      "be_reply": 34,
+      "partial_reply": 39,
+      "be_unlinked": 5,
+      "stop_unlinked": 4,
+      "full_or_risk_reply": 4,
+      "stop_context": 1,
+      "full_or_risk_context": 1,
+      "stop_reply": 15,
+      "partial_unlinked": 5,
+      "partial_context": 1
+    },
+    "signal_styles": {
+      "now": 141
+    },
+    "symbols": {
+      "XAUUSD": 141
+    },
+    "other_language": {
+      "layer_language": 33,
+      "report_language": 1,
+      "prealert_incomplete": 1
+    },
+    "claimed_TP1_messages": 151,
+    "claimed_TP1_distinct_linked_tickets": 114,
+    "signed_pip_posts": 192
+  },
+  "NINJA": {
+    "messages": 2788,
+    "first": "2026-10-20T19:51:41+00:00",
+    "last": "2026-11-28T17:30:31+00:00",
+    "snapshot_sha256": "52b8c681f9f7c27c3aef65e9e426d2463040710172b5b3b2b3de97470103dfec",
+    "native_replies": 1884,
+    "pinned": 1,
+    "photos": 4,
+    "last_version_edited": 468,
+    "signal_candidates": 474,
+    "strict_at_old_extraction_published_count": 414,
+    "current_strict_under_old_date": 414,
+    "old_evidence_sha": "06b9285d9a65d8e963b39d22737fd2c5010e7c5b82bfbc13e372ff22f8696aa5",
+    "old_extraction_utc": "2026-11-27T10:12:20.532957+00:00",
+    "old_latest_message": "2026-11-27T10:02:17+00:00",
+    "second_extraction": "2026-11-27T14:23:34.909035+01:00",
+    "second_extraction_sha": "c0d42f54c006a2034ffc6ce3f8ae23b35d7d94c51af16c325497ef1507001eb9",
+    "second_parser_sha": "48730279f1e00c435ab849d7305ddfebdcf4b5ec75f960e2cddd540244affa7b",
+    "old_parser_current_sha": "de736b60723738bcd93059e285eee8975044ad9b0eb0343bc3c5e714651ec830",
+    "ids_comparison": {
+      "both": 405,
+      "strict_only_removed": 9,
+      "later_observation_or_filter": 3
+    },
+    "second_extraction_candidates": 408,
+    "second_parser_counts": {
+      "all": 2711,
+      "legacy_strict": 417,
+      "scale_non_decifrabile": 1,
+      "dup24": 9
+    },
+    "exclusions": {
+      "inconsistent_levels": 18,
+      "no_direction": 313,
+      "entry_missing_or_ambiguous": 14,
+      "no_recognized_symbol": 70,
+      "pending_order": 3,
+      "target_missing_or_ambiguous": 7,
+      "stop_missing_or_ambiguous": 2,
+      "direction_ambiguous": 1
+    },
+    "operations_by_link": {
+      "partial_reply": 60,
+      "stop_unlinked": 5,
+      "stop_reply": 19,
+      "option_reply": 48,
+      "full_or_risk_reply": 11,
+      "cancel_unlinked": 2,
+      "be_reply": 34,
+      "full_or_risk_unlinked": 1,
+      "option_unlinked": 6,
+      "close_reply": 11,
+      "be_unlinked": 8,
+      "partial_unlinked": 8,
+      "close_unlinked": 3,
+      "option_be_reply": 3
+    },
+    "signal_styles": {
+      "now": 473,
+      "zone": 1
+    },
+    "symbols": {
+      "XAUUSD": 437,
+      "BTCUSD": 37
+    },
+    "other_language": {
+      "layer_language": 134,
+      "prealert_incomplete": 74,
+      "report_language": 21,
+      "pending_mentions": 3
+    },
+    "claimed_TP1_messages": 363,
+    "claimed_TP1_distinct_linked_tickets": 310,
+    "signed_pip_posts": 197
+  }
+}

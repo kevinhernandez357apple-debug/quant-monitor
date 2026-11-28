@@ -58,7 +58,10 @@ class TickReplay(unittest.TestCase):
         self.signal.update(side="BUY",entry_low=100,entry_high=101,stop=98,target=102)
         data={self.minute:self.prices([(5000,99,100),(56000,100,101)]),
               self.minute+1:self.prices([(4000,101,101.5),(5200,102,103)])}
-        self.assertEqual(replay(self.signal,data.get,1),("time_exit",(D("0.5"),D("0.5"))))
+        self.assertEqual(replay(self.signal,data.get,1),("time_exit",(D("1"),D("1"))))
+        # Without a quote at or after the scheduled exit, the prior mark is not a fill.
+        no_fill={**data,self.minute+1:self.prices([(4000,101,101.5)])}
+        self.assertEqual(replay(self.signal,no_fill.get,1)[0],"stale_at_horizon")
         data[self.minute+1]=self.prices([(59000,102,103)])
         data[self.minute]=self.prices([(5000,99,100)])
         self.assertEqual(replay(self.signal,data.get,2)[0],"gap_after_entry")

@@ -1,0 +1,14 @@
+{
+  "frozen_batch_sha256": "33d0049ee5c2020e9888208280415869d81ed046be7ef078e02ae7ff1a768f1d",
+  "public_reference_sha256": "1d7b66873972ddfdff889c1438ad1929fbc04d326347a735670396ae54386ac9",
+  "matched_cases": 24,
+  "matched_accounts": 144,
+  "max_difference": 0.0,
+  "balances": {
+    "rotation": 54072.72703775792,
+    "VT": 40613.5209628306,
+    "gold": 54880.946930856226,
+    "flows50": 47590.15655153444,
+    "rebalance50": 47345.67192333189
+  }
+}

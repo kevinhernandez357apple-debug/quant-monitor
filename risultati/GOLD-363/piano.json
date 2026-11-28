@@ -1,0 +1,613 @@
+{
+  "idea": "Dopo le griglie 27 e 28, la direzione settimanale dell’oro dipende da una singola seduta estrema, dalla posizione della chiusura, dalle sedute ampie o dall’attività delle quotazioni?",
+  "configs": [
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G136",
+      "controls": [
+        "G003-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Somma degli ultimi n log-rendimenti D1. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Somma degli ultimi n log-rendimenti D1. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "A",
+      "family_title": "Trend e persistenza",
+      "hypothesis": "Controllo del rendimento integrale a venti sedute con decisione settimanale.",
+      "id": "G136-01-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G003-01-LF",
+      "params": {
+        "window": 20,
+        "treatment": false
+      },
+      "priority": 10000,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 29,
+      "research_group": "G136",
+      "research_kind": "paired_control",
+      "rule": "Somma degli ultimi n log-rendimenti D1. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Persistenza dopo rimozione della seduta dominante"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G136",
+      "controls": [
+        "G136-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Somma degli ultimi n log-rendimenti D1 meno il rendimento di maggiore valore assoluto, primo in ordine temporale in caso di parità. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Somma degli ultimi n log-rendimenti D1 meno il rendimento di maggiore valore assoluto, primo in ordine temporale in caso di parità. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "A",
+      "family_title": "Trend e persistenza",
+      "hypothesis": "Rimuovere la seduta di massima variazione assoluta isola la persistenza diffusa a venti sedute.",
+      "id": "G136-02-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G136-01-LF",
+      "params": {
+        "window": 20,
+        "treatment": true
+      },
+      "priority": 10001,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 29,
+      "research_group": "G136",
+      "research_kind": "signal_hypothesis",
+      "rule": "Somma degli ultimi n log-rendimenti D1 meno il rendimento di maggiore valore assoluto, primo in ordine temporale in caso di parità. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Persistenza dopo rimozione della seduta dominante"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G137",
+      "controls": [
+        "G108-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "CLV odierno meno la media delle n CLV precedenti; CLV=(2C-H-L)/max(H-L,1e-12). n=40. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "CLV odierno meno la media delle n CLV precedenti; CLV=(2C-H-L)/max(H-L,1e-12). n=40. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "hypothesis": "Controllo della posizione della chiusura rispetto alla sua media a quaranta sedute.",
+      "id": "G137-01-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G108-01-LF",
+      "params": {
+        "window": 40,
+        "treatment": false
+      },
+      "priority": 10002,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 29,
+      "research_group": "G137",
+      "research_kind": "paired_control",
+      "rule": "CLV odierno meno la media delle n CLV precedenti; CLV=(2C-H-L)/max(H-L,1e-12). n=40. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Contenuto informativo della posizione di chiusura"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G137",
+      "controls": [
+        "G137-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Stesso scarto CLV moltiplicato per la somma dei prodotti centrati fra le n CLV precedenti e i relativi log-rendimenti della seduta successiva, tutti maturati entro il venerdì. n=40. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Stesso scarto CLV moltiplicato per la somma dei prodotti centrati fra le n CLV precedenti e i relativi log-rendimenti della seduta successiva, tutti maturati entro il venerdì. n=40. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "hypothesis": "La covarianza con il rendimento successivo migliora la lettura della chiusura su quaranta sedute.",
+      "id": "G137-02-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G137-01-LF",
+      "params": {
+        "window": 40,
+        "treatment": true
+      },
+      "priority": 10003,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 29,
+      "research_group": "G137",
+      "research_kind": "signal_hypothesis",
+      "rule": "Stesso scarto CLV moltiplicato per la somma dei prodotti centrati fra le n CLV precedenti e i relativi log-rendimenti della seduta successiva, tutti maturati entro il venerdì. n=40. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Contenuto informativo della posizione di chiusura"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G138",
+      "controls": [
+        "G124-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente strettamente sotto la mediana degli ultimi n range relativi. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente strettamente sotto la mediana degli ultimi n range relativi. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "hypothesis": "Controllo della direzione cumulata nelle sedute di range relativo basso su venti osservazioni.",
+      "id": "G138-01-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G124-01-LF",
+      "params": {
+        "window": 20,
+        "treatment": false
+      },
+      "priority": 10004,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 29,
+      "research_group": "G138",
+      "research_kind": "paired_control",
+      "rule": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente strettamente sotto la mediana degli ultimi n range relativi. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Direzione del rendimento nelle sedute ampie o tranquille"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G138",
+      "controls": [
+        "G138-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente maggiore o uguale alla mediana degli ultimi n range relativi. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente maggiore o uguale alla mediana degli ultimi n range relativi. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "hypothesis": "Le sedute di range ampio informano sulla direzione futura più delle sedute tranquille su venti osservazioni.",
+      "id": "G138-02-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G138-01-LF",
+      "params": {
+        "window": 20,
+        "treatment": true
+      },
+      "priority": 10005,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 29,
+      "research_group": "G138",
+      "research_kind": "signal_hypothesis",
+      "rule": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente maggiore o uguale alla mediana degli ultimi n range relativi. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Direzione del rendimento nelle sedute ampie o tranquille"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G139",
+      "controls": [
+        "G097-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Chiusura corrente meno mediana empirica inferiore delle n chiusure precedenti. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Chiusura corrente meno mediana empirica inferiore delle n chiusure precedenti. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "hypothesis": "Controllo settimanale della posizione rispetto alla mediana semplice delle venti chiusure precedenti.",
+      "id": "G139-01-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G097-01-LF",
+      "params": {
+        "window": 20,
+        "treatment": false
+      },
+      "priority": 10006,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 29,
+      "research_group": "G139",
+      "research_kind": "paired_control",
+      "rule": "Chiusura corrente meno mediana empirica inferiore delle n chiusure precedenti. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Mediana dei prezzi ponderata per attività di quotazione"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G139",
+      "controls": [
+        "G139-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Chiusura corrente meno mediana empirica ponderata delle n chiusure precedenti. Pesi uguali al conteggio di tick nelle H1 del giorno; ordinare per prezzo e prendere la prima chiusura con cumulata almeno 50%. I tick misurano attività del fornitore, non volume di borsa. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Chiusura corrente meno mediana empirica ponderata delle n chiusure precedenti. Pesi uguali al conteggio di tick nelle H1 del giorno; ordinare per prezzo e prendere la prima chiusura con cumulata almeno 50%. I tick misurano attività del fornitore, non volume di borsa. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "hypothesis": "Dare più peso ai giorni con più tick migliora il riferimento mediano a venti sedute.",
+      "id": "G139-02-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G139-01-LF",
+      "params": {
+        "window": 20,
+        "treatment": true
+      },
+      "priority": 10007,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 29,
+      "research_group": "G139",
+      "research_kind": "signal_hypothesis",
+      "rule": "Chiusura corrente meno mediana empirica ponderata delle n chiusure precedenti. Pesi uguali al conteggio di tick nelle H1 del giorno; ordinare per prezzo e prendere la prima chiusura con cumulata almeno 50%. I tick misurano attività del fornitore, non volume di borsa. n=20. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Mediana dei prezzi ponderata per attività di quotazione"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G136",
+      "controls": [
+        "G003-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Somma degli ultimi n log-rendimenti D1. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Somma degli ultimi n log-rendimenti D1. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "A",
+      "family_title": "Trend e persistenza",
+      "hypothesis": "Controllo del rendimento integrale a sessanta sedute con decisione settimanale.",
+      "id": "G136-03-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G003-01-LF",
+      "params": {
+        "window": 60,
+        "treatment": false
+      },
+      "priority": 10008,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 30,
+      "research_group": "G136",
+      "research_kind": "paired_control",
+      "rule": "Somma degli ultimi n log-rendimenti D1. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Persistenza dopo rimozione della seduta dominante"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G136",
+      "controls": [
+        "G136-03-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Somma degli ultimi n log-rendimenti D1 meno il rendimento di maggiore valore assoluto, primo in ordine temporale in caso di parità. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Somma degli ultimi n log-rendimenti D1 meno il rendimento di maggiore valore assoluto, primo in ordine temporale in caso di parità. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "A",
+      "family_title": "Trend e persistenza",
+      "hypothesis": "Rimuovere la seduta dominante verifica la persistenza diffusa su sessanta sedute.",
+      "id": "G136-04-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G136-03-LF",
+      "params": {
+        "window": 60,
+        "treatment": true
+      },
+      "priority": 10009,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 30,
+      "research_group": "G136",
+      "research_kind": "signal_hypothesis",
+      "rule": "Somma degli ultimi n log-rendimenti D1 meno il rendimento di maggiore valore assoluto, primo in ordine temporale in caso di parità. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Persistenza dopo rimozione della seduta dominante"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G137",
+      "controls": [
+        "G108-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "CLV odierno meno la media delle n CLV precedenti; CLV=(2C-H-L)/max(H-L,1e-12). n=80. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "CLV odierno meno la media delle n CLV precedenti; CLV=(2C-H-L)/max(H-L,1e-12). n=80. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "hypothesis": "Controllo della posizione della chiusura rispetto alla sua media a ottanta sedute.",
+      "id": "G137-03-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G108-01-LF",
+      "params": {
+        "window": 80,
+        "treatment": false
+      },
+      "priority": 10010,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 30,
+      "research_group": "G137",
+      "research_kind": "paired_control",
+      "rule": "CLV odierno meno la media delle n CLV precedenti; CLV=(2C-H-L)/max(H-L,1e-12). n=80. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Contenuto informativo della posizione di chiusura"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G137",
+      "controls": [
+        "G137-03-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Stesso scarto CLV moltiplicato per la somma dei prodotti centrati fra le n CLV precedenti e i relativi log-rendimenti della seduta successiva, tutti maturati entro il venerdì. n=80. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Stesso scarto CLV moltiplicato per la somma dei prodotti centrati fra le n CLV precedenti e i relativi log-rendimenti della seduta successiva, tutti maturati entro il venerdì. n=80. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "hypothesis": "Calibrare il segno sulla relazione storica verifica il trasferimento a ottanta sedute.",
+      "id": "G137-04-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G137-03-LF",
+      "params": {
+        "window": 80,
+        "treatment": true
+      },
+      "priority": 10011,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 30,
+      "research_group": "G137",
+      "research_kind": "signal_hypothesis",
+      "rule": "Stesso scarto CLV moltiplicato per la somma dei prodotti centrati fra le n CLV precedenti e i relativi log-rendimenti della seduta successiva, tutti maturati entro il venerdì. n=80. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Contenuto informativo della posizione di chiusura"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G138",
+      "controls": [
+        "G124-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente strettamente sotto la mediana degli ultimi n range relativi. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente strettamente sotto la mediana degli ultimi n range relativi. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "hypothesis": "Controllo della direzione cumulata nelle sedute tranquille su sessanta osservazioni.",
+      "id": "G138-03-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G124-01-LF",
+      "params": {
+        "window": 60,
+        "treatment": false
+      },
+      "priority": 10012,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 30,
+      "research_group": "G138",
+      "research_kind": "paired_control",
+      "rule": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente strettamente sotto la mediana degli ultimi n range relativi. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Direzione del rendimento nelle sedute ampie o tranquille"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G138",
+      "controls": [
+        "G138-03-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente maggiore o uguale alla mediana degli ultimi n range relativi. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente maggiore o uguale alla mediana degli ultimi n range relativi. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "D",
+      "family_title": "Intraday e sessioni",
+      "hypothesis": "La direzione delle sedute ampie supera quella delle sedute tranquille anche a sessanta osservazioni.",
+      "id": "G138-04-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G138-03-LF",
+      "params": {
+        "window": 60,
+        "treatment": true
+      },
+      "priority": 10013,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 30,
+      "research_group": "G138",
+      "research_kind": "signal_hypothesis",
+      "rule": "Somma dei log-rendimenti delle sedute con (H-L)/C precedente maggiore o uguale alla mediana degli ultimi n range relativi. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Direzione del rendimento nelle sedute ampie o tranquille"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G139",
+      "controls": [
+        "G097-01-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Chiusura corrente meno mediana empirica inferiore delle n chiusure precedenti. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Chiusura corrente meno mediana empirica inferiore delle n chiusure precedenti. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "hypothesis": "Controllo settimanale della mediana semplice delle sessanta chiusure precedenti.",
+      "id": "G139-03-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G097-01-LF",
+      "params": {
+        "window": 60,
+        "treatment": false
+      },
+      "priority": 10014,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 30,
+      "research_group": "G139",
+      "research_kind": "paired_control",
+      "rule": "Chiusura corrente meno mediana empirica inferiore delle n chiusure precedenti. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Mediana dei prezzi ponderata per attività di quotazione"
+    },
+    {
+      "calendar": "Usare solo venerdì UTC con almeno 12 H1 osservate; tutti i giorni D1 feriali hanno la stessa soglia. Decisione alla mezzanotte dopo il venerdì chiuso. Prima apertura H1 disponibile tra lunedì incluso e mercoledì escluso. Senza opportunità saltare la revisione.",
+      "card": "G139",
+      "controls": [
+        "G139-03-LF"
+      ],
+      "costs": "Sei scenari GOLD-01, medesimi flussi e prezzi eseguibili dei due conti.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "dependencies": [
+        "HistData H1 XAU/USD bid/ask congelati"
+      ],
+      "difference": "Chiusura corrente meno mediana empirica ponderata delle n chiusure precedenti. Pesi uguali al conteggio di tick nelle H1 del giorno; ordinare per prezzo e prendere la prima chiusura con cumulata almeno 50%. I tick misurano attività del fornitore, non volume di borsa. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "direction": "LF",
+      "entry": "Chiusura corrente meno mediana empirica ponderata delle n chiusure precedenti. Pesi uguali al conteggio di tick nelle H1 del giorno; ordinare per prezzo e prendere la prima chiusura con cumulata almeno 50%. I tick misurano attività del fornitore, non volume di borsa. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "exit": "Azzerare al prossimo target settimanale con punteggio non positivo; nessuno stop aggiunto.",
+      "extension": true,
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "hypothesis": "Una mediana a sessanta sedute pesata per numero di tick distingue la persistenza dal solo livello di prezzo.",
+      "id": "G139-04-LF",
+      "next_step": "Registrare i 15 anni e tutti i sei scenari. Per estendere una famiglia richiedere in entrambe le finestre più anni vinti o a parità un peggior eccesso annuale migliore del controllo, DD base <=35% con entrambi i flussi e nessun deterioramento del saldo contro il controllo in neutro e avverso con apporti. Se fallisce, chiudere il ramo. Per la promozione restano tutti i vincoli GOLD originali.",
+      "paired_control": "G139-03-LF",
+      "params": {
+        "window": 60,
+        "treatment": true
+      },
+      "priority": 10015,
+      "reason": "Le cinque griglie 27–28 hanno esaurito i criteri appaiati. Nuova domanda sulla composizione del segnale con frequenza settimanale congelata.",
+      "research_batch": 30,
+      "research_group": "G139",
+      "research_kind": "signal_hypothesis",
+      "rule": "Chiusura corrente meno mediana empirica ponderata delle n chiusure precedenti. Pesi uguali al conteggio di tick nelle H1 del giorno; ordinare per prezzo e prendere la prima chiusura con cumulata almeno 50%. I tick misurano attività del fornitore, non volume di borsa. n=60. Target 1 se punteggio positivo, zero altrimenti.",
+      "sizing": "Long 100% o cassa, once intere, limiti e margini originali. Ripetere il target a ogni revisione anche se resta uguale.",
+      "status": "pending",
+      "timeframe": "D1 per dati, settimanale per decisioni, H1 per ordini",
+      "title": "Mediana dei prezzi ponderata per attività di quotazione"
+    }
+  ]
+}

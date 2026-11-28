@@ -1,0 +1,13 @@
+{
+  "common_both_resolved": 260,
+  "opposed_gross_sign": 7,
+  "independent_confirms_both": 7,
+  "by_channel": {
+    "SNIPER": 1,
+    "APEX": 1,
+    "NINJA": 5
+  },
+  "primary_source_sha": "84ae537e1def1d6de920125d769b2a904d54960606e8ab77ebb100e4babeeeee",
+  "private_check_sha": "37fd650ad033675063814a08ac0ebb75b6021bdb5bc1c04a20bf4313d042397c",
+  "limits": "This is a same-ticket, same-clock, same-full-TP1 sensitivity to the source of executable bid/ask prices. Conditional zone fills are hypothetical, independent of broker execution. Gross per-unit result excludes portfolio sizing."
+}

@@ -1,0 +1,21 @@
+{
+  "stage": "frozen before matched and extended P&L calculation",
+  "currency": "USD",
+  "initial_capital_per_room": 1000,
+  "pairs": [
+    "static: all at TP1",
+    "managed: all at TP1 plus linked explicit management",
+    "ladder: 50% at TP1, remaining at TP2, or explicit manual actions",
+    "simultaneous full exit option when channel permits"
+  ],
+  "clock": "Whole second publication or final visible edit plus one second; unedited and late-version proxies reported separately. Live events use local receipt plus execution delay. Retrospective execution of an unseen first version is undefined.",
+  "entry": "Original same-ticket model first executable quote in entry zone. 4 hours from known levels covers entry and holding combined. Extension additionally evaluates immediate market for explicit NOW with known stop and qualifying stop/limit trigger; never size using future stop. Parsed BTC additional cohort.",
+  "cost_matching": "Same bid/ask incl spread, no extra costs for comparing matched raw paths, in addition separately continuous USD model base/slippage; margin 5% in simulation, risk 1% per signal capped at 3% combined at entry, whole XAU oz, 1000 base FX units, BTC 0.01. Hypotheses pending actual broker contract.",
+  "revisions": "One position per root. Link native replies transitively; label uncited update separately only with one compatible ticket within 4h. Timing before ticket known, after terminal exit, or ambiguous not traded. On the same quote active protective orders precede new instructions. Bare TP/result comments do not execute.",
+  "admission": "Separate strict legacy IDs, 27 Nov old snapshot, new parser cohort. Report gaps >60s and ambiguous same-ms events as unresolved. Stops fill at executable side including overshoot, resting targets at limit. Discretionary partial defaults to half of remaining lots rounded down; no fractional minimum lot. Report unmanaged/unresolved work and remaining risk separately.",
+  "selection": "Historical explanatory research. No return target or parameter selection. Private ledger keys are room and Telegram message ID. Exclude real receipts without demonstrated identity and complete period.",
+  "multiasset": {
+    "design": "Donchian breakout originally used as a trend filter; Carver Systematic Trading breakout chapter, adapt channel position using prior 80 closes, discrete long above prior high, flat below prior 40-close low, persistent otherwise. Gold ETC, VT, BTC spot and EURUSD, no short. All four frozen together, compare 2023–25 with matched PAC and VT, base/stress, 0/500, same next-native-close multiasset engine."
+  },
+  "utc": "2026-11-28T21:57:15.308968+00:00"
+}

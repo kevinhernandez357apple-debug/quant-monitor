@@ -1,0 +1,177 @@
+{
+  "study": "ANNALY-PAIR-02",
+  "scope": "All 124 clean tickets, parsed from original frozen messages with independent rule recognition and independent quote, portfolio, sizing and execution reconstruction. Unsized/discretionary wording interpreted as specified in historical study.",
+  "market": [
+    {
+      "month": 9,
+      "sha256": "7bc8944117327639ae44e3e871d5d403826690ae2c22661980edcafd8f3dc511",
+      "ticks": 6593804,
+      "archives": 1
+    },
+    {
+      "month": 10,
+      "sha256": "de62be7e95a927837bb5f7e859c93f501dcaf18b89965bcc9938afb00154f2c7",
+      "ticks": 5914198,
+      "archives": 1
+    },
+    {
+      "month": 11,
+      "sha256": "f3cd2934c2cde3b576dcbda8601f867cf000f6a8394fd0eda28a841f9c2454c4",
+      "ticks": 7983782,
+      "archives": 24
+    }
+  ],
+  "distinct_tickets": 124,
+  "selected_and_sign_changing_union": 39,
+  "strictly_opposite_union": 38,
+  "deterministic_selected": 3,
+  "checks": [
+    {
+      "tariff": "base",
+      "deposit": 0,
+      "rule": "distributed",
+      "ending_usd": 9362.932097877987,
+      "closed": 92,
+      "unmatched": 0,
+      "fill_time_discrepancies": 0,
+      "entry_size_discrepancies": 0,
+      "net_cash_discrepancies": 0,
+      "max_absolute_cash_difference_usd": 7.105427357601002e-15,
+      "opposite_sign_pairs": 33,
+      "selected_closed": 38
+    },
+    {
+      "tariff": "base",
+      "deposit": 0,
+      "rule": "full_tp1_50",
+      "ending_usd": 10357.632999999825,
+      "closed": 92,
+      "unmatched": 0,
+      "fill_time_discrepancies": 0,
+      "entry_size_discrepancies": 0,
+      "net_cash_discrepancies": 0,
+      "max_absolute_cash_difference_usd": 7.105427357601002e-15,
+      "opposite_sign_pairs": 33,
+      "selected_closed": 38
+    },
+    {
+      "tariff": "base",
+      "deposit": 500,
+      "rule": "distributed",
+      "ending_usd": 10275.560097877975,
+      "closed": 92,
+      "unmatched": 0,
+      "fill_time_discrepancies": 0,
+      "entry_size_discrepancies": 0,
+      "net_cash_discrepancies": 0,
+      "max_absolute_cash_difference_usd": 7.105427357601002e-15,
+      "opposite_sign_pairs": 34,
+      "selected_closed": 38
+    },
+    {
+      "tariff": "base",
+      "deposit": 500,
+      "rule": "full_tp1_50",
+      "ending_usd": 11403.353999999807,
+      "closed": 92,
+      "unmatched": 0,
+      "fill_time_discrepancies": 0,
+      "entry_size_discrepancies": 0,
+      "net_cash_discrepancies": 0,
+      "max_absolute_cash_difference_usd": 7.105427357601002e-15,
+      "opposite_sign_pairs": 34,
+      "selected_closed": 38
+    },
+    {
+      "tariff": "adverse",
+      "deposit": 0,
+      "rule": "distributed",
+      "ending_usd": 9129.170318740798,
+      "closed": 91,
+      "unmatched": 0,
+      "fill_time_discrepancies": 0,
+      "entry_size_discrepancies": 0,
+      "net_cash_discrepancies": 0,
+      "max_absolute_cash_difference_usd": 0.0,
+      "opposite_sign_pairs": 38,
+      "selected_closed": 38
+    },
+    {
+      "tariff": "adverse",
+      "deposit": 0,
+      "rule": "full_tp1_50",
+      "ending_usd": 10255.2410000002,
+      "closed": 92,
+      "unmatched": 0,
+      "fill_time_discrepancies": 0,
+      "entry_size_discrepancies": 0,
+      "net_cash_discrepancies": 0,
+      "max_absolute_cash_difference_usd": 0.0,
+      "opposite_sign_pairs": 38,
+      "selected_closed": 38
+    },
+    {
+      "tariff": "adverse",
+      "deposit": 500,
+      "rule": "distributed",
+      "ending_usd": 10078.406351061147,
+      "closed": 91,
+      "unmatched": 0,
+      "fill_time_discrepancies": 0,
+      "entry_size_discrepancies": 0,
+      "net_cash_discrepancies": 0,
+      "max_absolute_cash_difference_usd": 0.0,
+      "opposite_sign_pairs": 36,
+      "selected_closed": 38
+    },
+    {
+      "tariff": "adverse",
+      "deposit": 500,
+      "rule": "full_tp1_50",
+      "ending_usd": 11269.613000000203,
+      "closed": 91,
+      "unmatched": 0,
+      "fill_time_discrepancies": 0,
+      "entry_size_discrepancies": 0,
+      "net_cash_discrepancies": 0,
+      "max_absolute_cash_difference_usd": 0.0,
+      "opposite_sign_pairs": 36,
+      "selected_closed": 38
+    }
+  ],
+  "attribution": [
+    {
+      "tariff": "base",
+      "monthly_usd": 0,
+      "exit_change_on_common_at_original_size_usd": 972.1489021218681,
+      "resizing_on_common_under_new_exit_usd": 22.551999999969368,
+      "different_ticket_set_usd": 0,
+      "net_change_usd": 994.7009021218375
+    },
+    {
+      "tariff": "base",
+      "monthly_usd": 500,
+      "exit_change_on_common_at_original_size_usd": 1098.6739021218673,
+      "resizing_on_common_under_new_exit_usd": 29.119999999967952,
+      "different_ticket_set_usd": 0,
+      "net_change_usd": 1127.7939021218353
+    },
+    {
+      "tariff": "adverse",
+      "monthly_usd": 0,
+      "exit_change_on_common_at_original_size_usd": 1042.8576812593983,
+      "resizing_on_common_under_new_exit_usd": 89.73150000002231,
+      "different_ticket_set_usd": -6.518499999997985,
+      "net_change_usd": 1126.0706812594226
+    },
+    {
+      "tariff": "adverse",
+      "monthly_usd": 500,
+      "exit_change_on_common_at_original_size_usd": 1169.602148939073,
+      "resizing_on_common_under_new_exit_usd": 21.604500000015364,
+      "different_ticket_set_usd": 0,
+      "net_change_usd": 1191.2066489390884
+    }
+  ],
+  "attribution_order": "Start with the distributed policy, change only exits at the original ounces on matched trades, resize these trades as the TP1 strategy did, then add the net P&L of trades unique to either model. Includes each account's costs."
+}

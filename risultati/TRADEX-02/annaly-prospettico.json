@@ -1,0 +1,72 @@
+{
+  "as_of_utc": "2026-11-28T22:00:14.792271+00:00",
+  "frozen_utc": "2026-11-28T21:52:32.276978+00:00",
+  "freeze_sha256": "9d449ac39b4a8df57ffc25e959d4e3311e794a09c7dbc4a3894e07ba4519808c",
+  "postfreeze_observed_journal_rows": 0,
+  "postfreeze_observed_posts": 0,
+  "since_census_tickets": 0,
+  "strictly_postfreeze_tickets": 0,
+  "measured_delay_seconds": {
+    "push": {
+      "n": 0,
+      "median": null
+    },
+    "poll": {
+      "n": 0,
+      "median": null
+    }
+  },
+  "paths": {},
+  "models": {
+    "distributed": {
+      "status": "awaiting_first_ticket",
+      "equity_usd_at_start": 10000,
+      "executed": 0,
+      "closed": 0,
+      "net_evidence_usd": null
+    },
+    "full_tp1_50": {
+      "status": "awaiting_first_ticket",
+      "equity_usd_at_start": 10000,
+      "executed": 0,
+      "closed": 0,
+      "net_evidence_usd": null
+    }
+  },
+  "polling_after_freeze": {
+    "completed": 2,
+    "last_utc": "2026-11-28T21:58:06.965286+00:00",
+    "changed_message_versions": 0
+  },
+  "units": {
+    "quant-monitor-annaly-replay.service": {
+      "Result": "success",
+      "ExecMainExitTimestamp": "Sat 2026-11-28 23:00:14 CET",
+      "ActiveState": "inactive",
+      "SubState": "dead"
+    },
+    "quant-monitor-annaly-replay.timer": {
+      "LastTriggerUSec": "Sat 2026-11-28 22:42:40 CET",
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "quant-monitor-annaly.timer": {
+      "LastTriggerUSec": "Sat 2026-11-28 22:58:06 CET",
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "quant-monitor.service": {
+      "Result": "success",
+      "ExecMainExitTimestamp": "",
+      "ActiveState": "active",
+      "SubState": "running"
+    }
+  },
+  "ground_truth": "Modelled accounts with local message reception. No broker-confirmed fills were supplied.",
+  "verification_tests": [
+    "2027 synthetic message with distinct publication and receipt times; entry only after receipt, TP1 wins while residual stops",
+    "economic edit after first target censors the distributed account through the edit and preserves closed TP1 position"
+  ]
+}

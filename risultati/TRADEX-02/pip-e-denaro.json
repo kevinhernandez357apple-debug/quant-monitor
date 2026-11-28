@@ -1,0 +1,189 @@
+{
+  "TITAN": {
+    "claim_filter": "First explicitly signed positive pip statement per linked root only, within 24h of model entry. Compare cumulative executable-side excursion up to claim including time after model exit. A compatible movement does not certify a fill.",
+    "claims_by_symbol": {},
+    "results": {},
+    "pip_convention_sensitivity": {},
+    "realized_by_instrument": {
+      "EURUSD": {
+        "n": 13,
+        "profitable": 3,
+        "losses": 10,
+        "gross_bidask_usd": -62.38999999999905,
+        "model_slippage_including_conversion_usd": 2.599999999988185,
+        "carry_usd": 0.0,
+        "net_usd": -64.98999999998723,
+        "sum_size_weighted_exit_pips_per_ticket": -113.69999999999881,
+        "position_units_times_pips": -623899.9999999907
+      },
+      "GBPUSD": {
+        "n": 8,
+        "profitable": 1,
+        "losses": 7,
+        "gross_bidask_usd": -37.980000000000125,
+        "model_slippage_including_conversion_usd": 1.2399999999943603,
+        "carry_usd": 0.0,
+        "net_usd": -39.219999999994485,
+        "sum_size_weighted_exit_pips_per_ticket": -92.9000000000002,
+        "position_units_times_pips": -379800.0000000013
+      },
+      "USDCAD": {
+        "n": 1,
+        "profitable": 0,
+        "losses": 1,
+        "gross_bidask_usd": -1.8044734154911348,
+        "model_slippage_including_conversion_usd": 0.1678304032246456,
+        "carry_usd": 0.0,
+        "net_usd": -1.9723038187157804,
+        "sum_size_weighted_exit_pips_per_ticket": -4.300000000001525,
+        "position_units_times_pips": -25800.00000000915
+      }
+    }
+  },
+  "AURUM": {
+    "claim_filter": "First explicitly signed positive pip statement per linked root only, within 24h of model entry. Compare cumulative executable-side excursion up to claim including time after model exit. A compatible movement does not certify a fill.",
+    "claims_by_symbol": {},
+    "results": {},
+    "pip_convention_sensitivity": {},
+    "realized_by_instrument": {
+      "XAUUSD": {
+        "n": 0,
+        "profitable": 0,
+        "losses": 0,
+        "gross_bidask_usd": 0.0,
+        "model_slippage_including_conversion_usd": 0.0,
+        "carry_usd": 0.0,
+        "net_usd": 0.0,
+        "sum_size_weighted_exit_pips_per_ticket": 0.0,
+        "position_units_times_pips": 0.0
+      }
+    }
+  },
+  "SNIPER": {
+    "claim_filter": "First explicitly signed positive pip statement per linked root only, within 24h of model entry. Compare cumulative executable-side excursion up to claim including time after model exit. A compatible movement does not certify a fill.",
+    "claims_by_symbol": {
+      "XAUUSD": {
+        "distinct_positive_claims": 9,
+        "linked_closed": 1
+      }
+    },
+    "results": {
+      "claim_after_full_model_exit": 3,
+      "positive_claim_net_flat_or_win": 1,
+      "repeated_reports_for_root": 3
+    },
+    "pip_convention_sensitivity": {
+      "XAUUSD_0.1": {
+        "reached_by_claim": 5,
+        "not_reached_by_claim": 4
+      },
+      "XAUUSD_0.01": {
+        "reached_by_claim": 9
+      }
+    },
+    "realized_by_instrument": {
+      "XAUUSD": {
+        "n": 2,
+        "profitable": 2,
+        "losses": 0,
+        "gross_bidask_usd": 10.1850000000004,
+        "model_slippage_including_conversion_usd": 0.1000000000003638,
+        "carry_usd": 0.0,
+        "net_usd": 10.085000000000036,
+        "sum_size_weighted_exit_pips_per_ticket": 101.850000000004,
+        "position_units_times_pips": 101.850000000004
+      }
+    }
+  },
+  "APEX": {
+    "claim_filter": "First explicitly signed positive pip statement per linked root only, within 24h of model entry. Compare cumulative executable-side excursion up to claim including time after model exit. A compatible movement does not certify a fill.",
+    "claims_by_symbol": {
+      "XAUUSD": {
+        "distinct_positive_claims": 55,
+        "linked_closed": 22
+      }
+    },
+    "results": {
+      "claim_before_model_entry": 44,
+      "positive_claim_net_loss": 7,
+      "positive_claim_net_flat_or_win": 15,
+      "repeated_reports_for_root": 38,
+      "claim_after_full_model_exit": 15
+    },
+    "pip_convention_sensitivity": {
+      "XAUUSD_0.1": {
+        "not_reached_by_claim": 49,
+        "reached_by_claim": 6
+      },
+      "XAUUSD_0.01": {
+        "reached_by_claim": 45,
+        "not_reached_by_claim": 10
+      }
+    },
+    "realized_by_instrument": {
+      "XAUUSD": {
+        "n": 47,
+        "profitable": 28,
+        "losses": 19,
+        "gross_bidask_usd": -48.753999999998996,
+        "model_slippage_including_conversion_usd": 3.6000000000130967,
+        "carry_usd": 0.0,
+        "net_usd": -52.35400000001209,
+        "sum_size_weighted_exit_pips_per_ticket": -453.1099999999924,
+        "position_units_times_pips": -487.53999999998996
+      }
+    }
+  },
+  "NINJA": {
+    "claim_filter": "First explicitly signed positive pip statement per linked root only, within 24h of model entry. Compare cumulative executable-side excursion up to claim including time after model exit. A compatible movement does not certify a fill.",
+    "claims_by_symbol": {
+      "XAUUSD": {
+        "distinct_positive_claims": 62,
+        "linked_closed": 49
+      }
+    },
+    "results": {
+      "claim_before_model_entry": 40,
+      "positive_claim_net_flat_or_win": 37,
+      "repeated_reports_for_root": 30,
+      "claim_after_full_model_exit": 13,
+      "positive_claim_net_loss": 12,
+      "BTC_pip_undefined": 10,
+      "path_unknown": 1
+    },
+    "pip_convention_sensitivity": {
+      "XAUUSD_0.1": {
+        "not_reached_by_claim": 52,
+        "reached_by_claim": 9
+      },
+      "XAUUSD_0.01": {
+        "reached_by_claim": 50,
+        "not_reached_by_claim": 11
+      }
+    },
+    "realized_by_instrument": {
+      "BTCUSD": {
+        "n": 25,
+        "profitable": 16,
+        "losses": 9,
+        "gross_bidask_usd": -5.03239999999998,
+        "model_slippage_including_conversion_usd": 0.6799999999999979,
+        "carry_usd": 0.0,
+        "net_usd": -5.7123999999999775,
+        "sum_size_weighted_exit_pips_per_ticket": null,
+        "position_units_times_pips": null
+      },
+      "XAUUSD": {
+        "n": 304,
+        "profitable": 206,
+        "losses": 98,
+        "gross_bidask_usd": -126.28400000000329,
+        "model_slippage_including_conversion_usd": 22.200000000080763,
+        "carry_usd": 0.0,
+        "net_usd": -148.48400000008405,
+        "sum_size_weighted_exit_pips_per_ticket": -1144.9050000000261,
+        "position_units_times_pips": -1262.840000000033
+      }
+    }
+  }
+}

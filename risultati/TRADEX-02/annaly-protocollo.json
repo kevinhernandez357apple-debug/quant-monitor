@@ -1,0 +1,36 @@
+{
+  "study": "ANNALY-PAIR-02",
+  "frozen_utc": "2026-11-28T21:52:32.276978+00:00",
+  "prior_commit": "62441da72d20651900c016e559be04090b308114",
+  "population": "Prospective includes new post-publication census tickets with first sufficiently detailed observed original or later completion; original missing for a ticket seen only after an edit. Rules retained now have priority for observations at or after this freeze, before-freeze receipts counted separately. Historical reconciliation uses strict unedited cohort and links a canonical ticket at most once.",
+  "clock": "Binding local receipt per version, zero additional synthetic latency for prospective. Censor unknown economics at first conflicting edit, halt confirmed account valuation on unresolved coverage that could change economic state. Historical comparisons keep old 5 / 60 seconds latency.",
+  "rules": {
+    "distributed": "One position, integer ounces subdivided into [floor(n/3), floor(n/3), remainder]. Exits at 50 and 200 pips, open third tranche. Actionable manual management retained.",
+    "full_tp1_50": "Same signals and constraints. At the first target, liquidate all outstanding ounces. No invented target confirmation, no later stop of a closed position."
+  },
+  "account": {
+    "capital_usd": 10000,
+    "forward_monthly": 0,
+    "historical_monthly": [
+      0,
+      500
+    ],
+    "risk_fraction": 0.005,
+    "aggregate_initial_stop_fraction": 0.02,
+    "gross_notional_to_equity": 3,
+    "minimum_oz": 1,
+    "pip_usd_per_oz": 0.1,
+    "entry_hours": 4,
+    "hold_hours": 24,
+    "base": {
+      "commission_usd_per_oz_side": 0.035,
+      "slippage_usd_per_oz_side": 0.05,
+      "funding_apr": 0.05,
+      "spread_multiplier": 1
+    },
+    "frictions": "Model assumptions and quoted Exness spread. Broker-specific execution unverified."
+  },
+  "independent": "Rebuild from frozen original message history, select all economically sign-changing paired tickets plus three deterministic unedited tickets (smallest SHA-256 of fixed seed with ticket ID), use independent sequential price checks and separate cash ledger; preserve unidentified discrepancies. Strict historical comparison with code 62441da keeps its conditional close semantics. An explicit close before the target still closes the position in both arms.",
+  "sample_seed": "ANNALY-PAIR-02 systematic 2026-11-28",
+  "private_outputs": "Source posts, individual quotes and trade IDs are kept local. Public reports include aggregates and input fingerprints."
+}

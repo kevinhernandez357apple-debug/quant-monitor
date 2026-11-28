@@ -1,0 +1,1371 @@
+{
+  "coverage": {
+    "exness_BTCUSD": {
+      "start_utc": "2026-10-01T00:00:00.308000+00:00",
+      "end_utc": "2026-11-28T21:30:48.416000+00:00",
+      "ticks": 8663050,
+      "days_missing": "actual tick gaps tested on each signal path"
+    },
+    "exness_EURUSD": {
+      "start_utc": "2026-10-01T00:00:01.069000+00:00",
+      "end_utc": "2026-11-27T21:58:59.401000+00:00",
+      "ticks": 2019326,
+      "days_missing": "actual tick gaps tested on each signal path"
+    },
+    "exness_GBPUSD": {
+      "start_utc": "2026-10-01T00:00:00.778000+00:00",
+      "end_utc": "2026-11-27T21:58:53.862000+00:00",
+      "ticks": 2513780,
+      "days_missing": "actual tick gaps tested on each signal path"
+    },
+    "exness_USDCAD": {
+      "start_utc": "2026-10-01T00:00:01.042000+00:00",
+      "end_utc": "2026-11-27T21:58:59.301000+00:00",
+      "ticks": 1243170,
+      "days_missing": "actual tick gaps tested on each signal path"
+    },
+    "histdata_EURUSD": {
+      "start_utc": "2026-10-01T05:00:02+00:00",
+      "end_utc": "2026-11-13T21:58:59+00:00",
+      "ticks": 2726090,
+      "days_missing": "actual tick gaps tested on each signal path"
+    },
+    "histdata_GBPUSD": {
+      "start_utc": "2026-10-01T05:00:00+00:00",
+      "end_utc": "2026-11-13T21:58:59+00:00",
+      "ticks": 3050144,
+      "days_missing": "actual tick gaps tested on each signal path"
+    },
+    "histdata_USDCAD": {
+      "start_utc": "2026-10-01T05:00:00+00:00",
+      "end_utc": "2026-11-13T21:58:59+00:00",
+      "ticks": 3352612,
+      "days_missing": "actual tick gaps tested on each signal path"
+    },
+    "histdata_XAUUSD": {
+      "start_utc": "2026-10-01T05:00:00+00:00",
+      "end_utc": "2026-11-13T21:58:59+00:00",
+      "ticks": 11588370,
+      "days_missing": "actual tick gaps tested on each signal path"
+    },
+    "exness_XAUUSD": {
+      "start_utc": "2026-08-02T22:01:30.645000+00:00",
+      "end_utc": "2026-11-27T19:44:59.483000+00:00",
+      "ticks": 26984989,
+      "days_missing": "actual tick gaps tested on each signal path"
+    }
+  },
+  "histdata_sources": {
+    "hist-EURUSD-202610.ticks": {
+      "csv_sha256": "365161b80c24f271e90866f5fa72e8a681b369e7530d87f8b5669cfefabf3bd6",
+      "ticks": 1805682
+    },
+    "hist-EURUSD-202611.ticks": {
+      "csv_sha256": "99851cc7a7fbeb7df4ccadaa8c41dd33c447c094c574b662cba6c75ea0d1185d",
+      "ticks": 920408
+    },
+    "hist-GBPUSD-202610.ticks": {
+      "csv_sha256": "2c063b5d1a27e26f5ebf8451c3ec9bcf234df1d2d73cb29171547b97b3d06eac",
+      "ticks": 2077198
+    },
+    "hist-GBPUSD-202611.ticks": {
+      "csv_sha256": "4d36bc9dbd5dfcc56067e3d6269ca71f7fade0c33c17746a854fe395d5ace31e",
+      "ticks": 972946
+    },
+    "hist-USDCAD-202610.ticks": {
+      "csv_sha256": "6cd637fc81d1d8800d33cfaa7234d8cda2ef003df97eda5e9db2592beb6073d0",
+      "ticks": 2079931
+    },
+    "hist-USDCAD-202611.ticks": {
+      "csv_sha256": "ca98541c91dcc767bec06201c575e152f9e33c1e43651c921d65716d4cedcbbc",
+      "ticks": 1272681
+    },
+    "hist-XAUUSD-202610.ticks": {
+      "csv_sha256": "6d3aaaecedf023de0a8e0d9c0ea1391c953c6acedf9496ee03da71e7ff3bdeb1",
+      "ticks": 6446239
+    },
+    "hist-XAUUSD-202611.ticks": {
+      "csv_sha256": "cfe21e5e20070d99d611d55db87a581a0747ee1b1273601676484f86c1d7f758",
+      "ticks": 5142131
+    }
+  },
+  "exness_sources": [
+    {
+      "symbol": "EURUSD",
+      "month": 10,
+      "day": 0,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/10/Exness_EURUSD_2026_10.zip",
+      "ticks": 1039321,
+      "sha256": "43229b754eac1dc42d695cf6b92a12a223a431e101451823c82cefb4b9309ad1",
+      "bin_sha256": "bef87c0c8f0ffbc90933c0c8c9bba6e4e316aa045d046e7cace95899a67c817a",
+      "file": "Exness_EURUSD_2026_10.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 1,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/01/Exness_EURUSD_2026_11_01.zip",
+      "ticks": 1512,
+      "sha256": "52d575e6fce51408df93d6fb3f44ac38a8324d3d8ae5706f9d5578ab551f6583",
+      "bin_sha256": "377dda0e4c1e00a2816b893a25f3cc40684ad33f95cbb74c24f92f55eef3645a",
+      "file": "Exness_EURUSD_2026_11_01.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 2,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/02/Exness_EURUSD_2026_11_02.zip",
+      "ticks": 47242,
+      "sha256": "3d4fb21ee7799297fe0f3ccd1d48cf7dc947edaf73d82c123149fcc615a41973",
+      "bin_sha256": "f84706e1b2ad91c9af831c45a4dc1625d7cdfd32efb2747307181443b8383c1e",
+      "file": "Exness_EURUSD_2026_11_02.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 3,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/03/Exness_EURUSD_2026_11_03.zip",
+      "ticks": 47769,
+      "sha256": "89229bd0abfbc047bca582c9fda242c3f3faa8cac8ce55b62d1752dfd31ea809",
+      "bin_sha256": "68f7aa0b1f664085ace4e11b10eba3cb79f837ab0fb8f20862e07a8fbb9a8877",
+      "file": "Exness_EURUSD_2026_11_03.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 4,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/04/Exness_EURUSD_2026_11_04.zip",
+      "ticks": 84574,
+      "sha256": "c71e8249c998215d6fea61d8c15ad85a8cb2ee99fe080a69e31dcadeeb801541",
+      "bin_sha256": "70b29f8fa7c1f57556db2f1dd8c40bf49ea5d5f532842c3db483a806210dd993",
+      "file": "Exness_EURUSD_2026_11_04.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 5,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/05/Exness_EURUSD_2026_11_05.zip",
+      "ticks": 55226,
+      "sha256": "82891c1a645c964be501d80e2fc0a97b4f16e2736f589da8b19f39d78797a523",
+      "bin_sha256": "92f0793c3df1e27ec37af5b747b6beec5cf3fe77e5a33d1b69c517bf5bfecdac",
+      "file": "Exness_EURUSD_2026_11_05.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 6,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/06/Exness_EURUSD_2026_11_06.zip",
+      "ticks": 55089,
+      "sha256": "8646b7630e93f1b8b86971a8238a7c66fbb2619dd1b616b0b0f667a45c8a070b",
+      "bin_sha256": "48ff46958f0e278cb188f7822d4bdedd78e1349a3a96066dd062b654ee597ba8",
+      "file": "Exness_EURUSD_2026_11_06.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 7,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/07/Exness_EURUSD_2026_11_07.zip",
+      "status": 404
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 8,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/08/Exness_EURUSD_2026_11_08.zip",
+      "ticks": 1746,
+      "sha256": "784ba5b5b7ba9359a8d0731177c1508988a86740ef31b56072563212a17d574d",
+      "bin_sha256": "214392d8022a6dba1bedf381d7792cacc1dfa975c9cf2eb46e3c82caef2348ec",
+      "file": "Exness_EURUSD_2026_11_08.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 9,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/09/Exness_EURUSD_2026_11_09.zip",
+      "ticks": 36698,
+      "sha256": "5e8ca8226dea1e316bffcce38fccae9e1cee0c7f7ac5d9a443b1c61bdba3ad56",
+      "bin_sha256": "e89a806d94d9fa1dfd462dac5e41b0b19181a8b3fde745363398efef851f72f3",
+      "file": "Exness_EURUSD_2026_11_09.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 10,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/10/Exness_EURUSD_2026_11_10.zip",
+      "ticks": 46522,
+      "sha256": "8ab0edb46c245cd6e1597f09ba8c053beac3e6193271de12f03eec84dcbeec12",
+      "bin_sha256": "bff5d2aa3276d477ad009b5f0c66368b11563a7ebc24e2851b94a091a326f1b8",
+      "file": "Exness_EURUSD_2026_11_10.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 11,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/11/Exness_EURUSD_2026_11_11.zip",
+      "ticks": 34790,
+      "sha256": "ffd4ee4f510bd4cba9819c018af608e116911a66cf78c97d11f3808827c3f5d7",
+      "bin_sha256": "5e499e9807544a0560108e6b6ed1576937ff26b7b5e872c7acb1554df9ea93b5",
+      "file": "Exness_EURUSD_2026_11_11.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 12,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/12/Exness_EURUSD_2026_11_12.zip",
+      "ticks": 48769,
+      "sha256": "0aa8e9262463b3bd28aeb1dbeb7b85433658f93b8111d30911dcddb03871c740",
+      "bin_sha256": "ac0ea901c205f0365d5b41b731d24d8f064b8d39cce41ac30709a4f73d06c0a2",
+      "file": "Exness_EURUSD_2026_11_12.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 13,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/13/Exness_EURUSD_2026_11_13.zip",
+      "ticks": 41640,
+      "sha256": "69d269e2639eb658d1bbf078a801d61e1ac4265d4c5648174e00fadca2e0d8cf",
+      "bin_sha256": "d01bc04687bc4e0cef7691fc66fceabab3457f8f3ad95ec9ca84a3b4548369f8",
+      "file": "Exness_EURUSD_2026_11_13.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 14,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/14/Exness_EURUSD_2026_11_14.zip",
+      "status": 404
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 15,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/15/Exness_EURUSD_2026_11_15.zip",
+      "ticks": 1270,
+      "sha256": "efe83b0b051fcf5b3e7c28bca69469e4ee5c71c6acc0b73da3016070918fde10",
+      "bin_sha256": "c852a58832ce44cc847c2835132ec222aee4462ffe3ce5b52e1e5886bc7b586e",
+      "file": "Exness_EURUSD_2026_11_15.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 16,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/16/Exness_EURUSD_2026_11_16.zip",
+      "ticks": 40923,
+      "sha256": "e5d226bc67017f57f6b174df8c1afabf1f4a4a4d560585900196e3df99e7d2fb",
+      "bin_sha256": "86bde1ea2fe7dad90f399888aa8b114970fb1fb66f07530883ae335deb673227",
+      "file": "Exness_EURUSD_2026_11_16.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 17,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/17/Exness_EURUSD_2026_11_17.zip",
+      "ticks": 47014,
+      "sha256": "4899d043c26a9d15f6fc02ca8497c36e69940fe4fab23d077b62240aca066a2b",
+      "bin_sha256": "e9bf29e2ab2bdd151880db82af01fb2b5709dd3680000aa8eaae80c991ffd2e2",
+      "file": "Exness_EURUSD_2026_11_17.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 18,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/18/Exness_EURUSD_2026_11_18.zip",
+      "ticks": 44540,
+      "sha256": "19cbcfbffd754cb782e8ff87ceecbefba86742912b1c78386e31ba6b998b7339",
+      "bin_sha256": "144f6ec73c200a89ef6b795fb9d619c88ff8ae078d126b30cba8eca266e9090f",
+      "file": "Exness_EURUSD_2026_11_18.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 19,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/19/Exness_EURUSD_2026_11_19.zip",
+      "ticks": 45450,
+      "sha256": "e5d537cf4c82da81c8a93b8ae0331af51b39d301623a14bb9879232cc816e34d",
+      "bin_sha256": "e7c23720b5fa4260078ffe6356878ca47ea4cc559890213a85793a021621bf5b",
+      "file": "Exness_EURUSD_2026_11_19.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 20,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/20/Exness_EURUSD_2026_11_20.zip",
+      "ticks": 51738,
+      "sha256": "12dae40edba7a05242716d231154e8b06063cfd373991dc5de4ccf649b34d9f6",
+      "bin_sha256": "fb6d4f34d0e2e5ffd1a34f942b774e63140e0385ce3610d07300a02afab3c04f",
+      "file": "Exness_EURUSD_2026_11_20.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 21,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/21/Exness_EURUSD_2026_11_21.zip",
+      "status": 404
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 22,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/22/Exness_EURUSD_2026_11_22.zip",
+      "ticks": 2313,
+      "sha256": "6deb90dd128246e681940c835ce2dd7e246854a2b7406fc245d276503bb4b0b0",
+      "bin_sha256": "4a4a248c6585eac12954711e86e24aacd0e1bf704270d50bf12a5f2057218ac8",
+      "file": "Exness_EURUSD_2026_11_22.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 23,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/23/Exness_EURUSD_2026_11_23.zip",
+      "ticks": 63310,
+      "sha256": "e2a8f1c20f48b8b8339f012151ed5f5652cabaefcb87fb1e474f60b03c8d8318",
+      "bin_sha256": "a609f7a4ce6bf11a5d12b6077cc5850f3dee6a649292dc61a9462664319946cb",
+      "file": "Exness_EURUSD_2026_11_23.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 24,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/24/Exness_EURUSD_2026_11_24.zip",
+      "ticks": 47177,
+      "sha256": "ba90405a6af5c994feb0a5736bf38e0548b330d4c920227ccffe4f93b0d2dc17",
+      "bin_sha256": "7cd8dbd10239a87b822bd229d54214ca677b475237b714b65837dcd6e69b7a24",
+      "file": "Exness_EURUSD_2026_11_24.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 25,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/25/Exness_EURUSD_2026_11_25.zip",
+      "ticks": 60828,
+      "sha256": "d92e785b20a31390ba8a6c535e89b7ba8f926ac8a53f634f2e2cbb9a9110cafe",
+      "bin_sha256": "67453e0041973576c7288e615f295544db3361f309f7892c3e4a49df8ba1ec27",
+      "file": "Exness_EURUSD_2026_11_25.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 26,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/26/Exness_EURUSD_2026_11_26.zip",
+      "ticks": 32797,
+      "sha256": "95384fdac2b289946a08ca15bb7b227eb43197c18c9779de337b3777ec5e78b7",
+      "bin_sha256": "32e66f23a6799f32828d607ec4dc1de06b7a3ca67ba12f2cc109529fcb8dc4c0",
+      "file": "Exness_EURUSD_2026_11_26.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 27,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/27/Exness_EURUSD_2026_11_27.zip",
+      "ticks": 41068,
+      "sha256": "ca76bb60b04beb722d14ada18cf1d78a6f0ab2db7d7d8af339b824c0649a6c67",
+      "bin_sha256": "bfd9484435f63909f69f7cb8d22237a2f092c3ab0a3c556756b6f7a4d3358c9b",
+      "file": "Exness_EURUSD_2026_11_27.ticks"
+    },
+    {
+      "symbol": "EURUSD",
+      "month": 11,
+      "day": 28,
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/11/28/Exness_EURUSD_2026_11_28.zip",
+      "status": 404
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 10,
+      "day": 0,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/10/Exness_GBPUSD_2026_10.zip",
+      "ticks": 1280116,
+      "sha256": "c209352051c0f69feba47215157436b09663406394015351ddc7a4fb9e08584f",
+      "bin_sha256": "3f16caa6b1358f1e28254d0a9bcd676736455e59b7f921b5e2f8152bcb25b89f",
+      "file": "Exness_GBPUSD_2026_10.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 1,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/01/Exness_GBPUSD_2026_11_01.zip",
+      "ticks": 1413,
+      "sha256": "d5dd623416a70705d2c51ca8a99cdb1d3a00d4cfde750377ef1ae5fa6754b8ac",
+      "bin_sha256": "12da1448b8e8e3c645a0c786103848e73363391d395f2bae26e64090f10ad792",
+      "file": "Exness_GBPUSD_2026_11_01.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 2,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/02/Exness_GBPUSD_2026_11_02.zip",
+      "ticks": 56982,
+      "sha256": "fd5a7f6a6cedaa0c599bb5809a465cd69fb656131d62cd8c97d2e65e733f77e2",
+      "bin_sha256": "4f18cb3bcab3ff183f0e85fd0212c257f01043e91a718deb71f0bc8716f9cd42",
+      "file": "Exness_GBPUSD_2026_11_02.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 3,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/03/Exness_GBPUSD_2026_11_03.zip",
+      "ticks": 58603,
+      "sha256": "63378ada2277cbda3b49d9d6d1c66f773701dc8502c7074e0ea0f81380cc6fa2",
+      "bin_sha256": "b00cddc7c32db96530cb1d71b2573a7d0ca030c9691629b234c05db64c8af597",
+      "file": "Exness_GBPUSD_2026_11_03.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 4,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/04/Exness_GBPUSD_2026_11_04.zip",
+      "ticks": 87226,
+      "sha256": "127940bd71d70c1e4743097a3dd15cfd1f323301bf603b44d212ebd4f07467a6",
+      "bin_sha256": "26e975f9c1107a34b5459c491f6ae7823ee98785f38671cbc262131859a1c322",
+      "file": "Exness_GBPUSD_2026_11_04.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 5,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/05/Exness_GBPUSD_2026_11_05.zip",
+      "ticks": 70895,
+      "sha256": "f78570e46f0396d0627643667e126f6867c302dec5a7cf25665c1721b73b46ee",
+      "bin_sha256": "3eb592cdfb231f0d4a21e0a246ef6ffc43e0ae547132cf877602113e52c41d53",
+      "file": "Exness_GBPUSD_2026_11_05.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 6,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/06/Exness_GBPUSD_2026_11_06.zip",
+      "ticks": 66279,
+      "sha256": "19bfdfcaf155a09a29780680a25047ad20e7dab99ca10c58eabeae8bdd0c3a9a",
+      "bin_sha256": "e5be8f1a5bd2a27dea06ea8cd6e012fe5ee02d87d1226d6a2c87b379037ef50a",
+      "file": "Exness_GBPUSD_2026_11_06.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 7,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/07/Exness_GBPUSD_2026_11_07.zip",
+      "status": 404
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 8,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/08/Exness_GBPUSD_2026_11_08.zip",
+      "ticks": 2444,
+      "sha256": "676b1be5ea217358cf784680a927331cec561f94fedeed53297062aa3c85baaa",
+      "bin_sha256": "3c496e737a7f2cc1f3d3723b75df98a4de94e28e483c889e6e12d3810b9f864e",
+      "file": "Exness_GBPUSD_2026_11_08.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 9,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/09/Exness_GBPUSD_2026_11_09.zip",
+      "ticks": 49616,
+      "sha256": "5eb19eb6151ea7b5e4054b098f3247bb598bc4fe881863789e5b55628867d6dd",
+      "bin_sha256": "89841e0b125a27f2952f253351059c9f7f5f31625852e5096c4b16ef3c24d9f7",
+      "file": "Exness_GBPUSD_2026_11_09.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 10,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/10/Exness_GBPUSD_2026_11_10.zip",
+      "ticks": 56494,
+      "sha256": "40c87cd9fdfb2369d83a3d34b00d5e9aa14260b51497b770d29704325a4ebe8c",
+      "bin_sha256": "84d95d938d0d2dad2a453544f6c01ea80a49486c20f035b7c5d81bbc8817d486",
+      "file": "Exness_GBPUSD_2026_11_10.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 11,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/11/Exness_GBPUSD_2026_11_11.zip",
+      "ticks": 47273,
+      "sha256": "e14b6e0ec432b7ea1d46246ef9e28baa1c0478a3338511a617113e6e9c2ffa24",
+      "bin_sha256": "db15f35dd7fce8f337bf8ca971200af0c03ebd2cae4344610347eabaed6b603e",
+      "file": "Exness_GBPUSD_2026_11_11.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 12,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/12/Exness_GBPUSD_2026_11_12.zip",
+      "ticks": 58126,
+      "sha256": "d959c04fe40842386b035799fae3b3734278492039301d3523723b620835db7e",
+      "bin_sha256": "befe866eaf3418db5490748ffc4ac5f6473a9505c6b384406d442075df04ae9f",
+      "file": "Exness_GBPUSD_2026_11_12.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 13,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/13/Exness_GBPUSD_2026_11_13.zip",
+      "ticks": 53095,
+      "sha256": "f6b293bc63f252f7da01dd9d3f9c72d51ef6f35144e5d869729dfeda669671e3",
+      "bin_sha256": "4b5233b8effbee16e799bca2eb2c9a09d953e1c4420c8c4d8ab11889abfc65ab",
+      "file": "Exness_GBPUSD_2026_11_13.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 14,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/14/Exness_GBPUSD_2026_11_14.zip",
+      "status": 404
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 15,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/15/Exness_GBPUSD_2026_11_15.zip",
+      "ticks": 1880,
+      "sha256": "33339b7502e903112c52bcfd48fc1aa88dd832200d35c2ef0e82c592de006d8f",
+      "bin_sha256": "4d0b9401b4f7df340aa811efd07a2b2f62ccf0244e6b81c614002bfbad76bfcb",
+      "file": "Exness_GBPUSD_2026_11_15.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 16,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/16/Exness_GBPUSD_2026_11_16.zip",
+      "ticks": 54281,
+      "sha256": "4b258391ca5b3ff953bea6298a33cb1282e2926f39f3b2dd1aa02407f66a363e",
+      "bin_sha256": "1a1650d988590803e3f5d58523d2e0ee877bf5bc3c17935ab022e708d2f2de04",
+      "file": "Exness_GBPUSD_2026_11_16.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 17,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/17/Exness_GBPUSD_2026_11_17.zip",
+      "ticks": 60280,
+      "sha256": "d324de54ed5daf7083baf8c336d0b63546f5b54b4de9ccc70ccc21438e2ee0de",
+      "bin_sha256": "2ca6cc93e812a4ac3c1c68981cd1ec4250a652ec47514eb4364624d737d700c3",
+      "file": "Exness_GBPUSD_2026_11_17.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 18,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/18/Exness_GBPUSD_2026_11_18.zip",
+      "ticks": 58504,
+      "sha256": "d283bf1405eec04f696ff439a6556cb55513e04e7f58110553a5cc887298f4c3",
+      "bin_sha256": "e02cb361b491adb80b9ff1dffea98d650811124b36bcd52af9ba50054e62e6d8",
+      "file": "Exness_GBPUSD_2026_11_18.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 19,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/19/Exness_GBPUSD_2026_11_19.zip",
+      "ticks": 63820,
+      "sha256": "8e93939e78af0b35481cb9aa5ba5fd0e77c3a0b2d0b4a8c2619b288a83d8f0ec",
+      "bin_sha256": "b987dbcd303180b3f6c7e4cb1c6281329d9cf336c9eec862507ef994c7b94704",
+      "file": "Exness_GBPUSD_2026_11_19.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 20,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/20/Exness_GBPUSD_2026_11_20.zip",
+      "ticks": 65594,
+      "sha256": "28665e8dd18df3681ed66e8cb482438058a31d12993dad523c78a693f9e896bc",
+      "bin_sha256": "513b341ca30602b7398c4c1d1bd2fe05ba1ad8c59086358cf5dd6d40d38bed61",
+      "file": "Exness_GBPUSD_2026_11_20.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 21,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/21/Exness_GBPUSD_2026_11_21.zip",
+      "status": 404
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 22,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/22/Exness_GBPUSD_2026_11_22.zip",
+      "ticks": 2769,
+      "sha256": "e74143a3b5b61b8eba3e9f4318f52051498f995a0c32f21da9bf60747043f438",
+      "bin_sha256": "ec5217c42a805c8ff1187ef1ec43fd70de5b0fad6d0ef9076bb52bc22817480d",
+      "file": "Exness_GBPUSD_2026_11_22.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 23,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/23/Exness_GBPUSD_2026_11_23.zip",
+      "ticks": 75958,
+      "sha256": "50a64d5cfb0e040039c4bebab099f2809e7b410489b2b282538178b7675508be",
+      "bin_sha256": "264e06deb238cd50457eed04804060d7c016fcdc1094db7c41ee39f43bef8fab",
+      "file": "Exness_GBPUSD_2026_11_23.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 24,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/24/Exness_GBPUSD_2026_11_24.zip",
+      "ticks": 62855,
+      "sha256": "873dd78ef77bb4c433d701f096c8b44bec81943a68e59aa8bf76250698bddd49",
+      "bin_sha256": "d6d7421087b50fdf7104ed2c1c831a8407be22cc5ae830273097a1b62d26834c",
+      "file": "Exness_GBPUSD_2026_11_24.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 25,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/25/Exness_GBPUSD_2026_11_25.zip",
+      "ticks": 76958,
+      "sha256": "6d14e555d411a9576768e2b1ee9c1c9f9ea61251dfdb2113672882660021d589",
+      "bin_sha256": "9a57edecd59cf849741db83a528631fd2c30340d230d8d5142f47c9c5a966c12",
+      "file": "Exness_GBPUSD_2026_11_25.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 26,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/26/Exness_GBPUSD_2026_11_26.zip",
+      "ticks": 45608,
+      "sha256": "12665bbef232feb039d61006379024dad91e73b51e196c040be2d5767c8ab0bd",
+      "bin_sha256": "306d28583633fafb329f8adeece3f50959e28e8976511ef7aff1b8691e0b2c0b",
+      "file": "Exness_GBPUSD_2026_11_26.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 27,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/27/Exness_GBPUSD_2026_11_27.zip",
+      "ticks": 56711,
+      "sha256": "b95fce0ea1281680a25fec21d0d65c69bae8d00a0ee4cf857a531b87d4b885ae",
+      "bin_sha256": "5848f9dcec451b1db7f9246f822d7868fdab0817833c8351a1c3426f4ccf646b",
+      "file": "Exness_GBPUSD_2026_11_27.ticks"
+    },
+    {
+      "symbol": "GBPUSD",
+      "month": 11,
+      "day": 28,
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/11/28/Exness_GBPUSD_2026_11_28.zip",
+      "status": 404
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 10,
+      "day": 0,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/10/Exness_USDCAD_2026_10.zip",
+      "ticks": 593938,
+      "sha256": "5da09260bd92fb0895075701ddec2163779e81696634c1166ba875d53e0e9c7e",
+      "bin_sha256": "da5e0579beb66550e84422e9f4da4ff7881ae356eb4659a01dd077adf549838e",
+      "file": "Exness_USDCAD_2026_10.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 1,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/01/Exness_USDCAD_2026_11_01.zip",
+      "ticks": 1028,
+      "sha256": "997e506c0a71262c1d3880dab0f7a9bf0c911bdfddbea35d57cf880fd8c62848",
+      "bin_sha256": "ce4526d56425043258abcb3f0825999f9eb69fb00ec5890f722c4dbda35d45d6",
+      "file": "Exness_USDCAD_2026_11_01.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 2,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/02/Exness_USDCAD_2026_11_02.zip",
+      "ticks": 28205,
+      "sha256": "c40790ce08b2396fb9f9a0d5567f5385fff13579c43d53cfe8d92d24de1a6214",
+      "bin_sha256": "c0b6cd9041ca713ccbf483230bb89017d7bd5413d114989807c23ab91efd2d79",
+      "file": "Exness_USDCAD_2026_11_02.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 3,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/03/Exness_USDCAD_2026_11_03.zip",
+      "ticks": 27103,
+      "sha256": "36c25600c2182ca9fbd143c3b2ea50206292db72d26fc4eb92ca15c1bffe24cd",
+      "bin_sha256": "6565718ee6ac476f98b23e983a43dec0194616e379de5084726963bbbefb93d9",
+      "file": "Exness_USDCAD_2026_11_03.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 4,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/04/Exness_USDCAD_2026_11_04.zip",
+      "ticks": 40553,
+      "sha256": "a94d00778aa3fe93c95263211d2437965c2b8b5eb21857e5590e1d94c0948efc",
+      "bin_sha256": "3c132f2bf0d8f49ca875f05039bcab22f773c4a6e6eb344357afc776c3905e9e",
+      "file": "Exness_USDCAD_2026_11_04.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 5,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/05/Exness_USDCAD_2026_11_05.zip",
+      "ticks": 32986,
+      "sha256": "b8f356d4ba6b0286c78224705031cfa7c61a79bcf6c35bd814929c4b31bc0b39",
+      "bin_sha256": "ec5952231114c2fffffd5c48011875051f5a20e287765872d7f732e1ba00fc6c",
+      "file": "Exness_USDCAD_2026_11_05.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 6,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/06/Exness_USDCAD_2026_11_06.zip",
+      "ticks": 35113,
+      "sha256": "9b8c921ed75844360de44be4323d72bd564e533bf79900e1ce14bb8ea4ae01e5",
+      "bin_sha256": "14d5a8f57fd2e1c52b6d7cd4e5c5cf80f1b0034455243ad351fc456f90ee7be2",
+      "file": "Exness_USDCAD_2026_11_06.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 7,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/07/Exness_USDCAD_2026_11_07.zip",
+      "status": 404
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 8,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/08/Exness_USDCAD_2026_11_08.zip",
+      "ticks": 1422,
+      "sha256": "30a31faf9f56199196162813009081cec8dab3bccc788db5db54734800db6e55",
+      "bin_sha256": "3509a77780691843862932e945d55d6301a4714a69b6d666522411e1c2d0c409",
+      "file": "Exness_USDCAD_2026_11_08.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 9,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/09/Exness_USDCAD_2026_11_09.zip",
+      "ticks": 25653,
+      "sha256": "0a938a40fdaa097ffd5dae48578526f302d5f112072979b48aba4b336f340464",
+      "bin_sha256": "4e0d0636cca53c714e032ef1f8ead299a1669923fd3e006538a23be6006f9438",
+      "file": "Exness_USDCAD_2026_11_09.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 10,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/10/Exness_USDCAD_2026_11_10.zip",
+      "ticks": 29717,
+      "sha256": "3ca7829a34305759f824907547a2e6068a8da2014712822b186cd0349d2095e9",
+      "bin_sha256": "2aa5a64813d657814e4b7b5cf01d7e7fb59cb09404133927a14dcd05f8feeea0",
+      "file": "Exness_USDCAD_2026_11_10.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 11,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/11/Exness_USDCAD_2026_11_11.zip",
+      "ticks": 21396,
+      "sha256": "eb761ebcfcb079f8ed1a5461b4b51e6c31ff725d7a37f153b7e93940d5872b45",
+      "bin_sha256": "3a0c27e87ec9bcf7fbf4707fb20251a38c62017e9c4a0e67ba81c7808425d717",
+      "file": "Exness_USDCAD_2026_11_11.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 12,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/12/Exness_USDCAD_2026_11_12.zip",
+      "ticks": 27777,
+      "sha256": "208a802f5a18ea3cca3794506d694ee3011c502caf805bf297a7f202c256070c",
+      "bin_sha256": "5e4e6f23b77c41fe498ed52e59781653ca84a2cfd885f570b08f42773c0d5579",
+      "file": "Exness_USDCAD_2026_11_12.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 13,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/13/Exness_USDCAD_2026_11_13.zip",
+      "ticks": 27916,
+      "sha256": "a90d31b122c129395254386daede51cda5e3250e1c37259a7e0a38bda0551a27",
+      "bin_sha256": "0521c99b8a360ac9281744255c7ed764b8a365e4b7cf08079df2af66f1c3aba9",
+      "file": "Exness_USDCAD_2026_11_13.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 14,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/14/Exness_USDCAD_2026_11_14.zip",
+      "status": 404
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 15,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/15/Exness_USDCAD_2026_11_15.zip",
+      "ticks": 741,
+      "sha256": "9d9ad7e806c0cd052a082dce20a1cba9cc4e208c2211e824fd32b39ceabefe7c",
+      "bin_sha256": "5ac76085f8e4088a70001ba923a8726d91c7f22738fb103058e05b31fc079d81",
+      "file": "Exness_USDCAD_2026_11_15.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 16,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/16/Exness_USDCAD_2026_11_16.zip",
+      "ticks": 24643,
+      "sha256": "d0c2bd097c6087f45a7b03fc86a4386725b883022a40d6b8b1ad2ffcd589b207",
+      "bin_sha256": "672a944181436e612267224f72b7a011079bcb7acff1cc8646197f6a90ef12ae",
+      "file": "Exness_USDCAD_2026_11_16.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 17,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/17/Exness_USDCAD_2026_11_17.zip",
+      "ticks": 27643,
+      "sha256": "3b2c1d0b2a4cc40a4165540d73bad000cbcce5ce462a551b165d1b6bba857926",
+      "bin_sha256": "c079bb9145271a664d52e74f112f6feb684cf4203cc5dfb33de906c6e7568331",
+      "file": "Exness_USDCAD_2026_11_17.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 18,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/18/Exness_USDCAD_2026_11_18.zip",
+      "ticks": 24813,
+      "sha256": "d9d50a72343aeca7af6c9810bcd121b9dbd59c2d956616f730515a496b9c1fc9",
+      "bin_sha256": "5d58c0c3864cd8bb10690037c6e64afef0ead99064f3356bc6631a12917f65b8",
+      "file": "Exness_USDCAD_2026_11_18.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 19,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/19/Exness_USDCAD_2026_11_19.zip",
+      "ticks": 31305,
+      "sha256": "df788752a010a090dee35aab15df8b114950cf799b88a6ab42b914f299a88543",
+      "bin_sha256": "dd9947885702e39f1874c9fdf59888f68fb19e2af9db5fd13f182c2954cbf128",
+      "file": "Exness_USDCAD_2026_11_19.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 20,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/20/Exness_USDCAD_2026_11_20.zip",
+      "ticks": 32879,
+      "sha256": "6383198cd80114701ad00b6062d0a54cb09f7f0052a9f44fb9a0728daf43b7ba",
+      "bin_sha256": "76f8730a693457a67b1585d77bf68c21791c2fac72a5385d6b323c9c10a29b7f",
+      "file": "Exness_USDCAD_2026_11_20.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 21,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/21/Exness_USDCAD_2026_11_21.zip",
+      "status": 404
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 22,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/22/Exness_USDCAD_2026_11_22.zip",
+      "ticks": 2712,
+      "sha256": "236c8e8ec86204905c0cbe2e4fcea338a69835d9731916c83d9f320eb157b2aa",
+      "bin_sha256": "1931424034d9c8fd78e3fff7429b1b0b59ae57f1fbdf040b9c452a4103987b81",
+      "file": "Exness_USDCAD_2026_11_22.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 23,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/23/Exness_USDCAD_2026_11_23.zip",
+      "ticks": 40676,
+      "sha256": "8fac53005b43bd7e83668e81984c654e9e621cf31396af62ec2996f25692b3a4",
+      "bin_sha256": "9eb3866084b9005dcb173b3a2db4d764984df8165db0456f63938e4dac6f2322",
+      "file": "Exness_USDCAD_2026_11_23.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 24,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/24/Exness_USDCAD_2026_11_24.zip",
+      "ticks": 37577,
+      "sha256": "66992115be4d585609c40270c4c9aea72f4db491d5c5669d7b306caa723bcddb",
+      "bin_sha256": "36f6f900145cf21a748a03e737b5f30551bd20297b09a57a87263b4f33038a4b",
+      "file": "Exness_USDCAD_2026_11_24.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 25,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/25/Exness_USDCAD_2026_11_25.zip",
+      "ticks": 47132,
+      "sha256": "1cbe665268083dd17c5a3d622c97466a48a213974b1e399e51a2d49d585d6bb8",
+      "bin_sha256": "850b4809e9f78d6311f42431313526c5213c2c94dda1d4131fb4edddf36a086e",
+      "file": "Exness_USDCAD_2026_11_25.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 26,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/26/Exness_USDCAD_2026_11_26.zip",
+      "ticks": 25290,
+      "sha256": "6e0184573396869e80aa46a083b8c91cffbcf2c70515c66d2e348e4026561ef0",
+      "bin_sha256": "f59a13ce1258a2f87c405baea9d2838d137c593013492670647f9069bd55e241",
+      "file": "Exness_USDCAD_2026_11_26.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 27,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/27/Exness_USDCAD_2026_11_27.zip",
+      "ticks": 54952,
+      "sha256": "4085884b3af83b09fd94b50e8fb0dbc8b87694bfd43730560ab4e67f2d48ac1b",
+      "bin_sha256": "3a6e5f5dace01a900427255cef42228a69ed4ae7151358a60b767562623640c0",
+      "file": "Exness_USDCAD_2026_11_27.ticks"
+    },
+    {
+      "symbol": "USDCAD",
+      "month": 11,
+      "day": 28,
+      "url": "https://ticks.ex2archive.com/ticks/USDCAD/2026/11/28/Exness_USDCAD_2026_11_28.zip",
+      "status": 404
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 10,
+      "day": 0,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/10/Exness_BTCUSD_2026_10.zip",
+      "ticks": 3645516,
+      "sha256": "433a80ce770b1a00c2a8207e76cdde300eb65790e9eadd1dcf6983e034784bfc",
+      "bin_sha256": "f9edcb783cac3631c8e6b232e999075fdf0655f08b3f4e38acf6bd36c2fc0812",
+      "file": "Exness_BTCUSD_2026_10.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 1,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/01/Exness_BTCUSD_2026_11_01.zip",
+      "ticks": 86498,
+      "sha256": "c3f027e605cda34ed0c75ee6eaf0fb27486236d4bff4b5ab3fee6c3b982ead02",
+      "bin_sha256": "d6a9d5ef158d59367ba75440f33127da267e2c3ba747ebab6eebd1c2b5ffa751",
+      "file": "Exness_BTCUSD_2026_11_01.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 2,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/02/Exness_BTCUSD_2026_11_02.zip",
+      "ticks": 122439,
+      "sha256": "a4c86bf99460b5c9daaf742ac9738d93bcefccf80bce163569fc2b12307c1b50",
+      "bin_sha256": "7fd93aa1b7eac59228aac95b32b399ac83a48fa3199f6c96bcd7a87aa0c8d2f8",
+      "file": "Exness_BTCUSD_2026_11_02.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 3,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/03/Exness_BTCUSD_2026_11_03.zip",
+      "ticks": 114449,
+      "sha256": "753c6c8f369570355d3944ac66ddcc592721fdda0e2c5b2f5bc7edd5df2370b5",
+      "bin_sha256": "9d9ffdf423d2d490417f6f639c82ccf0a551532d470925924089f2c93a19355e",
+      "file": "Exness_BTCUSD_2026_11_03.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 4,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/04/Exness_BTCUSD_2026_11_04.zip",
+      "ticks": 164052,
+      "sha256": "18b1d9fa185e468c9e5e6522a97a6ff3a8a1fd19dde3f231f19a2850932ca27b",
+      "bin_sha256": "e4cc13af4bbdead5275349f267c37ede74a9c4620d98ec7c5ff7483e633652f1",
+      "file": "Exness_BTCUSD_2026_11_04.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 5,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/05/Exness_BTCUSD_2026_11_05.zip",
+      "ticks": 192258,
+      "sha256": "40fa7e46230f42f72a070ae7052b06c9bc88e2285482dafc5c7ca5800c6e63cc",
+      "bin_sha256": "0ecc997d9a53908c2a06bcb715b02e1c563b82be738f7336f8cfef4a1572035c",
+      "file": "Exness_BTCUSD_2026_11_05.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 6,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/06/Exness_BTCUSD_2026_11_06.zip",
+      "ticks": 154282,
+      "sha256": "1fa3d5ef04c6bfc3162e0ea8e1315c9b23a154e7fda942163236f7c4b582bc95",
+      "bin_sha256": "64787b1b84099c7fa05e0bab6e7b22446235d2ae25b9170c44cd2a37087a8f12",
+      "file": "Exness_BTCUSD_2026_11_06.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 7,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/07/Exness_BTCUSD_2026_11_07.zip",
+      "ticks": 82706,
+      "sha256": "398bf4d6c12d1138ee4942f02a9a6569f8f796e15617e94dc166d7fac039b98d",
+      "bin_sha256": "5ba11a550a8aa8462859931d747bf04381ac7b908f22c8968669fa9a964b6aea",
+      "file": "Exness_BTCUSD_2026_11_07.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 8,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/08/Exness_BTCUSD_2026_11_08.zip",
+      "ticks": 107276,
+      "sha256": "906957469abe666f4ede808586f465f60ee147c7d5a9b310e9e8f85d40c5e479",
+      "bin_sha256": "9475e96729edc7bc6c1e8a85dbc6cbb188dae36f1be555781ca73eaa0d481086",
+      "file": "Exness_BTCUSD_2026_11_08.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 9,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/09/Exness_BTCUSD_2026_11_09.zip",
+      "ticks": 155636,
+      "sha256": "794f31fdc47be1607517bb9e106ed511817bb852a37c8309ba4b231f533feb12",
+      "bin_sha256": "024aa5acaa59b7045d198b877973b1934faafd5f30ac0210fbd766467e42a128",
+      "file": "Exness_BTCUSD_2026_11_09.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 10,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/10/Exness_BTCUSD_2026_11_10.zip",
+      "ticks": 154633,
+      "sha256": "3a1c8d68c0990f59e5bbf101987e89eacb7cb5e43f56be31b7225cf14362d4c3",
+      "bin_sha256": "920811c4047702cb6f276e237bc798313403b87e1c6c56ba02123a2e25211bae",
+      "file": "Exness_BTCUSD_2026_11_10.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 11,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/11/Exness_BTCUSD_2026_11_11.zip",
+      "ticks": 134813,
+      "sha256": "19b5a56714312f90e216783a3b1477a49a93bdc2e775e251634561fcc4ea0142",
+      "bin_sha256": "167929ca78a3e988b051d3261b77344ad5e6d5a728043479c8a93fb031f56014",
+      "file": "Exness_BTCUSD_2026_11_11.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 12,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/12/Exness_BTCUSD_2026_11_12.zip",
+      "ticks": 150813,
+      "sha256": "e0ce91daeac83543be6861555af55eef3b1fa4f68bc96aa9df142d2ff549f3b2",
+      "bin_sha256": "1d7f3faa0837da6c6f8d7cf6e34547ccec2a4ebf6d0ae0f6dd8c5d6fe184c279",
+      "file": "Exness_BTCUSD_2026_11_12.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 13,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/13/Exness_BTCUSD_2026_11_13.zip",
+      "ticks": 214035,
+      "sha256": "28fe21afd094079d013b9b1bd7388f35c0b3924eb8cba37e26e561e2e4c5f813",
+      "bin_sha256": "74865522a1fe2e10899612130e9a1315034dc6de2b98a6ab61f07e06afd1040f",
+      "file": "Exness_BTCUSD_2026_11_13.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 14,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/14/Exness_BTCUSD_2026_11_14.zip",
+      "ticks": 252668,
+      "sha256": "fbe32396deca506964dc2ed66ef16a1f85c99d855a51c5896f64e1cb2d9c8df2",
+      "bin_sha256": "f56d58ac9bfa5a44de0ddceb872d6293a145952c9431974f4f7e32a9bd3c068c",
+      "file": "Exness_BTCUSD_2026_11_14.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 15,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/15/Exness_BTCUSD_2026_11_15.zip",
+      "ticks": 231335,
+      "sha256": "e5aae69a29998d92b6e9afa78be4ee018d093feb303b1bc9338283dc89da3009",
+      "bin_sha256": "ba60e786fd4523dc7feab333a0ef1df4520557495ef8779a5b733d996fe52b29",
+      "file": "Exness_BTCUSD_2026_11_15.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 16,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/16/Exness_BTCUSD_2026_11_16.zip",
+      "ticks": 187607,
+      "sha256": "5ac3edd567a4fdf3e42f7d0095d423d5572fd5a08c420970af05d664828d82ad",
+      "bin_sha256": "985da02328f28758826287daaf39b75c9fb72fbee7f80b3ca25ef54dc74cf28a",
+      "file": "Exness_BTCUSD_2026_11_16.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 17,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/17/Exness_BTCUSD_2026_11_17.zip",
+      "ticks": 167696,
+      "sha256": "0224232200c91afeef953eec9bbdc1840ae95bc87436def1bd5d9ebb5debbd55",
+      "bin_sha256": "0e39ec758522299537ffb7c42924bac7c7e118e6c6ddf4c047de20738524baa7",
+      "file": "Exness_BTCUSD_2026_11_17.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 18,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/18/Exness_BTCUSD_2026_11_18.zip",
+      "ticks": 167658,
+      "sha256": "af3d72f41b4466d551908a1b0d94f76323f5e4fdfe50a084896fd23ba27d2ec9",
+      "bin_sha256": "3528ab73860734ce980fa09dc171b0de74d6c7ef4f09f45b6ed8fb5f4571838c",
+      "file": "Exness_BTCUSD_2026_11_18.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 19,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/19/Exness_BTCUSD_2026_11_19.zip",
+      "ticks": 185032,
+      "sha256": "95f038c3e2d3cd3aa944280a81a725d9490d4cbf0ccbfd4a1a94c4e68b2f55b3",
+      "bin_sha256": "0a26ff707017e89cdf9458cf54812644557d4d7f4317ebdc88184937ef994540",
+      "file": "Exness_BTCUSD_2026_11_19.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 20,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/20/Exness_BTCUSD_2026_11_20.zip",
+      "ticks": 279771,
+      "sha256": "3f70c895cc1880a66702a0c7a0e9164bb539402adfc9e94f55cab23690b2340b",
+      "bin_sha256": "a49b8d2766d54a82b1561121f976b5f70288db65f2d594704e69d98bd5b7a965",
+      "file": "Exness_BTCUSD_2026_11_20.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 21,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/21/Exness_BTCUSD_2026_11_21.zip",
+      "ticks": 303954,
+      "sha256": "fc801fb670b45a11340bd87a0cd6823c164c2ebb0cb81749bd1c7789e04e393c",
+      "bin_sha256": "15285bc70850147cd23bcadb88d7638bbfb9d4cf2e26e8b8001d3b1a0e04e135",
+      "file": "Exness_BTCUSD_2026_11_21.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 22,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/22/Exness_BTCUSD_2026_11_22.zip",
+      "ticks": 180585,
+      "sha256": "eecb88a8e52a910bbeb6764f2c709266507dc1942c8327948256d950ad958f73",
+      "bin_sha256": "c3a05b2b060b4f6f84838dcd0e4106f157e4c2dd0ac4e42b29ba37ce86f9c03c",
+      "file": "Exness_BTCUSD_2026_11_22.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 23,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/23/Exness_BTCUSD_2026_11_23.zip",
+      "ticks": 256718,
+      "sha256": "a99ae519df640052884301ccf5e7267992cdcc836aa549c922988fe50118d8b5",
+      "bin_sha256": "fbe2f52dc53617c9180c0aebe2a3253c02470bc8bf7c093fe40c3f310ec3b965",
+      "file": "Exness_BTCUSD_2026_11_23.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 24,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/24/Exness_BTCUSD_2026_11_24.zip",
+      "ticks": 239372,
+      "sha256": "3185a5fb0dcf3b9f9fe121ecb9f573914bdfb99df4a5e1dd7bdc3480786ff597",
+      "bin_sha256": "384c2c810ae68d417270308298a7d607f0608fa83fa18843601f4fbe1aaac7ad",
+      "file": "Exness_BTCUSD_2026_11_24.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 25,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/25/Exness_BTCUSD_2026_11_25.zip",
+      "ticks": 285594,
+      "sha256": "b50b14cd239bf02c4a8f6b1e9bd5dbffb7cc39f1e0a9ab0a9e5d6f9f225942c9",
+      "bin_sha256": "58b1f53a70d0373827ac7cd875cf4778965fea7258b4995ae8a326f3d56ab694",
+      "file": "Exness_BTCUSD_2026_11_25.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 26,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/26/Exness_BTCUSD_2026_11_26.zip",
+      "ticks": 144330,
+      "sha256": "62fc09352142af40b674210312db73e2824d4c9fe4480152577253022a6cb295",
+      "bin_sha256": "33ac47fda1a7cb6f35067bf415bab6165e5b1631ad83fe75d1b24c710c2929e4",
+      "file": "Exness_BTCUSD_2026_11_26.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 27,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/27/Exness_BTCUSD_2026_11_27.zip",
+      "ticks": 194910,
+      "sha256": "1c680d673497cb78267c63fb4eb226e01eb0146e9f15b564cb859739f6de33bf",
+      "bin_sha256": "6a553c597ab812ae0d7c9b574f830d18ef5dc084b9c1bb5af550e7b24bb0e037",
+      "file": "Exness_BTCUSD_2026_11_27.ticks"
+    },
+    {
+      "symbol": "BTCUSD",
+      "month": 11,
+      "day": 28,
+      "url": "https://ticks.ex2archive.com/ticks/BTCUSD/2026/11/28/Exness_BTCUSD_2026_11_28.zip",
+      "ticks": 106414,
+      "sha256": "3faaafe2f7e5cbc4453e4359e44837074404e2d6ef0240f5d4510364884658d4",
+      "bin_sha256": "8dd6a081b661653afd13d93e856958aa5456a2b819df633db3b43b07b1b3c6c6",
+      "file": "Exness_BTCUSD_2026_11_28.ticks"
+    }
+  ],
+  "xau_source_files": [
+    {
+      "file": "2026-10.ticks",
+      "sha256": "de62be7e95a927837bb5f7e859c93f501dcaf18b89965bcc9938afb00154f2c7"
+    },
+    {
+      "file": "2026-11.ticks",
+      "sha256": "f3cd2934c2cde3b576dcbda8601f867cf000f6a8394fd0eda28a841f9c2454c4"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_10.zip",
+      "sha256": "5f0d3751320641e1595cb019e349ae58cb7b93bdf7b50df23885ae82664fa4d2"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_01.zip",
+      "sha256": "d3ec855a13654fc129c3e18429746e973b57345351b8f4ed5d05608c03f792fe"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_02.zip",
+      "sha256": "d78f89b96b32e5ad662d33490fad2ce68f34e8dd8f364be08f2b47fef2960c08"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_03.zip",
+      "sha256": "dcdee3f60e527b0ad5db8e568f418de6e73fd463075c6227141ff8fa5f06f072"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_04.zip",
+      "sha256": "47f37eeaf7db47b66f11ba50f191fcdf9aac3aae022495cffc3ec2f438982032"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_05.zip",
+      "sha256": "142e5c96cd78be8ddeb8bff4552829e69d097f712946bbd1d7c6ad9f4aedbfd5"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_06.zip",
+      "sha256": "55a48a89ab4dd8aa4f5b368683b1e01b6151a1534e4b613e60a0595d0362c48c"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_08.zip",
+      "sha256": "ffb0a2e2aa9837194890f71a595a9591bbf4ec8a038a57ef9542361b80a63266"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_09.zip",
+      "sha256": "333a60acfee111e1a870555b413d0d210a0e69c04d2ecda64c659e827a333678"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_10.zip",
+      "sha256": "d69c1cf075966de665f72f526bbc68c154db01cdf15c49d278d0bbd4f899066b"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_11.zip",
+      "sha256": "255cde58dc1583666ab2717b255fe6a46678a31a360fcf1f177301aa5ab625b5"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_12.zip",
+      "sha256": "a47c17d32ecac22090c00c222cc7ea6832a7602e4e8c2088dad0d556253e3e66"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_13.zip",
+      "sha256": "c6b3c1f377a7357f63e440818ea9e42604cb2803d33ef26e7cefced0421032e9"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_15.zip",
+      "sha256": "352477f2040fe01f25906395886e6dc125c181691e81f25155c15bd19211efdb"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_16.zip",
+      "sha256": "6530244b9f8ba7760f595e897c88a3ce76c4d5dfdc046d02e2ee86d37eb714ab"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_17.zip",
+      "sha256": "441cc2a8dd7a8352f8affffa9e28b77521a5829db805620858196e7bde493071"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_18.zip",
+      "sha256": "87231404947ccdbffcaec2644cb865402511159df558f3f09a07200ce9ef8ab7"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_19.zip",
+      "sha256": "7207b3b20a87247b9f3f1ea4789d16107910d536146846c10e2faa513caaaaf5"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_20.zip",
+      "sha256": "5eeafdebd47f91430fe233e6c19665d88f17115bcca30b1e63617843ac4d042e"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_22.zip",
+      "sha256": "f49297e4289dcb5911b385a402428128a161adbf6273965f71d570be7ffc3580"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_23.zip",
+      "sha256": "f44d2b3bbe78773adee680099e706528139b81fd272ac8a26c8f9f6400248acc"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_24.zip",
+      "sha256": "4cdf8d9ac27e21be74c9b190fa6db7c00284faeb45495692cead8f122d579531"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_25.zip",
+      "sha256": "03e93aba03686927b3a88f3854250385da91f395c4c78399937c405d3dcd27ef"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_26.zip",
+      "sha256": "41e40fad2e15bf3d1b9990cc1beb84077e8ee407672bfa633d574cd5c856f298"
+    },
+    {
+      "file": "Exness_XAUUSD_2026_11_27.zip",
+      "sha256": "24f6ec22c4053fb37006dce4ef2ab46d000965546e0dd315d997085a53f18628"
+    }
+  ],
+  "dates": "Telegram dates are UTC. Dynamic expiry and join are in UTC; financing New York; Europe/Rome as a separate recap check. HistData ASCII nominal fixed UTC-5 independently tested against the ISO-Z Exness raw feed.",
+  "media": {
+    "ocr_by_room": {
+      "NINJA": 4,
+      "SNIPER": 15,
+      "TITAN": 17
+    },
+    "visual_inventory": {
+      "TITAN": {
+        "price_charts": 15,
+        "macro_calendar": 1,
+        "positioning_graphic": 1
+      },
+      "SNIPER": {
+        "price_charts": 13,
+        "news": 1,
+        "city_photo": 1
+      },
+      "NINJA": {
+        "price_charts": 4
+      },
+      "APEX": {},
+      "AURUM": {}
+    },
+    "assessment": "36 native historical photos examined. Charts mark prices and hypothetical directions; none identifies simultaneous broker fills with actual quantities, complete exits, deposits or a full account history. Five current pins were referral promotions."
+  },
+  "broker": {
+    "published": "Bullwaves Standard STP states zero separate trading commissions. Individual account type, dated contract specs, execution feed, historic swaps and stop-out policies are unknown.",
+    "reference": "https://bullwaves.com/helpcenter/what-is-a-standard-stp-account",
+    "assumptions": "1 oz gold, 1000 base units FX, 0.01 BTC step; 5% margin; spreads from observed Exness or HistData; modeled market-order slippage and funding, no broker fills."
+  },
+  "sources": {
+    "exness": "https://www.exness.com/tick-history/",
+    "histdata": "https://www.histdata.com/f-a-q/data-files-detailed-specification/",
+    "bullwaves_metals": "https://bullwaves.com/markets/metals"
+  },
+  "snapshot_sha256": {
+    "TITAN": "deb1cac888fd61c0c1359157b78dcf6fa8311f76bc8fb91e3977c6c22c06f890",
+    "AURUM": "0bcf9436dc7b47f7e30b6e04540a9e75df9b49635afb83ac26a429bb6ccf8a5e",
+    "SNIPER": "21803ab047005aca73a82f676df3866b2a93f267d6a76a8fe0b0faf718c23388",
+    "APEX": "61f757c67007049325f41f8d1e9ccd1390626d386d997476afed1ddf22b8f782",
+    "NINJA": "52b8c681f9f7c27c3aef65e9e426d2463040710172b5b3b2b3de97470103dfec"
+  }
+}

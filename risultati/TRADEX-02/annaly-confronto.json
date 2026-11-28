@@ -1,0 +1,365 @@
+{
+  "study": "ANNALY-PAIR-02",
+  "cohort": "no edit visible among any duplicates",
+  "n": 124,
+  "original_first_last": [
+    1788448336000,
+    1795877736000
+  ],
+  "reference_sha256": {
+    "annaly.json": "66a89a994536c211b6212293867fbddb55463b2cbea84cea0144248b3355ef1d",
+    "annaly-tp1.json": "bcfa3aac7b1e89f52859633148a02e8285653f6225d7d6cad0bcc5289286c76e"
+  },
+  "source_hashes": {
+    "posts.jsonl": "32889a3f557f555e05a4ae0ace12517b010aeb28a1684a0aae83ec87f886d8a3",
+    "signals.json": "975888b00ddadaa7bc93520247f39b8dc4096696f41a587c34c2bd20455a1438",
+    "duplicate-map.json": "363cae83e2e171ffb14b4878c4c6ef33b177db31e4f54a5b1bd5229386135319"
+  },
+  "input_comparison": "Same historical feed, model and costs as 62441da. A sign change refers to strictly opposite net money outcomes on a common canonical ticket; size may differ. One node can appear in multiple cost/flow scenarios.",
+  "results": [
+    {
+      "tariff": "base",
+      "monthly_usd": 0,
+      "accounts": {
+        "distributed": {
+          "ending_usd": 9362.932097877987,
+          "contributed_usd": 10000.0,
+          "net_usd": -637.067902122013,
+          "executed": 92,
+          "closed": 92,
+          "open_positions": 0,
+          "risk_skips": 4,
+          "win_rate": 0.29347826086956524,
+          "avg_win_over_avg_loss": 1.5946147763173681,
+          "avg_usd": -6.924651110022776,
+          "profit_factor": 0.6623784455472144,
+          "mean_R": -0.1938691974225202,
+          "drawdown_1m": 0.08227304884295517,
+          "TWR": -0.06370679021218117,
+          "worst_losing_streak": 6,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.9744215098870606,
+          "commission_usd": 32.900000000000084,
+          "funding_usd": 15.002902121834364,
+          "month_end_usd": {
+            "2026-09": 10036.796261875283,
+            "2026-10": 9809.064097877996,
+            "2026-11": 9362.932097877987
+          }
+        },
+        "full_tp1_50": {
+          "ending_usd": 10357.632999999825,
+          "contributed_usd": 10000.0,
+          "net_usd": 357.6329999998252,
+          "executed": 92,
+          "closed": 92,
+          "open_positions": 0,
+          "risk_skips": 4,
+          "win_rate": 0.6521739130434783,
+          "avg_win_over_avg_loss": 0.6709418130195933,
+          "avg_usd": 3.887315217388503,
+          "profit_factor": 1.2580158994117374,
+          "mean_R": 0.07509776326350595,
+          "drawdown_1m": 0.02957123501449399,
+          "TWR": 0.03576329999998262,
+          "worst_losing_streak": 5,
+          "max_simultaneous": 2,
+          "peak_gross_to_NAV": 2.9870550769772035,
+          "commission_usd": 37.45000000000006,
+          "funding_usd": 0.0,
+          "month_end_usd": {
+            "2026-09": 9973.53599999986,
+            "2026-10": 9971.762999999852,
+            "2026-11": 10357.632999999825
+          }
+        }
+      },
+      "matched": {
+        "common": 92,
+        "common_quantity_changed": 28,
+        "common_quantity_oz": {
+          "distributed": 470,
+          "full_tp1_50": 535
+        },
+        "net_pnl_common_usd": {
+          "distributed": -637.0679021220949,
+          "full_tp1_50": 357.63299999974225
+        },
+        "net_pnl_common_difference_usd": 994.7009021218371,
+        "only": {
+          "distributed": {
+            "count": 0,
+            "oz": 0,
+            "net_usd": 0
+          },
+          "full_tp1_50": {
+            "count": 0,
+            "oz": 0,
+            "net_usd": 0
+          }
+        },
+        "pnl_difference_usd": 994.7009021218371,
+        "common_winner_to_loser": 0,
+        "common_loser_to_winner": 33
+      }
+    },
+    {
+      "tariff": "base",
+      "monthly_usd": 500,
+      "accounts": {
+        "distributed": {
+          "ending_usd": 10275.560097877975,
+          "contributed_usd": 11000.0,
+          "net_usd": -724.4399021220252,
+          "executed": 92,
+          "closed": 92,
+          "open_positions": 0,
+          "risk_skips": 4,
+          "win_rate": 0.2826086956521739,
+          "avg_win_over_avg_loss": 1.6038012409989304,
+          "avg_usd": -7.874346762196717,
+          "profit_factor": 0.6318004888783663,
+          "mean_R": -0.20379027380221565,
+          "drawdown_1m": 0.08508579998870403,
+          "TWR": -0.06657644528253437,
+          "worst_losing_streak": 6,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 2.953424905848731,
+          "commission_usd": 34.02000000000008,
+          "funding_usd": 15.002902121834364,
+          "month_end_usd": {
+            "2026-09": 10036.796261875283,
+            "2026-10": 10286.318097877995,
+            "2026-11": 10275.560097877975
+          }
+        },
+        "full_tp1_50": {
+          "ending_usd": 11403.353999999807,
+          "contributed_usd": 11000.0,
+          "net_usd": 403.35399999980655,
+          "executed": 92,
+          "closed": 92,
+          "open_positions": 0,
+          "risk_skips": 4,
+          "win_rate": 0.6521739130434783,
+          "avg_win_over_avg_loss": 0.6848894831838905,
+          "avg_usd": 4.384282608692797,
+          "profit_factor": 1.284167780969795,
+          "mean_R": 0.07509776326350595,
+          "drawdown_1m": 0.02957123501449399,
+          "TWR": 0.036381038975494606,
+          "worst_losing_streak": 5,
+          "max_simultaneous": 2,
+          "peak_gross_to_NAV": 2.9870550769772035,
+          "commission_usd": 38.85000000000006,
+          "funding_usd": 0.0,
+          "month_end_usd": {
+            "2026-09": 9973.53599999986,
+            "2026-10": 10465.224999999848,
+            "2026-11": 11403.353999999807
+          }
+        }
+      },
+      "matched": {
+        "common": 92,
+        "common_quantity_changed": 30,
+        "common_quantity_oz": {
+          "distributed": 486,
+          "full_tp1_50": 555
+        },
+        "net_pnl_common_usd": {
+          "distributed": -724.4399021220981,
+          "full_tp1_50": 403.3539999997373
+        },
+        "net_pnl_common_difference_usd": 1127.7939021218353,
+        "only": {
+          "distributed": {
+            "count": 0,
+            "oz": 0,
+            "net_usd": 0
+          },
+          "full_tp1_50": {
+            "count": 0,
+            "oz": 0,
+            "net_usd": 0
+          }
+        },
+        "pnl_difference_usd": 1127.7939021218353,
+        "common_winner_to_loser": 0,
+        "common_loser_to_winner": 34
+      }
+    },
+    {
+      "tariff": "adverse",
+      "monthly_usd": 0,
+      "accounts": {
+        "distributed": {
+          "ending_usd": 9129.170318740798,
+          "contributed_usd": 10000.0,
+          "net_usd": -870.8296812592016,
+          "executed": 91,
+          "closed": 91,
+          "open_positions": 0,
+          "risk_skips": 4,
+          "win_rate": 0.24175824175824176,
+          "avg_win_over_avg_loss": 1.7742811096767805,
+          "avg_usd": -9.569556936914399,
+          "profit_factor": 0.5657128175781039,
+          "mean_R": -0.24999165453351324,
+          "drawdown_1m": 0.1048880867483597,
+          "TWR": -0.08708296812591299,
+          "worst_losing_streak": 6,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 3.0211915395198075,
+          "commission_usd": 60.900000000000176,
+          "funding_usd": 28.457681259411363,
+          "month_end_usd": {
+            "2026-09": 9837.948219000804,
+            "2026-10": 9664.692818740783,
+            "2026-11": 9129.170318740798
+          }
+        },
+        "full_tp1_50": {
+          "ending_usd": 10255.2410000002,
+          "contributed_usd": 10000.0,
+          "net_usd": 255.24100000020007,
+          "executed": 92,
+          "closed": 92,
+          "open_positions": 0,
+          "risk_skips": 3,
+          "win_rate": 0.6521739130434783,
+          "avg_win_over_avg_loss": 0.6332705522424377,
+          "avg_usd": 2.7743586956544806,
+          "profit_factor": 1.1873822854545706,
+          "mean_R": 0.041812556236190256,
+          "drawdown_1m": 0.03142029651304501,
+          "TWR": 0.025524100000024807,
+          "worst_losing_streak": 5,
+          "max_simultaneous": 2,
+          "peak_gross_to_NAV": 2.9986883856081255,
+          "commission_usd": 71.82000000000015,
+          "funding_usd": 0.0,
+          "month_end_usd": {
+            "2026-09": 9864.341500000117,
+            "2026-10": 9919.365500000184,
+            "2026-11": 10255.2410000002
+          }
+        }
+      },
+      "matched": {
+        "common": 91,
+        "common_quantity_changed": 42,
+        "common_quantity_oz": {
+          "distributed": 435,
+          "full_tp1_50": 512
+        },
+        "net_pnl_common_usd": {
+          "distributed": -870.829681259211,
+          "full_tp1_50": 261.7595000002102
+        },
+        "net_pnl_common_difference_usd": 1132.5891812594214,
+        "only": {
+          "distributed": {
+            "count": 0,
+            "oz": 0,
+            "net_usd": 0
+          },
+          "full_tp1_50": {
+            "count": 1,
+            "oz": 1,
+            "net_usd": -6.518499999997985
+          }
+        },
+        "pnl_difference_usd": 1126.0706812594233,
+        "common_winner_to_loser": 0,
+        "common_loser_to_winner": 38
+      }
+    },
+    {
+      "tariff": "adverse",
+      "monthly_usd": 500,
+      "accounts": {
+        "distributed": {
+          "ending_usd": 10078.406351061147,
+          "contributed_usd": 11000.0,
+          "net_usd": -921.5936489388532,
+          "executed": 91,
+          "closed": 91,
+          "open_positions": 0,
+          "risk_skips": 4,
+          "win_rate": 0.26373626373626374,
+          "avg_win_over_avg_loss": 1.5372059476020992,
+          "avg_usd": -10.127402735592035,
+          "profit_factor": 0.5506409364544833,
+          "mean_R": -0.25492295977265583,
+          "drawdown_1m": 0.10372710723592637,
+          "TWR": -0.08589889498950809,
+          "worst_losing_streak": 6,
+          "max_simultaneous": 3,
+          "peak_gross_to_NAV": 3.0032593228939954,
+          "commission_usd": 66.22000000000016,
+          "funding_usd": 26.70414893908282,
+          "month_end_usd": {
+            "2026-09": 9837.948219000804,
+            "2026-10": 10157.848851061124,
+            "2026-11": 10078.406351061147
+          }
+        },
+        "full_tp1_50": {
+          "ending_usd": 11269.613000000203,
+          "contributed_usd": 11000.0,
+          "net_usd": 269.6130000002031,
+          "executed": 91,
+          "closed": 91,
+          "open_positions": 0,
+          "risk_skips": 4,
+          "win_rate": 0.6593406593406593,
+          "avg_win_over_avg_loss": 0.6158542967703653,
+          "avg_usd": 2.9627802197825615,
+          "profit_factor": 1.1919760582652232,
+          "mean_R": 0.05405359213467759,
+          "drawdown_1m": 0.03142029651304501,
+          "TWR": 0.02350684754339194,
+          "worst_losing_streak": 5,
+          "max_simultaneous": 2,
+          "peak_gross_to_NAV": 2.967901954875891,
+          "commission_usd": 74.20000000000017,
+          "funding_usd": 0.0,
+          "month_end_usd": {
+            "2026-09": 9864.341500000117,
+            "2026-10": 10425.392000000185,
+            "2026-11": 11269.613000000203
+          }
+        }
+      },
+      "matched": {
+        "common": 91,
+        "common_quantity_changed": 25,
+        "common_quantity_oz": {
+          "distributed": 473,
+          "full_tp1_50": 530
+        },
+        "net_pnl_common_usd": {
+          "distributed": -921.5936489388755,
+          "full_tp1_50": 269.6130000002131
+        },
+        "net_pnl_common_difference_usd": 1191.2066489390886,
+        "only": {
+          "distributed": {
+            "count": 0,
+            "oz": 0,
+            "net_usd": 0
+          },
+          "full_tp1_50": {
+            "count": 0,
+            "oz": 0,
+            "net_usd": 0
+          }
+        },
+        "pnl_difference_usd": 1191.2066489390886,
+        "common_winner_to_loser": 0,
+        "common_loser_to_winner": 36
+      }
+    }
+  ]
+}

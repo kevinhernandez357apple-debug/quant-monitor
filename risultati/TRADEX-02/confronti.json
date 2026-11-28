@@ -1,0 +1,5802 @@
+{
+  "TITAN": {
+    "histdata_legacy_zone_static": {
+      "paths": {
+        "states": {
+          "time": 1,
+          "no_entry": 5,
+          "sl": 5,
+          "tp1": 2,
+          "no_quotes": 21
+        },
+        "entered": 8,
+        "tp1_observed": 2,
+        "resolved": 8
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 976.4800000000074,
+        "cash_usd": 976.4800000000074,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 8,
+        "profitable": 3,
+        "losses": 5,
+        "mean_win": 8.10333333333424,
+        "mean_loss": -9.565999999999075,
+        "win_loss_size_ratio": 0.8470973587011313,
+        "profit_factor": 0.5082584152206787,
+        "worst_loss": -10.289999999999022,
+        "cumulative_loss": -47.82999999999538,
+        "top3_loss": -29.88999999999775,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.02522585475417427,
+        "max_event_risk": 0.019333340004602493,
+        "max_event_margin": 0.6747095495892158,
+        "executed_entries": 8,
+        "fills": 16,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "no_quotes": 21
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 1,
+        "edited_no_entry": 4,
+        "edited_sl": 3,
+        "unedited_no_entry": 1,
+        "unedited_tp1": 1,
+        "unedited_sl": 2,
+        "edited_tp1": 1,
+        "edited_no_quotes": 13,
+        "unedited_no_quotes": 8
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 976.7099999999998,
+        "cash_usd": 976.7099999999998,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 8,
+        "profitable": 3,
+        "losses": 5,
+        "mean_win": 8.25000000000024,
+        "mean_loss": -9.608000000000194,
+        "win_loss_size_ratio": 0.8586594504579593,
+        "profit_factor": 0.5151956702747755,
+        "worst_loss": -10.010000000000296,
+        "cumulative_loss": -48.04000000000097,
+        "top3_loss": -29.540000000001896,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.025190877788313526,
+        "max_event_risk": 0.0191051583927664,
+        "max_event_margin": 0.7269882224380768,
+        "executed_entries": 8,
+        "fills": 16,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "no_quotes": 21
+        },
+        "carry_usd": 0
+      }
+    },
+    "histdata_legacy_zone_managed": {
+      "paths": {
+        "states": {
+          "time": 1,
+          "no_entry": 5,
+          "sl": 6,
+          "tp1": 1,
+          "no_quotes": 21
+        },
+        "entered": 8,
+        "tp1_observed": 1,
+        "resolved": 8
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 958.2700000000076,
+        "cash_usd": 958.2700000000076,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 8,
+        "profitable": 2,
+        "losses": 6,
+        "mean_win": 5.015000000001213,
+        "mean_loss": -8.62666666666582,
+        "win_loss_size_ratio": 0.5813369397219905,
+        "profit_factor": 0.1937789799073302,
+        "worst_loss": -9.899999999999576,
+        "cumulative_loss": -51.75999999999492,
+        "top3_loss": -28.839999999996646,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.04340404292487532,
+        "max_event_risk": 0.019333340004602493,
+        "max_event_margin": 0.6839305786146612,
+        "executed_entries": 8,
+        "fills": 16,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "no_quotes": 21
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 1,
+        "edited_no_entry": 4,
+        "edited_sl": 3,
+        "unedited_no_entry": 1,
+        "unedited_sl": 3,
+        "edited_tp1": 1,
+        "edited_no_quotes": 13,
+        "unedited_no_quotes": 8
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 959.9899999999997,
+        "cash_usd": 959.9899999999997,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 8,
+        "profitable": 2,
+        "losses": 6,
+        "mean_win": 5.175000000000485,
+        "mean_loss": -8.39333333333355,
+        "win_loss_size_ratio": 0.6165607625099704,
+        "profit_factor": 0.20552025416999015,
+        "worst_loss": -9.660000000000668,
+        "cumulative_loss": -50.36000000000129,
+        "top3_loss": -28.15999999999974,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.04187833724237833,
+        "max_event_risk": 0.0191051583927664,
+        "max_event_margin": 0.6828883557623996,
+        "executed_entries": 8,
+        "fills": 16,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "no_quotes": 21
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 8,
+        "net_sign_changes": 1,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 1
+      }
+    },
+    "histdata_legacy_zone_ladder": {
+      "paths": {
+        "states": {
+          "time": 1,
+          "no_entry": 5,
+          "sl": 7,
+          "no_quotes": 21
+        },
+        "entered": 8,
+        "tp1_observed": 1,
+        "resolved": 8
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 949.5100000000081,
+        "cash_usd": 949.5100000000081,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 8,
+        "profitable": 1,
+        "losses": 7,
+        "mean_win": 1.7500000000014726,
+        "mean_loss": -7.4628571428562,
+        "win_loss_size_ratio": 0.23449464012273843,
+        "profit_factor": 0.033499234303248346,
+        "worst_loss": -9.899999999999576,
+        "cumulative_loss": -52.2399999999934,
+        "top3_loss": -28.839999999996646,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.052148739705508707,
+        "max_event_risk": 0.022993982205555222,
+        "max_event_margin": 0.8586854071074133,
+        "executed_entries": 8,
+        "fills": 17,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "no_quotes": 21
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 1,
+        "edited_no_entry": 4,
+        "edited_sl": 4,
+        "unedited_no_entry": 1,
+        "unedited_sl": 3,
+        "edited_no_quotes": 13,
+        "unedited_no_quotes": 8
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 951.2899999999998,
+        "cash_usd": 951.2899999999998,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 8,
+        "profitable": 1,
+        "losses": 7,
+        "mean_win": 1.9500000000005624,
+        "mean_loss": -7.237142857142942,
+        "win_loss_size_ratio": 0.26944334780899676,
+        "profit_factor": 0.03849190682985668,
+        "worst_loss": -9.660000000000668,
+        "cumulative_loss": -50.66000000000059,
+        "top3_loss": -28.15999999999974,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.050561405259744285,
+        "max_event_risk": 0.02264853405036343,
+        "max_event_margin": 0.8573711153627387,
+        "executed_entries": 8,
+        "fills": 17,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "no_quotes": 21
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 2,
+        "common_closed": 8,
+        "net_sign_changes": 2,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 1
+      }
+    },
+    "histdata_legacy_zone_option_full": {
+      "paths": {
+        "states": {
+          "time": 1,
+          "no_entry": 5,
+          "sl": 6,
+          "tp1": 1,
+          "no_quotes": 21
+        },
+        "entered": 8,
+        "tp1_observed": 1,
+        "resolved": 8
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 958.2700000000076,
+        "cash_usd": 958.2700000000076,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 8,
+        "profitable": 2,
+        "losses": 6,
+        "mean_win": 5.015000000001213,
+        "mean_loss": -8.62666666666582,
+        "win_loss_size_ratio": 0.5813369397219905,
+        "profit_factor": 0.1937789799073302,
+        "worst_loss": -9.899999999999576,
+        "cumulative_loss": -51.75999999999492,
+        "top3_loss": -28.839999999996646,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.04340404292487532,
+        "max_event_risk": 0.019333340004602493,
+        "max_event_margin": 0.6839305786146612,
+        "executed_entries": 8,
+        "fills": 16,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "no_quotes": 21
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 1,
+        "edited_no_entry": 4,
+        "edited_sl": 3,
+        "unedited_no_entry": 1,
+        "unedited_sl": 3,
+        "edited_tp1": 1,
+        "edited_no_quotes": 13,
+        "unedited_no_quotes": 8
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 959.9899999999997,
+        "cash_usd": 959.9899999999997,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 8,
+        "profitable": 2,
+        "losses": 6,
+        "mean_win": 5.175000000000485,
+        "mean_loss": -8.39333333333355,
+        "win_loss_size_ratio": 0.6165607625099704,
+        "profit_factor": 0.20552025416999015,
+        "worst_loss": -9.660000000000668,
+        "cumulative_loss": -50.36000000000129,
+        "top3_loss": -28.15999999999974,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.04187833724237833,
+        "max_event_risk": 0.0191051583927664,
+        "max_event_margin": 0.6828883557623996,
+        "executed_entries": 8,
+        "fills": 16,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "no_quotes": 21
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 8,
+        "net_sign_changes": 1,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 1
+      }
+    },
+    "exness_legacy_zone_static": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 11,
+          "tp1": 2
+        },
+        "entered": 22,
+        "tp1_observed": 2,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 908.1776961813023,
+        "cash_usd": 908.1776961813023,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 5,
+        "losses": 17,
+        "mean_win": 5.364000000000635,
+        "mean_loss": -6.9789590481588535,
+        "win_loss_size_ratio": 0.7685959987708673,
+        "profit_factor": 0.2260576466973139,
+        "worst_loss": -10.0799999999992,
+        "cumulative_loss": -118.64230381870051,
+        "top3_loss": -29.61999999999754,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0933183285765471,
+        "max_event_risk": 0.024767886090252662,
+        "max_event_margin": 0.7547565795820127,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 8,
+        "unedited_no_entry": 5,
+        "unedited_tp1": 1,
+        "unedited_sl": 3,
+        "edited_tp1": 1,
+        "unedited_time": 3
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 910.4847810152612,
+        "cash_usd": 910.4847810152612,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 5,
+        "losses": 17,
+        "mean_win": 5.500000000000016,
+        "mean_loss": -6.883248175572873,
+        "win_loss_size_ratio": 0.7990413624076931,
+        "profit_factor": 0.23501216541402736,
+        "worst_loss": -9.800000000000475,
+        "cumulative_loss": -117.01521898473884,
+        "top3_loss": -29.200000000001225,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.09119650544965685,
+        "max_event_risk": 0.025960118915934614,
+        "max_event_margin": 0.7536802454380603,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      }
+    },
+    "exness_legacy_zone_managed": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 12,
+          "tp1": 1
+        },
+        "entered": 22,
+        "tp1_observed": 1,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 893.8176961813022,
+        "cash_usd": 893.8176961813022,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 4,
+        "losses": 18,
+        "mean_win": 3.1350000000007205,
+        "mean_loss": -6.595683545483354,
+        "win_loss_size_ratio": 0.47531085722684974,
+        "profit_factor": 0.10562463493929994,
+        "worst_loss": -9.839999999999183,
+        "cumulative_loss": -118.72230381870037,
+        "top3_loss": -28.98999999999652,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.10765467360724656,
+        "max_event_risk": 0.025145421948497365,
+        "max_event_margin": 0.766424374484944,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 8,
+        "unedited_no_entry": 5,
+        "unedited_sl": 4,
+        "edited_tp1": 1,
+        "unedited_time": 3
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 894.0255265845096,
+        "cash_usd": 894.0255265845096,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 4,
+        "losses": 18,
+        "mean_win": 3.2750000000000834,
+        "mean_loss": -6.6152485230828155,
+        "win_loss_size_ratio": 0.49506832412607216,
+        "profit_factor": 0.11001518313912716,
+        "worst_loss": -9.600000000000275,
+        "cumulative_loss": -119.07447341549067,
+        "top3_loss": -28.600000000000403,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.10762536648748844,
+        "max_event_risk": 0.024970177939753077,
+        "max_event_margin": 0.7670454784876821,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 22,
+        "net_sign_changes": 1,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 3
+      }
+    },
+    "exness_legacy_zone_ladder": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 13
+        },
+        "entered": 22,
+        "tp1_observed": 1,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 885.0576961813026,
+        "cash_usd": 885.0576961813026,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 3,
+        "losses": 19,
+        "mean_win": 1.420000000000643,
+        "mean_loss": -6.273805464142045,
+        "win_loss_size_ratio": 0.22633790737004159,
+        "profit_factor": 0.035737564321585515,
+        "worst_loss": -9.839999999999183,
+        "cumulative_loss": -119.20230381869885,
+        "top3_loss": -28.98999999999652,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.1164002434170599,
+        "max_event_risk": 0.025381434497506544,
+        "max_event_margin": 0.8590636366462475,
+        "executed_entries": 22,
+        "fills": 45,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 9,
+        "unedited_no_entry": 5,
+        "unedited_sl": 4,
+        "unedited_time": 3
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 887.2255265845099,
+        "cash_usd": 887.2255265845099,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 3,
+        "losses": 19,
+        "mean_win": 1.5666666666666422,
+        "mean_loss": -6.182867021867893,
+        "win_loss_size_ratio": 0.2533883813327332,
+        "profit_factor": 0.04000869178937893,
+        "worst_loss": -9.600000000000275,
+        "cumulative_loss": -117.47447341548997,
+        "top3_loss": -28.600000000000403,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.11441280971751266,
+        "max_event_risk": 0.025152028517513695,
+        "max_event_margin": 0.8577481401773439,
+        "executed_entries": 22,
+        "fills": 45,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 2,
+        "common_closed": 22,
+        "net_sign_changes": 2,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 3
+      }
+    },
+    "exness_legacy_zone_option_full": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 12,
+          "tp1": 1
+        },
+        "entered": 22,
+        "tp1_observed": 1,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 893.8176961813022,
+        "cash_usd": 893.8176961813022,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 4,
+        "losses": 18,
+        "mean_win": 3.1350000000007205,
+        "mean_loss": -6.595683545483354,
+        "win_loss_size_ratio": 0.47531085722684974,
+        "profit_factor": 0.10562463493929994,
+        "worst_loss": -9.839999999999183,
+        "cumulative_loss": -118.72230381870037,
+        "top3_loss": -28.98999999999652,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.10765467360724656,
+        "max_event_risk": 0.025145421948497365,
+        "max_event_margin": 0.766424374484944,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 8,
+        "unedited_no_entry": 5,
+        "unedited_sl": 4,
+        "edited_tp1": 1,
+        "unedited_time": 3
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 894.0255265845096,
+        "cash_usd": 894.0255265845096,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 4,
+        "losses": 18,
+        "mean_win": 3.2750000000000834,
+        "mean_loss": -6.6152485230828155,
+        "win_loss_size_ratio": 0.49506832412607216,
+        "profit_factor": 0.11001518313912716,
+        "worst_loss": -9.600000000000275,
+        "cumulative_loss": -119.07447341549067,
+        "top3_loss": -28.600000000000403,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.10762536648748844,
+        "max_event_risk": 0.024970177939753077,
+        "max_event_margin": 0.7670454784876821,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 22,
+        "net_sign_changes": 1,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 3
+      }
+    },
+    "exness_all_zone_static": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 11,
+          "tp1": 2
+        },
+        "entered": 22,
+        "tp1_observed": 2,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 908.1776961813023,
+        "cash_usd": 908.1776961813023,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 5,
+        "losses": 17,
+        "mean_win": 5.364000000000635,
+        "mean_loss": -6.9789590481588535,
+        "win_loss_size_ratio": 0.7685959987708673,
+        "profit_factor": 0.2260576466973139,
+        "worst_loss": -10.0799999999992,
+        "cumulative_loss": -118.64230381870051,
+        "top3_loss": -29.61999999999754,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0933183285765471,
+        "max_event_risk": 0.024767886090252662,
+        "max_event_margin": 0.7547565795820127,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 8,
+        "unedited_no_entry": 5,
+        "unedited_tp1": 1,
+        "unedited_sl": 3,
+        "edited_tp1": 1,
+        "unedited_time": 3
+      }
+    },
+    "exness_all_zone_managed": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 12,
+          "tp1": 1
+        },
+        "entered": 22,
+        "tp1_observed": 1,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 893.8176961813022,
+        "cash_usd": 893.8176961813022,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 4,
+        "losses": 18,
+        "mean_win": 3.1350000000007205,
+        "mean_loss": -6.595683545483354,
+        "win_loss_size_ratio": 0.47531085722684974,
+        "profit_factor": 0.10562463493929994,
+        "worst_loss": -9.839999999999183,
+        "cumulative_loss": -118.72230381870037,
+        "top3_loss": -28.98999999999652,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.10765467360724656,
+        "max_event_risk": 0.025145421948497365,
+        "max_event_margin": 0.766424374484944,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 8,
+        "unedited_no_entry": 5,
+        "unedited_sl": 4,
+        "edited_tp1": 1,
+        "unedited_time": 3
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 22,
+        "net_sign_changes": 1,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 3
+      }
+    },
+    "exness_all_zone_ladder": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 13
+        },
+        "entered": 22,
+        "tp1_observed": 1,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 885.0576961813026,
+        "cash_usd": 885.0576961813026,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 3,
+        "losses": 19,
+        "mean_win": 1.420000000000643,
+        "mean_loss": -6.273805464142045,
+        "win_loss_size_ratio": 0.22633790737004159,
+        "profit_factor": 0.035737564321585515,
+        "worst_loss": -9.839999999999183,
+        "cumulative_loss": -119.20230381869885,
+        "top3_loss": -28.98999999999652,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.1164002434170599,
+        "max_event_risk": 0.025381434497506544,
+        "max_event_margin": 0.8590636366462475,
+        "executed_entries": 22,
+        "fills": 45,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 9,
+        "unedited_no_entry": 5,
+        "unedited_sl": 4,
+        "unedited_time": 3
+      },
+      "paired": {
+        "path_sign_changes": 2,
+        "common_closed": 22,
+        "net_sign_changes": 2,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 3
+      }
+    },
+    "exness_all_zone_option_full": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 12,
+          "tp1": 1
+        },
+        "entered": 22,
+        "tp1_observed": 1,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 893.8176961813022,
+        "cash_usd": 893.8176961813022,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 4,
+        "losses": 18,
+        "mean_win": 3.1350000000007205,
+        "mean_loss": -6.595683545483354,
+        "win_loss_size_ratio": 0.47531085722684974,
+        "profit_factor": 0.10562463493929994,
+        "worst_loss": -9.839999999999183,
+        "cumulative_loss": -118.72230381870037,
+        "top3_loss": -28.98999999999652,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.10765467360724656,
+        "max_event_risk": 0.025145421948497365,
+        "max_event_margin": 0.766424374484944,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 8,
+        "unedited_no_entry": 5,
+        "unedited_sl": 4,
+        "edited_tp1": 1,
+        "unedited_time": 3
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 22,
+        "net_sign_changes": 1,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 3
+      }
+    },
+    "exness_all_instruction_static": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 11,
+          "tp1": 2
+        },
+        "entered": 22,
+        "tp1_observed": 2,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 908.1776961813023,
+        "cash_usd": 908.1776961813023,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 5,
+        "losses": 17,
+        "mean_win": 5.364000000000635,
+        "mean_loss": -6.9789590481588535,
+        "win_loss_size_ratio": 0.7685959987708673,
+        "profit_factor": 0.2260576466973139,
+        "worst_loss": -10.0799999999992,
+        "cumulative_loss": -118.64230381870051,
+        "top3_loss": -29.61999999999754,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0933183285765471,
+        "max_event_risk": 0.024767886090252662,
+        "max_event_margin": 0.7547565795820127,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 8,
+        "unedited_no_entry": 5,
+        "unedited_tp1": 1,
+        "unedited_sl": 3,
+        "edited_tp1": 1,
+        "unedited_time": 3
+      }
+    },
+    "exness_all_instruction_managed": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 12,
+          "tp1": 1
+        },
+        "entered": 22,
+        "tp1_observed": 1,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 893.8176961813022,
+        "cash_usd": 893.8176961813022,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 4,
+        "losses": 18,
+        "mean_win": 3.1350000000007205,
+        "mean_loss": -6.595683545483354,
+        "win_loss_size_ratio": 0.47531085722684974,
+        "profit_factor": 0.10562463493929994,
+        "worst_loss": -9.839999999999183,
+        "cumulative_loss": -118.72230381870037,
+        "top3_loss": -28.98999999999652,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.10765467360724656,
+        "max_event_risk": 0.025145421948497365,
+        "max_event_margin": 0.766424374484944,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 8,
+        "unedited_no_entry": 5,
+        "unedited_sl": 4,
+        "edited_tp1": 1,
+        "unedited_time": 3
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 22,
+        "net_sign_changes": 1,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 3
+      }
+    },
+    "exness_all_instruction_ladder": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 13
+        },
+        "entered": 22,
+        "tp1_observed": 1,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 885.0576961813026,
+        "cash_usd": 885.0576961813026,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 3,
+        "losses": 19,
+        "mean_win": 1.420000000000643,
+        "mean_loss": -6.273805464142045,
+        "win_loss_size_ratio": 0.22633790737004159,
+        "profit_factor": 0.035737564321585515,
+        "worst_loss": -9.839999999999183,
+        "cumulative_loss": -119.20230381869885,
+        "top3_loss": -28.98999999999652,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.1164002434170599,
+        "max_event_risk": 0.025381434497506544,
+        "max_event_margin": 0.8590636366462475,
+        "executed_entries": 22,
+        "fills": 45,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 9,
+        "unedited_no_entry": 5,
+        "unedited_sl": 4,
+        "unedited_time": 3
+      },
+      "paired": {
+        "path_sign_changes": 2,
+        "common_closed": 22,
+        "net_sign_changes": 2,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 3
+      }
+    },
+    "exness_all_instruction_option_full": {
+      "paths": {
+        "states": {
+          "time": 9,
+          "no_entry": 12,
+          "sl": 12,
+          "tp1": 1
+        },
+        "entered": 22,
+        "tp1_observed": 1,
+        "resolved": 22
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 893.8176961813022,
+        "cash_usd": 893.8176961813022,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 22,
+        "profitable": 4,
+        "losses": 18,
+        "mean_win": 3.1350000000007205,
+        "mean_loss": -6.595683545483354,
+        "win_loss_size_ratio": 0.47531085722684974,
+        "profit_factor": 0.10562463493929994,
+        "worst_loss": -9.839999999999183,
+        "cumulative_loss": -118.72230381870037,
+        "top3_loss": -28.98999999999652,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.10765467360724656,
+        "max_event_risk": 0.025145421948497365,
+        "max_event_margin": 0.766424374484944,
+        "executed_entries": 22,
+        "fills": 44,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 12
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_time": 6,
+        "edited_no_entry": 7,
+        "edited_sl": 8,
+        "unedited_no_entry": 5,
+        "unedited_sl": 4,
+        "edited_tp1": 1,
+        "unedited_time": 3
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 22,
+        "net_sign_changes": 1,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 3
+      }
+    }
+  },
+  "AURUM": {
+    "histdata_legacy_zone_static": {
+      "paths": {
+        "states": {
+          "no_quotes": 5
+        },
+        "entered": 0,
+        "tp1_observed": 0,
+        "resolved": 0
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_quotes": 5
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_quotes": 5
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_quotes": 5
+        },
+        "carry_usd": 0
+      }
+    },
+    "histdata_legacy_zone_managed": {
+      "paths": {
+        "states": {
+          "no_quotes": 5
+        },
+        "entered": 0,
+        "tp1_observed": 0,
+        "resolved": 0
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_quotes": 5
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_quotes": 5
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_quotes": 5
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "histdata_legacy_zone_ladder": {
+      "paths": {
+        "states": {
+          "no_quotes": 5
+        },
+        "entered": 0,
+        "tp1_observed": 0,
+        "resolved": 0
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_quotes": 5
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_quotes": 5
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_quotes": 5
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "histdata_legacy_zone_option_full": {
+      "paths": {
+        "states": {
+          "no_quotes": 5
+        },
+        "entered": 0,
+        "tp1_observed": 0,
+        "resolved": 0
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_quotes": 5
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_quotes": 5
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_quotes": 5
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_legacy_zone_static": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp1": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp1": 2,
+        "edited_sl": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 989.9969999999998,
+        "cash_usd": 989.9969999999998,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 1,
+        "profitable": 0,
+        "losses": 1,
+        "mean_win": null,
+        "mean_loss": -10.003000000000156,
+        "win_loss_size_ratio": null,
+        "profit_factor": 0.0,
+        "worst_loss": -10.003000000000156,
+        "cumulative_loss": -10.003000000000156,
+        "top3_loss": -10.003000000000156,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.010003000000000206,
+        "max_event_risk": 0.010001550240287246,
+        "max_event_margin": 0.17676964929564087,
+        "executed_entries": 1,
+        "fills": 2,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 2
+        },
+        "carry_usd": 0
+      }
+    },
+    "exness_legacy_zone_managed": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp1": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp1": 2,
+        "edited_sl": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 989.9969999999998,
+        "cash_usd": 989.9969999999998,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 1,
+        "profitable": 0,
+        "losses": 1,
+        "mean_win": null,
+        "mean_loss": -10.003000000000156,
+        "win_loss_size_ratio": null,
+        "profit_factor": 0.0,
+        "worst_loss": -10.003000000000156,
+        "cumulative_loss": -10.003000000000156,
+        "top3_loss": -10.003000000000156,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.010003000000000206,
+        "max_event_risk": 0.010001550240287246,
+        "max_event_margin": 0.17676964929564087,
+        "executed_entries": 1,
+        "fills": 2,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 2
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_legacy_zone_ladder": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp2": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp2": 2,
+        "edited_sl": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 989.9969999999998,
+        "cash_usd": 989.9969999999998,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 1,
+        "profitable": 0,
+        "losses": 1,
+        "mean_win": null,
+        "mean_loss": -10.003000000000156,
+        "win_loss_size_ratio": null,
+        "profit_factor": 0.0,
+        "worst_loss": -10.003000000000156,
+        "cumulative_loss": -10.003000000000156,
+        "top3_loss": -10.003000000000156,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.010003000000000206,
+        "max_event_risk": 0.010001550240287246,
+        "max_event_margin": 0.17676964929564087,
+        "executed_entries": 1,
+        "fills": 2,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 2
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_legacy_zone_option_full": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp1": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp1": 2,
+        "edited_sl": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 989.9969999999998,
+        "cash_usd": 989.9969999999998,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 1,
+        "profitable": 0,
+        "losses": 1,
+        "mean_win": null,
+        "mean_loss": -10.003000000000156,
+        "win_loss_size_ratio": null,
+        "profit_factor": 0.0,
+        "worst_loss": -10.003000000000156,
+        "cumulative_loss": -10.003000000000156,
+        "top3_loss": -10.003000000000156,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.010003000000000206,
+        "max_event_risk": 0.010001550240287246,
+        "max_event_margin": 0.17676964929564087,
+        "executed_entries": 1,
+        "fills": 2,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 2
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_zone_static": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp1": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp1": 2,
+        "edited_sl": 1
+      }
+    },
+    "exness_all_zone_managed": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp1": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp1": 2,
+        "edited_sl": 1
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_zone_ladder": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp2": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp2": 2,
+        "edited_sl": 1
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_zone_option_full": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp1": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp1": 2,
+        "edited_sl": 1
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_static": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp1": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp1": 2,
+        "edited_sl": 1
+      }
+    },
+    "exness_all_instruction_managed": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp1": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp1": 2,
+        "edited_sl": 1
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_ladder": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp2": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp2": 2,
+        "edited_sl": 1
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_option_full": {
+      "paths": {
+        "states": {
+          "no_entry": 2,
+          "tp1": 2,
+          "sl": 1
+        },
+        "entered": 3,
+        "tp1_observed": 2,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 2,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 2,
+        "edited_tp1": 2,
+        "edited_sl": 1
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    }
+  },
+  "SNIPER": {
+    "histdata_legacy_zone_static": {
+      "paths": {
+        "states": {
+          "no_entry": 7,
+          "tp1": 3,
+          "no_quotes": 7
+        },
+        "entered": 3,
+        "tp1_observed": 3,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 7,
+          "no_quotes": 7,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_no_entry": 5,
+        "edited_tp1": 2,
+        "edited_no_entry": 2,
+        "unedited_tp1": 1,
+        "unedited_no_quotes": 5,
+        "edited_no_quotes": 2
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 7,
+          "no_quotes": 7,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      }
+    },
+    "histdata_legacy_zone_managed": {
+      "paths": {
+        "states": {
+          "no_entry": 7,
+          "tp1": 3,
+          "no_quotes": 7
+        },
+        "entered": 3,
+        "tp1_observed": 3,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 7,
+          "no_quotes": 7,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_no_entry": 5,
+        "edited_tp1": 2,
+        "edited_no_entry": 2,
+        "unedited_tp1": 1,
+        "unedited_no_quotes": 5,
+        "edited_no_quotes": 2
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 7,
+          "no_quotes": 7,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "histdata_legacy_zone_ladder": {
+      "paths": {
+        "states": {
+          "no_entry": 7,
+          "time": 1,
+          "tp2": 2,
+          "no_quotes": 7
+        },
+        "entered": 3,
+        "tp1_observed": 3,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 7,
+          "no_quotes": 7,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_no_entry": 5,
+        "edited_time": 1,
+        "edited_no_entry": 2,
+        "edited_tp2": 1,
+        "unedited_tp2": 1,
+        "unedited_no_quotes": 5,
+        "edited_no_quotes": 2
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 7,
+          "no_quotes": 7,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "histdata_legacy_zone_option_full": {
+      "paths": {
+        "states": {
+          "no_entry": 7,
+          "tp1": 3,
+          "no_quotes": 7
+        },
+        "entered": 3,
+        "tp1_observed": 3,
+        "resolved": 3
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 7,
+          "no_quotes": 7,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_no_entry": 5,
+        "edited_tp1": 2,
+        "edited_no_entry": 2,
+        "unedited_tp1": 1,
+        "unedited_no_quotes": 5,
+        "edited_no_quotes": 2
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 7,
+          "no_quotes": 7,
+          "risk_margin_or_minimum": 3
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 0,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_legacy_zone_static": {
+      "paths": {
+        "states": {
+          "no_entry": 9,
+          "sl": 4,
+          "tp1": 3,
+          "time": 1
+        },
+        "entered": 8,
+        "tp1_observed": 3,
+        "resolved": 8
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "risk_margin_or_minimum": 8
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_no_entry": 7,
+        "edited_sl": 2,
+        "edited_no_entry": 2,
+        "edited_tp1": 1,
+        "unedited_sl": 2,
+        "unedited_tp1": 2,
+        "edited_time": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "risk_margin_or_minimum": 8
+        },
+        "carry_usd": 0
+      }
+    },
+    "exness_legacy_zone_managed": {
+      "paths": {
+        "states": {
+          "no_entry": 9,
+          "sl": 5,
+          "tp1": 2,
+          "time": 1
+        },
+        "entered": 8,
+        "tp1_observed": 2,
+        "resolved": 8
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "risk_margin_or_minimum": 8
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_no_entry": 7,
+        "edited_sl": 3,
+        "edited_no_entry": 2,
+        "unedited_sl": 2,
+        "unedited_tp1": 2,
+        "edited_time": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "risk_margin_or_minimum": 8
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_legacy_zone_ladder": {
+      "paths": {
+        "states": {
+          "no_entry": 9,
+          "sl": 5,
+          "tp2": 1,
+          "time": 1,
+          "tp1": 1
+        },
+        "entered": 8,
+        "tp1_observed": 2,
+        "resolved": 8
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "risk_margin_or_minimum": 8
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_no_entry": 7,
+        "edited_sl": 3,
+        "edited_no_entry": 2,
+        "unedited_sl": 2,
+        "unedited_tp2": 1,
+        "edited_time": 1,
+        "unedited_tp1": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "risk_margin_or_minimum": 8
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_legacy_zone_option_full": {
+      "paths": {
+        "states": {
+          "no_entry": 9,
+          "sl": 5,
+          "tp1": 2,
+          "time": 1
+        },
+        "entered": 8,
+        "tp1_observed": 2,
+        "resolved": 8
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "risk_margin_or_minimum": 8
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_no_entry": 7,
+        "edited_sl": 3,
+        "edited_no_entry": 2,
+        "unedited_sl": 2,
+        "unedited_tp1": 2,
+        "edited_time": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1000.0,
+        "cash_usd": 1000.0,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 0,
+        "profitable": 0,
+        "losses": 0,
+        "mean_win": null,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0,
+        "max_event_risk": 0.0,
+        "max_event_margin": 0.0,
+        "executed_entries": 0,
+        "fills": 0,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "risk_margin_or_minimum": 8
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 1,
+        "common_closed": 0,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_zone_static": {
+      "paths": {
+        "states": {
+          "sl": 11,
+          "no_entry": 15,
+          "tp1": 25,
+          "time": 1
+        },
+        "entered": 37,
+        "tp1_observed": 25,
+        "resolved": 37
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1010.085,
+        "cash_usd": 1010.085,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 2,
+        "profitable": 2,
+        "losses": 0,
+        "mean_win": 5.042500000000018,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.00023200000000000998,
+        "max_event_risk": 0.009773267398036075,
+        "max_event_margin": 0.20652486376839424,
+        "executed_entries": 2,
+        "fills": 4,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 15,
+          "risk_margin_or_minimum": 35
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_sl": 8,
+        "unedited_no_entry": 11,
+        "edited_tp1": 6,
+        "edited_no_entry": 4,
+        "edited_sl": 3,
+        "unedited_tp1": 19,
+        "edited_time": 1
+      }
+    },
+    "exness_all_zone_managed": {
+      "paths": {
+        "states": {
+          "sl": 13,
+          "no_entry": 15,
+          "tp1": 22,
+          "cancel_before_entry": 1,
+          "time": 1
+        },
+        "entered": 36,
+        "tp1_observed": 22,
+        "resolved": 36
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1010.085,
+        "cash_usd": 1010.085,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 2,
+        "profitable": 2,
+        "losses": 0,
+        "mean_win": 5.042500000000018,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.005451999999999346,
+        "max_event_risk": 0.01083004540756175,
+        "max_event_margin": 0.20734640258690368,
+        "executed_entries": 2,
+        "fills": 4,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 15,
+          "cancel_before_entry": 1,
+          "risk_margin_or_minimum": 34
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_sl": 8,
+        "unedited_no_entry": 11,
+        "edited_tp1": 3,
+        "edited_no_entry": 4,
+        "edited_sl": 5,
+        "unedited_tp1": 19,
+        "edited_cancel_before_entry": 1,
+        "edited_time": 1
+      },
+      "paired": {
+        "path_sign_changes": 2,
+        "common_closed": 2,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_zone_ladder": {
+      "paths": {
+        "states": {
+          "sl": 16,
+          "no_entry": 15,
+          "tp2": 16,
+          "cancel_before_entry": 1,
+          "time": 2,
+          "tp1": 2
+        },
+        "entered": 36,
+        "tp1_observed": 22,
+        "resolved": 36
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1010.7089999999998,
+        "cash_usd": 1010.7089999999998,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 2,
+        "profitable": 1,
+        "losses": 1,
+        "mean_win": 10.855999999999767,
+        "mean_loss": -0.14699999999993452,
+        "win_loss_size_ratio": 73.85034013608573,
+        "profit_factor": 73.85034013608573,
+        "worst_loss": -0.14699999999993452,
+        "cumulative_loss": -0.14699999999993452,
+        "top3_loss": -0.14699999999993452,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.006829546481949222,
+        "max_event_risk": 0.01083004540756175,
+        "max_event_margin": 0.20734640258690368,
+        "executed_entries": 2,
+        "fills": 4,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 15,
+          "cancel_before_entry": 1,
+          "risk_margin_or_minimum": 34,
+          "partial_below_min": 2
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_sl": 9,
+        "unedited_no_entry": 11,
+        "edited_sl": 7,
+        "edited_tp2": 1,
+        "edited_no_entry": 4,
+        "unedited_tp2": 15,
+        "edited_cancel_before_entry": 1,
+        "unedited_time": 1,
+        "unedited_tp1": 2,
+        "edited_time": 1
+      },
+      "paired": {
+        "path_sign_changes": 2,
+        "common_closed": 2,
+        "net_sign_changes": 1,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_zone_option_full": {
+      "paths": {
+        "states": {
+          "sl": 13,
+          "no_entry": 15,
+          "tp1": 22,
+          "cancel_before_entry": 1,
+          "time": 1
+        },
+        "entered": 36,
+        "tp1_observed": 22,
+        "resolved": 36
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1010.085,
+        "cash_usd": 1010.085,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 2,
+        "profitable": 2,
+        "losses": 0,
+        "mean_win": 5.042500000000018,
+        "mean_loss": null,
+        "win_loss_size_ratio": null,
+        "profit_factor": null,
+        "worst_loss": null,
+        "cumulative_loss": 0,
+        "top3_loss": 0,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.005451999999999346,
+        "max_event_risk": 0.01083004540756175,
+        "max_event_margin": 0.20734640258690368,
+        "executed_entries": 2,
+        "fills": 4,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 15,
+          "cancel_before_entry": 1,
+          "risk_margin_or_minimum": 34
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_sl": 8,
+        "unedited_no_entry": 11,
+        "edited_tp1": 3,
+        "edited_no_entry": 4,
+        "edited_sl": 5,
+        "unedited_tp1": 19,
+        "edited_cancel_before_entry": 1,
+        "edited_time": 1
+      },
+      "paired": {
+        "path_sign_changes": 2,
+        "common_closed": 2,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_static": {
+      "paths": {
+        "states": {
+          "sl": 16,
+          "no_entry": 3,
+          "tp1": 29,
+          "time": 3,
+          "market_outside_bracket": 1
+        },
+        "entered": 48,
+        "tp1_observed": 29,
+        "resolved": 48
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1003.587999999997,
+        "cash_usd": 1003.587999999997,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 7,
+        "profitable": 3,
+        "losses": 4,
+        "mean_win": 11.479333333333216,
+        "mean_loss": -7.712500000000659,
+        "win_loss_size_ratio": 1.4884062668826237,
+        "profit_factor": 1.1163047001619677,
+        "worst_loss": -9.756000000001222,
+        "cumulative_loss": -30.850000000002638,
+        "top3_loss": -24.18500000000222,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.030872392520989944,
+        "max_event_risk": 0.010001353474122381,
+        "max_event_margin": 0.8156538760354778,
+        "executed_entries": 7,
+        "fills": 14,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 3,
+          "market_outside_bracket": 1,
+          "risk_margin_or_minimum": 41
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_sl": 10,
+        "unedited_no_entry": 3,
+        "edited_tp1": 6,
+        "edited_sl": 6,
+        "edited_time": 2,
+        "unedited_tp1": 23,
+        "unedited_time": 1,
+        "unedited_market_outside_bracket": 1
+      }
+    },
+    "exness_all_instruction_managed": {
+      "paths": {
+        "states": {
+          "sl": 18,
+          "no_entry": 3,
+          "tp1": 26,
+          "time": 3,
+          "cancel_before_entry": 1,
+          "market_outside_bracket": 1
+        },
+        "entered": 47,
+        "tp1_observed": 26,
+        "resolved": 47
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 980.4289999999974,
+        "cash_usd": 980.4289999999974,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 6,
+        "profitable": 2,
+        "losses": 4,
+        "mean_win": 6.096000000000004,
+        "mean_loss": -7.940750000000662,
+        "win_loss_size_ratio": 0.767685672008248,
+        "profit_factor": 0.383842836004124,
+        "worst_loss": -9.756000000001222,
+        "cumulative_loss": -31.76300000000265,
+        "top3_loss": -25.09800000000223,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.03177964417451318,
+        "max_event_risk": 0.009384669858522057,
+        "max_event_margin": 0.8156538760354778,
+        "executed_entries": 6,
+        "fills": 12,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 3,
+          "cancel_before_entry": 1,
+          "market_outside_bracket": 1,
+          "risk_margin_or_minimum": 41
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_sl": 10,
+        "unedited_no_entry": 3,
+        "edited_tp1": 3,
+        "edited_sl": 8,
+        "edited_time": 2,
+        "unedited_tp1": 23,
+        "edited_cancel_before_entry": 1,
+        "unedited_time": 1,
+        "unedited_market_outside_bracket": 1
+      },
+      "paired": {
+        "path_sign_changes": 2,
+        "common_closed": 6,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 1,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_ladder": {
+      "paths": {
+        "states": {
+          "sl": 21,
+          "no_entry": 3,
+          "tp2": 20,
+          "time": 4,
+          "cancel_before_entry": 1,
+          "tp1": 2,
+          "market_outside_bracket": 1
+        },
+        "entered": 47,
+        "tp1_observed": 26,
+        "resolved": 47
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 1012.674999999997,
+        "cash_usd": 1012.674999999997,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 7,
+        "profitable": 3,
+        "losses": 4,
+        "mean_win": 14.81266666666655,
+        "mean_loss": -7.940750000000662,
+        "win_loss_size_ratio": 1.8653989442641206,
+        "profit_factor": 1.3990492081980903,
+        "worst_loss": -9.756000000001222,
+        "cumulative_loss": -31.76300000000265,
+        "top3_loss": -25.09800000000223,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.03162252703355062,
+        "max_event_risk": 0.009959616278060955,
+        "max_event_margin": 0.8115595980282924,
+        "executed_entries": 7,
+        "fills": 14,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 3,
+          "cancel_before_entry": 1,
+          "market_outside_bracket": 1,
+          "risk_margin_or_minimum": 40,
+          "partial_below_min": 2
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_sl": 11,
+        "unedited_no_entry": 3,
+        "edited_sl": 10,
+        "edited_tp2": 1,
+        "edited_time": 2,
+        "unedited_tp2": 19,
+        "edited_cancel_before_entry": 1,
+        "unedited_time": 2,
+        "unedited_tp1": 2,
+        "unedited_market_outside_bracket": 1
+      },
+      "paired": {
+        "path_sign_changes": 2,
+        "common_closed": 7,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_option_full": {
+      "paths": {
+        "states": {
+          "sl": 18,
+          "no_entry": 3,
+          "tp1": 26,
+          "time": 3,
+          "cancel_before_entry": 1,
+          "market_outside_bracket": 1
+        },
+        "entered": 47,
+        "tp1_observed": 26,
+        "resolved": 47
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 980.4289999999974,
+        "cash_usd": 980.4289999999974,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 6,
+        "profitable": 2,
+        "losses": 4,
+        "mean_win": 6.096000000000004,
+        "mean_loss": -7.940750000000662,
+        "win_loss_size_ratio": 0.767685672008248,
+        "profit_factor": 0.383842836004124,
+        "worst_loss": -9.756000000001222,
+        "cumulative_loss": -31.76300000000265,
+        "top3_loss": -25.09800000000223,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.03177964417451318,
+        "max_event_risk": 0.009384669858522057,
+        "max_event_margin": 0.8156538760354778,
+        "executed_entries": 6,
+        "fills": 12,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 3,
+          "cancel_before_entry": 1,
+          "market_outside_bracket": 1,
+          "risk_margin_or_minimum": 41
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "unedited_sl": 10,
+        "unedited_no_entry": 3,
+        "edited_tp1": 3,
+        "edited_sl": 8,
+        "edited_time": 2,
+        "unedited_tp1": 23,
+        "edited_cancel_before_entry": 1,
+        "unedited_time": 1,
+        "unedited_market_outside_bracket": 1
+      },
+      "paired": {
+        "path_sign_changes": 2,
+        "common_closed": 6,
+        "net_sign_changes": 0,
+        "additional": 0,
+        "foregone": 1,
+        "different_size": 0
+      }
+    }
+  },
+  "APEX": {
+    "histdata_legacy_zone_static": {
+      "paths": {
+        "states": {
+          "tp1": 45,
+          "sl": 23,
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "gap_open": 1,
+          "no_quotes": 62
+        },
+        "entered": 69,
+        "tp1_observed": 45,
+        "resolved": 68
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 990.7289999999916,
+        "cash_usd": 990.7289999999916,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 30,
+        "profitable": 21,
+        "losses": 9,
+        "mean_win": 3.4788095238092995,
+        "mean_loss": -9.14733333333374,
+        "win_loss_size_ratio": 0.380308598915073,
+        "profit_factor": 0.887386730801837,
+        "worst_loss": -10.50800000000072,
+        "cumulative_loss": -82.32600000000366,
+        "top3_loss": -30.44200000000137,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.03019969763742869,
+        "max_event_risk": 0.016453254095811158,
+        "max_event_margin": 0.3997013590861951,
+        "executed_entries": 30,
+        "fills": 60,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "no_quotes": 62,
+          "risk_margin_or_minimum": 39
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 45,
+        "edited_sl": 23,
+        "edited_no_entry": 5,
+        "edited_gap_before_entry": 1,
+        "edited_gap_open": 1,
+        "edited_no_quotes": 62
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 995.9629999999993,
+        "cash_usd": 995.9629999999993,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 31,
+        "profitable": 22,
+        "losses": 9,
+        "mean_win": 3.508227272727233,
+        "mean_loss": -9.024222222222205,
+        "win_loss_size_ratio": 0.3887567467131074,
+        "profit_factor": 0.9502942697431515,
+        "worst_loss": -10.199999999999818,
+        "cumulative_loss": -81.21799999999985,
+        "top3_loss": -29.93399999999974,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.025015085250365443,
+        "max_event_risk": 0.016515110654574144,
+        "max_event_margin": 0.4036577470322592,
+        "executed_entries": 31,
+        "fills": 62,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "no_quotes": 62,
+          "risk_margin_or_minimum": 38
+        },
+        "carry_usd": 0
+      }
+    },
+    "histdata_legacy_zone_managed": {
+      "paths": {
+        "states": {
+          "tp1": 40,
+          "sl": 28,
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "gap_open": 1,
+          "no_quotes": 62
+        },
+        "entered": 69,
+        "tp1_observed": 40,
+        "resolved": 68
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 971.6489999999912,
+        "cash_usd": 971.6489999999912,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 30,
+        "profitable": 18,
+        "losses": 12,
+        "mean_win": 3.6239444444442293,
+        "mean_loss": -7.7985000000004066,
+        "win_loss_size_ratio": 0.46469762703648654,
+        "profit_factor": 0.6970464405547299,
+        "worst_loss": -16.5600000000004,
+        "cumulative_loss": -93.58200000000488,
+        "top3_loss": -44.65400000000136,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.0438718150983739,
+        "max_event_risk": 0.016838374107459027,
+        "max_event_margin": 0.4016924194924757,
+        "executed_entries": 30,
+        "fills": 60,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "no_quotes": 62,
+          "risk_margin_or_minimum": 39,
+          "partial_below_min": 2
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 40,
+        "edited_sl": 28,
+        "edited_no_entry": 5,
+        "edited_gap_before_entry": 1,
+        "edited_gap_open": 1,
+        "edited_no_quotes": 62
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 973.7489999999989,
+        "cash_usd": 973.7489999999989,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 30,
+        "profitable": 18,
+        "losses": 12,
+        "mean_win": 3.673944444444411,
+        "mean_loss": -7.698500000000043,
+        "win_loss_size_ratio": 0.4772286087477289,
+        "profit_factor": 0.7158429131215933,
+        "worst_loss": -16.460000000000036,
+        "cumulative_loss": -92.38200000000052,
+        "top3_loss": -44.35400000000027,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.04202549600395844,
+        "max_event_risk": 0.01676495159969194,
+        "max_event_margin": 0.4014704803924225,
+        "executed_entries": 30,
+        "fills": 60,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "no_quotes": 62,
+          "risk_margin_or_minimum": 39,
+          "partial_below_min": 2
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 4,
+        "common_closed": 29,
+        "net_sign_changes": 3,
+        "additional": 1,
+        "foregone": 1,
+        "different_size": 0
+      }
+    },
+    "histdata_legacy_zone_ladder": {
+      "paths": {
+        "states": {
+          "sl": 35,
+          "tp2": 32,
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "gap_open": 2,
+          "no_quotes": 62
+        },
+        "entered": 69,
+        "tp1_observed": 40,
+        "resolved": 67
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 972.0289999999909,
+        "cash_usd": 972.0289999999909,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 29,
+        "profitable": 14,
+        "losses": 15,
+        "mean_win": 5.889571428571181,
+        "mean_loss": -7.361666666667043,
+        "win_loss_size_ratio": 0.8000323425724537,
+        "profit_factor": 0.7466968530676236,
+        "worst_loss": -16.5600000000004,
+        "cumulative_loss": -110.42500000000564,
+        "top3_loss": -44.65400000000136,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.049274766783494406,
+        "max_event_risk": 0.016788925529159837,
+        "max_event_margin": 0.4002742299926289,
+        "executed_entries": 29,
+        "fills": 58,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "no_quotes": 62,
+          "partial_below_min": 20,
+          "risk_margin_or_minimum": 40
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_sl": 35,
+        "edited_tp2": 32,
+        "edited_no_entry": 5,
+        "edited_gap_before_entry": 1,
+        "edited_gap_open": 2,
+        "edited_no_quotes": 62
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 964.0289999999991,
+        "cash_usd": 964.0289999999991,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 30,
+        "profitable": 14,
+        "losses": 16,
+        "mean_win": 5.939571428571363,
+        "mean_loss": -7.4453125,
+        "win_loss_size_ratio": 0.7977598560935304,
+        "profit_factor": 0.6980398740818391,
+        "worst_loss": -16.460000000000036,
+        "cumulative_loss": -119.125,
+        "top3_loss": -44.35400000000027,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.048607786819850674,
+        "max_event_risk": 0.016891231377455955,
+        "max_event_margin": 0.4042011384278042,
+        "executed_entries": 30,
+        "fills": 60,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "no_quotes": 62,
+          "partial_below_min": 20,
+          "risk_margin_or_minimum": 39
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 10,
+        "common_closed": 29,
+        "net_sign_changes": 7,
+        "additional": 0,
+        "foregone": 1,
+        "different_size": 0
+      }
+    },
+    "histdata_legacy_zone_option_full": {
+      "paths": {
+        "states": {
+          "tp1": 37,
+          "sl": 28,
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "manual": 3,
+          "gap_open": 1,
+          "no_quotes": 62
+        },
+        "entered": 69,
+        "tp1_observed": 37,
+        "resolved": 68
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 968.1039999999912,
+        "cash_usd": 968.1039999999912,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 30,
+        "profitable": 18,
+        "losses": 12,
+        "mean_win": 3.426999999999781,
+        "mean_loss": -7.7985000000004066,
+        "win_loss_size_ratio": 0.4394434827209851,
+        "profit_factor": 0.6591652240814776,
+        "worst_loss": -16.5600000000004,
+        "cumulative_loss": -93.58200000000488,
+        "top3_loss": -44.65400000000136,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.047393760444140565,
+        "max_event_risk": 0.016838374107459027,
+        "max_event_margin": 0.4016924194924757,
+        "executed_entries": 30,
+        "fills": 60,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "no_quotes": 62,
+          "risk_margin_or_minimum": 39,
+          "partial_below_min": 2
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 37,
+        "edited_sl": 28,
+        "edited_no_entry": 5,
+        "edited_gap_before_entry": 1,
+        "edited_manual": 3,
+        "edited_gap_open": 1,
+        "edited_no_quotes": 62
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 970.253999999999,
+        "cash_usd": 970.253999999999,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 30,
+        "profitable": 18,
+        "losses": 12,
+        "mean_win": 3.4797777777777505,
+        "mean_loss": -7.698500000000043,
+        "win_loss_size_ratio": 0.45200724527865577,
+        "profit_factor": 0.6780108679179836,
+        "worst_loss": -16.460000000000036,
+        "cumulative_loss": -92.38200000000052,
+        "top3_loss": -44.35400000000027,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.045497076720444896,
+        "max_event_risk": 0.01676495159969194,
+        "max_event_margin": 0.4014704803924225,
+        "executed_entries": 30,
+        "fills": 60,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 5,
+          "gap_before_entry": 1,
+          "no_quotes": 62,
+          "risk_margin_or_minimum": 39,
+          "partial_below_min": 2
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 6,
+        "common_closed": 29,
+        "net_sign_changes": 3,
+        "additional": 1,
+        "foregone": 1,
+        "different_size": 0
+      }
+    },
+    "exness_legacy_zone_static": {
+      "paths": {
+        "states": {
+          "tp1": 84,
+          "sl": 40,
+          "no_entry": 9,
+          "gap_open": 1,
+          "gap_before_entry": 3
+        },
+        "entered": 125,
+        "tp1_observed": 84,
+        "resolved": 124
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 957.4079999999876,
+        "cash_usd": 957.4079999999876,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 48,
+        "profitable": 30,
+        "losses": 18,
+        "mean_win": 3.7831666666664963,
+        "mean_loss": -8.671500000000403,
+        "win_loss_size_ratio": 0.43627592304287843,
+        "profit_factor": 0.7271265384047974,
+        "worst_loss": -10.376000000000204,
+        "cumulative_loss": -156.08700000000727,
+        "top3_loss": -30.27600000000075,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.05171356719713893,
+        "max_event_risk": 0.017783440708748124,
+        "max_event_margin": 0.4105002097033391,
+        "executed_entries": 48,
+        "fills": 96,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "gap_before_entry": 3,
+          "risk_margin_or_minimum": 77
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 84,
+        "edited_sl": 40,
+        "edited_no_entry": 9,
+        "edited_gap_open": 1,
+        "edited_gap_before_entry": 3
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 950.9380000000006,
+        "cash_usd": 950.9380000000006,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 49,
+        "profitable": 30,
+        "losses": 19,
+        "mean_win": 3.834833333333351,
+        "mean_loss": -8.637210526315789,
+        "win_loss_size_ratio": 0.44398979527584853,
+        "profit_factor": 0.701036518856603,
+        "worst_loss": -10.27599999999984,
+        "cumulative_loss": -164.10699999999997,
+        "top3_loss": -30.2849999999994,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.05192707637519356,
+        "max_event_risk": 0.017838784659308667,
+        "max_event_margin": 0.41409747366792,
+        "executed_entries": 49,
+        "fills": 98,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "gap_before_entry": 3,
+          "risk_margin_or_minimum": 76
+        },
+        "carry_usd": 0
+      }
+    },
+    "exness_legacy_zone_managed": {
+      "paths": {
+        "states": {
+          "tp1": 77,
+          "sl": 47,
+          "no_entry": 9,
+          "gap_open": 1,
+          "gap_before_entry": 3
+        },
+        "entered": 125,
+        "tp1_observed": 77,
+        "resolved": 124
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 947.6459999999879,
+        "cash_usd": 947.6459999999879,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 47,
+        "profitable": 28,
+        "losses": 19,
+        "mean_win": 3.775428571428376,
+        "mean_loss": -8.319263157895085,
+        "win_loss_size_ratio": 0.45381766386911887,
+        "profit_factor": 0.6687839257018594,
+        "worst_loss": -17.04800000000023,
+        "cumulative_loss": -158.06600000000662,
+        "top3_loss": -47.448000000001684,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.05849543428218862,
+        "max_event_risk": 0.017674007872512134,
+        "max_event_margin": 0.4011082181386039,
+        "executed_entries": 47,
+        "fills": 95,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "gap_before_entry": 3,
+          "risk_margin_or_minimum": 78,
+          "partial_below_min": 5
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 77,
+        "edited_sl": 47,
+        "edited_no_entry": 9,
+        "edited_gap_open": 1,
+        "edited_gap_before_entry": 3
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 938.0790000000006,
+        "cash_usd": 938.0790000000006,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 48,
+        "profitable": 28,
+        "losses": 20,
+        "mean_win": 3.8289999999999997,
+        "mean_loss": -8.456649999999968,
+        "win_loss_size_ratio": 0.4527797650369844,
+        "profit_factor": 0.6338916710517781,
+        "worst_loss": -16.947999999999865,
+        "cumulative_loss": -169.13299999999936,
+        "top3_loss": -47.14800000000059,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.06818558828992616,
+        "max_event_risk": 0.01780050611556311,
+        "max_event_margin": 0.5794657102607065,
+        "executed_entries": 48,
+        "fills": 97,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "gap_before_entry": 3,
+          "risk_margin_or_minimum": 77,
+          "partial_below_min": 6
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 5,
+        "common_closed": 47,
+        "net_sign_changes": 4,
+        "additional": 0,
+        "foregone": 1,
+        "different_size": 0
+      }
+    },
+    "exness_legacy_zone_ladder": {
+      "paths": {
+        "states": {
+          "sl": 63,
+          "tp2": 60,
+          "no_entry": 9,
+          "gap_open": 2,
+          "gap_before_entry": 3
+        },
+        "entered": 125,
+        "tp1_observed": 77,
+        "resolved": 123
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 951.7069999999858,
+        "cash_usd": 951.7069999999858,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 47,
+        "profitable": 23,
+        "losses": 24,
+        "mean_win": 5.636086956521546,
+        "mean_loss": -7.4134583333337405,
+        "win_loss_size_ratio": 0.7602507093321812,
+        "profit_factor": 0.7285735964433403,
+        "worst_loss": -17.04800000000023,
+        "cumulative_loss": -177.92300000000978,
+        "top3_loss": -47.448000000001684,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.05112822885220192,
+        "max_event_risk": 0.01759940462207897,
+        "max_event_margin": 0.571421076914677,
+        "executed_entries": 47,
+        "fills": 95,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "gap_before_entry": 3,
+          "partial_below_min": 36,
+          "risk_margin_or_minimum": 78
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_sl": 63,
+        "edited_tp2": 60,
+        "edited_no_entry": 9,
+        "edited_gap_open": 2,
+        "edited_gap_before_entry": 3
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 945.7180000000003,
+        "cash_usd": 945.7180000000003,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 47,
+        "profitable": 23,
+        "losses": 24,
+        "mean_win": 5.692608695652186,
+        "mean_loss": -7.7171666666666665,
+        "win_loss_size_ratio": 0.7376552744727797,
+        "profit_factor": 0.7069196380364139,
+        "worst_loss": -16.947999999999865,
+        "cumulative_loss": -185.212,
+        "top3_loss": -47.14800000000059,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.0576631047800491,
+        "max_event_risk": 0.017658275446922205,
+        "max_event_margin": 0.5756847960596195,
+        "executed_entries": 47,
+        "fills": 95,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "gap_before_entry": 3,
+          "partial_below_min": 34,
+          "risk_margin_or_minimum": 78
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 17,
+        "common_closed": 46,
+        "net_sign_changes": 9,
+        "additional": 1,
+        "foregone": 2,
+        "different_size": 1
+      }
+    },
+    "exness_legacy_zone_option_full": {
+      "paths": {
+        "states": {
+          "tp1": 74,
+          "sl": 47,
+          "no_entry": 9,
+          "manual": 3,
+          "gap_open": 1,
+          "gap_before_entry": 3
+        },
+        "entered": 125,
+        "tp1_observed": 74,
+        "resolved": 124
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 944.8129999999874,
+        "cash_usd": 944.8129999999874,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 47,
+        "profitable": 28,
+        "losses": 19,
+        "mean_win": 3.6693571428569385,
+        "mean_loss": -8.312052631579311,
+        "win_loss_size_ratio": 0.44145018150104653,
+        "profit_factor": 0.6505581622120686,
+        "worst_loss": -17.04800000000023,
+        "cumulative_loss": -157.9290000000069,
+        "top3_loss": -47.448000000001684,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.06131007438479985,
+        "max_event_risk": 0.017726427578351883,
+        "max_event_margin": 0.4011082181386039,
+        "executed_entries": 47,
+        "fills": 95,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "gap_before_entry": 3,
+          "risk_margin_or_minimum": 78,
+          "partial_below_min": 6
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 74,
+        "edited_sl": 47,
+        "edited_no_entry": 9,
+        "edited_manual": 3,
+        "edited_gap_open": 1,
+        "edited_gap_before_entry": 3
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 945.0110000000004,
+        "cash_usd": 945.0110000000004,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 47,
+        "profitable": 28,
+        "losses": 19,
+        "mean_win": 3.7247142857142825,
+        "mean_loss": -8.383210526315763,
+        "win_loss_size_ratio": 0.44430642341881077,
+        "profit_factor": 0.6547673608277211,
+        "worst_loss": -16.947999999999865,
+        "cumulative_loss": -159.2809999999995,
+        "top3_loss": -47.14800000000059,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.06129988090070415,
+        "max_event_risk": 0.017671343574799186,
+        "max_event_margin": 0.5753733624164972,
+        "executed_entries": 47,
+        "fills": 95,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 9,
+          "gap_before_entry": 3,
+          "risk_margin_or_minimum": 78,
+          "partial_below_min": 5
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 7,
+        "common_closed": 46,
+        "net_sign_changes": 4,
+        "additional": 1,
+        "foregone": 2,
+        "different_size": 0
+      }
+    },
+    "exness_all_zone_static": {
+      "paths": {
+        "states": {
+          "tp1": 84,
+          "sl": 40,
+          "no_entry": 10,
+          "gap_open": 1,
+          "gap_before_entry": 3,
+          "no_quotes": 3
+        },
+        "entered": 125,
+        "tp1_observed": 84,
+        "resolved": 124
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 957.4079999999876,
+        "cash_usd": 957.4079999999876,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 48,
+        "profitable": 30,
+        "losses": 18,
+        "mean_win": 3.7831666666664963,
+        "mean_loss": -8.671500000000403,
+        "win_loss_size_ratio": 0.43627592304287843,
+        "profit_factor": 0.7271265384047974,
+        "worst_loss": -10.376000000000204,
+        "cumulative_loss": -156.08700000000727,
+        "top3_loss": -30.27600000000075,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.05171356719713893,
+        "max_event_risk": 0.017783440708748124,
+        "max_event_margin": 0.4105002097033391,
+        "executed_entries": 48,
+        "fills": 96,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 10,
+          "gap_before_entry": 3,
+          "no_quotes": 3,
+          "risk_margin_or_minimum": 77
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 84,
+        "edited_sl": 40,
+        "edited_no_entry": 10,
+        "edited_gap_open": 1,
+        "edited_gap_before_entry": 3,
+        "edited_no_quotes": 3
+      }
+    },
+    "exness_all_zone_managed": {
+      "paths": {
+        "states": {
+          "tp1": 77,
+          "sl": 47,
+          "no_entry": 10,
+          "gap_open": 1,
+          "gap_before_entry": 3,
+          "no_quotes": 3
+        },
+        "entered": 125,
+        "tp1_observed": 77,
+        "resolved": 124
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 947.6459999999879,
+        "cash_usd": 947.6459999999879,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 47,
+        "profitable": 28,
+        "losses": 19,
+        "mean_win": 3.775428571428376,
+        "mean_loss": -8.319263157895085,
+        "win_loss_size_ratio": 0.45381766386911887,
+        "profit_factor": 0.6687839257018594,
+        "worst_loss": -17.04800000000023,
+        "cumulative_loss": -158.06600000000662,
+        "top3_loss": -47.448000000001684,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.05849543428218862,
+        "max_event_risk": 0.017674007872512134,
+        "max_event_margin": 0.4011082181386039,
+        "executed_entries": 47,
+        "fills": 95,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 10,
+          "gap_before_entry": 3,
+          "no_quotes": 3,
+          "risk_margin_or_minimum": 78,
+          "partial_below_min": 5
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 77,
+        "edited_sl": 47,
+        "edited_no_entry": 10,
+        "edited_gap_open": 1,
+        "edited_gap_before_entry": 3,
+        "edited_no_quotes": 3
+      },
+      "paired": {
+        "path_sign_changes": 5,
+        "common_closed": 47,
+        "net_sign_changes": 4,
+        "additional": 0,
+        "foregone": 1,
+        "different_size": 0
+      }
+    },
+    "exness_all_zone_ladder": {
+      "paths": {
+        "states": {
+          "sl": 63,
+          "tp2": 60,
+          "no_entry": 10,
+          "gap_open": 2,
+          "gap_before_entry": 3,
+          "no_quotes": 3
+        },
+        "entered": 125,
+        "tp1_observed": 77,
+        "resolved": 123
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 951.7069999999858,
+        "cash_usd": 951.7069999999858,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 47,
+        "profitable": 23,
+        "losses": 24,
+        "mean_win": 5.636086956521546,
+        "mean_loss": -7.4134583333337405,
+        "win_loss_size_ratio": 0.7602507093321812,
+        "profit_factor": 0.7285735964433403,
+        "worst_loss": -17.04800000000023,
+        "cumulative_loss": -177.92300000000978,
+        "top3_loss": -47.448000000001684,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.05112822885220192,
+        "max_event_risk": 0.01759940462207897,
+        "max_event_margin": 0.571421076914677,
+        "executed_entries": 47,
+        "fills": 95,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 10,
+          "gap_before_entry": 3,
+          "no_quotes": 3,
+          "partial_below_min": 36,
+          "risk_margin_or_minimum": 78
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_sl": 63,
+        "edited_tp2": 60,
+        "edited_no_entry": 10,
+        "edited_gap_open": 2,
+        "edited_gap_before_entry": 3,
+        "edited_no_quotes": 3
+      },
+      "paired": {
+        "path_sign_changes": 17,
+        "common_closed": 46,
+        "net_sign_changes": 9,
+        "additional": 1,
+        "foregone": 2,
+        "different_size": 1
+      }
+    },
+    "exness_all_zone_option_full": {
+      "paths": {
+        "states": {
+          "tp1": 74,
+          "sl": 47,
+          "no_entry": 10,
+          "manual": 3,
+          "gap_open": 1,
+          "gap_before_entry": 3,
+          "no_quotes": 3
+        },
+        "entered": 125,
+        "tp1_observed": 74,
+        "resolved": 124
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 944.8129999999874,
+        "cash_usd": 944.8129999999874,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 47,
+        "profitable": 28,
+        "losses": 19,
+        "mean_win": 3.6693571428569385,
+        "mean_loss": -8.312052631579311,
+        "win_loss_size_ratio": 0.44145018150104653,
+        "profit_factor": 0.6505581622120686,
+        "worst_loss": -17.04800000000023,
+        "cumulative_loss": -157.9290000000069,
+        "top3_loss": -47.448000000001684,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.06131007438479985,
+        "max_event_risk": 0.017726427578351883,
+        "max_event_margin": 0.4011082181386039,
+        "executed_entries": 47,
+        "fills": 95,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 10,
+          "gap_before_entry": 3,
+          "no_quotes": 3,
+          "risk_margin_or_minimum": 78,
+          "partial_below_min": 6
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 74,
+        "edited_sl": 47,
+        "edited_no_entry": 10,
+        "edited_manual": 3,
+        "edited_gap_open": 1,
+        "edited_gap_before_entry": 3,
+        "edited_no_quotes": 3
+      },
+      "paired": {
+        "path_sign_changes": 7,
+        "common_closed": 46,
+        "net_sign_changes": 4,
+        "additional": 1,
+        "foregone": 2,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_static": {
+      "paths": {
+        "states": {
+          "tp1": 64,
+          "sl": 31,
+          "market_outside_bracket": 42,
+          "gap_open": 1,
+          "no_quotes": 3
+        },
+        "entered": 96,
+        "tp1_observed": 64,
+        "resolved": 95
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 961.3629999999894,
+        "cash_usd": 961.3629999999894,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 35,
+        "profitable": 20,
+        "losses": 15,
+        "mean_win": 4.676649999999768,
+        "mean_loss": -8.811333333333732,
+        "win_loss_size_ratio": 0.5307539532419864,
+        "profit_factor": 0.7076719376559818,
+        "worst_loss": -10.114000000000487,
+        "cumulative_loss": -132.17000000000598,
+        "top3_loss": -30.08100000000104,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.046700011304393385,
+        "max_event_risk": 0.009983372866260633,
+        "max_event_margin": 0.9711169052087089,
+        "executed_entries": 35,
+        "fills": 70,
+        "gap_exit": 0,
+        "exclusions": {
+          "market_outside_bracket": 42,
+          "no_quotes": 3,
+          "risk_margin_or_minimum": 61
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 64,
+        "edited_sl": 31,
+        "edited_market_outside_bracket": 42,
+        "edited_gap_open": 1,
+        "edited_no_quotes": 3
+      }
+    },
+    "exness_all_instruction_managed": {
+      "paths": {
+        "states": {
+          "tp1": 55,
+          "sl": 40,
+          "market_outside_bracket": 42,
+          "gap_open": 1,
+          "no_quotes": 3
+        },
+        "entered": 96,
+        "tp1_observed": 55,
+        "resolved": 95
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 953.90599999999,
+        "cash_usd": 953.90599999999,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 34,
+        "profitable": 19,
+        "losses": 15,
+        "mean_win": 4.6166315789471,
+        "mean_loss": -8.920666666666996,
+        "win_loss_size_ratio": 0.5175209153591207,
+        "profit_factor": 0.6555264927882195,
+        "worst_loss": -17.04800000000023,
+        "cumulative_loss": -133.81000000000495,
+        "top3_loss": -47.81400000000167,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.05092951412553981,
+        "max_event_risk": 0.017559269794883026,
+        "max_event_margin": 0.9613309573050679,
+        "executed_entries": 34,
+        "fills": 69,
+        "gap_exit": 0,
+        "exclusions": {
+          "market_outside_bracket": 42,
+          "no_quotes": 3,
+          "risk_margin_or_minimum": 62,
+          "partial_below_min": 5
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 55,
+        "edited_sl": 40,
+        "edited_market_outside_bracket": 42,
+        "edited_gap_open": 1,
+        "edited_no_quotes": 3
+      },
+      "paired": {
+        "path_sign_changes": 6,
+        "common_closed": 34,
+        "net_sign_changes": 3,
+        "additional": 0,
+        "foregone": 1,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_ladder": {
+      "paths": {
+        "states": {
+          "sl": 54,
+          "tp2": 40,
+          "market_outside_bracket": 42,
+          "gap_open": 2,
+          "no_quotes": 3
+        },
+        "entered": 96,
+        "tp1_observed": 55,
+        "resolved": 94
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 956.3429999999889,
+        "cash_usd": 956.3429999999889,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 34,
+        "profitable": 15,
+        "losses": 19,
+        "mean_win": 6.572133333333053,
+        "mean_loss": -7.486263157895098,
+        "win_loss_size_ratio": 0.877892373633968,
+        "profit_factor": 0.6930729265531327,
+        "worst_loss": -17.04800000000023,
+        "cumulative_loss": -142.23900000000685,
+        "top3_loss": -47.81400000000167,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.04935516514015592,
+        "max_event_risk": 0.01843136197549243,
+        "max_event_margin": 0.9531209793596224,
+        "executed_entries": 34,
+        "fills": 70,
+        "gap_exit": 0,
+        "exclusions": {
+          "market_outside_bracket": 42,
+          "no_quotes": 3,
+          "partial_below_min": 26,
+          "risk_margin_or_minimum": 62
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_sl": 54,
+        "edited_tp2": 40,
+        "edited_market_outside_bracket": 42,
+        "edited_gap_open": 2,
+        "edited_no_quotes": 3
+      },
+      "paired": {
+        "path_sign_changes": 16,
+        "common_closed": 33,
+        "net_sign_changes": 7,
+        "additional": 1,
+        "foregone": 2,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_option_full": {
+      "paths": {
+        "states": {
+          "tp1": 52,
+          "sl": 40,
+          "market_outside_bracket": 42,
+          "manual": 3,
+          "gap_open": 1,
+          "no_quotes": 3
+        },
+        "entered": 96,
+        "tp1_observed": 52,
+        "resolved": 95
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 963.5949999999898,
+        "cash_usd": 963.5949999999898,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 34,
+        "profitable": 20,
+        "losses": 14,
+        "mean_win": 4.369499999999721,
+        "mean_loss": -8.84250000000033,
+        "win_loss_size_ratio": 0.494147582697151,
+        "profit_factor": 0.7059251181387871,
+        "worst_loss": -17.04800000000023,
+        "cumulative_loss": -123.79500000000462,
+        "top3_loss": -47.81400000000167,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.041289629338529754,
+        "max_event_risk": 0.017384590427181667,
+        "max_event_margin": 0.9544601905836376,
+        "executed_entries": 34,
+        "fills": 69,
+        "gap_exit": 0,
+        "exclusions": {
+          "market_outside_bracket": 42,
+          "no_quotes": 3,
+          "risk_margin_or_minimum": 62,
+          "partial_below_min": 6
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 52,
+        "edited_sl": 40,
+        "edited_market_outside_bracket": 42,
+        "edited_manual": 3,
+        "edited_gap_open": 1,
+        "edited_no_quotes": 3
+      },
+      "paired": {
+        "path_sign_changes": 8,
+        "common_closed": 33,
+        "net_sign_changes": 3,
+        "additional": 1,
+        "foregone": 2,
+        "different_size": 0
+      }
+    }
+  },
+  "NINJA": {
+    "histdata_legacy_zone_static": {
+      "paths": {
+        "states": {
+          "tp1": 129,
+          "sl": 52,
+          "no_entry": 14,
+          "no_quotes": 219
+        },
+        "entered": 181,
+        "tp1_observed": 129,
+        "resolved": 181
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 883.131999999966,
+        "cash_usd": 883.131999999966,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 165,
+        "profitable": 114,
+        "losses": 51,
+        "mean_win": 2.225885964912127,
+        "mean_loss": -7.267039215686598,
+        "win_loss_size_ratio": 0.3062988789309599,
+        "profit_factor": 0.6846680823162632,
+        "worst_loss": -10.420000000000073,
+        "cumulative_loss": -370.6190000000165,
+        "top3_loss": -28.670000000000073,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.14877944751836947,
+        "max_event_risk": 0.018388772191054635,
+        "max_event_margin": 0.6582009396271968,
+        "executed_entries": 165,
+        "fills": 330,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 14,
+          "no_quotes": 219,
+          "risk_margin_or_minimum": 16
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 127,
+        "edited_sl": 51,
+        "edited_no_entry": 14,
+        "unedited_tp1": 2,
+        "unedited_sl": 1,
+        "edited_no_quotes": 218,
+        "unedited_no_quotes": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 894.132000000006,
+        "cash_usd": 894.132000000006,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 165,
+        "profitable": 114,
+        "losses": 51,
+        "mean_win": 2.2767631578947682,
+        "mean_loss": -7.1650784313725016,
+        "win_loss_size_ratio": 0.3177583022575015,
+        "profit_factor": 0.7102832638697092,
+        "worst_loss": -10.319999999999709,
+        "cumulative_loss": -365.4189999999976,
+        "top3_loss": -28.36999999999898,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.13932254721000292,
+        "max_event_risk": 0.018078692390468134,
+        "max_event_margin": 0.6525199553741212,
+        "executed_entries": 165,
+        "fills": 330,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 14,
+          "no_quotes": 219,
+          "risk_margin_or_minimum": 16
+        },
+        "carry_usd": 0
+      }
+    },
+    "histdata_legacy_zone_managed": {
+      "paths": {
+        "states": {
+          "tp1": 126,
+          "sl": 54,
+          "no_entry": 14,
+          "manual": 1,
+          "no_quotes": 219
+        },
+        "entered": 181,
+        "tp1_observed": 126,
+        "resolved": 181
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 881.3859999999659,
+        "cash_usd": 881.3859999999659,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 165,
+        "profitable": 111,
+        "losses": 54,
+        "mean_win": 2.18118918918903,
+        "mean_loss": -6.680111111111416,
+        "win_loss_size_ratio": 0.32651989658688935,
+        "profit_factor": 0.6711797874286058,
+        "worst_loss": -11.684000000000196,
+        "cumulative_loss": -360.7260000000165,
+        "top3_loss": -31.48400000000038,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.14815893799877644,
+        "max_event_risk": 0.018576447374754453,
+        "max_event_margin": 0.6613199946867329,
+        "executed_entries": 165,
+        "fills": 332,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 14,
+          "no_quotes": 219,
+          "partial_below_min": 28,
+          "risk_margin_or_minimum": 16
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 124,
+        "edited_sl": 53,
+        "edited_no_entry": 14,
+        "unedited_tp1": 2,
+        "unedited_sl": 1,
+        "edited_manual": 1,
+        "edited_no_quotes": 218,
+        "unedited_no_quotes": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 892.6360000000068,
+        "cash_usd": 892.6360000000068,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 165,
+        "profitable": 111,
+        "losses": 54,
+        "mean_win": 2.2329909909910204,
+        "mean_loss": -6.578259259259194,
+        "win_loss_size_ratio": 0.33945013460027224,
+        "profit_factor": 0.6977586100116706,
+        "worst_loss": -11.583999999999833,
+        "cumulative_loss": -355.2259999999965,
+        "top3_loss": -31.183999999999287,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.13856383397032912,
+        "max_event_risk": 0.018256119031046833,
+        "max_event_margin": 0.6554449357313225,
+        "executed_entries": 165,
+        "fills": 332,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 14,
+          "no_quotes": 219,
+          "partial_below_min": 28,
+          "risk_margin_or_minimum": 16
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 3,
+        "common_closed": 165,
+        "net_sign_changes": 3,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "histdata_legacy_zone_ladder": {
+      "paths": {
+        "states": {
+          "sl": 69,
+          "tp2": 107,
+          "no_entry": 14,
+          "tp1": 4,
+          "manual": 1,
+          "no_quotes": 219
+        },
+        "entered": 181,
+        "tp1_observed": 126,
+        "resolved": 181
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 840.5009999999634,
+        "cash_usd": 840.5009999999634,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 162,
+        "profitable": 94,
+        "losses": 68,
+        "mean_win": 3.1584999999998344,
+        "mean_loss": -6.711735294117957,
+        "win_loss_size_ratio": 0.47059364852602076,
+        "profit_factor": 0.650526514138911,
+        "worst_loss": -11.684000000000196,
+        "cumulative_loss": -456.39800000002106,
+        "top3_loss": -29.934000000000196,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.18611429597605267,
+        "max_event_risk": 0.023871813129442154,
+        "max_event_margin": 0.7049160654900044,
+        "executed_entries": 162,
+        "fills": 326,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 14,
+          "no_quotes": 219,
+          "partial_below_min": 134,
+          "risk_margin_or_minimum": 19
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_sl": 68,
+        "edited_tp2": 105,
+        "edited_no_entry": 14,
+        "edited_tp1": 4,
+        "unedited_tp2": 2,
+        "unedited_sl": 1,
+        "edited_manual": 1,
+        "edited_no_quotes": 218,
+        "unedited_no_quotes": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 855.4060000000063,
+        "cash_usd": 855.4060000000063,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 163,
+        "profitable": 95,
+        "losses": 68,
+        "mean_win": 3.2095157894737083,
+        "mean_loss": -6.610264705882294,
+        "win_loss_size_ratio": 0.48553513849719937,
+        "profit_factor": 0.6783211493710873,
+        "worst_loss": -11.583999999999833,
+        "cumulative_loss": -449.49799999999595,
+        "top3_loss": -29.633999999999105,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.17202866569246833,
+        "max_event_risk": 0.023492762871581124,
+        "max_event_margin": 0.6978071659812407,
+        "executed_entries": 163,
+        "fills": 328,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 14,
+          "no_quotes": 219,
+          "partial_below_min": 135,
+          "risk_margin_or_minimum": 18
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 16,
+        "common_closed": 162,
+        "net_sign_changes": 18,
+        "additional": 0,
+        "foregone": 3,
+        "different_size": 0
+      }
+    },
+    "histdata_legacy_zone_option_full": {
+      "paths": {
+        "states": {
+          "tp1": 118,
+          "sl": 47,
+          "no_entry": 14,
+          "manual": 16,
+          "no_quotes": 219
+        },
+        "entered": 181,
+        "tp1_observed": 118,
+        "resolved": 181
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 927.8499999999635,
+        "cash_usd": 927.8499999999635,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 168,
+        "profitable": 114,
+        "losses": 54,
+        "mean_win": 2.0913421052629904,
+        "mean_loss": -5.751166666666989,
+        "win_loss_size_ratio": 0.36363788887985743,
+        "profit_factor": 0.7676799876352546,
+        "worst_loss": -11.684000000000196,
+        "cumulative_loss": -310.5630000000174,
+        "top3_loss": -28.850000000000364,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.1083358594706828,
+        "max_event_risk": 0.018045832585413358,
+        "max_event_margin": 0.6528636157680281,
+        "executed_entries": 168,
+        "fills": 338,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 14,
+          "no_quotes": 219,
+          "partial_below_min": 19,
+          "risk_margin_or_minimum": 13
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 116,
+        "edited_sl": 46,
+        "edited_no_entry": 14,
+        "edited_manual": 16,
+        "unedited_tp1": 2,
+        "unedited_sl": 1,
+        "edited_no_quotes": 218,
+        "unedited_no_quotes": 1
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 929.2300000000064,
+        "cash_usd": 929.2300000000064,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 169,
+        "profitable": 114,
+        "losses": 55,
+        "mean_win": 2.145728070175469,
+        "mean_loss": -5.7342363636363105,
+        "win_loss_size_ratio": 0.37419595811965733,
+        "profit_factor": 0.7756061677389261,
+        "worst_loss": -11.583999999999833,
+        "cumulative_loss": -315.3829999999971,
+        "top3_loss": -30.67399999999907,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.10933190315659769,
+        "max_event_risk": 0.017943290582710446,
+        "max_event_margin": 0.6540979272701979,
+        "executed_entries": 169,
+        "fills": 340,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 14,
+          "no_quotes": 219,
+          "partial_below_min": 19,
+          "risk_margin_or_minimum": 12
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 10,
+        "common_closed": 164,
+        "net_sign_changes": 10,
+        "additional": 4,
+        "foregone": 1,
+        "different_size": 0
+      }
+    },
+    "exness_legacy_zone_static": {
+      "paths": {
+        "states": {
+          "tp1": 283,
+          "sl": 105,
+          "no_entry": 22,
+          "gap_before_entry": 4
+        },
+        "entered": 388,
+        "tp1_observed": 283,
+        "resolved": 388
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 825.7329999999206,
+        "cash_usd": 825.7329999999206,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 293,
+        "profitable": 200,
+        "losses": 93,
+        "mean_win": 2.543819999999812,
+        "mean_loss": -7.344419354839159,
+        "win_loss_size_ratio": 0.34636094115782157,
+        "profit_factor": 0.7448622390490787,
+        "worst_loss": -10.186000000000604,
+        "cumulative_loss": -683.0310000000418,
+        "top3_loss": -29.389000000005126,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.1954958938848147,
+        "max_event_risk": 0.01960098839195845,
+        "max_event_margin": 0.8426120053214396,
+        "executed_entries": 293,
+        "fills": 586,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 22,
+          "gap_before_entry": 4,
+          "risk_margin_or_minimum": 95
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 280,
+        "edited_sl": 104,
+        "edited_no_entry": 22,
+        "unedited_tp1": 3,
+        "unedited_sl": 1,
+        "edited_gap_before_entry": 4
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 841.0919999999974,
+        "cash_usd": 841.0919999999974,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 298,
+        "profitable": 204,
+        "losses": 94,
+        "mean_win": 2.5843676470588224,
+        "mean_loss": -7.299138297872366,
+        "win_loss_size_ratio": 0.35406475964596296,
+        "profit_factor": 0.7683958613593239,
+        "worst_loss": -10.190000000000055,
+        "cumulative_loss": -686.1190000000024,
+        "top3_loss": -29.707000000000335,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.18363389000639507,
+        "max_event_risk": 0.019085806647406,
+        "max_event_margin": 0.9951508071262749,
+        "executed_entries": 298,
+        "fills": 596,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 22,
+          "gap_before_entry": 4,
+          "risk_margin_or_minimum": 90
+        },
+        "carry_usd": 0
+      }
+    },
+    "exness_legacy_zone_managed": {
+      "paths": {
+        "states": {
+          "tp1": 268,
+          "sl": 112,
+          "no_entry": 22,
+          "manual": 8,
+          "gap_before_entry": 4
+        },
+        "entered": 388,
+        "tp1_observed": 268,
+        "resolved": 388
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 833.9949999999185,
+        "cash_usd": 833.9949999999185,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 291,
+        "profitable": 194,
+        "losses": 97,
+        "mean_win": 2.4721649484534134,
+        "mean_loss": -6.6557216494849865,
+        "win_loss_size_ratio": 0.371434545891009,
+        "profit_factor": 0.742869091782018,
+        "worst_loss": -13.71600000000035,
+        "cumulative_loss": -645.6050000000437,
+        "top3_loss": -36.91800000000103,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.1796664039460092,
+        "max_event_risk": 0.019372940033522603,
+        "max_event_margin": 0.8439992242302208,
+        "executed_entries": 291,
+        "fills": 584,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 22,
+          "gap_before_entry": 4,
+          "partial_below_min": 46,
+          "risk_margin_or_minimum": 97
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 265,
+        "edited_sl": 111,
+        "edited_no_entry": 22,
+        "unedited_tp1": 3,
+        "unedited_sl": 1,
+        "edited_manual": 8,
+        "edited_gap_before_entry": 4
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 859.0379999999968,
+        "cash_usd": 859.0379999999968,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 300,
+        "profitable": 202,
+        "losses": 98,
+        "mean_win": 2.5120346534653466,
+        "mean_loss": -6.616255102040849,
+        "win_loss_size_ratio": 0.37967620878017305,
+        "profit_factor": 0.7825978997305608,
+        "worst_loss": -13.615999999999985,
+        "cumulative_loss": -648.3930000000032,
+        "top3_loss": -36.61799999999994,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.15999795795748917,
+        "max_event_risk": 0.018820828866278134,
+        "max_event_margin": 0.9974289462351087,
+        "executed_entries": 300,
+        "fills": 602,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 22,
+          "gap_before_entry": 4,
+          "partial_below_min": 49,
+          "risk_margin_or_minimum": 88
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 9,
+        "common_closed": 291,
+        "net_sign_changes": 8,
+        "additional": 0,
+        "foregone": 2,
+        "different_size": 1
+      }
+    },
+    "exness_legacy_zone_ladder": {
+      "paths": {
+        "states": {
+          "sl": 140,
+          "tp2": 234,
+          "no_entry": 22,
+          "tp1": 6,
+          "manual": 8,
+          "gap_before_entry": 4
+        },
+        "entered": 388,
+        "tp1_observed": 268,
+        "resolved": 388
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 848.9319999999193,
+        "cash_usd": 848.9319999999193,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 280,
+        "profitable": 164,
+        "losses": 116,
+        "mean_win": 3.6665182926827313,
+        "mean_loss": -6.4860086206900744,
+        "win_loss_size_ratio": 0.5652965494043137,
+        "profit_factor": 0.7992123629509262,
+        "worst_loss": -13.71600000000035,
+        "cumulative_loss": -752.3770000000486,
+        "top3_loss": -36.91800000000103,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.1690822257497152,
+        "max_event_risk": 0.023789706055317016,
+        "max_event_margin": 0.8762282249672516,
+        "executed_entries": 280,
+        "fills": 565,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 22,
+          "gap_before_entry": 4,
+          "partial_below_min": 220,
+          "risk_margin_or_minimum": 108
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_sl": 138,
+        "edited_tp2": 232,
+        "edited_no_entry": 22,
+        "edited_tp1": 6,
+        "unedited_tp2": 2,
+        "unedited_sl": 2,
+        "edited_manual": 8,
+        "edited_gap_before_entry": 4
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 870.2069999999981,
+        "cash_usd": 870.2069999999981,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 288,
+        "profitable": 170,
+        "losses": 118,
+        "mean_win": 3.7206941176470565,
+        "mean_loss": -6.46026271186442,
+        "win_loss_size_ratio": 0.5759354199038866,
+        "profit_factor": 0.8297374693530571,
+        "worst_loss": -13.615999999999985,
+        "cumulative_loss": -762.3110000000015,
+        "top3_loss": -36.61799999999994,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.14587373282928817,
+        "max_event_risk": 0.02328469627105945,
+        "max_event_margin": 0.8648448769421087,
+        "executed_entries": 288,
+        "fills": 581,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 22,
+          "gap_before_entry": 4,
+          "partial_below_min": 229,
+          "risk_margin_or_minimum": 100
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 33,
+        "common_closed": 280,
+        "net_sign_changes": 28,
+        "additional": 0,
+        "foregone": 13,
+        "different_size": 3
+      }
+    },
+    "exness_legacy_zone_option_full": {
+      "paths": {
+        "states": {
+          "tp1": 247,
+          "sl": 99,
+          "no_entry": 22,
+          "manual": 42,
+          "gap_before_entry": 4
+        },
+        "entered": 388,
+        "tp1_observed": 247,
+        "resolved": 388
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 855.0639999999139,
+        "cash_usd": 855.0639999999139,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 296,
+        "profitable": 195,
+        "losses": 101,
+        "mean_win": 2.349261538461325,
+        "mean_loss": -5.970712871287569,
+        "win_loss_size_ratio": 0.3934641623379074,
+        "profit_factor": 0.7596585312464548,
+        "worst_loss": -13.71600000000035,
+        "cumulative_loss": -603.0420000000445,
+        "top3_loss": -36.91800000000103,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.16666486067432884,
+        "max_event_risk": 0.018957673746659444,
+        "max_event_margin": 0.8231452101376638,
+        "executed_entries": 296,
+        "fills": 594,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 22,
+          "gap_before_entry": 4,
+          "partial_below_min": 29,
+          "risk_margin_or_minimum": 92
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_tp1": 244,
+        "edited_sl": 98,
+        "edited_no_entry": 22,
+        "edited_manual": 42,
+        "unedited_tp1": 3,
+        "unedited_sl": 1,
+        "edited_gap_before_entry": 4
+      },
+      "spread_only_account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 892.0879999999979,
+        "cash_usd": 892.0879999999979,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 306,
+        "profitable": 205,
+        "losses": 101,
+        "mean_win": 2.3836439024390264,
+        "mean_loss": -5.906524752475272,
+        "win_loss_size_ratio": 0.40356114675386784,
+        "profit_factor": 0.8191092582628011,
+        "worst_loss": -13.615999999999985,
+        "cumulative_loss": -596.5590000000025,
+        "top3_loss": -36.61799999999994,
+        "fees_slippage_convention": "bid/ask only",
+        "max_event_drawdown": 0.13077917513004156,
+        "max_event_risk": 0.01879799662409638,
+        "max_event_margin": 0.9974289462351087,
+        "executed_entries": 306,
+        "fills": 614,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 22,
+          "gap_before_entry": 4,
+          "partial_below_min": 29,
+          "risk_margin_or_minimum": 82
+        },
+        "carry_usd": 0
+      },
+      "paired": {
+        "path_sign_changes": 19,
+        "common_closed": 291,
+        "net_sign_changes": 17,
+        "additional": 5,
+        "foregone": 2,
+        "different_size": 1
+      }
+    },
+    "exness_all_zone_static": {
+      "paths": {
+        "states": {
+          "no_entry": 29,
+          "tp1": 323,
+          "sl": 115,
+          "gap_before_entry": 5,
+          "time": 2
+        },
+        "entered": 440,
+        "tp1_observed": 323,
+        "resolved": 440
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 841.5764999999186,
+        "cash_usd": 841.5764999999186,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 329,
+        "profitable": 229,
+        "losses": 100,
+        "mean_win": 2.5055432314408748,
+        "mean_loss": -7.32192900000042,
+        "win_loss_size_ratio": 0.34219714933601936,
+        "profit_factor": 0.7836314719794845,
+        "worst_loss": -10.186000000000604,
+        "cumulative_loss": -732.192900000042,
+        "top3_loss": -29.389000000005126,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.19672683005728608,
+        "max_event_risk": 0.019070527934145747,
+        "max_event_margin": 0.8259481942012096,
+        "executed_entries": 329,
+        "fills": 658,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 29,
+          "gap_before_entry": 5,
+          "risk_margin_or_minimum": 111
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 28,
+        "edited_tp1": 320,
+        "edited_sl": 113,
+        "unedited_tp1": 3,
+        "unedited_sl": 2,
+        "unedited_no_entry": 1,
+        "edited_gap_before_entry": 5,
+        "edited_time": 2
+      }
+    },
+    "exness_all_zone_managed": {
+      "paths": {
+        "states": {
+          "no_entry": 29,
+          "tp1": 305,
+          "sl": 125,
+          "manual": 8,
+          "gap_before_entry": 5,
+          "time": 2
+        },
+        "entered": 440,
+        "tp1_observed": 305,
+        "resolved": 440
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 845.8035999999162,
+        "cash_usd": 845.8035999999162,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 329,
+        "profitable": 222,
+        "losses": 107,
+        "mean_win": 2.439855405405224,
+        "mean_loss": -6.503217757009756,
+        "win_loss_size_ratio": 0.37517664278969093,
+        "profit_factor": 0.778403875694499,
+        "worst_loss": -13.71600000000035,
+        "cumulative_loss": -695.8443000000439,
+        "top3_loss": -36.91800000000103,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.18664027887679013,
+        "max_event_risk": 0.01890411822524822,
+        "max_event_margin": 0.8272851081572523,
+        "executed_entries": 329,
+        "fills": 660,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 29,
+          "gap_before_entry": 5,
+          "partial_below_min": 54,
+          "risk_margin_or_minimum": 111
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 28,
+        "edited_tp1": 302,
+        "edited_sl": 123,
+        "unedited_tp1": 3,
+        "unedited_sl": 2,
+        "edited_manual": 8,
+        "unedited_no_entry": 1,
+        "edited_gap_before_entry": 5,
+        "edited_time": 2
+      },
+      "paired": {
+        "path_sign_changes": 10,
+        "common_closed": 329,
+        "net_sign_changes": 11,
+        "additional": 0,
+        "foregone": 0,
+        "different_size": 1
+      }
+    },
+    "exness_all_zone_ladder": {
+      "paths": {
+        "states": {
+          "no_entry": 29,
+          "tp2": 262,
+          "sl": 155,
+          "tp1": 6,
+          "manual": 8,
+          "gap_open": 1,
+          "time": 8,
+          "gap_before_entry": 5
+        },
+        "entered": 440,
+        "tp1_observed": 305,
+        "resolved": 439
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 856.558572043752,
+        "cash_usd": 856.558572043752,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 316,
+        "profitable": 186,
+        "losses": 130,
+        "mean_win": 3.621812215289254,
+        "mean_loss": -6.285373076923457,
+        "win_loss_size_ratio": 0.5762286774331057,
+        "profit_factor": 0.8244502615581359,
+        "worst_loss": -13.71600000000035,
+        "cumulative_loss": -817.0985000000494,
+        "top3_loss": -36.91800000000103,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.1755604544220507,
+        "max_event_risk": 0.023850984852034816,
+        "max_event_margin": 0.8589670715953563,
+        "executed_entries": 316,
+        "fills": 637,
+        "gap_exit": 1,
+        "exclusions": {
+          "no_entry": 29,
+          "gap_before_entry": 5,
+          "partial_below_min": 254,
+          "risk_margin_or_minimum": 124
+        },
+        "carry_usd": 0.13092795616438355
+      },
+      "edited": {
+        "edited_no_entry": 28,
+        "edited_tp2": 260,
+        "edited_sl": 152,
+        "edited_tp1": 6,
+        "unedited_tp2": 2,
+        "unedited_sl": 3,
+        "edited_manual": 8,
+        "unedited_no_entry": 1,
+        "edited_gap_open": 1,
+        "edited_time": 8,
+        "edited_gap_before_entry": 5
+      },
+      "paired": {
+        "path_sign_changes": 37,
+        "common_closed": 316,
+        "net_sign_changes": 35,
+        "additional": 0,
+        "foregone": 13,
+        "different_size": 2
+      }
+    },
+    "exness_all_zone_option_full": {
+      "paths": {
+        "states": {
+          "no_entry": 29,
+          "tp1": 283,
+          "sl": 108,
+          "manual": 47,
+          "gap_before_entry": 5,
+          "time": 2
+        },
+        "entered": 440,
+        "tp1_observed": 283,
+        "resolved": 440
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 849.0116999999126,
+        "cash_usd": 849.0116999999126,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 333,
+        "profitable": 222,
+        "losses": 111,
+        "mean_win": 2.3133567567565643,
+        "mean_loss": -5.986968468468873,
+        "win_loss_size_ratio": 0.3863986872388172,
+        "profit_factor": 0.7727973744776343,
+        "worst_loss": -13.71600000000035,
+        "cumulative_loss": -664.5535000000449,
+        "top3_loss": -36.91800000000103,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.19121864463307436,
+        "max_event_risk": 0.019088192728248334,
+        "max_event_margin": 0.8022521282517194,
+        "executed_entries": 333,
+        "fills": 668,
+        "gap_exit": 0,
+        "exclusions": {
+          "no_entry": 29,
+          "gap_before_entry": 5,
+          "partial_below_min": 33,
+          "risk_margin_or_minimum": 107
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_no_entry": 28,
+        "edited_tp1": 280,
+        "edited_sl": 107,
+        "edited_manual": 46,
+        "unedited_tp1": 3,
+        "unedited_sl": 1,
+        "unedited_no_entry": 1,
+        "edited_gap_before_entry": 5,
+        "edited_time": 2,
+        "unedited_manual": 1
+      },
+      "paired": {
+        "path_sign_changes": 22,
+        "common_closed": 329,
+        "net_sign_changes": 19,
+        "additional": 4,
+        "foregone": 0,
+        "different_size": 2
+      }
+    },
+    "exness_all_instruction_static": {
+      "paths": {
+        "states": {
+          "market_outside_bracket": 113,
+          "tp1": 269,
+          "sl": 90,
+          "no_entry": 1,
+          "time": 1
+        },
+        "entered": 360,
+        "tp1_observed": 269,
+        "resolved": 360
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 819.7590999999387,
+        "cash_usd": 819.7590999999387,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 242,
+        "profitable": 164,
+        "losses": 77,
+        "mean_win": 2.1591396341461566,
+        "mean_loss": -6.939477922078325,
+        "win_loss_size_ratio": 0.3111386271979823,
+        "profit_factor": 0.6626848683177805,
+        "worst_loss": -10.186000000000604,
+        "cumulative_loss": -534.339800000031,
+        "top3_loss": -28.125000000001364,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.20468802239854822,
+        "max_event_risk": 0.01850188042964282,
+        "max_event_margin": 0.8415078367408078,
+        "executed_entries": 242,
+        "fills": 484,
+        "gap_exit": 0,
+        "exclusions": {
+          "market_outside_bracket": 113,
+          "no_entry": 1,
+          "risk_margin_or_minimum": 118
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_market_outside_bracket": 113,
+        "edited_tp1": 266,
+        "edited_sl": 88,
+        "unedited_tp1": 3,
+        "unedited_sl": 2,
+        "unedited_no_entry": 1,
+        "edited_time": 1
+      }
+    },
+    "exness_all_instruction_managed": {
+      "paths": {
+        "states": {
+          "market_outside_bracket": 113,
+          "tp1": 249,
+          "sl": 102,
+          "manual": 8,
+          "no_entry": 1,
+          "time": 1
+        },
+        "entered": 360,
+        "tp1_observed": 249,
+        "resolved": 360
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 839.304499999936,
+        "cash_usd": 839.304499999936,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 243,
+        "profitable": 159,
+        "losses": 83,
+        "mean_win": 2.0944188679243303,
+        "mean_loss": -5.948290361446175,
+        "win_loss_size_ratio": 0.35210434270312346,
+        "profit_factor": 0.6745131384312848,
+        "worst_loss": -13.71600000000035,
+        "cumulative_loss": -493.7081000000325,
+        "top3_loss": -35.7090000000012,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.18083993604763493,
+        "max_event_risk": 0.017625812911565373,
+        "max_event_margin": 0.8380169453965162,
+        "executed_entries": 243,
+        "fills": 488,
+        "gap_exit": 0,
+        "exclusions": {
+          "market_outside_bracket": 113,
+          "no_entry": 1,
+          "partial_below_min": 52,
+          "risk_margin_or_minimum": 117
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_market_outside_bracket": 113,
+        "edited_tp1": 246,
+        "edited_sl": 100,
+        "unedited_tp1": 3,
+        "unedited_sl": 2,
+        "edited_manual": 8,
+        "unedited_no_entry": 1,
+        "edited_time": 1
+      },
+      "paired": {
+        "path_sign_changes": 13,
+        "common_closed": 242,
+        "net_sign_changes": 10,
+        "additional": 1,
+        "foregone": 0,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_ladder": {
+      "paths": {
+        "states": {
+          "market_outside_bracket": 113,
+          "tp2": 211,
+          "sl": 129,
+          "tp1": 7,
+          "manual": 8,
+          "no_entry": 1,
+          "time": 5
+        },
+        "entered": 360,
+        "tp1_observed": 249,
+        "resolved": 360
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 810.2260720437771,
+        "cash_usd": 810.2260720437771,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 206,
+        "profitable": 114,
+        "losses": 92,
+        "mean_win": 3.2522480003843217,
+        "mean_loss": -6.092719565217777,
+        "win_loss_size_ratio": 0.5337924986652612,
+        "profit_factor": 0.6614385309547802,
+        "worst_loss": -13.71600000000035,
+        "cumulative_loss": -560.5302000000355,
+        "top3_loss": -35.7090000000012,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.22221701551603246,
+        "max_event_risk": 0.02374656859334453,
+        "max_event_margin": 0.92296056436149,
+        "executed_entries": 206,
+        "fills": 416,
+        "gap_exit": 0,
+        "exclusions": {
+          "market_outside_bracket": 113,
+          "no_entry": 1,
+          "partial_below_min": 168,
+          "risk_margin_or_minimum": 154
+        },
+        "carry_usd": 0.13092795616438355
+      },
+      "edited": {
+        "edited_market_outside_bracket": 113,
+        "edited_tp2": 209,
+        "edited_sl": 126,
+        "edited_tp1": 7,
+        "unedited_tp2": 2,
+        "unedited_sl": 3,
+        "edited_manual": 8,
+        "unedited_no_entry": 1,
+        "edited_time": 5
+      },
+      "paired": {
+        "path_sign_changes": 36,
+        "common_closed": 206,
+        "net_sign_changes": 27,
+        "additional": 0,
+        "foregone": 36,
+        "different_size": 0
+      }
+    },
+    "exness_all_instruction_option_full": {
+      "paths": {
+        "states": {
+          "market_outside_bracket": 113,
+          "tp1": 227,
+          "sl": 85,
+          "manual": 47,
+          "no_entry": 1,
+          "time": 1
+        },
+        "entered": 360,
+        "tp1_observed": 227,
+        "resolved": 360
+      },
+      "account": {
+        "initial_usd": 1000.0,
+        "final_equity_usd": 840.6430999999318,
+        "cash_usd": 840.6430999999318,
+        "unrealized_usd": 0.0,
+        "open_positions": 0,
+        "closed": 249,
+        "profitable": 161,
+        "losses": 87,
+        "mean_win": 1.9027695652171754,
+        "mean_loss": -5.35290574712682,
+        "win_loss_size_ratio": 0.3554647989530714,
+        "profit_factor": 0.6578141681775229,
+        "worst_loss": -13.71600000000035,
+        "cumulative_loss": -465.70280000003333,
+        "top3_loss": -37.17400000000089,
+        "fees_slippage_convention": "spread plus assumed market-order slippage and 8% annual rollover; no separate commission",
+        "max_event_drawdown": 0.18510156282270096,
+        "max_event_risk": 0.017584830420707666,
+        "max_event_margin": 0.8229673230111978,
+        "executed_entries": 249,
+        "fills": 500,
+        "gap_exit": 0,
+        "exclusions": {
+          "market_outside_bracket": 113,
+          "no_entry": 1,
+          "partial_below_min": 35,
+          "risk_margin_or_minimum": 111
+        },
+        "carry_usd": 0
+      },
+      "edited": {
+        "edited_market_outside_bracket": 113,
+        "edited_tp1": 224,
+        "edited_sl": 84,
+        "edited_manual": 46,
+        "unedited_tp1": 3,
+        "unedited_sl": 1,
+        "unedited_no_entry": 1,
+        "unedited_manual": 1,
+        "edited_time": 1
+      },
+      "paired": {
+        "path_sign_changes": 28,
+        "common_closed": 242,
+        "net_sign_changes": 19,
+        "additional": 7,
+        "foregone": 0,
+        "different_size": 0
+      }
+    }
+  }
+}

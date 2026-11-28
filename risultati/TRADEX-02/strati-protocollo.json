@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-28T22:04:45.596860+00:00",
+  "groups": [
+    "APEX",
+    "NINJA"
+  ],
+  "family": "research: split known zone into two separately funded limit orders at published endpoints, half of the ordinary initial risk for each; all qualifying zones with two different endpoints. Both receive linked messages, complete their own TP1. If market already improved fill at executable price provided bracket remains valid. Native identifiability of layers, quantities and average follower fill unknown. Compare against one limit at the near endpoint with the whole budget on the same roots. Accounts deduplicate only the same native ID. Two legs share max portfolio risk."
+}

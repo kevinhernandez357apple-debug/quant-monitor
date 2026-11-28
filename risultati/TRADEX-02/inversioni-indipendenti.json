@@ -1,0 +1,35 @@
+{
+  "unique_channel_ticket_ids": 105,
+  "coverage": {
+    "paths": {
+      "confirms_both_signs": 375,
+      "total": 375,
+      "same_to_rounding": 362,
+      "different_amounts_unique_roots": 4
+    },
+    "accounts": {
+      "confirms_both_signs": 282,
+      "total": 282,
+      "same_to_rounding": 281,
+      "different_amounts_unique_roots": 1,
+      "max_different_amount_usd": 5.96100000000024
+    }
+  },
+  "sample_comparison": {
+    "histdata": {
+      "identical_classification": 24
+    },
+    "exness": {
+      "identical_classification": 27
+    }
+  },
+  "design_sha256": "c7fd0554c476c0431ad477f7bb365b15a7488b3037edc66906288263caf25eaf",
+  "primary_reversal_set_sha256": "8fa1f01a34aea803744f42c50edc60f5d5976602bcfd0105b4d9ba9a449cbdab",
+  "private_details_sha256": "26f94790fddc6e75103a12f9abab465a9fb4cd1e6db9c151190b2d1710a3cd7a",
+  "independent_parser_sources": [
+    "private Telegram snapshots",
+    "dated ZIP CSV bids/asks independently parsed"
+  ],
+  "conditional_quantities": "Account verification conditions on each primary account’s admitted minimum-lot count. Ingresses, management updates, prices and net results are rebuilt from messages and raw quotes. It does not independently validate the initial portfolio admission decision or available margin.",
+  "limits": "Historical edits lack their original text. Explicit qualitative choices and unique-prior attribution can vary. Summaries distinguish all unique tickets from repeated feed, scope, portfolio and variant combinations."
+}

@@ -3,7 +3,7 @@
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-import calendar, hashlib, json, sqlite3, subprocess, tempfile, zipfile, shutil, urllib.request, urllib.error
+import calendar, hashlib, json, os, sqlite3, subprocess, tempfile, zipfile, shutil, urllib.request, urllib.error
 import numpy as np
 from lean.annaly import ledger, replay as r
 from lean.annaly.quotes import Quotes, DT
@@ -103,12 +103,12 @@ def asof(versions):
     return signals, cuts, dict(counts), delays
 
 
-def collection(day, cache):
+def collection(day, cache, symbol="XAUUSD"):
     f = cache / (str(day) + ".ticks")
     if f.exists():
         return f
-    basename = "Exness_XAUUSD_" + day.strftime("%Y_%m_%d")
-    url = f"https://ticks.ex2archive.com/ticks/XAUUSD/{day:%Y}/{day:%m}/{day:%d}/{basename}.zip"
+    basename = f"Exness_{symbol}_" + day.strftime("%Y_%m_%d")
+    url = f"https://ticks.ex2archive.com/ticks/{symbol}/{day:%Y}/{day:%m}/{day:%d}/{basename}.zip"
     with tempfile.TemporaryDirectory(dir=cache) as tmp:
         z = Path(tmp) / "day.zip"
         try:
@@ -150,7 +150,7 @@ def collection(day, cache):
             with (
                 archive.open(basename + ".csv") as src,
                 temp.open("wb") as dst,
-                subprocess.Popen(args, stdin=subprocess.PIPE, stdout=dst) as proc,
+                subprocess.Popen(args, stdin=subprocess.PIPE, stdout=dst, env=dict(os.environ, QM_QUOTE_SYMBOL=symbol)) as proc,
             ):
                 with proc.stdin as inp:
                     shutil.copyfileobj(src, inp)
@@ -223,3 +223,6 @@ def evaluate(root):
 
 if __name__ == "__main__":
     save(r.ROOT / "prospective-summary.json", evaluate(r.ROOT))
+    from .annaly_forward import paired, PRIVATE
+    if (PRIVATE / "protocol.json").is_file():
+        save(PRIVATE / "prospective-status.json", paired(r.ROOT))

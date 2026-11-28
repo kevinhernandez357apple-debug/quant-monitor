@@ -1,0 +1,16 @@
+{
+  "activation_ms": 1795902917259,
+  "last_received": "2026-11-28T21:55:18.464318+00:00",
+  "retained": {
+    "recovery": 456
+  },
+  "distinct_rooms": 5,
+  "post_activation_counts": {},
+  "complete_follower_tickets": 0,
+  "states": {
+    "static": {},
+    "managed": {}
+  },
+  "accounts_usd": {},
+  "latency_rule": "actual observed timestamp plus one second simulated order delay; a first edited recovery cannot backdate a signal"
+}

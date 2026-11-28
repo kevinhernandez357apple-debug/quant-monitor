@@ -1,0 +1,91 @@
+{
+  "ninja_explicit_dated_gold_weeks": [
+    {
+      "first": "2026-10-26",
+      "last": "2026-10-30",
+      "reported_count": 73,
+      "reported_wins": 69,
+      "reported_losses": 4,
+      "reported_pips": 4300,
+      "matched": {
+        "UTC": {
+          "complete_numeric_roots": 48,
+          "entered_on_feed": 44,
+          "tp1_observed": 35,
+          "capital_admitted_and_closed": 44,
+          "positive_net": 35,
+          "realized_usd": 5.283999999987827
+        },
+        "Europe/Rome": {
+          "complete_numeric_roots": 48,
+          "entered_on_feed": 44,
+          "tp1_observed": 35,
+          "capital_admitted_and_closed": 44,
+          "positive_net": 35,
+          "realized_usd": 5.283999999987827
+        }
+      }
+    },
+    {
+      "first": "2026-11-09",
+      "last": "2026-11-13",
+      "reported_count": 93,
+      "reported_wins": 87,
+      "reported_losses": 6,
+      "reported_pips": 5700,
+      "matched": {
+        "UTC": {
+          "complete_numeric_roots": 79,
+          "entered_on_feed": 74,
+          "tp1_observed": 48,
+          "capital_admitted_and_closed": 73,
+          "positive_net": 47,
+          "realized_usd": -58.546000000020285
+        },
+        "Europe/Rome": {
+          "complete_numeric_roots": 79,
+          "entered_on_feed": 74,
+          "tp1_observed": 48,
+          "capital_admitted_and_closed": 73,
+          "positive_net": 47,
+          "realized_usd": -58.546000000020285
+        }
+      }
+    },
+    {
+      "first": "2026-11-23",
+      "last": "2026-11-27",
+      "reported_count": 157,
+      "reported_wins": 149,
+      "reported_losses": 8,
+      "reported_pips": 10345,
+      "matched": {
+        "UTC": {
+          "complete_numeric_roots": 123,
+          "entered_on_feed": 113,
+          "tp1_observed": 77,
+          "capital_admitted_and_closed": 40,
+          "positive_net": 22,
+          "realized_usd": -55.831000000011954
+        },
+        "Europe/Rome": {
+          "complete_numeric_roots": 123,
+          "entered_on_feed": 113,
+          "tp1_observed": 77,
+          "capital_admitted_and_closed": 40,
+          "positive_net": 22,
+          "realized_usd": -55.831000000011954
+        }
+      }
+    }
+  ],
+  "aurum": {
+    "october_reported_winning_pips": 1295,
+    "october_reported_losing_pips": 220,
+    "october_reported_win_percent": 85.5,
+    "november_to_date_reported_winning_pips": 1180,
+    "november_to_date_reported_losing_pips": 0,
+    "oldest_visible": "2026-11-19",
+    "coverage": "No October posts available. Win-count denominator and exits unavailable."
+  }
+}

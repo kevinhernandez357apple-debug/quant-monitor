@@ -1,0 +1,25 @@
+# Verifica indipendente dei cinque canali
+
+Astra Pro, i due simulatori concordano sul segno di tutte le inversioni individuate nella revisione finale. La verifica riparte dal testo visibile delle pubblicazioni e delle risposte e dai CSV originali bid/ask. Il ramo di verifica ha un proprio parser e un proprio simulatore. Le quantità inizialmente ammesse nei due conti sono un dato condizionante per il riscontro monetario. Il conteggio delle inversioni riguarda combinazioni di fonte, metodo e campione, alcune delle quali riguardano lo stesso segnale. [Confronto completo](inversioni-indipendenti.json)
+
+| Verifica | Risultato | Interpretazione |
+|---|---:|---|
+| Campione fissato prima di leggere i risultati | 27 post in cinque canali | Tre per stato di modifica dove disponibili, ordinati con un hash deterministico, più il più recente ammesso per canale. Può includere più post della stessa seduta. [Protocollo e aggregati](indipendente.json) |
+| Ricostruzione del vecchio modello | 26 su 26 identiche classificazioni | Dei 27 campionati, il parser storico esclude un ordine pendente. Sugli otto ticket con uscita misurabile, R coincide entro 10⁻⁸. Il confronto estrae il codice originale dal commit completo. [Verifica congelata](verifica-legacy.json) |
+| Campione con gestione su Exness | 18 su 27 chiusi, 5 con aggiornamenti applicati | Due passi minimi e costi aggiuntivi nulli per isolare l’effetto sulla traiettoria. Le posizioni sono ipotetiche. [Sensibilità](indipendente-gestione.json) |
+| Inversioni di gestione per unità | 375 su 375 confermate | Il prezzo e il testo ricostruiti confermano entrambi i segni. I due importi coincidono entro 10⁻⁶ in 362 casi. |
+| Inversioni del netto in USD | 282 su 282 confermate | A parità delle quantità ammesse nei rispettivi conti, 281 casi coincidono anche in entrambi gli importi entro 10⁻⁶ USD. I due insiemi di inversioni di gestione riguardano in totale 105 ticket distinti. [Esiti e limiti](inversioni-indipendenti.json) |
+| Uno o due ingressi agli estremi della zona | 97 su 97 confermate | I due importi corrispondono in tutte le inversioni di questa simulazione a quantità condizionate. [Ingressi a strati](strati-indipendenti.json) |
+| Sostituzione della fonte di prezzo | 7 inversioni su 260 ticket chiusi su entrambi i feed | Le sette inversioni di segno lordo sono confermate dai CSV. Cinque riguardano NINJA, una APEX e una SNIPER. [Confronto a regola invariata](inversioni-fonte.json) |
+
+**Cambiata per una diversa interpretazione.** Le tredici differenze di importo per unità riguardano quattro ticket. Alcune istruzioni si rivolgono a chi è entrato su determinati strati della zona. L’equivalenza con il prezzo dell’unico ingresso ipotizzato dipende dall’esecuzione del follower. Nell’unico confronto monetario discordante, un modello applica l’invito condizionato a cercare un’uscita, l’altro applica la successiva chiusura esplicita. Con le stesse tre once il risultato è rispettivamente +1,476 e +7,437 USD. Lo scarto di 5,961 USD resta positivo per entrambe le interpretazioni.
+
+**Confermata la differenza fra le fonti.** Sui rendimenti a un minuto di XAU/USD ed EUR/USD dal 19 al 23 ottobre, lo spostamento di −60 minuti della serie HistData rispetto a Exness massimizza la correlazione. Nelle settimane 26–30 ottobre e 2–6 novembre la posizione migliore è zero per entrambi. Il primo dei 607 ticket storici stretti ha istruzioni utilizzabili il 27 ottobre. Le settimane confrontate e gli spostamenti ammessi erano fissati prima del calcolo. [Correlazioni e numerosità per tutti gli scarti orari](orologi-indipendenti.json)
+
+**Ancora non verificabile.** Il confronto monetario controlla prezzi e uscite condizionatamente al numero di passi finanziati dal conto primario. Per attribuire un risultato a un follower occorrono il suo estratto conto, i costi del suo broker e le sue esecuzioni. Una singola versione finale modificata lascia indeterminati i prezzi e gli stop delle versioni precedenti.
+
+## Come riprodurre
+
+Il modulo [independent.py](../../lean/tradex_audit/independent.py) ricostruisce il campione da cinque file JSONL privati e legge direttamente gli ZIP dei due fornitori. Il modulo [independent_legacy_check.py](../../lean/tradex_audit/independent_legacy_check.py) confronta l’esito già congelato con l’implementazione di `62441da72d20651900c016e559be04090b308114` e la lista storica dei minuti disponibili in PostgreSQL. I moduli [independent_signs.py](../../lean/tradex_audit/independent_signs.py), [independent_layers.py](../../lean/tradex_audit/independent_layers.py) e [independent_feeds.py](../../lean/tradex_audit/independent_feeds.py) ricalcolano gli insiemi delle inversioni. Ogni file JSON pubblico contiene l’impronta dei risultati privati pertinenti.
+
+I [dodici casi sintetici](../../tests/test_tradex_independent.py) esercitano aggiornamento dopo l’ingresso, riconsegna, stop prima o dopo il tocco, parziali e pareggio al netto dei costi, strati, conflitti allo stesso millisecondo, gap, scadenze e lotti minimi. Per eseguirli dalla radice del repository si usa `python3 -m unittest discover -s tests -p test_tradex_independent.py`.
