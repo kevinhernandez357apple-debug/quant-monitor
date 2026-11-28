@@ -1,6 +1,8 @@
 # Quant Monitor
 
-Archivio privato della ricerca sull'oro, dei backtest e del codice di Quant Monitor. Lo snapshot GOLD-01 del 28 novembre 2026 comprende **139 configurazioni** e **834 confronti strategia/PAC**. I risultati sono simulazioni storiche su XAU/USD.
+Archivio della ricerca sull'oro, dei backtest e del codice di Quant Monitor. Lo snapshot GOLD-01 del 28 novembre 2026 comprende **139 configurazioni** e **834 confronti strategia/PAC**. I risultati sono simulazioni storiche su XAU/USD.
+
+**Per analizzare il progetto, inizia dalla [guida di revisione](GUIDA-ANALISI.md).** Include un esempio che collega regola, esecuzione e saldo, un controllo ripetibile sulle 139 configurazioni e le domande ancora aperte.
 
 | Cosa vuoi vedere | Dove aprire |
 |---|---|
@@ -18,3 +20,5 @@ La classifica principale confronta il saldo finale di due conti con 10.000 USD i
 I file Markdown si leggono direttamente su GitHub. Per usare le dashboard HTML interattive, scarica o clona il repository e apri i file nel browser. Ogni archivio di esecuzione GOLD contiene gli esiti originali e i sei registri compressi. Il database di ricerca e i documenti operativi descrivono uno snapshot del Debian al momento dell'esportazione.
 
 Questo archivio pubblica codice, risultati derivati, verifiche e provenienza. Le credenziali e le sessioni, i backup PostgreSQL operativi, le conversazioni e i media personali, i libri e le serie di quotazioni o di tassi prive di una licenza di ridistribuzione verificata restano sul computer di origine.
+
+La patch locale per lo spegnimento del motore Python di LEAN e la parte della tabella dei tassi proveniente da LEAN fanno riferimento alla revisione indicata dal progetto. [Licenza di QuantConnect LEAN](licenze/LEAN-Apache-2.0.txt) · [Provenienza della tabella](lean/reference/README.md)

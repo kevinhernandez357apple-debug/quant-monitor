@@ -1,0 +1,55 @@
+# Come verificare Quant Monitor
+
+La domanda di GOLD-01 è se una regola su XAU/USD avrebbe battuto un piano di accumulo (PAC) sullo stesso CFD oro, anno per anno, con rischio e costi prestabiliti. Il confronto include anche le strategie scartate. Questa guida riguarda lo snapshot del 28 novembre 2026.
+
+## Da dove iniziare
+
+| Domanda | File da aprire | Cosa controllare |
+|---|---|---|
+| Che cosa conta come successo? | [Protocollo](lean/gold/protocollo.json) · [Contabilità](lean/gold/Contabilita.md) | Stessi versamenti e prezzi disponibili per entrambi i conti. Rendimento annuo al netto dell’effetto dei versamenti (TWR), saldo finale, drawdown massimo del 35%, copertura e costi. |
+| Quante regole sono state provate? | [Indice GOLD-01](risultati/GOLD-01/README.md) · [Sopra](risultati/GOLD-01/sopra.md) · [Sotto](risultati/GOLD-01/sotto.md) · [Registro JSONL](risultati/GOLD-01/registro-esecuzioni.jsonl) | Contare gli identificativi distinti. Le 139 configurazioni comprendono i controlli diagnostici. Ognuna ha sei confronti, per un totale di 834. |
+| Quanto dipende dal finanziamento? | [Ipotesi di finanziamento](lean/gold/Finanziamento.md) · [Analisi di sensibilità](risultati/GOLD-01/verifiche/sensibilita-finanziamento.json) | Confrontare base, avverso e finanziamento zero a parità di versamento. Anche con finanziamento zero il modello applica spread, commissioni e slippage. |
+| Quali risultati hanno retto alla selezione ripetuta? | [Periodi già osservati](lean/gold/Periodi.md) · [Inferenza cumulativa](risultati/GOLD-01/inferenza.json) · [Codice del bootstrap](lean/gold/inference.py) | Il periodo 2017–2025 è stato usato più volte per scegliere le regole. Controllare il limite inferiore simultaneo, le configurazioni omesse e l’ambito della correzione. |
+| Come vengono costruite ed eseguite le decisioni? | [Dati e qualità](lean/gold/Dati.md) · [Motore GOLD](lean/gold/engine.py) · [Verifiche](risultati/GOLD-01/verifiche/) | Per ogni configurazione usare la specifica e il codice congelati indicati nella sua scheda. Verificare orario del segnale, prima quotazione eseguibile, costi e impatto dei dati mancanti. |
+
+I conti simulati partono con 10.000 USD il 21 maggio 2010 e terminano il 13 novembre 2026. Il caso principale aggiunge 500 USD al mese per entrambi i conti. Gli anni civili completi valutati sono il 2011–2025. I saldi finali includono anche i due anni parziali. Nello scenario base 21 configurazioni terminano sopra il PAC e 118 sotto. Nessuna supera il criterio completo. [Conti e periodi](risultati/GOLD-01/README.md)
+
+## Seguire un caso dal risultato alla regola
+
+**G088-01-LF** usa la media di 32 rendimenti a cinque sedute. Nello scenario base con versamenti la strategia arriva a 190.250,53 USD, il PAC a 167.500,24 USD. Il vantaggio di 22.750,29 USD coesiste con un drawdown del 28,57% e con sei anni sotto il PAC (2016, 2017, 2019, 2020, 2023 e 2024). Azzerando il finanziamento e mantenendo gli stessi versamenti, la strategia chiude **19.139,25 USD sotto il PAC**. [Scheda annuale e sei scenari](risultati/GOLD-01/strategie/G088-01-LF.md)
+
+1. Aprire la [specifica congelata](risultati/GOLD-01/specs/1e958480a509f0503781bb25.json) e il [codice associato](risultati/GOLD-01/versions/0eaa9393bb1c3ac5d13d/lean/gold/). Verificare il parametro `model = mean` e quali etichette erano già maturate all’istante di ogni previsione.
+2. Nel [risultato originale](risultati/GOLD-01/jobs/1e958480a509f0503781bb25/result.json) aprire `scenarios` → `base-500` → `comparison`. Riconciliare `end_delta_usd`, `years_lost` e `annual` con la scheda. Ripetere su `neutral-500` e `adverse-500`, poi sui tre casi senza apporti mensili.
+3. Per il dettaglio, decomprimere i [sei registri JSON.GZ](risultati/GOLD-01/jobs/1e958480a509f0503781bb25/). I due conti espongono curve, esecuzioni, finanziamento e flussi. Il [manifest di esportazione](risultati/GOLD-01/manifest-esportazione.json) documenta i file inclusi e i percorsi adattati. I registri includono prezzi bid/ask e di esecuzione usati dal simulatore e valori di mercato ai rollover. Per un rifacimento integrale servono le serie complete di quotazioni dalle fonti documentate.
+
+## Ripetere il conteggio
+
+Dalla cartella principale di una copia scaricata, questo controllo usa solo Python 3 e legge i JSON. Conta i casi in cui il saldo finale supera il PAC e quelli che soddisfano il criterio del singolo scenario base.
+
+```python
+from pathlib import Path
+import json
+
+jobs = sorted(Path("risultati/GOLD-01/jobs").glob("*/result.json"))
+results = [json.loads(path.read_text()) for path in jobs]
+base = [r["scenarios"]["base-500"]["comparison"] for r in results]
+print("Configurazioni:", len(base))
+print("Confronti complessivi:", sum(len(r["scenarios"]) for r in results))
+print("Saldo sopra / pari / sotto il PAC:",
+      sum(c["end_delta_usd"] > 0 for c in base),
+      sum(c["end_delta_usd"] == 0 for c in base),
+      sum(c["end_delta_usd"] < 0 for c in base))
+print("Criterio base superato:", sum(c["passed"] for c in base))
+```
+
+I valori attesi sono **139**, **834**, **21 / 0 / 118** e **0**. Per il controllo statistico leggere anche `lower_simultaneous_log_daily` in `inferenza.json`. Nessuna delle 139 configurazioni ha un limite inferiore simultaneo positivo nel periodo di selezione. L’inferenza usa 999 ricampionamenti con blocchi comuni da 20 sedute. Il file documenta i limiti della correzione per gli studi precedenti.
+
+## Gli altri lavori nel repository
+
+- **Canali Telegram.** Leggere prima la [copertura per canale](risultati/ricerche-precedenti/segnali-aggregati/README.md), poi il [registro delle 260 operazioni simulate](risultati/ricerche-precedenti/segnali-aggregati/operazioni-simulate.md). La simulazione usa il primo target, lo stop o l’uscita a quattro ore. Controllare gli ingressi ricostruibili, i messaggi modificati e i costi esclusi. Per Aurum il registro contiene zero chiusure ricostruite. Questi dati da soli non permettono di verificare i saldi reali di chi pubblica i segnali.
+- **FOREX e LEAN.** [FX-01](risultati/FX-01/README.md) usa come benchmark un PAC su VT. I [controlli LEAN](risultati/LEAN/README.md) indicano quali simulazioni hanno effettivamente girato con quel motore. Le classifiche GOLD-01 provengono dal motore GOLD del progetto.
+- **TradingView.** Confrontare i [Pine Script](tradingview/) con i [risultati dei singoli studi](risultati/ricerche-precedenti/README.md). Per Impulse e Oracle consultare la [descrizione delle formule ricostruite](tradingview/ConfrontoIndicatori.md).
+
+## Richiesta pronta per Astra Pro
+
+> Analizza questo snapshot di Quant Monitor iniziando da GUIDA-ANALISI.md. Ripeti i conteggi di GOLD-01 e mostra per G088-01-LF la differenza rispetto al PAC nei tre scenari con versamenti, gli anni persi e il drawdown. Confronta poi una configurazione sopra il PAC e una sotto, indicando perché cambia il risultato. Verifica costi, ipotesi di finanziamento, disponibilità dei dati al momento del segnale e selezione ripetuta. Per i canali Telegram riporta la copertura per canale e i limiti del replay. Per ogni conclusione cita file, identificativo e scenario. Distingui i numeri che hai ricalcolato da quelli che hai soltanto letto e segnala i controlli che richiedono i feed originali.
