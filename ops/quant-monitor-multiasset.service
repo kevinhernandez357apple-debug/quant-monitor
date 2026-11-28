@@ -1,0 +1,11 @@
+[Unit]
+Description=Quant Monitor - valutazione e formulazione di ipotesi multiasset
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documenti/ChatGPT/Trade X
+ExecStart=/usr/bin/python3 -m lean.multiasset.campaign --refresh
+Nice=10
+TimeoutStartSec=45min
+UMask=0077
+NoNewPrivileges=true
+Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1

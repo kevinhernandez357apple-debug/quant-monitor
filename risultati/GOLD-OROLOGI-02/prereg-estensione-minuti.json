@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-28T14:57:43.032921+00:00",
+  "depends": "prereg-estensione.json",
+  "reason": "I tentativi diretti agli archivi BI5 ufficiali hanno ricevuto HTTP 429. Il canale S3 ufficiale richiede spese. Prima di osservare questi campioni verificare tutte le stesse ore anche contro i CSV M1 bid/ask del mirror Dukascopy alla revisione pubblica già congelata. Il mirror documenta gennaio 2010–ottobre 2026. Campione 2009 assente nel mirror. Non trattare un match M1 come conferma dei singoli tick.",
+  "source_revision": "9d19afba6e1a1c2f9c4fbe85cb2fcf2778584dc7",
+  "rule": "In ciascuna delle due ore del CSV HistData ridurre i tick validi a OHLC di ciascun lato per minuto. Confrontare prezzi e minuti esatti con le barre bid/ask del mirror nei 60 minuti delle 12 UTC. Una corrispondenza richiede tutti e otto i prezzi identici nello stesso minuto. Classificare solo con almeno 40 minuti interamente coincidenti nel candidato vincente e meno di 6 nell’alternativa. Nessuna imputazione. Riportare tutti i 33 campioni, gli hash e il numero di righe. Compilare separatamente le quattro verifiche BI5 disponibili ed elencare le altre come non verificate al tick."
+}

@@ -1,0 +1,168 @@
+{
+  "policy": {
+    "version": "forward-floor-01",
+    "common_sessions": 63,
+    "minimum_invested_weight": 0.25,
+    "exposure_gate": 0.85,
+    "max_detection_delay_calendar_days": 4,
+    "population": "The original seven candidates frozen in monitor/selection.json. One child per asset and UTC calendar quarter, maximum.",
+    "evidence": "Non-overlapping 63 common trading dates strictly after the frozen selection date. Restart at first common date and value through the 63rd close. Check base own-PAC terminal excess below -1e-6 USD and mean native daily marked exposure strictly below 85 percent.",
+    "timeliness": "Only act on the newest completed slab when no subsequent common close is available, within four UTC calendar days of its final date. A lost observation window is recorded permanently as missed. A rule registered after the 63rd date may use only subsequent new slabs.",
+    "child": "The realized target is 25% plus 75% of the already-confirmed parent target. Parent policies for fractional units, rebalancing band, fixing, holding charges and transaction costs apply. Parent, child and two PAC have equal initial USD and flows.",
+    "evaluation": "From the first common trading date strictly AFTER UTC registration date until the 63rd such common close, inclusive. Registration day and lag days before that initial fixing are excluded. Trading between endpoints occurs on native closes, including crypto weekends. No re-use of the gate returns in evaluation.",
+    "criterion": "Report every child, parent, own and global PAC, both costs. Success requires terminal child NAV above parent and both PAC in both tariffs, and child max drawdown <=35% in both. No refitting.",
+    "scope": "Only research on unleveraged model accounts, no live execution."
+  },
+  "parent_specs": {
+    "GLOBAL": {
+      "id": "GLOBAL-ema_cross-2",
+      "asset": "GLOBAL",
+      "method": "ema_cross",
+      "params": {
+        "fast": 32,
+        "slow": 128
+      },
+      "batch": 7
+    },
+    "SP500": {
+      "id": "SP500-breakout-2",
+      "asset": "SP500",
+      "method": "breakout",
+      "params": {
+        "enter": 100,
+        "exit": 50
+      },
+      "batch": 4
+    },
+    "NASDAQ100": {
+      "id": "NASDAQ100-momentum-2",
+      "asset": "NASDAQ100",
+      "method": "momentum",
+      "params": {
+        "lookback": 252
+      },
+      "batch": 2
+    },
+    "BTC": {
+      "id": "BTC-breakout-2",
+      "asset": "BTC",
+      "method": "breakout",
+      "params": {
+        "enter": 100,
+        "exit": 50
+      },
+      "batch": 4
+    },
+    "ETH": {
+      "id": "M10-turnover-ETH-momentum-1",
+      "asset": "ETH",
+      "method": "momentum",
+      "params": {
+        "lookback": 126
+      },
+      "batch": 10,
+      "confirm_days": 3
+    },
+    "GOLD_ETC": {
+      "id": "GOLD_ETC-breakout-1",
+      "asset": "GOLD_ETC",
+      "method": "breakout",
+      "params": {
+        "enter": 55,
+        "exit": 20
+      },
+      "batch": 3
+    },
+    "EURUSD": {
+      "id": "EURUSD-momentum-1",
+      "asset": "EURUSD",
+      "method": "momentum",
+      "params": {
+        "lookback": 126
+      },
+      "batch": 2
+    }
+  },
+  "selection_utc": "2026-11-28T15:09:09.892274+00:00",
+  "selection_sha256": "86d98b9006b9975fbb38f22cc4c3c9e6dcf1391d63ff7bd7ffabbde023daa5b1",
+  "base_design_sha256": "6187b117585568edfb7f9e00056342e402797e594ceec4ca43c02506657f140b",
+  "engine_sha256": "1423927ec47a3d34934aca86d7c0b06140ed8409aadda27f436660e9c71a6f63",
+  "protocol": {
+    "fees": {
+      "base": {
+        "GLOBAL": [
+          3,
+          1
+        ],
+        "SP500": [
+          2,
+          1
+        ],
+        "NASDAQ100": [
+          3,
+          1
+        ],
+        "GOLD_ETC": [
+          8,
+          4
+        ],
+        "BTC": [
+          85,
+          0
+        ],
+        "ETH": [
+          85,
+          0
+        ],
+        "EURUSD": [
+          1,
+          2
+        ]
+      },
+      "stress": {
+        "GLOBAL": [
+          6,
+          2
+        ],
+        "SP500": [
+          4,
+          2
+        ],
+        "NASDAQ100": [
+          6,
+          2
+        ],
+        "GOLD_ETC": [
+          16,
+          8
+        ],
+        "BTC": [
+          125,
+          0
+        ],
+        "ETH": [
+          125,
+          0
+        ],
+        "EURUSD": [
+          2,
+          4
+        ]
+      }
+    },
+    "initial": 10000,
+    "contribution": 500,
+    "fx_long_daily_drag_apr": {
+      "base": 0.0,
+      "stress": 0.02
+    },
+    "holding_cost_apr": {
+      "GOLD_ETC": {
+        "base": 0.0036,
+        "stress": 0.0036
+      }
+    }
+  },
+  "registered_utc": "2026-11-28T15:12:08.201839+00:00",
+  "sha256": "00c7c42a50b2bbc4651a9266d454cb9d07aab4b9c769a3a22b69dfb49b615089"
+}

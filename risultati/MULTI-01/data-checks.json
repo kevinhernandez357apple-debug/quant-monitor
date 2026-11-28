@@ -1,0 +1,152 @@
+{
+  "coinmetrics_same_provider_archive": {
+    "BTC": {
+      "archive_sha256": "06495ff8e643432e6948b7b4686ce44fc106217287dabdc1b38351d9ddec46c3",
+      "median_abs_bp": 0.0,
+      "observations": 2557,
+      "over_one_bp": 0,
+      "p95_abs_bp_nearest_rank": 0.0,
+      "source": "https://raw.githubusercontent.com/coinmetrics/data/f1a36afb962731c387bb03982758ab0103063da5/csv/btc.csv"
+    },
+    "ETH": {
+      "archive_sha256": "46b18f3df967405374b1f6ee8a3d11ee1b7a5b176ac9fb4342caf6bf8648f2cc",
+      "median_abs_bp": 0.0,
+      "observations": 2557,
+      "over_one_bp": 0,
+      "p95_abs_bp_nearest_rank": 0.0,
+      "source": "https://raw.githubusercontent.com/coinmetrics/data/f1a36afb962731c387bb03982758ab0103063da5/csv/eth.csv"
+    }
+  },
+  "cross_check_window": [
+    "2019-01-01",
+    "2025-12-31"
+  ],
+  "dataset": "3386c7aae4423a8ade2abb0ae9af8897d8a9eb04282198e0f409592ad282ea85",
+  "etc_same_isin_hamburg_last_price": [
+    {
+      "bulletin": "2025-01-27",
+      "date_of_previous_price": "2025-01-24",
+      "quote_flag": "G",
+      "sha256": "e4608f83d2e96333588de8f59e7455f80c036ba89bba76981e80b7cbffd2821f",
+      "url": "https://www.boerse-hamburg.de/dokument-download/hamburg/kursblatt/Kursblatt-Hamburg-2025.01.27.pdf"
+    },
+    {
+      "absolute_difference_bp": 70.32349,
+      "bulletin": "2025-04-02",
+      "date_of_previous_price": "2025-04-01",
+      "quote_flag": null,
+      "sha256": "b39cd3339ef1fa4481d66613a0ac0eae06a38bc15da25e0dd48d53cc1ed87003",
+      "url": "https://www.boerse-hamburg.de/dokument-download/hamburg/kursblatt/Kursblatt-Hamburg-2025.04.02.pdf"
+    },
+    {
+      "absolute_difference_bp": 55.62354,
+      "bulletin": "2025-07-01",
+      "date_of_previous_price": "2025-06-30",
+      "quote_flag": null,
+      "sha256": "7b4c9bd8d6eaaeb2418f0bb89895e42457b2a0c7b6fa6f581e051f160407f24a",
+      "url": "https://www.boerse-hamburg.de/dokument-download/hamburg/kursblatt/Kursblatt-Hamburg-2025.07.01.pdf"
+    },
+    {
+      "absolute_difference_bp": 5.23231,
+      "bulletin": "2025-09-02",
+      "date_of_previous_price": "2025-09-01",
+      "quote_flag": null,
+      "sha256": "1b6d1b60df5a4d814c96ef1aefade0751dacd2ff5aad0c16c42462e5c3d4697a",
+      "url": "https://www.boerse-hamburg.de/dokument-download/hamburg/kursblatt/Kursblatt-Hamburg-2025.09.02.pdf"
+    }
+  ],
+  "etc_usd_vs_histdata_clock_sensitivity_1700_berlin": {
+    "dates_with_only_european": 41,
+    "dates_with_only_fixed": 32,
+    "directly_checked_transition_years_2023_2024": {
+      "european_common": {
+        "median_abs_bp": 18.82107,
+        "observations": 416,
+        "p95_abs_bp_nearest_rank": 57.47471
+      },
+      "fixed_common": {
+        "median_abs_bp": 20.64407,
+        "observations": 416,
+        "p95_abs_bp_nearest_rank": 79.76013
+      }
+    },
+    "european_common": {
+      "median_abs_bp": 19.32406,
+      "observations": 1199,
+      "p95_abs_bp_nearest_rank": 70.89538
+    },
+    "first_common": "2020-11-27",
+    "fixed_common": {
+      "median_abs_bp": 21.4046,
+      "observations": 1199,
+      "p95_abs_bp_nearest_rank": 83.40978
+    },
+    "last_common": "2025-12-30",
+    "model": "raw+5h in European winter; raw+4h in European summer"
+  },
+  "etc_usd_vs_histdata_gold_1700_berlin": {
+    "clock_as_ingested": "UTC-05:00, fixed",
+    "comparator_sha256": "60a0802f0125b6bb0f40efd8e2db2873f446d99b993c178452beef6133419c09",
+    "median_abs_bp": 21.66027,
+    "observations": 1231,
+    "p95_abs_bp_nearest_rank": 83.58247
+  },
+  "etf_trading_sessions_2017_2025": {
+    "GLOBAL": {
+      "missing": 0,
+      "sessions_expected": 2262,
+      "source_checks": {
+        "issuerCloses": {
+          "agree": 29,
+          "compared": 29
+        },
+        "vendorAdjusted": {
+          "differs": 0,
+          "dividends": 61,
+          "missing": 0
+        }
+      },
+      "unscheduled": 0
+    },
+    "NASDAQ100": {
+      "missing": 0,
+      "sessions_expected": 2262,
+      "source_checks": {
+        "issuerCloses": {
+          "agree": 26,
+          "compared": 27
+        },
+        "vendorAdjusted": {
+          "differs": 0,
+          "dividends": 89,
+          "missing": 0
+        }
+      },
+      "unscheduled": 0
+    },
+    "SP500": {
+      "missing": 0,
+      "sessions_expected": 2262,
+      "source_checks": {
+        "issuerCloses": {
+          "agree": 31,
+          "compared": 31
+        },
+        "vendorAdjusted": {
+          "differs": 2,
+          "dividends": 136,
+          "missing": 0
+        }
+      },
+      "unscheduled": 0
+    }
+  },
+  "eurusd_ecb_vs_histdata_1400_berlin": {
+    "clock_as_ingested": "UTC-05:00 fixed (no DST)",
+    "comparator_sha256": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0",
+    "instrument_clock_independently_verified": false,
+    "median_abs_bp": 4.2945,
+    "observations": 1740,
+    "p95_abs_bp_nearest_rank": 17.81073
+  }
+}

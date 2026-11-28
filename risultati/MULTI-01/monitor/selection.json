@@ -1,0 +1,53 @@
+{
+  "utc": "2026-11-28T15:09:09.892274+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "candidates": [
+    {
+      "id": "GLOBAL-ema_cross-2",
+      "asset": "GLOBAL",
+      "diagnostic": true,
+      "worst_train_delta": -405.8648729022534
+    },
+    {
+      "id": "SP500-breakout-2",
+      "asset": "SP500",
+      "diagnostic": true,
+      "worst_train_delta": -1460.866271187304
+    },
+    {
+      "id": "NASDAQ100-momentum-2",
+      "asset": "NASDAQ100",
+      "diagnostic": false,
+      "worst_train_delta": 5901.977689452069
+    },
+    {
+      "id": "BTC-breakout-2",
+      "asset": "BTC",
+      "diagnostic": true,
+      "worst_train_delta": 85351.73928337796
+    },
+    {
+      "id": "M10-turnover-ETH-momentum-1",
+      "asset": "ETH",
+      "diagnostic": true,
+      "worst_train_delta": 123664.09801552666
+    },
+    {
+      "id": "GOLD_ETC-breakout-1",
+      "asset": "GOLD_ETC",
+      "diagnostic": false,
+      "worst_train_delta": 698.3331521883138
+    },
+    {
+      "id": "EURUSD-momentum-1",
+      "asset": "EURUSD",
+      "diagnostic": true,
+      "worst_train_delta": -5094.4168529823
+    }
+  ],
+  "rule": "calendar_2026",
+  "policy_sha256": "dd11e30e1d20fcb69a68f288ae2f607ca9ae2b9a401bf0c07487a9e07967d835"
+}

@@ -1,0 +1,27 @@
+{
+  "registered_utc": "2026-11-28T15:14:11.585753+00:00",
+  "analysis": "MULTI-01, sensibilità storica del vantaggio medio mensile, analisi successiva alla visione dei risultati pubblici e alla scelta delle 7 regole. Nessun intervento sul processo di selezione.",
+  "window": [
+    "2023-01-01",
+    "2025-12-31"
+  ],
+  "n_months": 36,
+  "rules": 118,
+  "comparisons": 236,
+  "comparators": [
+    "own",
+    "global"
+  ],
+  "case": "base",
+  "flows": "10.000 USD al giorno di partenza. Il primo versamento successivo di 500 USD cade il 1 febbraio 2023, poi il primo giorno di ciascun mese. Per ciascun mese log(NAV fine/(NAV precedente + flusso)). NAV arrotondati a 6 decimali, controllare in ogni anno e sul triennio che il prodotto delle variazioni coincida con il TWR pubblicato entro 1e-8 assoluto.",
+  "statistic": "Per ogni strategia/pac, eccesso medio mensile = media dei 36 log return attivo meno log return benchmark. Ricampionare rendimenti relativi appaiati; stessi indici per tutti e 236 confronti.",
+  "bootstrap": "Bootstrap circolare a blocchi sovrapposti. Per ogni replica estrarre con sostituzione 36/L indici iniziali uniformi tra 0 e 35, completare ogni blocco nell’ordine storico con modulo 36, stimare media dei 36 eccessi. Sottrarre la media osservata di ciascun confronto, poi calcolare il massimo trasversale dei 236 errori centrati con segno. Il 95esimo percentile empirico con regola conservativa higher è il margine comune in log al mese. Limite inferiore = media osservata meno il margine. Per ogni regola contare entrambi i limiti strettamente positivi. A parte trasformazione composta exp(12*limite)-1, esplicitamente riferita alla media relativa log.",
+  "lengths": [
+    3,
+    6
+  ],
+  "B": 4999,
+  "seed": 28112026,
+  "rng": "NumPy Generator PCG64, reimpostato allo stesso seed per ciascun L",
+  "report": "Mostrare tutte le regole e tutti i limiti, il conto degli eccessi sopra zero per comparatore e in entrambi; focus sulle due ETH presenti fra le sette regole o candidati frequentemente superiori già citati nel report. La lista completa elimina ambiguità di selezione. Nessun uso del 2026 o di dati di mercato ulteriori."
+}

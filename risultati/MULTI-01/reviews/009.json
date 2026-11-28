@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-28T15:09:06.004373+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "source_batch": 9,
+  "parent_result_sha256": "46e058178efeea68b742cbcee640e911820870ca39a079c37d9ec243bd34e6f0",
+  "reasons": [
+    {
+      "question": "turnover",
+      "decision": "closed",
+      "failed_continuation": [
+        "M09-risk-ETH-sma-2"
+      ],
+      "reason": "Griglia esaurita oppure evidenza di sviluppo sotto le soglie preregistrate."
+    },
+    {
+      "question": "risk",
+      "decision": "preregister",
+      "parent": "M09-turnover-BTC-sma-1",
+      "child": "M17-risk-M09-turnover-BTC-sma-1",
+      "generation": 2,
+      "evidence": {
+        "base": {
+          "fees": 6852.171402932903,
+          "orders": 39,
+          "dd": 0.5694433800991381,
+          "delta_own": 12219.337309595896,
+          "delta_global": 45727.34697451843
+        },
+        "stress": {
+          "fees": 9728.052778956422,
+          "orders": 39,
+          "dd": 0.5834614361548213,
+          "delta_own": 8576.239227785845,
+          "delta_global": 41580.22165820399
+        }
+      },
+      "criterion": "At least 3 percentage points reduction in drawdown and own-PAC excess no worse than parent minus 500 USD in training for both tariffs.",
+      "hypothesis": "Does a 75 percent maximum allocation reduce daily drawdown without exhausting the relative terminal outcome?"
+    }
+  ],
+  "policy_sha256": "dd11e30e1d20fcb69a68f288ae2f607ca9ae2b9a401bf0c07487a9e07967d835"
+}

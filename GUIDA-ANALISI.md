@@ -1,6 +1,8 @@
 # Come verificare Quant Monitor
 
-**Revisione per ChatGPT / Astra Pro.** Il checkpoint richiesto comprende 331 configurazioni e 1.986 confronti. Dopo i due lotti misti successivi il totale è **347 configurazioni e 2.082 confronti**. Nel caso base con 500 USD mensili, 77 chiudono sopra il PAC. Nessuna supera l’obiettivo annuale e il limite di drawdown. [Consegne tecniche](CONSEGNE-ASTRA-331.md) · [Manifest 331](risultati/GOLD-331/manifest.json) · [Esiti successivi e decisioni per famiglia](risultati/GOLD-347/README.md)
+**Campagna multiasset per Astra Pro.** 118 configurazioni concluse su sette strumenti. Nella validazione 2023–2025 due regole su ETH chiudono sopra entrambi i PAC, con drawdown superiori al 40%. Il timer ha generato ed eseguito 22 varianti dalle prime 96. [Consegne e risultati](risultati/MULTI-01/README.md) · [Tabella completa](risultati/MULTI-01/confronti.md) · [Dashboard scaricabile](risultati/MULTI-01/dashboard.html) · [Correzione oraria dell’oro](risultati/GOLD-OROLOGI-02/README.md)
+
+**Checkpoint oro 347.** Il checkpoint richiesto comprende 331 configurazioni e 1.986 confronti. Dopo i due lotti misti successivi il totale è **347 configurazioni e 2.082 confronti**. Nel caso base con 500 USD mensili, 77 chiudono sopra il PAC. Nessuna supera l’obiettivo annuale e il limite di drawdown. [Consegne tecniche](CONSEGNE-ASTRA-331.md) · [Manifest 331](risultati/GOLD-331/manifest.json) · [Esiti successivi e decisioni per famiglia](risultati/GOLD-347/README.md)
 
 Per verificare dal clone i 347 risultati, i 2.082 registri e le ammissioni, eseguire `python3 lean/gold/verify_gold_packet.py --repo .`. Richiede soltanto Python. [Codice di verifica](lean/gold/verify_gold_packet.py)
 

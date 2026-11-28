@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-28T15:09:07.484798+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "source_batch": 13,
+  "parent_result_sha256": "d9d33b05318dacf8c000a40f926b73353238c6aafc8310aba101cebbb4920756",
+  "reasons": [
+    {
+      "question": "turnover",
+      "decision": "preregister",
+      "parent": "M13-risk-ETH-reversion-2",
+      "child": "M21-turnover-M13-risk-ETH-reversion-2",
+      "generation": 2,
+      "evidence": {
+        "base": {
+          "fees": 5095.269175385103,
+          "orders": 62,
+          "dd": 0.6925808949056832,
+          "delta_own": -141653.35051591916,
+          "delta_global": -21413.647435945197
+        },
+        "stress": {
+          "fees": 7136.9565191283245,
+          "orders": 62,
+          "dd": 0.7300135986432295,
+          "delta_own": -141859.20563745024,
+          "delta_global": -22814.692125963127
+        }
+      },
+      "criterion": "At least 10 percent lower trading fees and own-PAC excess no worse than parent minus 500 USD in training for both tariffs.",
+      "hypothesis": "Can requiring three repeated signals for discrete rules, or a ten-point target band for varying weights, reduce trading costs?"
+    },
+    {
+      "question": "risk",
+      "decision": "closed",
+      "failed_continuation": [
+        "M13-turnover-BTC-reversion-2"
+      ],
+      "reason": "Griglia esaurita oppure evidenza di sviluppo sotto le soglie preregistrate."
+    }
+  ],
+  "policy_sha256": "dd11e30e1d20fcb69a68f288ae2f607ca9ae2b9a401bf0c07487a9e07967d835"
+}

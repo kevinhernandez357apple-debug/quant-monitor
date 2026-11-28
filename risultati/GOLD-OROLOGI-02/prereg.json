@@ -1,0 +1,48 @@
+{
+  "id": "GOLD-OROLOGI-02-v1",
+  "registered_utc": "2026-11-28T14:52:56.837933+00:00",
+  "base_commit": "ab90d78f8e7a42d63de3bd80561a2b8873de64d6",
+  "question": "Lo scarto nasce nella lettura dei millisecondi o nella convenzione temporale del file originale? Quale calendario spiega le settimane in cui USA ed Europa differiscono? Come cambiano esecuzioni e PAC rifacendo la simulazione?",
+  "prior_observed": "Gennaio/luglio 2023 e 2024 già esaminati. Segnali ed esiti del replay A/B/C del biennio già pubblici.",
+  "period": [
+    "2023-01-01",
+    "2024-12-31"
+  ],
+  "warmup": "2022-12-01",
+  "transitions_utc": {
+    "US": [
+      "2023-03-12",
+      "2023-11-05",
+      "2024-03-10",
+      "2024-11-03"
+    ],
+    "EU": [
+      "2023-03-26",
+      "2023-10-29",
+      "2024-03-31",
+      "2024-10-27"
+    ]
+  },
+  "windows": "Per ogni data dei cambi, osservare tutti i giorni UTC da -7 a +7 inclusi. Inoltre classificare ogni giorno civile del biennio. Misurare ultima/prima sessione effettiva attorno a ciascuna domenica.",
+  "raw_check": "File tick originali HistData dei campioni Dukascopy già congelati. Due ore testuali, UTC meno 4 e meno 5, per ogni ora ufficiale delle 12 UTC. Tutte le righe di ciascuna ora, stesso millisecondo nell’ora e prezzi bid/ask in millesimi, intersezione con molteplicità. Verificare che primi e ultimi timestamp e prezzi raw coincidano con la H1 storica se le righe sono valide. Nessun prezzo pubblicato.",
+  "official_hours": [
+    "2023-01-11T12:00:00+00:00",
+    "2023-07-12T12:00:00+00:00",
+    "2024-01-10T12:00:00+00:00",
+    "2024-07-10T12:00:00+00:00"
+  ],
+  "other_reference": "Due distinte misure giornaliere: Exness e mirror Dukascopy H1, prezzi mid. Stesse ore comuni nei lag -1,0,+1. Un giorno è determinato se almeno 4 ore e minimo errore mediano su open e massimo coefficiente di correlazione log(close/open) concordi; pareggio o degenerazione = indeterminato. A parte, mostrare anche consenso delle singole ore per la riapertura.",
+  "candidate_clocks": [
+    "UTC-05 fisso",
+    "America/New_York",
+    "-05 in inverno e -04 durante ora legale Europe/London"
+  ],
+  "comparison": "Confrontare per giorno lo scarto determinato con le tre conversioni a mezzogiorno, riportando tutte le eccezioni. Il weekend può racchiudere l’istante del cambio senza tick osservabili.",
+  "replay": "A finanziamento e parametri congelati, analisi di sensibilità con timestamp raw trattati come America/New_York. Traslare in blocco time, first_tick_utc e last_tick_utc lasciando inalterate le ore osservate, i gap e i prezzi. Fermarsi se un bucket contiene transizione/ambiguità DST o la griglia perde monotonicità. Conti dal 2023-01-01 al 2024-12-31 con dicembre 2022 di riscaldamento. Per tutti i cinque alias e i sei casi di GOLD-331/feed/prereg.json ricostruire segnali, esecuzioni, finanziamento e PAC; riprodurre il caso A con i dati storici, verificando che combaci con gli esiti congelati. Riportare tutti i casi, anche se la conversione NY è smentita. Nessuna modifica al campione GOLD-331.",
+  "outputs": [
+    "raw.json",
+    "transizioni.json",
+    "replay.json",
+    "README.md"
+  ]
+}

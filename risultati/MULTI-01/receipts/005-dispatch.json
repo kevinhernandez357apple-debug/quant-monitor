@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-28T15:09:01.892997+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "batch": 5,
+  "design_sha": "6187b117585568edfb7f9e00056342e402797e594ceec4ca43c02506657f140b",
+  "dataset_receipt": "658da9e8dcb4bdd5a392b45fadf9f33a2cc6160f192884ce85bebf23429eb95c",
+  "ids": [
+    "BTC-reversion-2",
+    "BTC-vol_budget-1",
+    "ETH-reversion-2",
+    "EURUSD-reversion-1",
+    "EURUSD-reversion-2",
+    "GLOBAL-reversion-2",
+    "GLOBAL-vol_budget-1",
+    "GOLD_ETC-reversion-2",
+    "NASDAQ100-reversion-2",
+    "NASDAQ100-vol_budget-1",
+    "SP500-reversion-2",
+    "SP500-vol_budget-1"
+  ]
+}

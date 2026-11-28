@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-28T15:09:08.352195+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "batch": 17,
+  "design_sha": "bb5bd628c07b0bca797edd8d3effcbefbe7421c6cd309101b041825fca074952",
+  "dataset_receipt": "658da9e8dcb4bdd5a392b45fadf9f33a2cc6160f192884ce85bebf23429eb95c",
+  "ids": [
+    "M17-risk-M09-turnover-BTC-sma-1"
+  ]
+}

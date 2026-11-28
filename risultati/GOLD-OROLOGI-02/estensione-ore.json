@@ -1,0 +1,300 @@
+{
+  "protocol_sha256": "1c93b02a9d3414f9fd1916bc9c54ad93244b64aa7832d6a98caf55e70be8ed50",
+  "implementation_sha256": "f28640a7783cb1a1bb8bf4d86500da99f57ce131d9f24f32b94aefdcd755138a",
+  "histdata_h1_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+  "m1_evidence_sha256": "c550e97f90e06cbdfb9f463812a301b1b42dba9fac237af55cbc4b6fb4d51e28",
+  "days_sha256": "4cfb15844008180208027da029e4da6302d6c6da83773682a3eeb6187c83d36d",
+  "months": {
+    "2009_07": {
+      "available": false
+    },
+    "2010_01": {
+      "available": true,
+      "common_hours": 470,
+      "classified_days": 19,
+      "votes": {
+        "0": 19
+      },
+      "lag": 0
+    },
+    "2010_07": {
+      "available": true,
+      "common_hours": 510,
+      "classified_days": 22,
+      "votes": {
+        "-1": 22
+      },
+      "lag": -1
+    },
+    "2011_01": {
+      "available": true,
+      "common_hours": 495,
+      "classified_days": 21,
+      "votes": {
+        "0": 21
+      },
+      "lag": 0
+    },
+    "2011_07": {
+      "available": true,
+      "common_hours": 487,
+      "classified_days": 21,
+      "votes": {
+        "-1": 21
+      },
+      "lag": -1
+    },
+    "2012_01": {
+      "available": true,
+      "common_hours": 484,
+      "classified_days": 21,
+      "votes": {
+        "0": 21
+      },
+      "lag": 0
+    },
+    "2012_07": {
+      "available": true,
+      "common_hours": 515,
+      "classified_days": 22,
+      "votes": {
+        "-1": 22
+      },
+      "lag": -1
+    },
+    "2013_01": {
+      "available": true,
+      "common_hours": 501,
+      "classified_days": 22,
+      "votes": {
+        "0": 22
+      },
+      "lag": 0
+    },
+    "2013_07": {
+      "available": true,
+      "common_hours": 506,
+      "classified_days": 23,
+      "votes": {
+        "-1": 23
+      },
+      "lag": -1
+    },
+    "2014_01": {
+      "available": true,
+      "common_hours": 505,
+      "classified_days": 22,
+      "votes": {
+        "0": 22
+      },
+      "lag": 0
+    },
+    "2014_07": {
+      "available": true,
+      "common_hours": 514,
+      "classified_days": 23,
+      "votes": {
+        "-1": 23
+      },
+      "lag": -1
+    },
+    "2015_01": {
+      "available": true,
+      "common_hours": 465,
+      "classified_days": 21,
+      "votes": {
+        "0": 21
+      },
+      "lag": 0
+    },
+    "2015_07": {
+      "available": true,
+      "common_hours": 486,
+      "classified_days": 23,
+      "votes": {
+        "-1": 23
+      },
+      "lag": -1
+    },
+    "2016_01": {
+      "available": true,
+      "common_hours": 417,
+      "classified_days": 20,
+      "votes": {
+        "0": 20
+      },
+      "lag": 0
+    },
+    "2016_07": {
+      "available": true,
+      "common_hours": 435,
+      "classified_days": 21,
+      "votes": {
+        "-1": 21
+      },
+      "lag": -1
+    },
+    "2017_01": {
+      "available": true,
+      "common_hours": 456,
+      "classified_days": 21,
+      "votes": {
+        "0": 21
+      },
+      "lag": 0
+    },
+    "2017_07": {
+      "available": true,
+      "common_hours": 438,
+      "classified_days": 21,
+      "votes": {
+        "-1": 21
+      },
+      "lag": -1
+    },
+    "2018_01": {
+      "available": true,
+      "common_hours": 459,
+      "classified_days": 22,
+      "votes": {
+        "0": 22
+      },
+      "lag": 0
+    },
+    "2018_07": {
+      "available": true,
+      "common_hours": 458,
+      "classified_days": 22,
+      "votes": {
+        "-1": 22
+      },
+      "lag": -1
+    },
+    "2019_01": {
+      "available": true,
+      "common_hours": 458,
+      "classified_days": 22,
+      "votes": {
+        "0": 22
+      },
+      "lag": 0
+    },
+    "2019_07": {
+      "available": true,
+      "common_hours": 478,
+      "classified_days": 23,
+      "votes": {
+        "-1": 23
+      },
+      "lag": -1
+    },
+    "2020_01": {
+      "available": true,
+      "common_hours": 458,
+      "classified_days": 22,
+      "votes": {
+        "0": 22
+      },
+      "lag": 0
+    },
+    "2020_07": {
+      "available": true,
+      "common_hours": 477,
+      "classified_days": 23,
+      "votes": {
+        "-1": 23
+      },
+      "lag": -1
+    },
+    "2021_01": {
+      "available": true,
+      "common_hours": 416,
+      "classified_days": 20,
+      "votes": {
+        "0": 20
+      },
+      "lag": 0
+    },
+    "2021_07": {
+      "available": true,
+      "common_hours": 456,
+      "classified_days": 22,
+      "votes": {
+        "-1": 22
+      },
+      "lag": -1
+    },
+    "2022_01": {
+      "available": true,
+      "common_hours": 437,
+      "classified_days": 21,
+      "votes": {
+        "0": 21
+      },
+      "lag": 0
+    },
+    "2022_07": {
+      "available": true,
+      "common_hours": 437,
+      "classified_days": 21,
+      "votes": {
+        "-1": 21
+      },
+      "lag": -1
+    },
+    "2023_01": {
+      "available": true,
+      "common_hours": 434,
+      "classified_days": 21,
+      "votes": {
+        "0": 21
+      },
+      "lag": 0
+    },
+    "2023_07": {
+      "available": true,
+      "common_hours": 327,
+      "classified_days": 21,
+      "votes": {
+        "-1": 21
+      },
+      "lag": -1
+    },
+    "2024_01": {
+      "available": true,
+      "common_hours": 457,
+      "classified_days": 22,
+      "votes": {
+        "0": 22
+      },
+      "lag": 0
+    },
+    "2024_07": {
+      "available": true,
+      "common_hours": 479,
+      "classified_days": 23,
+      "votes": {
+        "-1": 23
+      },
+      "lag": -1
+    },
+    "2025_01": {
+      "available": true,
+      "common_hours": 460,
+      "classified_days": 22,
+      "votes": {
+        "0": 22
+      },
+      "lag": 0
+    },
+    "2025_07": {
+      "available": true,
+      "common_hours": 477,
+      "classified_days": 23,
+      "votes": {
+        "-1": 23
+      },
+      "lag": -1
+    }
+  }
+}

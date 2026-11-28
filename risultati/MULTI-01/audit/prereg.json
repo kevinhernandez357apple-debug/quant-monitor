@@ -1,0 +1,12 @@
+{
+  "registered_utc": "2026-11-28T14:59:03.674960+00:00",
+  "ids": [
+    "SP500-sma-1",
+    "BTC-sma-1"
+  ],
+  "method": "Independent full cash or fully invested unit accounting, SMA200 using math.fsum, no engine imports; own/global PAC, base and stress, train holdout and full. Compare ending net NAV, TWR, drawdown, paid friction, order count, paired excess in USD.",
+  "max_price_file_read_date": "2025-12-31",
+  "numeric_tolerance_usd": 1e-05,
+  "numeric_tolerance_rate": 1e-09,
+  "source": "../prereg/initial-96.json"
+}

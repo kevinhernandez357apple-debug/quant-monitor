@@ -1,0 +1,6 @@
+{
+  "utc": "2026-11-28T15:00:45.377393+00:00",
+  "selection": "Le 18 date campione 2010–2018 mostrano zero M1 con tutti gli 8 prezzi identici; nel 2019–2025 le 14 ore coincidono. Prima di esaminare l’andamento relativo H1 estendiamo il confronto a tutti i giorni dei mesi di gennaio e luglio 2010–2025, compresi quelli già noti, utilizzando i 64 file M1 già acquisiti alla revisione fissata. Luglio 2009 rimane senza mirror. Questa verifica nasce dal primo risultato ed è dunque esplorativa.",
+  "data": "Barre indipendenti di HistData XAU/USD e mirror Dukascopy. Per il mirror, escludere minuti interamente piatti e invariati per entrambi i lati, aggregare prima apertura/ultima chiusura mid e conservare i buchi.",
+  "decision": "Per ogni giorno UTC considerare le stesse ore per H1 di HistData a t e Dukascopy a t−1,t,t+1 nello stesso mese. Richiedere almeno 8 ore comuni, minimo errore open e massimo coefficiente di correlazione log(close/open) univoci e concordi, correlazione vincente almeno 0,80 e vantaggio di almeno 0,25 su entrambi gli altri lag. Per il mese almeno 10 giorni determinati e maggioranza almeno 90%. Riportare tutti i mesi, giorni discordanti e date assenti. Un voto di mercato non attesta la corrispondenza dei singoli tick, né le date esatte del cambio."
+}

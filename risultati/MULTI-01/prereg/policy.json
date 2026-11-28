@@ -1,0 +1,29 @@
+{
+  "registered_utc": "2026-11-28T14:55:33.253392+00:00",
+  "source_sha256": "0776c0121248447ad3fae26fc1023afc07848140bf1517128d372afaaa192b12",
+  "policy": {
+    "campaign": "MULTI-01",
+    "revision": 1,
+    "evidence": "Only restarted train 2019-2022, base and stress. Holdout, full and 2026 outcomes cannot select children.",
+    "initial_batches": 8,
+    "questions_per_batch": 2,
+    "generation_limit": 2,
+    "turnover": {
+      "question": "Can requiring three repeated signals for discrete rules, or a ten-point target band for varying weights, reduce trading costs?",
+      "min_orders": 16,
+      "min_cost_usd": 50,
+      "confirmation_sessions": 3,
+      "weight_band": 0.1,
+      "continuation": "At least 10 percent lower trading fees and own-PAC excess no worse than parent minus 500 USD in training for both tariffs."
+    },
+    "risk": {
+      "question": "Does a 75 percent maximum allocation reduce daily drawdown without exhausting the relative terminal outcome?",
+      "min_drawdown": 0.2,
+      "weight_cap": 0.75,
+      "continuation": "At least 3 percentage points reduction in drawdown and own-PAC excess no worse than parent minus 500 USD in training for both tariffs."
+    },
+    "selection": "One previously untested child per question and batch. Turnover parents ranked by base training fees then ID; risk parents by base training drawdown then ID. Choose distinct parents when possible. In the next generation apply the complementary intervention only if the first passes its declared continuation screen under both tariffs. Deduplicate on instrument, base rule, parameters and wrappers across the campaign. Register a written diagnostic and stop each exhausted branch.",
+    "calendar_2026": "Before reading calendar-2026 outcomes, freeze one monitoring rule per asset among all completed configurations. Prefer candidates with positive terminal excess over both benchmarks in training under both tariffs and base drawdown at most 35 percent. Rank eligible candidates by their weakest training excess across the four comparisons, then ID. If none qualifies, retain the highest ranked as a diagnostic control and label it. Restart accounts 2026-01-01 through last common date no later than 2026-11-27. This earlier historical window and synthetic costs are distinct from a new market observation.",
+    "forward": "Keep the seven selected rules and their two benchmarks frozen. Start the prospective comparison at the first eligible observations after the 2026-11-28 decision. Publish a valuation only after the new dates have entered all seven daily sources, and keep the as-of hash and common cutoff of each completed valuation."
+  }
+}

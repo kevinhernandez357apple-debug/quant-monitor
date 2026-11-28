@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-28T15:09:08.067839+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "batch": 16,
+  "design_sha": "e87352c2a06925e69c087096fa89bc5d579c6b0afa2613d478ef92926cd22a27",
+  "dataset_receipt": "658da9e8dcb4bdd5a392b45fadf9f33a2cc6160f192884ce85bebf23429eb95c",
+  "ids": [
+    "M16-risk-BTC-consensus-1",
+    "M16-turnover-ETH-consensus-1"
+  ]
+}

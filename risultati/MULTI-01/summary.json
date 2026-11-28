@@ -1,0 +1,438 @@
+{
+  "configurations": 118,
+  "initial": 96,
+  "offspring": 22,
+  "counts": {
+    "base": {
+      "train": {
+        "own": 41,
+        "global": 61,
+        "both": 31,
+        "annual_risk": 5
+      },
+      "holdout": {
+        "own": 3,
+        "global": 28,
+        "both": 2,
+        "annual_risk": 0
+      },
+      "full": {
+        "own": 2,
+        "global": 51,
+        "both": 2,
+        "annual_risk": 0
+      }
+    },
+    "stress": {
+      "train": {
+        "own": 39,
+        "global": 61,
+        "both": 29,
+        "annual_risk": 5
+      },
+      "holdout": {
+        "own": 3,
+        "global": 25,
+        "both": 2,
+        "annual_risk": 0
+      },
+      "full": {
+        "own": 7,
+        "global": 51,
+        "both": 1,
+        "annual_risk": 0
+      }
+    }
+  },
+  "initial_counts": {
+    "base": {
+      "train": {
+        "own": 37,
+        "global": 48,
+        "both": 27,
+        "annual_risk": 5
+      },
+      "holdout": {
+        "own": 2,
+        "global": 23,
+        "both": 1,
+        "annual_risk": 0
+      },
+      "full": {
+        "own": 2,
+        "global": 38,
+        "both": 2,
+        "annual_risk": 0
+      }
+    },
+    "stress": {
+      "train": {
+        "own": 35,
+        "global": 48,
+        "both": 25,
+        "annual_risk": 5
+      },
+      "holdout": {
+        "own": 2,
+        "global": 21,
+        "both": 1,
+        "annual_risk": 0
+      },
+      "full": {
+        "own": 7,
+        "global": 38,
+        "both": 1,
+        "annual_risk": 0
+      }
+    }
+  },
+  "offspring_counts": {
+    "base": {
+      "train": {
+        "own": 4,
+        "global": 13,
+        "both": 4,
+        "annual_risk": 0
+      },
+      "holdout": {
+        "own": 1,
+        "global": 5,
+        "both": 1,
+        "annual_risk": 0
+      },
+      "full": {
+        "own": 0,
+        "global": 13,
+        "both": 0,
+        "annual_risk": 0
+      }
+    },
+    "stress": {
+      "train": {
+        "own": 4,
+        "global": 13,
+        "both": 4,
+        "annual_risk": 0
+      },
+      "holdout": {
+        "own": 1,
+        "global": 4,
+        "both": 1,
+        "annual_risk": 0
+      },
+      "full": {
+        "own": 0,
+        "global": 13,
+        "both": 0,
+        "annual_risk": 0
+      }
+    }
+  },
+  "by_asset": {
+    "GLOBAL": {
+      "base": {
+        "train": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        }
+      },
+      "stress": {
+        "train": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        }
+      }
+    },
+    "SP500": {
+      "base": {
+        "train": {
+          "own": 0,
+          "global": 6,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        }
+      },
+      "stress": {
+        "train": {
+          "own": 0,
+          "global": 6,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        }
+      }
+    },
+    "NASDAQ100": {
+      "base": {
+        "train": {
+          "own": 8,
+          "global": 9,
+          "both": 8,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 0,
+          "global": 5,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 0,
+          "global": 7,
+          "both": 0,
+          "annual_risk": 0
+        }
+      },
+      "stress": {
+        "train": {
+          "own": 8,
+          "global": 9,
+          "both": 8,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 0,
+          "global": 5,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 0,
+          "global": 7,
+          "both": 0,
+          "annual_risk": 0
+        }
+      }
+    },
+    "BTC": {
+      "base": {
+        "train": {
+          "own": 10,
+          "global": 15,
+          "both": 10,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 0,
+          "global": 8,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 0,
+          "global": 15,
+          "both": 0,
+          "annual_risk": 0
+        }
+      },
+      "stress": {
+        "train": {
+          "own": 8,
+          "global": 15,
+          "both": 8,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 0,
+          "global": 6,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 0,
+          "global": 15,
+          "both": 0,
+          "annual_risk": 0
+        }
+      }
+    },
+    "ETH": {
+      "base": {
+        "train": {
+          "own": 8,
+          "global": 18,
+          "both": 8,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 2,
+          "global": 5,
+          "both": 2,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 1,
+          "global": 18,
+          "both": 1,
+          "annual_risk": 0
+        }
+      },
+      "stress": {
+        "train": {
+          "own": 8,
+          "global": 18,
+          "both": 8,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 2,
+          "global": 4,
+          "both": 2,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 0,
+          "global": 18,
+          "both": 0,
+          "annual_risk": 0
+        }
+      }
+    },
+    "GOLD_ETC": {
+      "base": {
+        "train": {
+          "own": 5,
+          "global": 13,
+          "both": 5,
+          "annual_risk": 5
+        },
+        "holdout": {
+          "own": 0,
+          "global": 10,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 1,
+          "global": 11,
+          "both": 1,
+          "annual_risk": 0
+        }
+      },
+      "stress": {
+        "train": {
+          "own": 5,
+          "global": 13,
+          "both": 5,
+          "annual_risk": 5
+        },
+        "holdout": {
+          "own": 0,
+          "global": 10,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 1,
+          "global": 11,
+          "both": 1,
+          "annual_risk": 0
+        }
+      }
+    },
+    "EURUSD": {
+      "base": {
+        "train": {
+          "own": 10,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 1,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 0,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        }
+      },
+      "stress": {
+        "train": {
+          "own": 10,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "holdout": {
+          "own": 1,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        },
+        "full": {
+          "own": 6,
+          "global": 0,
+          "both": 0,
+          "annual_risk": 0
+        }
+      }
+    }
+  },
+  "calendar": {
+    "count": 7,
+    "by_tariff": {
+      "base": [
+        "SP500-breakout-2"
+      ],
+      "stress": [
+        "SP500-breakout-2"
+      ]
+    }
+  }
+}

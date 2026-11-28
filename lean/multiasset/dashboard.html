@@ -1,0 +1,51 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quant Monitor · Multiasset</title>
+<style>
+:root{color-scheme:light;--ink:#172d39;--muted:#496271;--line:#c8d5d7;--teal:#006956;--paper:#fff;--back:#f3f6f5}*{box-sizing:border-box}
+body{margin:0;background:var(--back);color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible Next",Arial,sans-serif}main{max-width:1300px;margin:auto;padding:22px clamp(12px,4vw,50px) 60px}
+header{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #8ca1a7;gap:12px;padding-bottom:12px}header strong{letter-spacing:.03em}
+h1{font:clamp(2rem,4.6vw,3.7rem)/1.04 Georgia,serif;margin:.55em 0 .2em}h2{font:1.55rem Georgia,serif;margin:.3em 0}p{margin:.25rem 0 1rem;color:var(--muted)}a{color:#005c70}
+form,.block,.numbers{margin:18px 0}form{display:flex;align-items:end;flex-wrap:wrap;gap:13px}label{display:flex;flex-direction:column;font-weight:600;font-size:.87rem}select,button{font:inherit;color:inherit}select{background:white;border:1px solid #9aabac;border-radius:4px;padding:8px}
+.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}.numbers div{background:var(--paper);padding:12px 16px;color:var(--muted);font-size:.84rem}.numbers b{display:block;color:var(--ink);font-size:1.65rem}
+.block{background:var(--paper);border:1px solid var(--line);padding:clamp(10px,2vw,24px)}.scroll{overflow:auto;max-height:500px;margin:10px -4px}table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{border-bottom:1px solid #dce4e5;text-align:right;padding:7px 9px}th{position:sticky;top:0;background:#eef3f1}td:first-child,th:first-child{text-align:left}.pos{color:var(--teal)}.neg{color:#903f2a}button.choose{border:0;background:none;color:#075672;text-decoration:underline;cursor:pointer;text-align:left;padding:2px}tr.selected{background:#e0f1e9}
+canvas{width:100%;height:245px;display:block}.legend{display:flex;gap:24px;flex-wrap:wrap;font-size:.9rem}.legend span::before{content:"";display:inline-block;width:16px;height:3px;margin-right:7px;vertical-align:middle;background:var(--key)}
+small{color:var(--muted)}@media(max-width:620px){main{padding:12px 10px}header{font-size:.9rem}form{gap:7px}select{max-width:93vw}.block{padding:10px}}
+</style><main><header><strong>Quant Monitor</strong><span>Ricerca multiasset · USD</span></header>
+<h1>Strategie e piani di accumulo</h1>
+<p>10.000 USD iniziali e 500 USD al mese dal secondo mese. Ogni conto è valutato al netto dei costi di liquidazione. Ogni finestra riparte dallo stesso capitale. Per Xetra-Gold lo sviluppo copre il 2022 e il conto continuo copre il 2022–2025. La validazione 2023–2025 è comune a tutti.</p>
+<form><label>Periodo<select id="period"><option value="holdout">Validazione · 2023–2025</option><option value="train">Sviluppo · 2019–2022</option><option value="full">Conto continuo · 2019–2025</option></select></label>
+<label>Strumento<select id="asset"><option value="">Tutti gli strumenti</option></select></label><label>Costi<select id="tariff"><option value="base">Base</option><option value="stress">Stress</option></select></label>
+<label>Risultato<select id="filter"><option value="">Tutte le regole</option><option value="both">Sopra entrambi i PAC</option><option value="own">Sopra il PAC proprio</option><option value="world">Sopra il PAC globale</option></select></label></form>
+<div class="numbers" id="counts"></div><section class="block"><h2 id="chart-title">Saldi a fine mese</h2><p id="chart-desc"></p><canvas id="plot" aria-label="Tre curve dei saldi a fine mese in dollari"></canvas>
+<div class="legend"><span style="--key:#006956">Strategia</span><span style="--key:#ad5225">PAC dello strumento</span><span style="--key:#365b98">PAC globale</span></div></section>
+<section class="block"><h2>Confronto delle regole</h2><small>Seleziona il nome di una regola per vederne la curva. Per l’ETF globale i due PAC coincidono.</small><div class="scroll"><table><thead><tr><th>Regola</th><th>Strumento</th><th>Δ PAC proprio ($)</th><th>Δ PAC globale ($)</th><th>Drawdown</th><th>Anni vinti / completi</th><th>Costi pagati ($)</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<p>Le azioni usano serie a dividendi reinvestiti. Il rapporto fonti identifica la quotazione dell’ETC, i riferimenti spot delle criptovalute e il fixing del Forex. Gli ordini del modello si regolano sulla prima osservazione nativa successiva al segnale. La verifica storica 2026 e l’osservazione prospettica hanno registri separati.</p>
+<noscript>La tabella completa è disponibile nel file confronti.md accanto alla dashboard.</noscript></main>
+<script>
+const data=/*MULTI_DATA*/;
+const el=id=>document.getElementById(id),fmt=(v,n=0)=>v.toLocaleString('it-IT',{minimumFractionDigits:n,maximumFractionDigits:n});
+let selected;
+function opt(sel,key,label){const o=document.createElement('option');o.value=key;o.textContent=label;el(sel).appendChild(o)}
+Object.entries(data.assets).forEach(([k,v])=>opt('asset',k,v));
+for(const [k,l] of [['calendar','Controllo separato · 2026'],['forward','Osservazione prospettica']]){if(data.items.some(i=>i.values.base[k]))opt('period',k,l)}
+function draw(item){
+ const c=el('plot'),box=c.getBoundingClientRect(),dpr=window.devicePixelRatio||1;c.width=Math.ceil(box.width*dpr);c.height=Math.ceil(box.height*dpr);
+ const ctx=c.getContext('2d');ctx.scale(dpr,dpr);if(!item){el('chart-title').textContent='Nessuna regola in questa selezione';el('chart-desc').textContent='';return}
+ const entry=item.values[el('tariff').value][el('period').value],series=entry.slice(6).map(i=>data.curves[i]),ys=series.flat().map(x=>x[1]);
+ let lo=Math.min(...ys),hi=Math.max(...ys);if(lo===hi){lo-=1;hi+=1}const left=62,right=12,top=12,bottom=26,W=box.width-left-right,H=box.height-top-bottom;
+ el('chart-title').textContent=item.id;el('chart-desc').textContent=data.assets[item.asset]+' · '+data.methods[item.method]+' '+item.rule+' · '+series[0][0][0]+' – '+series[0].at(-1)[0];
+ ctx.font='12px Arial';for(let i=0;i<=4;i++){const y=top+H*i/4;ctx.strokeStyle='#dce4e5';ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(left+W,y);ctx.stroke();ctx.fillStyle='#345';ctx.textAlign='right';ctx.fillText(fmt(hi-(hi-lo)*i/4),left-6,y+4)}
+ series.forEach((s,i)=>{ctx.strokeStyle=['#006956','#ad5225','#365b98'][i];ctx.setLineDash(i===2?[5,3]:[]);ctx.lineWidth=i===0?2.6:1.6;ctx.beginPath();s.forEach((v,j)=>{let x=left+W*j/Math.max(1,s.length-1),y=top+H*(hi-v[1])/(hi-lo);if(j===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);if(s.length===1)ctx.lineTo(x+2,y)});ctx.stroke()});ctx.setLineDash([]);ctx.textAlign='left';ctx.fillText(series[0][0][0],left,top+H+20);ctx.textAlign='right';ctx.fillText(series[0].at(-1)[0],left+W,top+H+20)
+}
+function update(){
+ let k=el('period').value,tar=el('tariff').value,asset=el('asset').value,filter=el('filter').value;
+ const pool=data.items.filter(i=>(!asset||asset===i.asset)&&i.values[tar][k]);
+ const visible=pool.filter(i=>{const a=i.values[tar][k];return !filter||(filter==='own'&&a[0]>0)||(filter==='world'&&a[1]>0)||(filter==='both'&&Math.min(a[0],a[1])>0)}).sort((a,b)=>Math.min(...b.values[tar][k].slice(0,2))-Math.min(...a.values[tar][k].slice(0,2))||a.id.localeCompare(b.id));
+ const counts=[['Regole del periodo',pool.length],['Sopra il PAC proprio',pool.filter(i=>i.values[tar][k][0]>0).length],['Sopra il PAC globale',pool.filter(i=>i.values[tar][k][1]>0).length],['Sopra entrambi',pool.filter(i=>Math.min(...i.values[tar][k].slice(0,2))>0).length]];
+ el('counts').replaceChildren(...counts.map(([s,n])=>{const d=document.createElement('div'),b=document.createElement('b');b.textContent=n;d.append(b,s);return d}));
+ selected=visible.find(i=>i.id===selected?.id)||visible[0];draw(selected);
+ el('rows').replaceChildren(...visible.map(i=>{const r=document.createElement('tr'),a=i.values[tar][k];if(i===selected)r.className='selected';
+ const cells=[i.id,data.assets[i.asset],fmt(a[0],2),fmt(a[1],2),fmt(a[2],2)+'%',a[3]+' / '+a[4],fmt(a[5],2)];
+ cells.forEach((v,j)=>{const t=document.createElement('td');if(j===0){const b=document.createElement('button');b.className='choose';b.textContent=v;b.onclick=()=>{selected=i;update()};t.append(b)}else{t.textContent=v;if(j===2||j===3)t.className=a[j-2]>0?'pos':a[j-2]<0?'neg':''}r.append(t)});return r}))
+}
+['period','asset','tariff','filter'].forEach(i=>el(i).addEventListener('change',update));window.addEventListener('resize',()=>draw(selected));update();
+</script></html>

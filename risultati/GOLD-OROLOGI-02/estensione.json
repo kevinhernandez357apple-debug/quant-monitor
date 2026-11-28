@@ -1,0 +1,1021 @@
+{
+  "protocol_tick_sha256": "8c5f6e77ef4b10f3ed1290c8b339624ce82284e9beeebcd3c1463394598aee2c",
+  "protocol_minute_sha256": "c60bea7886e06197bbc889a3b4832413d76cbb9dc9190236e81d58f15f475463",
+  "implementation_sha256": "4ac71ff6ad4d0ba626712753d31df9101ad467829a66d9b273111da0471212d3",
+  "mirror_revision": "9d19afba6e1a1c2f9c4fbe85cb2fcf2778584dc7",
+  "observations": {
+    "2009-07-08T12:00:00+00:00": {
+      "zip_sha256": "3b08ab8a0645a4501999582399c4ed63f31638f31960081f9ab5e38e1031df94",
+      "mirror_side_hashes": {},
+      "mirror_minutes": 0,
+      "raw_minus_5": {
+        "textual_hour": "20090708 07",
+        "raw_ticks": 1019,
+        "valid_raw_minutes": 60,
+        "common_minutes": 0,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20090708 08",
+        "raw_ticks": 2045,
+        "valid_raw_minutes": 60,
+        "common_minutes": 0,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2010-01-13T12:00:00+00:00": {
+      "zip_sha256": "476c46a62eb762e8bdaf04b72407609f8b89d7afe50e704b70e967bb31cd6383",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "55322c7cd98c9afd4d3cede07af4a74247308bfa",
+          "sha256": "d562652bd4d87a084f9fff3ab00922c98142809dd19e6ff0888f13ddb074b029"
+        },
+        "ask": {
+          "git_blob": "7aca8961e134e5558133d1004ce687008cbf1c35",
+          "sha256": "1eec2e281dd743825996bb23a7e666d359f4b7476664f341afe95b56956a2c8f"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20100113 07",
+        "raw_ticks": 1329,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20100113 08",
+        "raw_ticks": 1441,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2010-07-14T12:00:00+00:00": {
+      "zip_sha256": "23f0b125bdaadf7dda41fde3e79181f594d838686ea3118d85acaf903807a7a2",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "a1928c74c9cc1106e6c707b13ca0f120c49d1276",
+          "sha256": "384bcd5265e67e5168278d79f3d81e0ca4b5bc265884b7078fc26cfb6db72c3e"
+        },
+        "ask": {
+          "git_blob": "3ba7cf3e3ef6ea3241ca9a27b21d5a7e49d13c06",
+          "sha256": "3c864147296ed58492ba4140ee9e099fd22c11ac314b71488502e34eff536824"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20100714 07",
+        "raw_ticks": 1208,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20100714 08",
+        "raw_ticks": 1833,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2011-01-12T12:00:00+00:00": {
+      "zip_sha256": "18cba64b05da68c16dc9d6299affbe20a10008b1d9e972d65ce87a34670dde37",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "bdfee0e57df3d84d15a11feb24a4acc4f03a629a",
+          "sha256": "2f2ddf3acbb27231b0d19d43eeca8e17863be36036bf96cc8adc551d75331302"
+        },
+        "ask": {
+          "git_blob": "9d49967dbd07cd9791201db2a36f50eb90789257",
+          "sha256": "b3b15e4f9fc1dcc041686d6fd54df1f52b24632e35867554fd82522eb032ff33"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20110112 07",
+        "raw_ticks": 1513,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20110112 08",
+        "raw_ticks": 1934,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2011-07-13T12:00:00+00:00": {
+      "zip_sha256": "07ce342d47ab9e5073072770a7f3978dfa45bd795f616e4fbceb922a4ff74efd",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "d2c5862f71e42852dd57a20233350a134e874df7",
+          "sha256": "676e1cf823dfd8bdcc94739e665fe1bf5551d852300785fcd4c557914567d768"
+        },
+        "ask": {
+          "git_blob": "9e0b6b3cdff11e923df02354b568f41246b661a9",
+          "sha256": "0d3ff4e251c6b6fc168cb242d868148927b9568dfb74cf2d6cb821d685fae1ad"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20110713 07",
+        "raw_ticks": 1770,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20110713 08",
+        "raw_ticks": 2137,
+        "valid_raw_minutes": 59,
+        "common_minutes": 59,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2012-01-11T12:00:00+00:00": {
+      "zip_sha256": "4cdf21bc0d70c2352e962523dc22015176f503716a4722896001dcc8403ba40d",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "f2e71361c93a1eddc81554108e4376e21a285151",
+          "sha256": "5ab7167ec36b50b322494cbe5f89a18bbc23726ac8f82915ee976ee6e9c95f1b"
+        },
+        "ask": {
+          "git_blob": "f303b6050661e842d210f2bce7e566d859214cfe",
+          "sha256": "267223a30076216f35900c3b2002aa78465e1f2989ece176313f440dadcbbd56"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20120111 07",
+        "raw_ticks": 2871,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20120111 08",
+        "raw_ticks": 3781,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2012-07-11T12:00:00+00:00": {
+      "zip_sha256": "82d8c6c7f0711a557ba76f9c5aedc8cbfac66b0ca89d3128886535a89ca86607",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "4410a38222685cb914b02ff5a8bf5cfa5cba5fd0",
+          "sha256": "75f7df5b6cfca359ba0f2ada06788aea0b2a7da5cd967481e1b83ae7ef27cd6b"
+        },
+        "ask": {
+          "git_blob": "1aea9c65298a090ff893be119e783d4750775855",
+          "sha256": "ba2d4e76ca6b908c9402b8b2d101f3f287fd203303faa1b71fe58e7189837224"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20120711 07",
+        "raw_ticks": 2368,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20120711 08",
+        "raw_ticks": 4173,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2013-01-09T12:00:00+00:00": {
+      "zip_sha256": "895f220478d848145ed169fc9430979ee28610415de4cb92c3a87825688c5ee6",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "ae78ba1b94c0fad36a618fc3b77e29feb23f6f4e",
+          "sha256": "2f99c6a645ea360d9ddfa92ac0506c7be7b6719a77dcb14421025c6ffc5b0a63"
+        },
+        "ask": {
+          "git_blob": "d7121df6a4510fbcda19ab46549058abe2c7323c",
+          "sha256": "2ab348f5ac9c08a6968ab278e83f8bacba156a36f78d6c46a9a25ddd5b216296"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20130109 07",
+        "raw_ticks": 3373,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20130109 08",
+        "raw_ticks": 3946,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2013-07-10T12:00:00+00:00": {
+      "zip_sha256": "69ac18dfb63ffce5a3670bf6a8cce51da02bfe18564d671d31666d9390d5bd4d",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "0b57ddc79043ffb289f13c073c8a239a5e1f53f7",
+          "sha256": "a891fda042bf9f7d7c57422b5d376a566b16434634770067ad2adaca6f12e015"
+        },
+        "ask": {
+          "git_blob": "a6ae2631634f772f08176982c5f7facfe6101205",
+          "sha256": "9bb31b585b46998e847f0a8dd2ba665b248ca4914da3a2e7663d0f7066c261ab"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20130710 07",
+        "raw_ticks": 3350,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20130710 08",
+        "raw_ticks": 3258,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2014-01-08T12:00:00+00:00": {
+      "zip_sha256": "cfee9db936c7e7bea3e0644e5cad061ecec1ac3086e66ca070473c24ebf07f68",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "bbd0be0dfe2eb578687b9d980e72d2f1055cd871",
+          "sha256": "60a2a7586668e89a4d50f04dd323f0f5a6090ece5aa90e4791996d5169f3fd4d"
+        },
+        "ask": {
+          "git_blob": "532a880b97e27bd5b154800a274f6b79f8ba87d5",
+          "sha256": "477a85306af822ec255f19f5d0a096d431eb69467c62dcbe18ee912218e0da54"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20140108 07",
+        "raw_ticks": 2294,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20140108 08",
+        "raw_ticks": 6028,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2014-07-09T12:00:00+00:00": {
+      "zip_sha256": "72cc7186a53898f517956c25a5564a41746b50f6059b308cabdb35f09bafa866",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "db67a8177f276d79c7606696488fa020584066db",
+          "sha256": "337c17b5d33126bdb517a054b7e6fe89bf80a28bdd30ddc5bcb77707a94ff271"
+        },
+        "ask": {
+          "git_blob": "39cb6ff0a94fc9a2eab66543434483d84ffc208b",
+          "sha256": "2cb8b92f8d47abd7c0652970092c9c0bc726691052474ef109ac73644391c026"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20140709 07",
+        "raw_ticks": 2068,
+        "valid_raw_minutes": 59,
+        "common_minutes": 59,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20140709 08",
+        "raw_ticks": 2953,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2015-01-14T12:00:00+00:00": {
+      "zip_sha256": "8eff8d2c0ef06a9b6cfd360f8a860cc0b971286bc5fe77efc9e5540cf109a092",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "c749574338b730acf632eb0690a9ae1f334f1961",
+          "sha256": "0f0d238275cac2c8694861c21d1859e48aaf7a6799a8d1e2162740ec3bf4cf79"
+        },
+        "ask": {
+          "git_blob": "83a3024ec8167404ea07203fb5d8c16669042428",
+          "sha256": "0f96a916b2ede5c20fab4e849054317ee62de3d19716507efc11a8f0e474fa41"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20150114 07",
+        "raw_ticks": 3139,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20150114 08",
+        "raw_ticks": 8329,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2015-07-08T12:00:00+00:00": {
+      "zip_sha256": "909149765d893c98bccd8c527487367d7692a3cbd2950ccf3e2efb219f75a907",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "327a35b7c33d167d3ac33269ba1c8f1241a039a0",
+          "sha256": "dfb0f73ec5fe96d26df5acc3b70c031aac25f8224d438be72545dd5f6d6d7fb3"
+        },
+        "ask": {
+          "git_blob": "f3d852983c47f71b6d5bad0a1fe78c8467eeb714",
+          "sha256": "27b9be21412e272e114c2f06bfe0ab9418f91c77d1b96d842e257ee84ec15562"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20150708 07",
+        "raw_ticks": 3087,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20150708 08",
+        "raw_ticks": 3199,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2016-01-13T12:00:00+00:00": {
+      "zip_sha256": "a77664b7e39206afbe70e1a6083f6de97f37b7ed3324ea408eafabb6735055a1",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "928305ec108100e709ca48e6c95469ea931d4208",
+          "sha256": "96576fa51f783def8055791660fe248985d993520dad142aac3c8b5e0ecf8e24"
+        },
+        "ask": {
+          "git_blob": "6ec819d18c58cf4f91ffa1b621e95eb2127af888",
+          "sha256": "0fe8eeab4d79e7ec153bdcd3cfd8c436c124c5d5b3719cb699fc063ebc710e37"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20160113 07",
+        "raw_ticks": 4061,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20160113 08",
+        "raw_ticks": 6550,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2016-07-13T12:00:00+00:00": {
+      "zip_sha256": "0e02c2f6a8b3742b029f316ecb2adbf1260c32d0da44d8df009f66ef896ad7ac",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "b8e66b647d001960a7ac7e9bfe8420a0868abef4",
+          "sha256": "f17546c4ac1a6dddd6e20f94ca2f45c11ebd79f755720624eff4d58d87e37f99"
+        },
+        "ask": {
+          "git_blob": "9e3a1f1424b21d74cc0ef920d33d39bebe887a59",
+          "sha256": "5c196b29460c241ab879789900c5a0a4e09c00e741a3b70247f11916b72de688"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20160713 07",
+        "raw_ticks": 5418,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20160713 08",
+        "raw_ticks": 7954,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2017-01-11T12:00:00+00:00": {
+      "zip_sha256": "bb74b9c29b0d3ef5ea351d0825c9dd09e9c6285fc66dfce0dce342c8e17ea604",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "c852889d89ca0374366aff65fed41cb5fd448de3",
+          "sha256": "7f885dd73faed06706409b13fa4e7f16dfffc2521a73b819236476159ff54803"
+        },
+        "ask": {
+          "git_blob": "ed6756eafafb041e8466f8b364cd32b2f3ac9683",
+          "sha256": "a6c160695262bc5b27753fd941300e014ff85aa805dabf12b9c67bb2654ff302"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20170111 07",
+        "raw_ticks": 6832,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20170111 08",
+        "raw_ticks": 8106,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2017-07-12T12:00:00+00:00": {
+      "zip_sha256": "8f45f96412b90d7ff0949e1ab019f3be015fea232fb79b3006f74f3144a51f77",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "3249ece329f3b502bfa37c216026d8f72ce55d81",
+          "sha256": "390e11dd0476cd563ba350eca4fe22424d13b6f8aeead42909528fc8d9674488"
+        },
+        "ask": {
+          "git_blob": "4a8e3c4f08da34d2eabae9bf18bcbe77339b8d77",
+          "sha256": "6ca312ec4466ece534d0ca9afdc4ec180a927824b99cbadbc92adbcd77dfe597"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20170712 07",
+        "raw_ticks": 3743,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20170712 08",
+        "raw_ticks": 5766,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2018-01-10T12:00:00+00:00": {
+      "zip_sha256": "efb764aae6f06ddb6646a3f4ca13e6e09b32fe21941849b7e159ab1a240f2d87",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "c7db25015b8f6711c16271a80445513d3068addb",
+          "sha256": "426eb38a60c37f72a9d6cdb90fc5dc016e880be6f2e2dd6b1232b78aa2ebc2c5"
+        },
+        "ask": {
+          "git_blob": "2ed43092df2f78b0291cce256c154e2af2ce4278",
+          "sha256": "536cb2e867869d44407e4ad99378ad284a411a9444e62d929cfef55b5018a21b"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20180110 07",
+        "raw_ticks": 8864,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20180110 08",
+        "raw_ticks": 8970,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2018-07-11T12:00:00+00:00": {
+      "zip_sha256": "5f1875828f480391e42c7070f3d129714463e5dc4f04188e344d050f3bd4da56",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "9323396cf1a832f5c4ec81a489d940060a512515",
+          "sha256": "fec7850d0541c978488ecdc7e1edcdb5725944c59ec709147fdf564e14c720da"
+        },
+        "ask": {
+          "git_blob": "62bc3a9dd90597524e51018fc359af1b3fe16504",
+          "sha256": "a59062f66742c8ea3018f1c18fea0913ed6841f8cdcacec6b71140ae5ab1285e"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20180711 07",
+        "raw_ticks": 2559,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20180711 08",
+        "raw_ticks": 4230,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": null,
+      "official_tick_comparison": null
+    },
+    "2019-01-09T12:00:00+00:00": {
+      "zip_sha256": "e0a9b6f19397ea6549a8abf2e6dc6ec58ec4992ce015c99a9036d224477e053f",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "d788e642972c098bf28be41e0e1c86f054651e10",
+          "sha256": "8333f7b9c0fccaece4969835f52d4661ca886ac915b336ee73149af3a04de179"
+        },
+        "ask": {
+          "git_blob": "1bf6c2dcb0495a1140a2dc9afac9b429fef454a0",
+          "sha256": "805ad77f3c2b619aeab80edb2647040a98e7a0879aa694211112794227b51ed1"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20190109 07",
+        "raw_ticks": 2842,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "raw_minus_4": {
+        "textual_hour": "20190109 08",
+        "raw_ticks": 6551,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": -5,
+      "official_tick_comparison": null
+    },
+    "2019-07-10T12:00:00+00:00": {
+      "zip_sha256": "720a5d31d1c2985f5d380f56846883aa12e6e0bfe817fe78a0233636727e5ef2",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "ed8084994fc9b9c4c4f17b59811cff1a61c356ae",
+          "sha256": "fb91c6b00a9314ddfcfbe7366e12000ad3565d16d97622c07a7e569678b2f64c"
+        },
+        "ask": {
+          "git_blob": "17078245bfdd7babd8ba221b49536d49467b77a0",
+          "sha256": "2bfbc939b50b2eea57992764179ae786ba51ca668bf967dc9385492bb8c19663"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20190710 07",
+        "raw_ticks": 4221,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20190710 08",
+        "raw_ticks": 20444,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "classified_offset": -4,
+      "official_tick_comparison": null
+    },
+    "2020-01-08T12:00:00+00:00": {
+      "zip_sha256": "f7258ff0a054df803c12032850a54fefcff037afa8963f8aeb5b4f5b73038558",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "bd06beef870f2ba508d630a4482d841c119576e1",
+          "sha256": "d18e9a1ca70bc88e36b5b30d39b42593d5d6cef04ef0fee072ce33af5e14a5dc"
+        },
+        "ask": {
+          "git_blob": "a6fb77e4ed232b0eddacdc6a21ced6f0d28cb607",
+          "sha256": "14162a88106b615fe00f9ba4a53ff5907113a5f2d56222142ca6dc6d94f91f6d"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20200108 07",
+        "raw_ticks": 13606,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "raw_minus_4": {
+        "textual_hour": "20200108 08",
+        "raw_ticks": 20789,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": -5,
+      "official_tick_comparison": null
+    },
+    "2020-07-08T12:00:00+00:00": {
+      "zip_sha256": "32ff0489bcd88bc9c82f693d21786a13da7b5b847da13bac605c32f9f79b34a2",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "847bb9026de6624c1b18e75f9cc704a7ebe71ac0",
+          "sha256": "54e50173d3444d73049a48c1026b65d69a7bbbe18073634b91b727ca2d2b9f21"
+        },
+        "ask": {
+          "git_blob": "2b4c7994ca3194581e457ebf8a40468d2fd547e8",
+          "sha256": "2745a4f6d221404bb8c8c3c8d3a485a6e4a361da08a89e24579612518c829759"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20200708 07",
+        "raw_ticks": 6295,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20200708 08",
+        "raw_ticks": 10058,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "classified_offset": -4,
+      "official_tick_comparison": null
+    },
+    "2021-01-13T12:00:00+00:00": {
+      "zip_sha256": "ea25d295f267a7cd254b9340d85642461ec95a401fc5f348467dea92c45c7293",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "a06ca6ad013300d2be0157f15c47e390ec419db1",
+          "sha256": "c33b3280d3e7997b46f81961dab7bcc74b7b6fc0847e294649f68f2693670e80"
+        },
+        "ask": {
+          "git_blob": "683d8fe93488dc70822d8090ed2559a835be4cd9",
+          "sha256": "f075c7e6e5e31dcfd2130206ebc6f155123a37326301b960548b39de437937f1"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20210113 07",
+        "raw_ticks": 11567,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "raw_minus_4": {
+        "textual_hour": "20210113 08",
+        "raw_ticks": 15026,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": -5,
+      "official_tick_comparison": null
+    },
+    "2021-07-14T12:00:00+00:00": {
+      "zip_sha256": "12a8af7b219236425c569ecafeea030bf0640a38cfb0d6297e598a0eb5ab4135",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "9272950dbb061c6740b61d528003cd1e8b308896",
+          "sha256": "ac7d6885e11160488ba5ee0868358a83cbf8275ff60ca1aa50b9813698f3fcbb"
+        },
+        "ask": {
+          "git_blob": "04c66de36356bf83403ab2db3266c28b503ae4db",
+          "sha256": "eb903088b1da9058d573cce9dba921850063bb038163048551f8ff5ccbf81333"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20210714 07",
+        "raw_ticks": 6372,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20210714 08",
+        "raw_ticks": 20614,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "classified_offset": -4,
+      "official_tick_comparison": null
+    },
+    "2022-01-12T12:00:00+00:00": {
+      "zip_sha256": "331ac8487d065fca0f0a1b9ac27d7e7b832322150f552aa93ea80da309b14395",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "4e901747c5b36ba148f30b8540b98e8f47b976d0",
+          "sha256": "48c7145468b08505dd0de252df8abadf65144829fa30cd176fdacc1ba48ce24f"
+        },
+        "ask": {
+          "git_blob": "5733c04f5bf098958ebaf8db7347151607564398",
+          "sha256": "122acd8766b98a68ea96d22106a34c7516430f0569ee19a612f8455e4bf5eb61"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20220112 07",
+        "raw_ticks": 5634,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "raw_minus_4": {
+        "textual_hour": "20220112 08",
+        "raw_ticks": 20220,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": -5,
+      "official_tick_comparison": null
+    },
+    "2022-07-13T12:00:00+00:00": {
+      "zip_sha256": "0aaf2ca12963722725ac9181b1c226ed4968ffa8e0c882ee1321ed683f6b4388",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "02c00ddb361bd2b3fffe859e6423fc96d1124e99",
+          "sha256": "910c49b054062a5bf0112a4db8d70997df24891db26675415d313ab2751aeb6a"
+        },
+        "ask": {
+          "git_blob": "dbe2aff2a121001cff2eddd246cd8cc70f6fe4df",
+          "sha256": "64974577df01492beadc5b66958c43dffacdb4a606d6dba0a6b3ee1994140d7a"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20220713 07",
+        "raw_ticks": 8146,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20220713 08",
+        "raw_ticks": 22964,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "classified_offset": -4,
+      "official_tick_comparison": null
+    },
+    "2023-01-11T12:00:00+00:00": {
+      "zip_sha256": "4786f42be652e22eb9ae9f567301b744ff0c0bc03b9fd6ff60173cc86c33a4a2",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "ad56ac464c6844640a3f7ae4e5d8b3c7c30a4e33",
+          "sha256": "6e5c929e3088afdce93496722cb862bb0b8691ac1c4ce8d7b5d1a45447036cc7"
+        },
+        "ask": {
+          "git_blob": "c863d131c7a15698882b06a4f3345507eb90d5ba",
+          "sha256": "8d90943c55c511a725130f3ea92fb31666da39faba3e4d30861fe36588ce0031"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20230111 07",
+        "raw_ticks": 9868,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "raw_minus_4": {
+        "textual_hour": "20230111 08",
+        "raw_ticks": 13469,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": -5,
+      "official_tick_comparison": {
+        "bi5_sha256": "d02a0c3735e2fe38f9a5e802a4c407787ccb84dc180f3801847cf189ca4113c4",
+        "duka_ticks": 9868,
+        "matches_minus5_minus4": [
+          9868,
+          0
+        ],
+        "classified_offset": -5
+      }
+    },
+    "2023-07-12T12:00:00+00:00": {
+      "zip_sha256": "e831abd73c9148718e7fc4610bfcaae7f9ecd621e299f5f6252d8898c2ae8a5b",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "a24667621441f3fa400d1c9bcce4f4a32ee30a09",
+          "sha256": "1122aad583132aea088dafe044de16a099ad2bdbcd7e9c3406b7a5e1383336d5"
+        },
+        "ask": {
+          "git_blob": "377d960653fc5cd2d0b3c5fd633dd88dd8dd2045",
+          "sha256": "155da5cc282c75ae35123a12a906d44963637d7cd26509c99c1a2708d85a1019"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20230712 07",
+        "raw_ticks": 0,
+        "valid_raw_minutes": 0,
+        "common_minutes": 0,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20230712 08",
+        "raw_ticks": 20746,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "classified_offset": -4,
+      "official_tick_comparison": {
+        "bi5_sha256": "eaf34a54b8e4dfb92bed1f3299c4f2f1fb13f529c735515d044d5b891047fc2d",
+        "duka_ticks": 20746,
+        "matches_minus5_minus4": [
+          0,
+          20746
+        ],
+        "classified_offset": -4
+      }
+    },
+    "2024-01-10T12:00:00+00:00": {
+      "zip_sha256": "5b73733b7e1fcc5f10943602d83e54396338f7e106a2f80f03605eabf37a8990",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "f439cc6e17e39addc1a464eb0ccf8fe2eb71de99",
+          "sha256": "7414d1cf6a02cf4fff5347e79602e9109549622cb73b152e5462188cc797135d"
+        },
+        "ask": {
+          "git_blob": "93f726e53ff33291dacd0c67e32f737b902bce07",
+          "sha256": "a4ac5385c164b40a5760890279455228f64646180ea04bb6e45e633cafc024ae"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20240110 07",
+        "raw_ticks": 4601,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "raw_minus_4": {
+        "textual_hour": "20240110 08",
+        "raw_ticks": 8769,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": -5,
+      "official_tick_comparison": {
+        "bi5_sha256": "b95ed01bf8418152fbf5bb69de0dd1e75e977a1951e78e8706ee65e7258425ab",
+        "duka_ticks": 4601,
+        "matches_minus5_minus4": [
+          4601,
+          0
+        ],
+        "classified_offset": -5
+      }
+    },
+    "2024-07-10T12:00:00+00:00": {
+      "zip_sha256": "cec29b35b592b3ca9810b84e0af81ea6e84af78d1d16f22e2ee2eb4bddb7c810",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "1a9877d863a7cadcfb47388a2d7b6657b57873ed",
+          "sha256": "a1c432b64a36118f1934c9c838cee83c1f05181fbfd602452fd3d46acdd4fd52"
+        },
+        "ask": {
+          "git_blob": "99618330cd8af908140f632159ea87e76d2533fc",
+          "sha256": "129719740c4a6a034c756fefb3aa8759b00535c05345e60ffb527d75da7bae1b"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20240710 07",
+        "raw_ticks": 8225,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20240710 08",
+        "raw_ticks": 12677,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "classified_offset": -4,
+      "official_tick_comparison": {
+        "bi5_sha256": "787f33574cd974cb92ce32ec1777d8ecc7f9787cd69e409b49e8567b07487be2",
+        "duka_ticks": 12677,
+        "matches_minus5_minus4": [
+          0,
+          12677
+        ],
+        "classified_offset": -4
+      }
+    },
+    "2025-01-08T12:00:00+00:00": {
+      "zip_sha256": "8653c8c14951e5b84315090f7e813ff38325223b59e1ad8c702e4e4fb78af51d",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "f0211e901b6f8b26996ba1a48aeba73f599bd5fe",
+          "sha256": "4596e50b3fb203e12a9eee24942e0d22db8a2e409b71f9546a1e6ee6f80233a0"
+        },
+        "ask": {
+          "git_blob": "0c4259264dc500f708afb8d4d1e6957784905828",
+          "sha256": "b8c99a0e1b2f40c0eb8348364ca22b4c81ae395baf43547bec16e7ca41163617"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20250108 07",
+        "raw_ticks": 14029,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "raw_minus_4": {
+        "textual_hour": "20250108 08",
+        "raw_ticks": 21697,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "classified_offset": -5,
+      "official_tick_comparison": null
+    },
+    "2025-07-09T12:00:00+00:00": {
+      "zip_sha256": "5d6a73d78711effcd58b19e5273a15c5122116d29111c160319814d9cbe9f56f",
+      "mirror_side_hashes": {
+        "bid": {
+          "git_blob": "f832021fb3a42d7299830d5420c241d75977293d",
+          "sha256": "865435434eedc5fec42bd94bce881847be253092e44975228ce2e70959b47434"
+        },
+        "ask": {
+          "git_blob": "2d738d2202e18537895b3d700f68ad888cc759ae",
+          "sha256": "a2727bb46f33ba513dea432733dba270eacf74b3a7d92587658e13eeade29ee0"
+        }
+      },
+      "mirror_minutes": 60,
+      "raw_minus_5": {
+        "textual_hour": "20250709 07",
+        "raw_ticks": 5843,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 0
+      },
+      "raw_minus_4": {
+        "textual_hour": "20250709 08",
+        "raw_ticks": 8797,
+        "valid_raw_minutes": 60,
+        "common_minutes": 60,
+        "all_8_prices_equal": 60
+      },
+      "classified_offset": -4,
+      "official_tick_comparison": null
+    }
+  }
+}

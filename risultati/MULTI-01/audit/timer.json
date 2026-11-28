@@ -1,0 +1,254 @@
+{
+  "observed_utc": "2026-11-28T15:10:43.393445+00:00",
+  "host": "Debian di ricerca",
+  "mechanism": "systemd --user, timer OnActiveSec + OnCalendar; prima partenza dopo abilitazione da parte del turno interattivo.",
+  "units": {
+    "timer": {
+      "LastTriggerUSec": "2026-11-28T15:08:58.208940+00:00",
+      "NextElapseUSecRealtime": "2026-11-28T19:40:00+00:00",
+      "Result": "success",
+      "Id": "quant-monitor-multiasset.timer",
+      "Triggers": "quant-monitor-multiasset.service",
+      "ActiveState": "active",
+      "SubState": "waiting",
+      "UnitFileState": "enabled",
+      "unit_sha256": "649c327611a62b1e6cc0ce9d0234d4a58741f065c9ceff3d1dcd306a35ff8e8b"
+    },
+    "service": {
+      "ExecMainStartTimestamp": "2026-11-28T15:08:58.209464+00:00",
+      "ExecMainExitTimestamp": "2026-11-28T15:09:10.512286+00:00",
+      "Result": "success",
+      "ExecMainCode": "1",
+      "ExecMainStatus": "0",
+      "Id": "quant-monitor-multiasset.service",
+      "TriggeredBy": "quant-monitor-multiasset.timer",
+      "InvocationID": "65e6851d18ad413b866a3b9a6a9dd741",
+      "unit_sha256": "0ce99bb00312e3e50f705b56e2155fc2a58e65d42ee12db217394bb37c038d15"
+    }
+  },
+  "journal_events": [
+    {
+      "utc": "2026-11-28T15:08:52.868679+00:00",
+      "event": "timer_active",
+      "message_id": "39f53479d3a045ac8e11786248231fbf"
+    },
+    {
+      "utc": "2026-11-28T15:08:58.209766+00:00",
+      "event": "service_start",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741",
+      "message_id": "7d4958e842da4a758f6c1cdc7b36dcc5"
+    },
+    {
+      "utc": "2026-11-28T15:08:58.901970+00:00",
+      "event": "result",
+      "batch": 1,
+      "count": 12,
+      "result_sha256": "2cb2b85ee2ac9dc780ed9b5d2ce489ffafbead2daaad6a261acab703e4544b4e",
+      "engine_finished_utc": "2026-11-28T15:08:58.884024+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:08:59.535533+00:00",
+      "event": "result",
+      "batch": 2,
+      "count": 12,
+      "result_sha256": "5ff29c25753c308d468a9bd05917835218e3901070a2ae53301de497e7440e45",
+      "engine_finished_utc": "2026-11-28T15:08:59.517418+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:00.439132+00:00",
+      "event": "result",
+      "batch": 3,
+      "count": 12,
+      "result_sha256": "a2fd5ac8c00dd8ab91f8706248535c2afc1c5b6affbbe7f2d4ba4c2479397569",
+      "engine_finished_utc": "2026-11-28T15:09:00.420834+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:01.866001+00:00",
+      "event": "result",
+      "batch": 4,
+      "count": 12,
+      "result_sha256": "f386310fbad5edbe1993280c72955d8fde30305aa6acf74881cd069d1fd4cb3d",
+      "engine_finished_utc": "2026-11-28T15:09:01.848364+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:03.260341+00:00",
+      "event": "result",
+      "batch": 5,
+      "count": 12,
+      "result_sha256": "ad74c74aa7ac76cd8804da5b6da00f5586562970e02995f104535c5a7917b9e4",
+      "engine_finished_utc": "2026-11-28T15:09:03.247380+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:03.916128+00:00",
+      "event": "result",
+      "batch": 6,
+      "count": 12,
+      "result_sha256": "3c461f13ef57fb0c38d6a533a2f384ab3d168c59dce8df8c366dacc00d304257",
+      "engine_finished_utc": "2026-11-28T15:09:03.898472+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:04.634048+00:00",
+      "event": "result",
+      "batch": 7,
+      "count": 12,
+      "result_sha256": "f8bdcdbd4d0b852aab6fa9e67f430aa400769b4c3b96c2e83afef0cd1cb6cb66",
+      "engine_finished_utc": "2026-11-28T15:09:04.614254+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:05.692764+00:00",
+      "event": "result",
+      "batch": 8,
+      "count": 12,
+      "result_sha256": "52892258dab9edd388aa0ce0eea1b44db2d341c6b3bb9936eccc9a79198058cb",
+      "engine_finished_utc": "2026-11-28T15:09:05.674088+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:05.987894+00:00",
+      "event": "result",
+      "batch": 9,
+      "count": 2,
+      "result_sha256": "3eaad067e2e0ca5bb0937aad048bb3ba8cd92fdde34ce15e3407545e07eb0e78",
+      "engine_finished_utc": "2026-11-28T15:09:05.979970+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:06.299572+00:00",
+      "event": "result",
+      "batch": 10,
+      "count": 2,
+      "result_sha256": "4b28800939ed2d57e941a832e4b7a812063fc8ad345c02e7b42de57e5a31826a",
+      "engine_finished_utc": "2026-11-28T15:09:06.291797+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:06.581509+00:00",
+      "event": "result",
+      "batch": 11,
+      "count": 2,
+      "result_sha256": "2df5936c59231eec9ca1bb72c12abe4b3d6c2bd7aa525d597435309d99eae344",
+      "engine_finished_utc": "2026-11-28T15:09:06.573202+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:07.033417+00:00",
+      "event": "result",
+      "batch": 12,
+      "count": 2,
+      "result_sha256": "3e84e47cdaeac8bba7d5a653f5a9b8a68d0280922738fdbbaf0f79e9046cdc6a",
+      "engine_finished_utc": "2026-11-28T15:09:07.024922+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:07.470270+00:00",
+      "event": "result",
+      "batch": 13,
+      "count": 2,
+      "result_sha256": "25c20df6c5dac6fa6718631b684bc6506c780764f2f0fe1febbd84f33c943db7",
+      "engine_finished_utc": "2026-11-28T15:09:07.462075+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:07.762049+00:00",
+      "event": "result",
+      "batch": 14,
+      "count": 2,
+      "result_sha256": "bf70ecc6baaa7e86d682f810727a5678f0879bd5ce92d4fd33e286fbb2f21204",
+      "engine_finished_utc": "2026-11-28T15:09:07.757543+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:08.050897+00:00",
+      "event": "result",
+      "batch": 15,
+      "count": 2,
+      "result_sha256": "068b08a3a7eae483d08adbe8846be20811cc3931a5c435d1d0022386fbfb5aba",
+      "engine_finished_utc": "2026-11-28T15:09:08.042919+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:08.336218+00:00",
+      "event": "result",
+      "batch": 16,
+      "count": 2,
+      "result_sha256": "bf77996fb9cea7af14aa39719b7be3078e3762e4b4dcd47e8d60a0aa70d9b219",
+      "engine_finished_utc": "2026-11-28T15:09:08.327958+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:08.573237+00:00",
+      "event": "result",
+      "batch": 17,
+      "count": 1,
+      "result_sha256": "ce8c63534028ad6534c1bc6b5379424e54298af46555b1061e5534ae4e162d9c",
+      "engine_finished_utc": "2026-11-28T15:09:08.565911+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:08.811383+00:00",
+      "event": "result",
+      "batch": 18,
+      "count": 1,
+      "result_sha256": "7bd269b168c06042a5149f526a0d5c0b532a0289eb89c8448d91275ab39e018d",
+      "engine_finished_utc": "2026-11-28T15:09:08.804024+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:09.294381+00:00",
+      "event": "result",
+      "batch": 20,
+      "count": 2,
+      "result_sha256": "e5f8d2766450dd00509df9e00be69ac3476a8ec72972fd9ce30aa0db9c85c023",
+      "engine_finished_utc": "2026-11-28T15:09:09.280101+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:09.630989+00:00",
+      "event": "result",
+      "batch": 21,
+      "count": 1,
+      "result_sha256": "5f864ef34c3a777898dd38c976769e1403bc2a1cd51b0cda7d4d050dc9235a33",
+      "engine_finished_utc": "2026-11-28T15:09:09.628147+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:09.875967+00:00",
+      "event": "result",
+      "batch": 23,
+      "count": 1,
+      "result_sha256": "86569a63d9a555963a010b9bb3152faa9ff0d135630b5c94a72165ce419bea93",
+      "engine_finished_utc": "2026-11-28T15:09:09.868573+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:10.279920+00:00",
+      "event": "result",
+      "batch": 1,
+      "count": 7,
+      "result_sha256": "f1b3cb4a0279df756fa975301fe5a52ac448f4b01aa8ab82974ea6db9263294e",
+      "engine_finished_utc": "2026-11-28T15:09:10.271074+00:00",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:10.505318+00:00",
+      "event": "service_summary",
+      "message": "MULTI-01 · 118 configurazioni · 7 regole in osservazione dal 2026-11-29",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741"
+    },
+    {
+      "utc": "2026-11-28T15:09:10.512666+00:00",
+      "event": "service_done",
+      "invocation_id": "65e6851d18ad413b866a3b9a6a9dd741",
+      "message_id": "39f53479d3a045ac8e11786248231fbf"
+    }
+  ],
+  "gold_codex_heartbeat": "Questa invocazione proviene da quant-monitor-multiasset.timer. Non costituisce prova della formulazione di piani da parte del heartbeat Codex GOLD.",
+  "limits": "I timestamp e il journal sono attestazioni locali sul Debian. I soli estratti sanificati non offrono timestamping indipendente. OnActiveSec è partito dopo l’abilitazione del timer. La lettura di NextElapseUSecRealtime è una scadenza, non la prova di una seconda esecuzione calendarizzata."
+}

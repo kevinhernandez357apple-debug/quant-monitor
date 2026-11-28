@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-28T15:09:09.650501+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "source_batch": 21,
+  "parent_result_sha256": "0022a4cfed5666e6b4fff73cda2d89a2fa8148d84b30cd823fd96eb35b412370",
+  "reasons": [
+    {
+      "question": "turnover",
+      "decision": "closed",
+      "failed_continuation": [],
+      "reason": "Griglia esaurita oppure evidenza di sviluppo sotto le soglie preregistrate."
+    },
+    {
+      "question": "risk",
+      "decision": "closed",
+      "failed_continuation": [],
+      "reason": "Griglia esaurita oppure evidenza di sviluppo sotto le soglie preregistrate."
+    }
+  ],
+  "policy_sha256": "dd11e30e1d20fcb69a68f288ae2f607ca9ae2b9a401bf0c07487a9e07967d835"
+}

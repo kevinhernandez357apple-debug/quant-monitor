@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-28T15:09:07.049900+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "batch": 13,
+  "design_sha": "3fdf35739269b205ff780e8ada804c2dff4baf8cc4a6a89fa430ee5a7436762f",
+  "dataset_receipt": "658da9e8dcb4bdd5a392b45fadf9f33a2cc6160f192884ce85bebf23429eb95c",
+  "ids": [
+    "M13-risk-ETH-reversion-2",
+    "M13-turnover-BTC-reversion-2"
+  ]
+}

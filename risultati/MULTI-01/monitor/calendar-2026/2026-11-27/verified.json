@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-28T15:09:10.291537+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "as_of": "2026-11-27",
+  "start": "2026-01-01",
+  "results": 7,
+  "result_sha256": "3620a997ebb1879990e725705e144aaf1465a9ff25366b8ca2d865b55acfdbe7",
+  "design_sha256": "f878a377cbf29b15796910394e2497eea75a62483b218b6d2f170a11e44636c2"
+}

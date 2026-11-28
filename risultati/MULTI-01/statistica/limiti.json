@@ -1,0 +1,3429 @@
+{
+  "prereg_sha256": "80fde36dc233ed7a6eb6fe5ddaf8bf9cfb5c664e8c04e5b90ebcc4c825d54bb9",
+  "code_sha256": "ddb62337dec9b6e25d9ca6d98afdc5e4ba8127d91ea92b27f9060a8293b80b85",
+  "numpy": "2.2.4",
+  "data_fingerprints": [
+    {
+      "file": "001.json",
+      "sha256": "be1d85b56673b8c0c2c15022a18606ca9091fb9fa240a015170dea95ae3f7f61"
+    },
+    {
+      "file": "002.json",
+      "sha256": "fd65713d785952113d12805f7d8f8025279f9c5c9bfa32a74eeb9ecc5f3b77b4"
+    },
+    {
+      "file": "003.json",
+      "sha256": "4fe3c119000af73c472e5067d3135132d9ca4c440bcf318a81bb48e99ccc0a31"
+    },
+    {
+      "file": "004.json",
+      "sha256": "6a55f27d1e5c545f3c8f5af051f11277e7075f5e8895309be8e8c6d3f2cfbd7d"
+    },
+    {
+      "file": "005.json",
+      "sha256": "22554ec0e8d6c8938aad623ec00f5059a2f559cf03f2be90883615f61314ecdd"
+    },
+    {
+      "file": "006.json",
+      "sha256": "83e935e5102e062a54c58c3eb400b5efb615439fbc08f7c71f656784e80c747a"
+    },
+    {
+      "file": "007.json",
+      "sha256": "6fdd93bc1726dfeff97106386ff1a2aaf7490ce12b31f8f0b4d115d04b6b9c57"
+    },
+    {
+      "file": "008.json",
+      "sha256": "20118d5e3d092945f506f659063efc5298c71d3db53268ef1f27dbcdcc44938d"
+    },
+    {
+      "file": "009.json",
+      "sha256": "46e058178efeea68b742cbcee640e911820870ca39a079c37d9ec243bd34e6f0"
+    },
+    {
+      "file": "010.json",
+      "sha256": "db27b7411b50dc0eeeecc57b314514a36b2257409a1bec61ec650ae1fc96227f"
+    },
+    {
+      "file": "011.json",
+      "sha256": "d64c5a5b3d252da7d0fd3f7da2485730ad17bdcc979268d50f832540fe3434bc"
+    },
+    {
+      "file": "012.json",
+      "sha256": "9e87d3af34c589c7d682b3413029dae7651c16ff2200446b071391e534fdf954"
+    },
+    {
+      "file": "013.json",
+      "sha256": "d9d33b05318dacf8c000a40f926b73353238c6aafc8310aba101cebbb4920756"
+    },
+    {
+      "file": "014.json",
+      "sha256": "5d83422bc0b262de176f7884c353d295235365a9bd93f0a251a95018e012a374"
+    },
+    {
+      "file": "015.json",
+      "sha256": "c9a1a21d2d08d28d49dc0addafe89e0cf648c06fdd540d5d981cb42b44453350"
+    },
+    {
+      "file": "016.json",
+      "sha256": "18bf9c6cd0c57d005de390988493fc8a04c53601029b52816418018004674909"
+    },
+    {
+      "file": "017.json",
+      "sha256": "f21d59d8b5f88ed57cbb1f0378a407e84ae88573be450bbcaa3cbe275f29a290"
+    },
+    {
+      "file": "018.json",
+      "sha256": "61d1e405d5b27fe1091839e5c3e5da46c9db78e9dbfd8788ffa588a6706a5763"
+    },
+    {
+      "file": "020.json",
+      "sha256": "993e874630ea8e49bd2de24ef4072d77d9567e3fea6a4f1e649c967043c4b1ec"
+    },
+    {
+      "file": "021.json",
+      "sha256": "0022a4cfed5666e6b4fff73cda2d89a2fa8148d84b30cd823fd96eb35b412370"
+    },
+    {
+      "file": "023.json",
+      "sha256": "a65a1b81bb0dabf6aeed31de80d96eec09d9369a9676e2d63a146ad8a1a49f20"
+    }
+  ],
+  "rule_count": 118,
+  "paired_comparisons": 236,
+  "months": 36,
+  "max_abs_return_reconciliation": 6.550515685432856e-11,
+  "focus_winners_on_terminal_nav": [
+    "ETH-ema_cross-1",
+    "M15-turnover-ETH-ema_cross-1"
+  ],
+  "blocks": {
+    "3": {
+      "simultaneous_margin_log_month": 0.06051015902858254,
+      "positive_lower_limits": {
+        "own": 0,
+        "global": 0,
+        "both": 0
+      },
+      "max_abs_replicate_difference": 3.469446951953614e-17,
+      "resampled_month_indices_sha256": "bb6203d2609f877751958e765aa3b64e9b86e4d92fb5437f5d5fa306f72b8ede",
+      "rules": {
+        "GLOBAL-sma-1": {
+          "own": {
+            "mean_log_month": -0.0048335080152970104,
+            "lower_log_month": -0.06534366704387955,
+            "mean_relative_annual": -0.0563520306246384,
+            "lower_relative_annual": -0.5434805643632871
+          },
+          "global": {
+            "mean_log_month": -0.0048335080152970104,
+            "lower_log_month": -0.06534366704387955,
+            "mean_relative_annual": -0.0563520306246384,
+            "lower_relative_annual": -0.5434805643632871
+          }
+        },
+        "SP500-sma-1": {
+          "own": {
+            "mean_log_month": -0.005223438740721009,
+            "lower_log_month": -0.06573359776930354,
+            "mean_relative_annual": -0.06075720435855724,
+            "lower_relative_annual": -0.5456117059459066
+          },
+          "global": {
+            "mean_log_month": -0.0032947278457098974,
+            "lower_log_month": -0.06380488687429244,
+            "mean_relative_annual": -0.03876535679409853,
+            "lower_relative_annual": -0.534972456814283
+          }
+        },
+        "NASDAQ100-sma-1": {
+          "own": {
+            "mean_log_month": -0.00592908829173841,
+            "lower_log_month": -0.06643924732032094,
+            "mean_relative_annual": -0.06867694076968116,
+            "lower_relative_annual": -0.5494431279529831
+          },
+          "global": {
+            "mean_log_month": 0.0026147367672526445,
+            "lower_log_month": -0.0578954222613299,
+            "mean_relative_annual": 0.031874283378308665,
+            "lower_relative_annual": -0.500798305317476
+          }
+        },
+        "BTC-sma-1": {
+          "own": {
+            "mean_log_month": -0.029689353687540426,
+            "lower_log_month": -0.09019951271612296,
+            "mean_relative_annual": -0.29971805345214364,
+            "lower_relative_annual": -0.6612165453646626
+          },
+          "global": {
+            "mean_log_month": 0.00046140470874947003,
+            "lower_log_month": -0.06004875431983307,
+            "mean_relative_annual": 0.005552213224540668,
+            "lower_relative_annual": -0.5135324360541133
+          }
+        },
+        "ETH-sma-1": {
+          "own": {
+            "mean_log_month": -0.01047784457839587,
+            "lower_log_month": -0.0709880036069784,
+            "mean_relative_annual": -0.11815073147221392,
+            "lower_relative_annual": -0.573377632920211
+          },
+          "global": {
+            "mean_log_month": -0.0013885825633935232,
+            "lower_log_month": -0.061898741591976066,
+            "mean_relative_annual": -0.01652493102317479,
+            "lower_relative_annual": -0.5242129501436088
+          }
+        },
+        "GOLD_ETC-sma-1": {
+          "own": {
+            "mean_log_month": -0.0013145755061561959,
+            "lower_log_month": -0.06182473453473874,
+            "mean_relative_annual": -0.01565113392904031,
+            "lower_relative_annual": -0.5237902232695826
+          },
+          "global": {
+            "mean_log_month": 0.007104512136779203,
+            "lower_log_month": -0.05340564689180334,
+            "mean_relative_annual": 0.0889937945586642,
+            "lower_relative_annual": -0.47316494218401683
+          }
+        },
+        "EURUSD-sma-1": {
+          "own": {
+            "mean_log_month": -0.002176616480197176,
+            "lower_log_month": -0.06268677550877971,
+            "mean_relative_annual": -0.02578123687604555,
+            "lower_relative_annual": -0.528690979727915
+          },
+          "global": {
+            "mean_log_month": -0.014899161242087233,
+            "lower_log_month": -0.07540932027066977,
+            "mean_relative_annual": -0.16371844548895856,
+            "lower_relative_annual": -0.5954224502263399
+          }
+        },
+        "GLOBAL-sma-2": {
+          "own": {
+            "mean_log_month": -0.003793230736781316,
+            "lower_log_month": -0.06430338976536386,
+            "mean_relative_annual": -0.04449833125559856,
+            "lower_relative_annual": -0.5377459638323885
+          },
+          "global": {
+            "mean_log_month": -0.003793230736781316,
+            "lower_log_month": -0.06430338976536386,
+            "mean_relative_annual": -0.04449833125559856,
+            "lower_relative_annual": -0.5377459638323885
+          }
+        },
+        "SP500-sma-2": {
+          "own": {
+            "mean_log_month": -0.0062961122080360254,
+            "lower_log_month": -0.06680627123661856,
+            "mean_relative_annual": -0.07276973527141241,
+            "lower_relative_annual": -0.551423146240252
+          },
+          "global": {
+            "mean_log_month": -0.004367401313024914,
+            "lower_log_month": -0.06487756034160745,
+            "mean_relative_annual": -0.05105915443577481,
+            "lower_relative_annual": -0.5409199687502488
+          }
+        },
+        "NASDAQ100-sma-2": {
+          "own": {
+            "mean_log_month": -0.007208102922470608,
+            "lower_log_month": -0.06771826195105315,
+            "mean_relative_annual": -0.08286191539587229,
+            "lower_relative_annual": -0.5563055563383867
+          },
+          "global": {
+            "mean_log_month": 0.0013357221365204518,
+            "lower_log_month": -0.05917443689206209,
+            "mean_relative_annual": 0.016157813800891485,
+            "lower_relative_annual": -0.5084016426366178
+          }
+        },
+        "BTC-sma-2": {
+          "own": {
+            "mean_log_month": -0.03253010095668712,
+            "lower_log_month": -0.09304025998526966,
+            "mean_relative_annual": -0.32318764205393163,
+            "lower_relative_annual": -0.6725706982806131
+          },
+          "global": {
+            "mean_log_month": -0.0023793425603972213,
+            "lower_log_month": -0.06288950158897977,
+            "mean_relative_annual": -0.028148351067222924,
+            "lower_relative_annual": -0.5298361457958919
+          }
+        },
+        "ETH-sma-2": {
+          "own": {
+            "mean_log_month": -0.02857210354827085,
+            "lower_log_month": -0.0890822625768534,
+            "mean_relative_annual": -0.2902661529810869,
+            "lower_relative_annual": -0.65664389072143
+          },
+          "global": {
+            "mean_log_month": -0.019482841533268503,
+            "lower_log_month": -0.07999300056185105,
+            "mean_relative_annual": -0.20847522466349955,
+            "lower_relative_annual": -0.6170749522533442
+          }
+        },
+        "GOLD_ETC-sma-2": {
+          "own": {
+            "mean_log_month": -0.0034645988242053036,
+            "lower_log_month": -0.06397475785278785,
+            "mean_relative_annual": -0.04072279148107737,
+            "lower_relative_annual": -0.5359194275147942
+          },
+          "global": {
+            "mean_log_month": 0.004954488818730094,
+            "lower_log_month": -0.05555567020985244,
+            "mean_relative_annual": 0.0612567996429815,
+            "lower_relative_annual": -0.48658358735266755
+          }
+        },
+        "EURUSD-sma-2": {
+          "own": {
+            "mean_log_month": -0.004293960660692421,
+            "lower_log_month": -0.06480411968927496,
+            "mean_relative_annual": -0.05022249580471325,
+            "lower_relative_annual": -0.5405152087778138
+          },
+          "global": {
+            "mean_log_month": -0.017016505422582474,
+            "lower_log_month": -0.07752666445116502,
+            "mean_relative_annual": -0.18469912743100037,
+            "lower_relative_annual": -0.6055725161304657
+          }
+        },
+        "GLOBAL-momentum-1": {
+          "own": {
+            "mean_log_month": -0.0013737148913455398,
+            "lower_log_month": -0.06188387391992808,
+            "mean_relative_annual": -0.016349451552297934,
+            "lower_relative_annual": -0.5241280564209385
+          },
+          "global": {
+            "mean_log_month": -0.0013737148913455398,
+            "lower_log_month": -0.06188387391992808,
+            "mean_relative_annual": -0.016349451552297934,
+            "lower_relative_annual": -0.5241280564209385
+          }
+        },
+        "SP500-momentum-1": {
+          "own": {
+            "mean_log_month": -0.004105770112864344,
+            "lower_log_month": -0.06461592914144688,
+            "mean_relative_annual": -0.0480752023293231,
+            "lower_relative_annual": -0.5394763879067421
+          },
+          "global": {
+            "mean_log_month": -0.0021770592178532323,
+            "lower_log_month": -0.06268721824643578,
+            "mean_relative_annual": -0.025786412742276294,
+            "lower_relative_annual": -0.5286934837162743
+          }
+        },
+        "NASDAQ100-momentum-1": {
+          "own": {
+            "mean_log_month": -0.007274746766876151,
+            "lower_log_month": -0.06778490579545869,
+            "mean_relative_annual": -0.08359508148446153,
+            "lower_relative_annual": -0.5566602485327781
+          },
+          "global": {
+            "mean_log_month": 0.001269078292114909,
+            "lower_log_month": -0.05924108073646763,
+            "mean_relative_annual": 0.015345490703377356,
+            "lower_relative_annual": -0.5087946295279872
+          }
+        },
+        "BTC-momentum-1": {
+          "own": {
+            "mean_log_month": -0.021804275764805314,
+            "lower_log_month": -0.08231443479338785,
+            "mean_relative_annual": -0.23022060807472267,
+            "lower_relative_annual": -0.6275949665857723
+          },
+          "global": {
+            "mean_log_month": 0.008346482631484587,
+            "lower_log_month": -0.05216367639709795,
+            "mean_relative_annual": 0.1053453184976631,
+            "lower_relative_annual": -0.46525437730951885
+          }
+        },
+        "ETH-momentum-1": {
+          "own": {
+            "mean_log_month": -0.029826904393394416,
+            "lower_log_month": -0.09033706342197695,
+            "mean_relative_annual": -0.3008729913273377,
+            "lower_relative_annual": -0.6617752829491116
+          },
+          "global": {
+            "mean_log_month": -0.020737642378392075,
+            "lower_log_month": -0.08124780140697462,
+            "mean_relative_annual": -0.22030441299136452,
+            "lower_relative_annual": -0.6227976947958327
+          }
+        },
+        "GOLD_ETC-momentum-1": {
+          "own": {
+            "mean_log_month": -0.0009628731563414422,
+            "lower_log_month": -0.06147303218492398,
+            "mean_relative_annual": -0.011487981254263806,
+            "lower_relative_annual": -0.5217761669994074
+          },
+          "global": {
+            "mean_log_month": 0.007456214486593956,
+            "lower_log_month": -0.053053944541988585,
+            "mean_relative_annual": 0.09359952692134577,
+            "lower_relative_annual": -0.47093677404595896
+          }
+        },
+        "EURUSD-momentum-1": {
+          "own": {
+            "mean_log_month": -0.0033184378901268763,
+            "lower_log_month": -0.06382859691870942,
+            "mean_relative_annual": -0.03903880888391326,
+            "lower_relative_annual": -0.5351047478780772
+          },
+          "global": {
+            "mean_log_month": -0.016040982652016936,
+            "lower_log_month": -0.07655114168059948,
+            "mean_relative_annual": -0.17509891089103072,
+            "lower_relative_annual": -0.6009281089160696
+          }
+        },
+        "GLOBAL-momentum-2": {
+          "own": {
+            "mean_log_month": -0.0032977938205784297,
+            "lower_log_month": -0.06380795284916096,
+            "mean_relative_annual": -0.03880072159863491,
+            "lower_relative_annual": -0.5349895656526763
+          },
+          "global": {
+            "mean_log_month": -0.0032977938205784297,
+            "lower_log_month": -0.06380795284916096,
+            "mean_relative_annual": -0.03880072159863491,
+            "lower_relative_annual": -0.5349895656526763
+          }
+        },
+        "SP500-momentum-2": {
+          "own": {
+            "mean_log_month": -0.003367530873998885,
+            "lower_log_month": -0.06387768990258143,
+            "mean_relative_annual": -0.03960475958937708,
+            "lower_relative_annual": -0.5353785443626153
+          },
+          "global": {
+            "mean_log_month": -0.0014388199789877722,
+            "lower_log_month": -0.061948979007570314,
+            "mean_relative_annual": -0.017117639297634078,
+            "lower_relative_annual": -0.5244996914451691
+          }
+        },
+        "NASDAQ100-momentum-2": {
+          "own": {
+            "mean_log_month": -0.006750348957820595,
+            "lower_log_month": -0.06726050798640314,
+            "mean_relative_annual": -0.07781017022771534,
+            "lower_relative_annual": -0.5538616154536581
+          },
+          "global": {
+            "mean_log_month": 0.0017934761011704607,
+            "lower_log_month": -0.05871668292741208,
+            "mean_relative_annual": 0.021754975681012607,
+            "lower_relative_annual": -0.505693839233648
+          }
+        },
+        "BTC-momentum-2": {
+          "own": {
+            "mean_log_month": -0.011533328345605477,
+            "lower_log_month": -0.07204348737418802,
+            "mean_relative_annual": -0.12924962593550623,
+            "lower_relative_annual": -0.5787470727971681
+          },
+          "global": {
+            "mean_log_month": 0.01861743005068441,
+            "lower_log_month": -0.04189272897789813,
+            "mean_relative_annual": 0.25033205571409367,
+            "lower_relative_annual": -0.395112475247602
+          }
+        },
+        "ETH-momentum-2": {
+          "own": {
+            "mean_log_month": -0.034984749025382005,
+            "lower_log_month": -0.09549490805396454,
+            "mean_relative_annual": -0.34283292192848314,
+            "lower_relative_annual": -0.6820747213615849
+          },
+          "global": {
+            "mean_log_month": -0.02589548701037966,
+            "lower_log_month": -0.0864056460389622,
+            "mean_relative_annual": -0.26709987692718795,
+            "lower_relative_annual": -0.6454364748066469
+          }
+        },
+        "GOLD_ETC-momentum-2": {
+          "own": {
+            "mean_log_month": -0.0007673128162260578,
+            "lower_log_month": -0.0612774718448086,
+            "mean_relative_annual": -0.009165492240537303,
+            "lower_relative_annual": -0.5206525897669775
+          },
+          "global": {
+            "mean_log_month": 0.00765177482670934,
+            "lower_log_month": -0.0528583842018732,
+            "mean_relative_annual": 0.0961689169120856,
+            "lower_relative_annual": -0.4696937506870685
+          }
+        },
+        "EURUSD-momentum-2": {
+          "own": {
+            "mean_log_month": -0.002355405562780701,
+            "lower_log_month": -0.06286556459136323,
+            "mean_relative_annual": -0.027869152442832404,
+            "lower_relative_annual": -0.5297010746649471
+          },
+          "global": {
+            "mean_log_month": -0.01507795032467076,
+            "lower_log_month": -0.0755881093532533,
+            "mean_relative_annual": -0.16551073829009624,
+            "lower_relative_annual": -0.5962895283366365
+          }
+        },
+        "GLOBAL-breakout-1": {
+          "own": {
+            "mean_log_month": -0.010426268124610859,
+            "lower_log_month": -0.0709364271531934,
+            "mean_relative_annual": -0.11760477064077748,
+            "lower_relative_annual": -0.573113507167032
+          },
+          "global": {
+            "mean_log_month": -0.010426268124610859,
+            "lower_log_month": -0.0709364271531934,
+            "mean_relative_annual": -0.11760477064077748,
+            "lower_relative_annual": -0.573113507167032
+          }
+        },
+        "SP500-breakout-1": {
+          "own": {
+            "mean_log_month": -0.010240512503626523,
+            "lower_log_month": -0.07075067153220907,
+            "mean_relative_annual": -0.11563565832863078,
+            "lower_relative_annual": -0.5721608870474322
+          },
+          "global": {
+            "mean_log_month": -0.00831180160861541,
+            "lower_log_month": -0.06882196063719795,
+            "mean_relative_annual": -0.094928759235306,
+            "lower_relative_annual": -0.5621432722221406
+          }
+        },
+        "NASDAQ100-breakout-1": {
+          "own": {
+            "mean_log_month": -0.012080343679658469,
+            "lower_log_month": -0.07259050270824101,
+            "mean_relative_annual": -0.134946672927648,
+            "lower_relative_annual": -0.5815031987700454
+          },
+          "global": {
+            "mean_log_month": -0.003536518620667411,
+            "lower_log_month": -0.06404667764924996,
+            "mean_relative_annual": -0.04155032659182135,
+            "lower_relative_annual": -0.5363197736968311
+          }
+        },
+        "BTC-breakout-1": {
+          "own": {
+            "mean_log_month": -0.02673814158113377,
+            "lower_log_month": -0.0872483006097163,
+            "mean_relative_annual": -0.27447351319156504,
+            "lower_relative_annual": -0.6490037036623737
+          },
+          "global": {
+            "mean_log_month": 0.0034126168151561325,
+            "lower_log_month": -0.05709754221342641,
+            "mean_relative_annual": 0.04180147461989514,
+            "lower_relative_annual": -0.49599571378954993
+          }
+        },
+        "ETH-breakout-1": {
+          "own": {
+            "mean_log_month": -0.006228815495043774,
+            "lower_log_month": -0.06673897452362632,
+            "mean_relative_annual": -0.07202063825348282,
+            "lower_relative_annual": -0.5510607469568745
+          },
+          "global": {
+            "mean_log_month": 0.0028604465199585736,
+            "lower_log_month": -0.05764971250862397,
+            "mean_relative_annual": 0.03492127211983942,
+            "lower_relative_annual": -0.4993242285157257
+          }
+        },
+        "GOLD_ETC-breakout-1": {
+          "own": {
+            "mean_log_month": -0.011285370477530147,
+            "lower_log_month": -0.07179552950611269,
+            "mean_relative_annual": -0.12665485460957845,
+            "lower_relative_annual": -0.5774917704177194
+          },
+          "global": {
+            "mean_log_month": -0.0028662828345947513,
+            "lower_log_month": -0.06337644186317729,
+            "mean_relative_annual": -0.0338105964054182,
+            "lower_relative_annual": -0.5325754353722162
+          }
+        },
+        "EURUSD-breakout-1": {
+          "own": {
+            "mean_log_month": -0.0022712833925988595,
+            "lower_log_month": -0.0627814424211814,
+            "mean_relative_annual": -0.026887323885747313,
+            "lower_relative_annual": -0.5292260841670932
+          },
+          "global": {
+            "mean_log_month": -0.014993828154488924,
+            "lower_log_month": -0.07550398718307147,
+            "mean_relative_annual": -0.16466792439340072,
+            "lower_relative_annual": -0.5958817905605239
+          }
+        },
+        "GLOBAL-breakout-2": {
+          "own": {
+            "mean_log_month": -0.010517061494618719,
+            "lower_log_month": -0.07102722052320126,
+            "mean_relative_annual": -0.11856563474381603,
+            "lower_relative_annual": -0.5735783554497376
+          },
+          "global": {
+            "mean_log_month": -0.010517061494618719,
+            "lower_log_month": -0.07102722052320126,
+            "mean_relative_annual": -0.11856563474381603,
+            "lower_relative_annual": -0.5735783554497376
+          }
+        },
+        "SP500-breakout-2": {
+          "own": {
+            "mean_log_month": -0.00963958943529408,
+            "lower_log_month": -0.07014974846387662,
+            "mean_relative_annual": -0.10923539044656842,
+            "lower_relative_annual": -0.5690645558134689
+          },
+          "global": {
+            "mean_log_month": -0.007710878540282969,
+            "lower_log_month": -0.06822103756886551,
+            "mean_relative_annual": -0.0883786326412182,
+            "lower_relative_annual": -0.5589744421148057
+          }
+        },
+        "NASDAQ100-breakout-2": {
+          "own": {
+            "mean_log_month": -0.015239521468815171,
+            "lower_log_month": -0.0757496804973977,
+            "mean_relative_annual": -0.16712712343404873,
+            "lower_relative_annual": -0.5970715055756456
+          },
+          "global": {
+            "mean_log_month": -0.006695696409824112,
+            "lower_log_month": -0.06720585543840665,
+            "mean_relative_annual": -0.07720517157389042,
+            "lower_relative_annual": -0.5535689282938607
+          }
+        },
+        "BTC-breakout-2": {
+          "own": {
+            "mean_log_month": -0.04374887953387326,
+            "lower_log_month": -0.1042590385624558,
+            "mean_relative_annual": -0.4084366817667384,
+            "lower_relative_annual": -0.7138126070869486
+          },
+          "global": {
+            "mean_log_month": -0.013598121137583363,
+            "lower_log_month": -0.0741082801661659,
+            "mean_relative_annual": -0.15055956126771528,
+            "lower_relative_annual": -0.5890564254022022
+          }
+        },
+        "ETH-breakout-2": {
+          "own": {
+            "mean_log_month": -0.008454328111871722,
+            "lower_log_month": -0.06896448714045426,
+            "mean_relative_annual": -0.09647539590771727,
+            "lower_relative_annual": -0.5628915064405553
+          },
+          "global": {
+            "mean_log_month": 0.0006349339031306319,
+            "lower_log_month": -0.05987522512545191,
+            "mean_relative_annual": 0.007648306853381423,
+            "lower_relative_annual": -0.5125183847219057
+          }
+        },
+        "GOLD_ETC-breakout-2": {
+          "own": {
+            "mean_log_month": -0.00025908849962919277,
+            "lower_log_month": -0.06076924752821173,
+            "mean_relative_annual": -0.0031042338672504135,
+            "lower_relative_annual": -0.5177202650636743
+          },
+          "global": {
+            "mean_log_month": 0.008159999143306203,
+            "lower_log_month": -0.05235015988527634,
+            "mean_relative_annual": 0.10287454027717648,
+            "lower_relative_annual": -0.4664496941176997
+          }
+        },
+        "EURUSD-breakout-2": {
+          "own": {
+            "mean_log_month": -0.0014710147121415938,
+            "lower_log_month": -0.061981173740724135,
+            "mean_relative_annual": -0.01749728958036765,
+            "lower_relative_annual": -0.5246833592306542
+          },
+          "global": {
+            "mean_log_month": -0.014193559474031654,
+            "lower_log_month": -0.07470371850261419,
+            "mean_relative_annual": -0.1566074016616949,
+            "lower_relative_annual": -0.5919822587352702
+          }
+        },
+        "GLOBAL-reversion-1": {
+          "own": {
+            "mean_log_month": -0.010682245674492327,
+            "lower_log_month": -0.07119240470307486,
+            "mean_relative_annual": -0.12031109239320642,
+            "lower_relative_annual": -0.574422775579794
+          },
+          "global": {
+            "mean_log_month": -0.010682245674492327,
+            "lower_log_month": -0.07119240470307486,
+            "mean_relative_annual": -0.12031109239320642,
+            "lower_relative_annual": -0.574422775579794
+          }
+        },
+        "SP500-reversion-1": {
+          "own": {
+            "mean_log_month": -0.013150425642376035,
+            "lower_log_month": -0.07366058467095857,
+            "mean_relative_annual": -0.14598379307398035,
+            "lower_relative_annual": -0.5868427533749194
+          },
+          "global": {
+            "mean_log_month": -0.01122171474736492,
+            "lower_log_month": -0.07173187377594746,
+            "mean_relative_annual": -0.12598747867322121,
+            "lower_relative_annual": -0.5771689062822463
+          }
+        },
+        "NASDAQ100-reversion-1": {
+          "own": {
+            "mean_log_month": -0.019325095480815978,
+            "lower_log_month": -0.07983525450939852,
+            "mean_relative_annual": -0.2069754867401748,
+            "lower_relative_annual": -0.616349406782386
+          },
+          "global": {
+            "mean_log_month": -0.010781270421824923,
+            "lower_log_month": -0.07129142945040746,
+            "mean_relative_annual": -0.12135580321860595,
+            "lower_relative_annual": -0.5749281873561058
+          }
+        },
+        "BTC-reversion-1": {
+          "own": {
+            "mean_log_month": -0.04804452599972742,
+            "lower_log_month": -0.10855468502830995,
+            "mean_relative_annual": -0.4381578340269771,
+            "lower_relative_annual": -0.7281911508836341
+          },
+          "global": {
+            "mean_log_month": -0.017893767603437517,
+            "lower_log_month": -0.07840392663202006,
+            "mean_relative_annual": -0.19323690084814407,
+            "lower_relative_annual": -0.6097029330109985
+          }
+        },
+        "ETH-reversion-1": {
+          "own": {
+            "mean_log_month": -0.03054516943628454,
+            "lower_log_month": -0.09105532846486708,
+            "mean_relative_annual": -0.3068729985001858,
+            "lower_relative_annual": -0.6646779754544301
+          },
+          "global": {
+            "mean_log_month": -0.021455907421282186,
+            "lower_log_month": -0.08196606644986473,
+            "mean_relative_annual": -0.22699587113367195,
+            "lower_relative_annual": -0.6260348984923924
+          }
+        },
+        "GOLD_ETC-reversion-1": {
+          "own": {
+            "mean_log_month": -0.016771940491346934,
+            "lower_log_month": -0.07728209951992948,
+            "mean_relative_annual": -0.18230288490752775,
+            "lower_relative_annual": -0.6044132583140275
+          },
+          "global": {
+            "mean_log_month": -0.008352852848411533,
+            "lower_log_month": -0.06886301187699408,
+            "mean_relative_annual": -0.09537450099522722,
+            "lower_relative_annual": -0.5623589138419849
+          }
+        },
+        "EURUSD-reversion-1": {
+          "own": {
+            "mean_log_month": -0.002374004692011877,
+            "lower_log_month": -0.06288416372059441,
+            "mean_relative_annual": -0.02808609767913686,
+            "lower_relative_annual": -0.5298060287580579
+          },
+          "global": {
+            "mean_log_month": -0.015096549453901938,
+            "lower_log_month": -0.07560670848248448,
+            "mean_relative_annual": -0.16569696679064236,
+            "lower_relative_annual": -0.5963796222410669
+          }
+        },
+        "GLOBAL-reversion-2": {
+          "own": {
+            "mean_log_month": -0.008336395285688669,
+            "lower_log_month": -0.06884655431427121,
+            "mean_relative_annual": -0.09519582818200688,
+            "lower_relative_annual": -0.5622724752393469
+          },
+          "global": {
+            "mean_log_month": -0.008336395285688669,
+            "lower_log_month": -0.06884655431427121,
+            "mean_relative_annual": -0.09519582818200688,
+            "lower_relative_annual": -0.5622724752393469
+          }
+        },
+        "SP500-reversion-2": {
+          "own": {
+            "mean_log_month": -0.010597180918692243,
+            "lower_log_month": -0.07110733994727478,
+            "mean_relative_annual": -0.11941266766026815,
+            "lower_relative_annual": -0.5739881343095813
+          },
+          "global": {
+            "mean_log_month": -0.008668470023681131,
+            "lower_log_month": -0.06917862905226367,
+            "mean_relative_annual": -0.09879420513931458,
+            "lower_relative_annual": -0.5640133034624455
+          }
+        },
+        "NASDAQ100-reversion-2": {
+          "own": {
+            "mean_log_month": -0.015436000951187447,
+            "lower_log_month": -0.07594615997976999,
+            "mean_relative_annual": -0.16908851946101003,
+            "lower_relative_annual": -0.5980203926991787
+          },
+          "global": {
+            "mean_log_month": -0.006892175892196388,
+            "lower_log_month": -0.06740233492077893,
+            "mean_relative_annual": -0.0793783316816348,
+            "lower_relative_annual": -0.5546202629632845
+          }
+        },
+        "BTC-reversion-2": {
+          "own": {
+            "mean_log_month": -0.032505567263906424,
+            "lower_log_month": -0.09301572629248897,
+            "mean_relative_annual": -0.3229883562425495,
+            "lower_relative_annual": -0.6724742874906839
+          },
+          "global": {
+            "mean_log_month": -0.002354808867616529,
+            "lower_log_month": -0.06286496789619907,
+            "mean_relative_annual": -0.02786219162860337,
+            "lower_relative_annual": -0.5296977071517572
+          }
+        },
+        "ETH-reversion-2": {
+          "own": {
+            "mean_log_month": -0.01130554545181472,
+            "lower_log_month": -0.07181570448039726,
+            "mean_relative_annual": -0.12686626560747485,
+            "lower_relative_annual": -0.5775940471486394
+          },
+          "global": {
+            "mean_log_month": -0.002216283436812373,
+            "lower_log_month": -0.06272644246539491,
+            "mean_relative_annual": -0.02624485804557332,
+            "lower_relative_annual": -0.5289152710754629
+          }
+        },
+        "GOLD_ETC-reversion-2": {
+          "own": {
+            "mean_log_month": -0.021733795478907626,
+            "lower_log_month": -0.08224395450749017,
+            "mean_relative_annual": -0.2295692814199625,
+            "lower_relative_annual": -0.6272798667959184
+          },
+          "global": {
+            "mean_log_month": -0.01331470783597223,
+            "lower_log_month": -0.07382486686455476,
+            "mean_relative_annual": -0.1476657305251043,
+            "lower_relative_annual": -0.5876564436078054
+          }
+        },
+        "EURUSD-reversion-2": {
+          "own": {
+            "mean_log_month": -0.002885285919577789,
+            "lower_log_month": -0.06339544494816032,
+            "mean_relative_annual": -0.03403089823813147,
+            "lower_relative_annual": -0.5326820133245923
+          },
+          "global": {
+            "mean_log_month": -0.01560783068146785,
+            "lower_log_month": -0.07611798971005039,
+            "mean_relative_annual": -0.1708000578425867,
+            "lower_relative_annual": -0.5988484033147743
+          }
+        },
+        "GLOBAL-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.00562020580256753,
+            "lower_log_month": -0.06613036483115008,
+            "mean_relative_annual": -0.06521850260622954,
+            "lower_relative_annual": -0.5477699995303061
+          },
+          "global": {
+            "mean_log_month": -0.00562020580256753,
+            "lower_log_month": -0.06613036483115008,
+            "mean_relative_annual": -0.06521850260622954,
+            "lower_relative_annual": -0.5477699995303061
+          }
+        },
+        "SP500-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.00651020820072597,
+            "lower_log_month": -0.06702036722930851,
+            "mean_relative_annual": -0.07514887318716713,
+            "lower_relative_annual": -0.5525741291638112
+          },
+          "global": {
+            "mean_log_month": -0.004581497305714857,
+            "lower_log_month": -0.06509165633429739,
+            "mean_relative_annual": -0.05349399854232588,
+            "lower_relative_annual": -0.5420979012986777
+          }
+        },
+        "NASDAQ100-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.010404650791172613,
+            "lower_log_month": -0.07091480981975515,
+            "mean_relative_annual": -0.11737584056614621,
+            "lower_relative_annual": -0.5730027550307877
+          },
+          "global": {
+            "mean_log_month": -0.0018608257321815573,
+            "lower_log_month": -0.062370984760764095,
+            "mean_relative_annual": -0.022082441767441396,
+            "lower_relative_annual": -0.5269015710603655
+          }
+        },
+        "BTC-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.04148880525171142,
+            "lower_log_month": -0.10199896428029395,
+            "mean_relative_annual": -0.3921734169946141,
+            "lower_relative_annual": -0.7059447403651082
+          },
+          "global": {
+            "mean_log_month": -0.011338046855421528,
+            "lower_log_month": -0.07184820588400406,
+            "mean_relative_annual": -0.12720673607140176,
+            "lower_relative_annual": -0.5777587604623826
+          }
+        },
+        "ETH-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.022891236402666645,
+            "lower_log_month": -0.08340139543124919,
+            "mean_relative_annual": -0.24019604796857608,
+            "lower_relative_annual": -0.6324208999193485
+          },
+          "global": {
+            "mean_log_month": -0.013801974387664291,
+            "lower_log_month": -0.07431213341624683,
+            "mean_relative_annual": -0.15263495610710012,
+            "lower_relative_annual": -0.5900604630428771
+          }
+        },
+        "GOLD_ETC-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.005101651332442733,
+            "lower_log_month": -0.06561181036102527,
+            "mean_relative_annual": -0.05938354548702388,
+            "lower_relative_annual": -0.5449471551884829
+          },
+          "global": {
+            "mean_log_month": 0.003317436310492664,
+            "lower_log_month": -0.057192722718089874,
+            "mean_relative_annual": 0.04061224361745898,
+            "lower_relative_annual": -0.4965710417547372
+          }
+        },
+        "EURUSD-vol_budget-1": {
+          "own": {
+            "mean_log_month": 4.2944695714892896e-05,
+            "lower_log_month": -0.06046721433286765,
+            "mean_relative_annual": 0.0005154691571675159,
+            "lower_relative_annual": -0.515969119683715
+          },
+          "global": {
+            "mean_log_month": -0.012679600066175167,
+            "lower_log_month": -0.07318975909475771,
+            "mean_relative_annual": -0.1411450245773586,
+            "lower_relative_annual": -0.5845018466650617
+          }
+        },
+        "GLOBAL-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.0032730593392782796,
+            "lower_log_month": -0.06378321836786081,
+            "mean_relative_annual": -0.03851538206744992,
+            "lower_relative_annual": -0.5348515236645951
+          },
+          "global": {
+            "mean_log_month": -0.0032730593392782796,
+            "lower_log_month": -0.06378321836786081,
+            "mean_relative_annual": -0.03851538206744992,
+            "lower_relative_annual": -0.5348515236645951
+          }
+        },
+        "SP500-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.003248115649133474,
+            "lower_log_month": -0.06375827467771601,
+            "mean_relative_annual": -0.03822754329836812,
+            "lower_relative_annual": -0.5347122725914406
+          },
+          "global": {
+            "mean_log_month": -0.0013194047541223626,
+            "lower_log_month": -0.061829563782704905,
+            "mean_relative_annual": -0.01570817625330884,
+            "lower_relative_annual": -0.5238178192911156
+          }
+        },
+        "NASDAQ100-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.007719338072071102,
+            "lower_log_month": -0.06822949710065364,
+            "mean_relative_annual": -0.08847117062340167,
+            "lower_relative_annual": -0.5590192102791768
+          },
+          "global": {
+            "mean_log_month": 0.0008244869869199543,
+            "lower_log_month": -0.059685672041662585,
+            "mean_relative_annual": 0.009942949731084812,
+            "lower_relative_annual": -0.5114082789350937
+          }
+        },
+        "BTC-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.03182001873469345,
+            "lower_log_month": -0.09233017776327598,
+            "mean_relative_annual": -0.31739589231025617,
+            "lower_relative_annual": -0.6697687568679886
+          },
+          "global": {
+            "mean_log_month": -0.0016692603384035464,
+            "lower_log_month": -0.06217941936698609,
+            "mean_relative_annual": -0.019831833981632678,
+            "lower_relative_annual": -0.5258127686366214
+          }
+        },
+        "ETH-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.02192482586406927,
+            "lower_log_month": -0.0824349848926518,
+            "mean_relative_annual": -0.23133336680691255,
+            "lower_relative_annual": -0.6281332986809025
+          },
+          "global": {
+            "mean_log_month": -0.012835563849066915,
+            "lower_log_month": -0.07334572287764946,
+            "mean_relative_annual": -0.142750924586228,
+            "lower_relative_annual": -0.5852787513896311
+          }
+        },
+        "GOLD_ETC-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.0011487205661301573,
+            "lower_log_month": -0.061658879594712696,
+            "mean_relative_annual": -0.013690073601354179,
+            "lower_relative_annual": -0.5228414985511503
+          },
+          "global": {
+            "mean_log_month": 0.007270367076805238,
+            "lower_log_month": -0.053239791951777304,
+            "mean_relative_annual": 0.09116333282016445,
+            "lower_relative_annual": -0.472115359696823
+          }
+        },
+        "EURUSD-vol_budget-2": {
+          "own": {
+            "mean_log_month": 0.0,
+            "lower_log_month": -0.06051015902858254,
+            "mean_relative_annual": 0.0,
+            "lower_relative_annual": -0.5162184941287996
+          },
+          "global": {
+            "mean_log_month": -0.01272254476189006,
+            "lower_log_month": -0.0732327037904726,
+            "mean_relative_annual": -0.14158750974021492,
+            "lower_relative_annual": -0.584715912803474
+          }
+        },
+        "GLOBAL-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.004904401614899684,
+            "lower_log_month": -0.06541456064348222,
+            "mean_relative_annual": -0.05715447246398097,
+            "lower_relative_annual": -0.5438687708846983
+          },
+          "global": {
+            "mean_log_month": -0.004904401614899684,
+            "lower_log_month": -0.06541456064348222,
+            "mean_relative_annual": -0.05715447246398097,
+            "lower_relative_annual": -0.5438687708846983
+          }
+        },
+        "SP500-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.004662401236687318,
+            "lower_log_month": -0.06517256026526985,
+            "mean_relative_annual": -0.05441246529924139,
+            "lower_relative_annual": -0.542542238529431
+          },
+          "global": {
+            "mean_log_month": -0.002733690341676207,
+            "lower_log_month": -0.06324384937025875,
+            "mean_relative_annual": -0.03227205919925147,
+            "lower_relative_annual": -0.531831119525778
+          }
+        },
+        "NASDAQ100-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.010611709491790947,
+            "lower_log_month": -0.07112186852037349,
+            "mean_relative_annual": -0.11956617840725894,
+            "lower_relative_annual": -0.5740623999699279
+          },
+          "global": {
+            "mean_log_month": -0.0020678844327998917,
+            "lower_log_month": -0.06257804346138243,
+            "mean_relative_annual": -0.024509261620932917,
+            "lower_relative_annual": -0.5280756216235657
+          }
+        },
+        "BTC-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.028329696369149934,
+            "lower_log_month": -0.08883985539773248,
+            "mean_relative_annual": -0.28819861236145583,
+            "lower_relative_annual": -0.6556436528070151
+          },
+          "global": {
+            "mean_log_month": 0.001821062027139971,
+            "lower_log_month": -0.05868909700144257,
+            "mean_relative_annual": 0.022093264355378773,
+            "lower_relative_annual": -0.5055301814293439
+          }
+        },
+        "ETH-ema_cross-1": {
+          "own": {
+            "mean_log_month": 0.003134074094791449,
+            "lower_log_month": -0.057376084933791094,
+            "mean_relative_annual": 0.03832505324590914,
+            "lower_relative_annual": -0.49767754215689974
+          },
+          "global": {
+            "mean_log_month": 0.0122233361097938,
+            "lower_log_month": -0.04828682291878874,
+            "mean_relative_annual": 0.15798338764422354,
+            "lower_relative_annual": -0.4397890529516435
+          }
+        },
+        "GOLD_ETC-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.0022199272188386837,
+            "lower_log_month": -0.06273008624742123,
+            "mean_relative_annual": -0.02628743493253254,
+            "lower_relative_annual": -0.5289358689859514
+          },
+          "global": {
+            "mean_log_month": 0.006199160424096713,
+            "lower_log_month": -0.05431099860448583,
+            "mean_relative_annual": 0.07722676135620388,
+            "lower_relative_annual": -0.47885761522633946
+          }
+        },
+        "EURUSD-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.0016851257367279967,
+            "lower_log_month": -0.062195284765310534,
+            "mean_relative_annual": -0.020018425319539603,
+            "lower_relative_annual": -0.5259030380750566
+          },
+          "global": {
+            "mean_log_month": -0.014407670498618056,
+            "lower_log_month": -0.0749178295272006,
+            "mean_relative_annual": -0.15877157606984044,
+            "lower_relative_annual": -0.5930292462894108
+          }
+        },
+        "GLOBAL-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.007904915289013107,
+            "lower_log_month": -0.06841507431759565,
+            "mean_relative_annual": -0.0904988198722317,
+            "lower_relative_annual": -0.5600001494861544
+          },
+          "global": {
+            "mean_log_month": -0.007904915289013107,
+            "lower_log_month": -0.06841507431759565,
+            "mean_relative_annual": -0.0904988198722317,
+            "lower_relative_annual": -0.5600001494861544
+          }
+        },
+        "SP500-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.0037136040004413663,
+            "lower_log_month": -0.06422376302902391,
+            "mean_relative_annual": -0.0435848931671406,
+            "lower_relative_annual": -0.5373040593784343
+          },
+          "global": {
+            "mean_log_month": -0.001784893105430254,
+            "lower_log_month": -0.06229505213401279,
+            "mean_relative_annual": -0.021190965488995017,
+            "lower_relative_annual": -0.5264702913239302
+          }
+        },
+        "NASDAQ100-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.005723297150287892,
+            "lower_log_month": -0.06623345617887043,
+            "mean_relative_annual": -0.06637420221574139,
+            "lower_relative_annual": -0.5483291056277304
+          },
+          "global": {
+            "mean_log_month": 0.0028205279087031637,
+            "lower_log_month": -0.057689631119879375,
+            "mean_relative_annual": 0.03442563939983566,
+            "lower_relative_annual": -0.49956400645936816
+          }
+        },
+        "BTC-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.01959540113020123,
+            "lower_log_month": -0.08010556015878377,
+            "mean_relative_annual": -0.20954362746322264,
+            "lower_relative_annual": -0.6175918257686712
+          },
+          "global": {
+            "mean_log_month": 0.01055535726608867,
+            "lower_log_month": -0.04995480176249387,
+            "mean_relative_annual": 0.13503590772274732,
+            "lower_relative_annual": -0.4508906193440044
+          }
+        },
+        "ETH-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.01529308463561787,
+            "lower_log_month": -0.07580324366420041,
+            "mean_relative_annual": -0.16766228713100517,
+            "lower_relative_annual": -0.5973304078748468
+          },
+          "global": {
+            "mean_log_month": -0.006203822620615526,
+            "lower_log_month": -0.06671398164919806,
+            "mean_relative_annual": -0.07174228205411845,
+            "lower_relative_annual": -0.5509260833755774
+          }
+        },
+        "GOLD_ETC-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.0013173607055891364,
+            "lower_log_month": -0.06182751973417168,
+            "mean_relative_annual": -0.01568403267410301,
+            "lower_relative_annual": -0.5238061390740103
+          },
+          "global": {
+            "mean_log_month": 0.0071017269373462606,
+            "lower_log_month": -0.05340843209123628,
+            "mean_relative_annual": 0.08895739838810217,
+            "lower_relative_annual": -0.47318254997821924
+          }
+        },
+        "EURUSD-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.0017295832382594049,
+            "lower_log_month": -0.062239742266841945,
+            "mean_relative_annual": -0.020541096275559417,
+            "lower_relative_annual": -0.526155896617235
+          },
+          "global": {
+            "mean_log_month": -0.014452128000149465,
+            "lower_log_month": -0.074962287028732,
+            "mean_relative_annual": -0.15922024334678386,
+            "lower_relative_annual": -0.5932463032202857
+          }
+        },
+        "GLOBAL-drawdown-1": {
+          "own": {
+            "mean_log_month": -0.003937579510332388,
+            "lower_log_month": -0.06444773853891493,
+            "mean_relative_annual": -0.046152004535967905,
+            "lower_relative_annual": -0.5385459803821846
+          },
+          "global": {
+            "mean_log_month": -0.003937579510332388,
+            "lower_log_month": -0.06444773853891493,
+            "mean_relative_annual": -0.046152004535967905,
+            "lower_relative_annual": -0.5385459803821846
+          }
+        },
+        "SP500-drawdown-1": {
+          "own": {
+            "mean_log_month": -0.004215119399834401,
+            "lower_log_month": -0.06472527842841694,
+            "mean_relative_annual": -0.04932349072802456,
+            "lower_relative_annual": -0.5400802867480274
+          },
+          "global": {
+            "mean_log_month": -0.002286408504823289,
+            "lower_log_month": -0.06279656753340583,
+            "mean_relative_annual": -0.027063929119417532,
+            "lower_relative_annual": -0.5293115225129827
+          }
+        },
+        "NASDAQ100-drawdown-1": {
+          "own": {
+            "mean_log_month": -0.009182487248926759,
+            "lower_log_month": -0.0696926462775093,
+            "mean_relative_annual": -0.10433591997226707,
+            "lower_relative_annual": -0.56669428260944
+          },
+          "global": {
+            "mean_log_month": -0.0006386621899356996,
+            "lower_log_month": -0.06114882121851824,
+            "mean_relative_annual": -0.007634653124433545,
+            "lower_relative_annual": -0.5199119981141423
+          }
+        },
+        "BTC-drawdown-1": {
+          "own": {
+            "mean_log_month": -0.03868721424326879,
+            "lower_log_month": -0.09919737327185132,
+            "mean_relative_annual": -0.3713914612285354,
+            "lower_relative_annual": -0.695890814509646
+          },
+          "global": {
+            "mean_log_month": -0.00853645584697891,
+            "lower_log_month": -0.06904661487556145,
+            "mean_relative_annual": -0.09736541041859656,
+            "lower_relative_annual": -0.5633220790008756
+          }
+        },
+        "ETH-drawdown-1": {
+          "own": {
+            "mean_log_month": -0.023818919008870124,
+            "lower_log_month": -0.08432907803745267,
+            "mean_relative_annual": -0.24860742549660916,
+            "lower_relative_annual": -0.6364901688063114
+          },
+          "global": {
+            "mean_log_month": -0.014729656993867773,
+            "lower_log_month": -0.0752398160224503,
+            "mean_relative_annual": -0.1620156750006848,
+            "lower_relative_annual": -0.5945986813553699
+          }
+        },
+        "GOLD_ETC-drawdown-1": {
+          "own": {
+            "mean_log_month": 0.0,
+            "lower_log_month": -0.06051015902858254,
+            "mean_relative_annual": 0.0,
+            "lower_relative_annual": -0.5162184941287996
+          },
+          "global": {
+            "mean_log_month": 0.008419087642935398,
+            "lower_log_month": -0.05209107138564714,
+            "mean_relative_annual": 0.10630878146423431,
+            "lower_relative_annual": -0.46478827174469994
+          }
+        },
+        "EURUSD-drawdown-1": {
+          "own": {
+            "mean_log_month": 0.0,
+            "lower_log_month": -0.06051015902858254,
+            "mean_relative_annual": 0.0,
+            "lower_relative_annual": -0.5162184941287996
+          },
+          "global": {
+            "mean_log_month": -0.01272254476189006,
+            "lower_log_month": -0.0732327037904726,
+            "mean_relative_annual": -0.14158750974021492,
+            "lower_relative_annual": -0.584715912803474
+          }
+        },
+        "GLOBAL-consensus-1": {
+          "own": {
+            "mean_log_month": -0.00323651111582491,
+            "lower_log_month": -0.06374667014440745,
+            "mean_relative_annual": -0.038093602926582884,
+            "lower_relative_annual": -0.5346474747166814
+          },
+          "global": {
+            "mean_log_month": -0.00323651111582491,
+            "lower_log_month": -0.06374667014440745,
+            "mean_relative_annual": -0.038093602926582884,
+            "lower_relative_annual": -0.5346474747166814
+          }
+        },
+        "SP500-consensus-1": {
+          "own": {
+            "mean_log_month": -0.003043974729868767,
+            "lower_log_month": -0.0635541337584513,
+            "mean_relative_annual": -0.03586860978768191,
+            "lower_relative_annual": -0.5335710641853907
+          },
+          "global": {
+            "mean_log_month": -0.001115263834857655,
+            "lower_log_month": -0.061625422863440193,
+            "mean_relative_annual": -0.013294009626731357,
+            "lower_relative_annual": -0.5226498901250859
+          }
+        },
+        "NASDAQ100-consensus-1": {
+          "own": {
+            "mean_log_month": -0.006946226024925509,
+            "lower_log_month": -0.06745638505350805,
+            "mean_relative_annual": -0.07997525475847021,
+            "lower_relative_annual": -0.5549090433082853
+          },
+          "global": {
+            "mean_log_month": 0.0015975990340655472,
+            "lower_log_month": -0.05891255999451699,
+            "mean_relative_annual": 0.019356135636750774,
+            "lower_relative_annual": -0.506854353682605
+          }
+        },
+        "BTC-consensus-1": {
+          "own": {
+            "mean_log_month": -0.021014735662189192,
+            "lower_log_month": -0.08152489469077173,
+            "mean_relative_annual": -0.2228926883710603,
+            "lower_relative_annual": -0.6240498545566313
+          },
+          "global": {
+            "mean_log_month": 0.009136022734100692,
+            "lower_log_month": -0.05137413629448185,
+            "mean_relative_annual": 0.1158676601240236,
+            "lower_relative_annual": -0.460163863032227
+          }
+        },
+        "ETH-consensus-1": {
+          "own": {
+            "mean_log_month": -0.02261674233828455,
+            "lower_log_month": -0.0831269013668671,
+            "mean_relative_annual": -0.23768918141614065,
+            "lower_relative_annual": -0.6312081242435931
+          },
+          "global": {
+            "mean_log_month": -0.013527480323282196,
+            "lower_log_month": -0.07403763935186473,
+            "mean_relative_annual": -0.1498391940153675,
+            "lower_relative_annual": -0.588707925048081
+          }
+        },
+        "M09-turnover-BTC-sma-1": {
+          "own": {
+            "mean_log_month": -0.026554892856311994,
+            "lower_log_month": -0.08706505188489454,
+            "mean_relative_annual": -0.2728763361087981,
+            "lower_relative_annual": -0.6482310189281297
+          },
+          "global": {
+            "mean_log_month": 0.0035958655399779046,
+            "lower_log_month": -0.056914293488604634,
+            "mean_relative_annual": 0.04409490080117118,
+            "lower_relative_annual": -0.49488619661796773
+          }
+        },
+        "M09-risk-ETH-sma-2": {
+          "own": {
+            "mean_log_month": -0.025525310198831332,
+            "lower_log_month": -0.08603546922741387,
+            "mean_relative_annual": -0.26383700368356605,
+            "lower_relative_annual": -0.6438579570753806
+          },
+          "global": {
+            "mean_log_month": -0.016436048183828975,
+            "lower_log_month": -0.07694620721241152,
+            "mean_relative_annual": -0.17900033552312355,
+            "lower_relative_annual": -0.6028155459996265
+          }
+        },
+        "M10-turnover-ETH-momentum-1": {
+          "own": {
+            "mean_log_month": -0.026832575011586125,
+            "lower_log_month": -0.08734273404016867,
+            "mean_relative_annual": -0.2752952149873172,
+            "lower_relative_annual": -0.6494012277944997
+          },
+          "global": {
+            "mean_log_month": -0.017743312996583768,
+            "lower_log_month": -0.0782534720251663,
+            "mean_relative_annual": -0.19177901046733545,
+            "lower_relative_annual": -0.6089976326071758
+          }
+        },
+        "M10-risk-BTC-momentum-1": {
+          "own": {
+            "mean_log_month": -0.026282678196727527,
+            "lower_log_month": -0.08679283722531006,
+            "mean_relative_annual": -0.2704972478403843,
+            "lower_relative_annual": -0.647080060023036
+          },
+          "global": {
+            "mean_log_month": 0.0038680801995623665,
+            "lower_log_month": -0.05664207882902017,
+            "mean_relative_annual": 0.04751109264440393,
+            "lower_relative_annual": -0.4932335061837037
+          }
+        },
+        "M11-turnover-ETH-breakout-1": {
+          "own": {
+            "mean_log_month": -0.013772319300002188,
+            "lower_log_month": -0.07428247832858473,
+            "mean_relative_annual": -0.15233335823091282,
+            "lower_relative_annual": -0.5899145555681676
+          },
+          "global": {
+            "mean_log_month": -0.004683057284999846,
+            "lower_log_month": -0.06519321631358238,
+            "mean_relative_annual": -0.054646821474412646,
+            "lower_relative_annual": -0.5426556157127655
+          }
+        },
+        "M11-risk-ETH-momentum-2": {
+          "own": {
+            "mean_log_month": -0.03061117180812812,
+            "lower_log_month": -0.09112133083671066,
+            "mean_relative_annual": -0.3074217574681921,
+            "lower_relative_annual": -0.6649434548943325
+          },
+          "global": {
+            "mean_log_month": -0.021521909793125765,
+            "lower_log_month": -0.0820320688217083,
+            "mean_relative_annual": -0.2276078700128144,
+            "lower_relative_annual": -0.6263309722317354
+          }
+        },
+        "M12-turnover-BTC-reversion-1": {
+          "own": {
+            "mean_log_month": -0.04042669501979152,
+            "lower_log_month": -0.10093685404837406,
+            "mean_relative_annual": -0.3843768919245859,
+            "lower_relative_annual": -0.7021729257261674
+          },
+          "global": {
+            "mean_log_month": -0.010275936623501609,
+            "lower_log_month": -0.07078609565208414,
+            "mean_relative_annual": -0.1160115123786089,
+            "lower_relative_annual": -0.5723427182857184
+          }
+        },
+        "M12-risk-ETH-reversion-1": {
+          "own": {
+            "mean_log_month": -0.028444995260085783,
+            "lower_log_month": -0.08895515428866832,
+            "mean_relative_annual": -0.2891827702972819,
+            "lower_relative_annual": -0.656119770215224
+          },
+          "global": {
+            "mean_log_month": -0.019355733245083433,
+            "lower_log_month": -0.07986589227366597,
+            "mean_relative_annual": -0.20726699112778182,
+            "lower_relative_annual": -0.6164904312139906
+          }
+        },
+        "M13-turnover-BTC-reversion-2": {
+          "own": {
+            "mean_log_month": -0.03570905275050774,
+            "lower_log_month": -0.09621921177909028,
+            "mean_relative_annual": -0.3485200337006138,
+            "lower_relative_annual": -0.6848260408587641
+          },
+          "global": {
+            "mean_log_month": -0.0055582943542178374,
+            "lower_log_month": -0.06606845338280037,
+            "mean_relative_annual": -0.06452376044649537,
+            "lower_relative_annual": -0.5474338961220777
+          }
+        },
+        "M13-risk-ETH-reversion-2": {
+          "own": {
+            "mean_log_month": -0.014093365453539737,
+            "lower_log_month": -0.07460352448212228,
+            "mean_relative_annual": -0.155592757072633,
+            "lower_relative_annual": -0.5914913924480498
+          },
+          "global": {
+            "mean_log_month": -0.005004103438537393,
+            "lower_log_month": -0.06551426246711993,
+            "mean_relative_annual": -0.058281838948584005,
+            "lower_relative_annual": -0.5444141699402882
+          }
+        },
+        "M14-turnover-ETH-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.020678177974216626,
+            "lower_log_month": -0.08118833700279916,
+            "mean_relative_annual": -0.2197478448367824,
+            "lower_relative_annual": -0.622528437415889
+          },
+          "global": {
+            "mean_log_month": -0.011588915959214276,
+            "lower_log_month": -0.07209907498779682,
+            "mean_relative_annual": -0.12983026747922805,
+            "lower_relative_annual": -0.5790279764375612
+          }
+        },
+        "M14-risk-BTC-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.03182001873469345,
+            "lower_log_month": -0.09233017776327598,
+            "mean_relative_annual": -0.31739589231025617,
+            "lower_relative_annual": -0.6697687568679886
+          },
+          "global": {
+            "mean_log_month": -0.0016692603384035464,
+            "lower_log_month": -0.06217941936698609,
+            "mean_relative_annual": -0.019831833981632678,
+            "lower_relative_annual": -0.5258127686366214
+          }
+        },
+        "M15-turnover-ETH-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.002684900814622416,
+            "lower_log_month": -0.06319505984320496,
+            "mean_relative_annual": -0.031705313445315915,
+            "lower_relative_annual": -0.531556938411493
+          },
+          "global": {
+            "mean_log_month": 0.006404361200379929,
+            "lower_log_month": -0.054105797828202615,
+            "mean_relative_annual": 0.07988260311093695,
+            "lower_relative_annual": -0.477572768102879
+          }
+        },
+        "M15-risk-BTC-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.024690113524752536,
+            "lower_log_month": -0.08520027255333508,
+            "mean_relative_annual": -0.2564218162809615,
+            "lower_relative_annual": -0.6402706265474315
+          },
+          "global": {
+            "mean_log_month": 0.005460644871537358,
+            "lower_log_month": -0.05504951415704518,
+            "mean_relative_annual": 0.06772235387488452,
+            "lower_relative_annual": -0.48345567179006566
+          }
+        },
+        "M16-turnover-ETH-consensus-1": {
+          "own": {
+            "mean_log_month": -0.022147493676585653,
+            "lower_log_month": -0.0826576527051682,
+            "mean_relative_annual": -0.2333845130542602,
+            "lower_relative_annual": -0.6291256053012064
+          },
+          "global": {
+            "mean_log_month": -0.013058231661583306,
+            "lower_log_month": -0.07356839069016585,
+            "mean_relative_annual": -0.14503844839453092,
+            "lower_relative_annual": -0.5863854131023282
+          }
+        },
+        "M16-risk-BTC-consensus-1": {
+          "own": {
+            "mean_log_month": -0.021502791286188507,
+            "lower_log_month": -0.08201295031477104,
+            "mean_relative_annual": -0.22743064587248069,
+            "lower_relative_annual": -0.626245234470248
+          },
+          "global": {
+            "mean_log_month": 0.0086479671101014,
+            "lower_log_month": -0.05186219191848114,
+            "mean_relative_annual": 0.10935149441167487,
+            "lower_relative_annual": -0.4633162634930534
+          }
+        },
+        "M17-risk-M09-turnover-BTC-sma-1": {
+          "own": {
+            "mean_log_month": -0.029787352339709725,
+            "lower_log_month": -0.09029751136829227,
+            "mean_relative_annual": -0.30054108966146,
+            "lower_relative_annual": -0.6616147150613921
+          },
+          "global": {
+            "mean_log_month": 0.0003634060565801571,
+            "lower_log_month": -0.060146752972002386,
+            "mean_relative_annual": 0.0043703951212439906,
+            "lower_relative_annual": -0.514104177795792
+          }
+        },
+        "M18-risk-M10-turnover-ETH-momentum-1": {
+          "own": {
+            "mean_log_month": -0.024421713928972535,
+            "lower_log_month": -0.08493187295755508,
+            "mean_relative_annual": -0.2540230423676211,
+            "lower_relative_annual": -0.639110144091391
+          },
+          "global": {
+            "mean_log_month": -0.015332451913970183,
+            "lower_log_month": -0.07584261094255272,
+            "mean_relative_annual": -0.1680553967148756,
+            "lower_relative_annual": -0.5975205870213041
+          }
+        },
+        "M20-turnover-M12-risk-ETH-reversion-1": {
+          "own": {
+            "mean_log_month": -0.030170617934679234,
+            "lower_log_month": -0.09068077696326177,
+            "mean_relative_annual": -0.30375064575452265,
+            "lower_relative_annual": -0.6631674389412721
+          },
+          "global": {
+            "mean_log_month": -0.021081355919676893,
+            "lower_log_month": -0.08159151494825943,
+            "mean_relative_annual": -0.22351369317934033,
+            "lower_relative_annual": -0.6243502851979342
+          }
+        },
+        "M20-risk-M12-turnover-BTC-reversion-1": {
+          "own": {
+            "mean_log_month": -0.04146555338403216,
+            "lower_log_month": -0.1019757124126147,
+            "mean_relative_annual": -0.39200379609233826,
+            "lower_relative_annual": -0.7058626809095779
+          },
+          "global": {
+            "mean_log_month": -0.011314794987742278,
+            "lower_log_month": -0.07182495401632481,
+            "mean_relative_annual": -0.12696317321142309,
+            "lower_relative_annual": -0.5776409292552078
+          }
+        },
+        "M21-turnover-M13-risk-ETH-reversion-2": {
+          "own": {
+            "mean_log_month": -0.02577223967814944,
+            "lower_log_month": -0.08628239870673199,
+            "mean_relative_annual": -0.2660151391591772,
+            "lower_relative_annual": -0.6449116987357633
+          },
+          "global": {
+            "mean_log_month": -0.016682977663147087,
+            "lower_log_month": -0.07719313669172963,
+            "mean_relative_annual": -0.18142948301302708,
+            "lower_relative_annual": -0.6039907226302752
+          }
+        },
+        "M23-risk-M15-turnover-ETH-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.006868925243311794,
+            "lower_log_month": -0.06737908427189433,
+            "mean_relative_annual": -0.07912143523125888,
+            "lower_relative_annual": -0.5544959812116687
+          },
+          "global": {
+            "mean_log_month": 0.0022203367716905533,
+            "lower_log_month": -0.058289822256891985,
+            "mean_relative_annual": 0.027002167294626664,
+            "lower_relative_annual": -0.503155344973219
+          }
+        }
+      }
+    },
+    "6": {
+      "simultaneous_margin_log_month": 0.049578890177804674,
+      "positive_lower_limits": {
+        "own": 0,
+        "global": 0,
+        "both": 0
+      },
+      "max_abs_replicate_difference": 3.469446951953614e-17,
+      "resampled_month_indices_sha256": "9b32d1a49038323de3f22088d02abc7aeeb10752c95af96dff02c3eb8acd1c3b",
+      "rules": {
+        "GLOBAL-sma-1": {
+          "own": {
+            "mean_log_month": -0.0048335080152970104,
+            "lower_log_month": -0.05441239819310169,
+            "mean_relative_annual": -0.0563520306246384,
+            "lower_relative_annual": -0.47949135306472673
+          },
+          "global": {
+            "mean_log_month": -0.0048335080152970104,
+            "lower_log_month": -0.05441239819310169,
+            "mean_relative_annual": -0.0563520306246384,
+            "lower_relative_annual": -0.47949135306472673
+          }
+        },
+        "SP500-sma-1": {
+          "own": {
+            "mean_log_month": -0.005223438740721009,
+            "lower_log_month": -0.05480232891852568,
+            "mean_relative_annual": -0.06075720435855724,
+            "lower_relative_annual": -0.48192121154391643
+          },
+          "global": {
+            "mean_log_month": -0.0032947278457098974,
+            "lower_log_month": -0.05287361802351457,
+            "mean_relative_annual": -0.03876535679409853,
+            "lower_relative_annual": -0.469790684916534
+          }
+        },
+        "NASDAQ100-sma-1": {
+          "own": {
+            "mean_log_month": -0.00592908829173841,
+            "lower_log_month": -0.055507978469543084,
+            "mean_relative_annual": -0.06867694076968116,
+            "lower_relative_annual": -0.48628967459075245
+          },
+          "global": {
+            "mean_log_month": 0.0026147367672526445,
+            "lower_log_month": -0.04696415341055203,
+            "mean_relative_annual": 0.031874283378308665,
+            "lower_relative_annual": -0.4308264262953102
+          }
+        },
+        "BTC-sma-1": {
+          "own": {
+            "mean_log_month": -0.029689353687540426,
+            "lower_log_month": -0.0792682438653451,
+            "mean_relative_annual": -0.29971805345214364,
+            "lower_relative_annual": -0.613730098193182
+          },
+          "global": {
+            "mean_log_month": 0.00046140470874947003,
+            "lower_log_month": -0.04911748546905521,
+            "mean_relative_annual": 0.005552213224540668,
+            "lower_relative_annual": -0.4453454689520144
+          }
+        },
+        "ETH-sma-1": {
+          "own": {
+            "mean_log_month": -0.01047784457839587,
+            "lower_log_month": -0.06005673475620055,
+            "mean_relative_annual": -0.11815073147221392,
+            "lower_relative_annual": -0.5135790205047591
+          },
+          "global": {
+            "mean_log_month": -0.0013885825633935232,
+            "lower_log_month": -0.0509674727411982,
+            "mean_relative_annual": -0.01652493102317479,
+            "lower_relative_annual": -0.4575230445453575
+          }
+        },
+        "GOLD_ETC-sma-1": {
+          "own": {
+            "mean_log_month": -0.0013145755061561959,
+            "lower_log_month": -0.05089346568396087,
+            "mean_relative_annual": -0.01565113392904031,
+            "lower_relative_annual": -0.45704106508063724
+          },
+          "global": {
+            "mean_log_month": 0.007104512136779203,
+            "lower_log_month": -0.04247437804102547,
+            "mean_relative_annual": 0.0889937945586642,
+            "lower_relative_annual": -0.3993197623242412
+          }
+        },
+        "EURUSD-sma-1": {
+          "own": {
+            "mean_log_month": -0.002176616480197176,
+            "lower_log_month": -0.05175550665800185,
+            "mean_relative_annual": -0.02578123687604555,
+            "lower_relative_annual": -0.46262874857001196
+          },
+          "global": {
+            "mean_log_month": -0.014899161242087233,
+            "lower_log_month": -0.06447805141989191,
+            "mean_relative_annual": -0.16371844548895856,
+            "lower_relative_annual": -0.5387138058659668
+          }
+        },
+        "GLOBAL-sma-2": {
+          "own": {
+            "mean_log_month": -0.003793230736781316,
+            "lower_log_month": -0.05337212091458599,
+            "mean_relative_annual": -0.04449833125559856,
+            "lower_relative_annual": -0.4729529476211792
+          },
+          "global": {
+            "mean_log_month": -0.003793230736781316,
+            "lower_log_month": -0.05337212091458599,
+            "mean_relative_annual": -0.04449833125559856,
+            "lower_relative_annual": -0.4729529476211792
+          }
+        },
+        "SP500-sma-2": {
+          "own": {
+            "mean_log_month": -0.0062961122080360254,
+            "lower_log_month": -0.0558750023858407,
+            "mean_relative_annual": -0.07276973527141241,
+            "lower_relative_annual": -0.48854722719237614
+          },
+          "global": {
+            "mean_log_month": -0.004367401313024914,
+            "lower_log_month": -0.053946291490829586,
+            "mean_relative_annual": -0.05105915443577481,
+            "lower_relative_annual": -0.47657184503538713
+          }
+        },
+        "NASDAQ100-sma-2": {
+          "own": {
+            "mean_log_month": -0.007208102922470608,
+            "lower_log_month": -0.05678699310027528,
+            "mean_relative_annual": -0.08286191539587229,
+            "lower_relative_annual": -0.49411399275717344
+          },
+          "global": {
+            "mean_log_month": 0.0013357221365204518,
+            "lower_log_month": -0.04824316804128422,
+            "mean_relative_annual": 0.016157813800891485,
+            "lower_relative_annual": -0.4394955047862604
+          }
+        },
+        "BTC-sma-2": {
+          "own": {
+            "mean_log_month": -0.03253010095668712,
+            "lower_log_month": -0.0821089911344918,
+            "mean_relative_annual": -0.32318764205393163,
+            "lower_relative_annual": -0.6266757349175747
+          },
+          "global": {
+            "mean_log_month": -0.0023793425603972213,
+            "lower_log_month": -0.051958232738201895,
+            "mean_relative_annual": -0.028148351067222924,
+            "lower_relative_annual": -0.4639344297612793
+          }
+        },
+        "ETH-sma-2": {
+          "own": {
+            "mean_log_month": -0.02857210354827085,
+            "lower_log_month": -0.07815099372607552,
+            "mean_relative_annual": -0.2902661529810869,
+            "lower_relative_annual": -0.6085165057468238
+          },
+          "global": {
+            "mean_log_month": -0.019482841533268503,
+            "lower_log_month": -0.06906173171107317,
+            "mean_relative_annual": -0.20847522466349955,
+            "lower_relative_annual": -0.5634012860761367
+          }
+        },
+        "GOLD_ETC-sma-2": {
+          "own": {
+            "mean_log_month": -0.0034645988242053036,
+            "lower_log_month": -0.053043489002009975,
+            "mean_relative_annual": -0.04072279148107737,
+            "lower_relative_annual": -0.47087039018104904
+          },
+          "global": {
+            "mean_log_month": 0.004954488818730094,
+            "lower_log_month": -0.044624401359074584,
+            "mean_relative_annual": 0.0612567996429815,
+            "lower_relative_annual": -0.41461926612455063
+          }
+        },
+        "EURUSD-sma-2": {
+          "own": {
+            "mean_log_month": -0.004293960660692421,
+            "lower_log_month": -0.0538728508384971,
+            "mean_relative_annual": -0.05022249580471325,
+            "lower_relative_annual": -0.47611035084885395
+          },
+          "global": {
+            "mean_log_month": -0.017016505422582474,
+            "lower_log_month": -0.06659539560038714,
+            "mean_relative_annual": -0.18469912743100037,
+            "lower_relative_annual": -0.5502865816508395
+          }
+        },
+        "GLOBAL-momentum-1": {
+          "own": {
+            "mean_log_month": -0.0013737148913455398,
+            "lower_log_month": -0.05095260506915021,
+            "mean_relative_annual": -0.016349451552297934,
+            "lower_relative_annual": -0.45742625147748117
+          },
+          "global": {
+            "mean_log_month": -0.0013737148913455398,
+            "lower_log_month": -0.05095260506915021,
+            "mean_relative_annual": -0.016349451552297934,
+            "lower_relative_annual": -0.45742625147748117
+          }
+        },
+        "SP500-momentum-1": {
+          "own": {
+            "mean_log_month": -0.004105770112864344,
+            "lower_log_month": -0.05368466029066902,
+            "mean_relative_annual": -0.0480752023293231,
+            "lower_relative_annual": -0.4749259210003077
+          },
+          "global": {
+            "mean_log_month": -0.0021770592178532323,
+            "lower_log_month": -0.051755949395657905,
+            "mean_relative_annual": -0.025786412742276294,
+            "lower_relative_annual": -0.4626316035362874
+          }
+        },
+        "NASDAQ100-momentum-1": {
+          "own": {
+            "mean_log_month": -0.007274746766876151,
+            "lower_log_month": -0.056853636944680826,
+            "mean_relative_annual": -0.08359508148446153,
+            "lower_relative_annual": -0.4945184012878282
+          },
+          "global": {
+            "mean_log_month": 0.001269078292114909,
+            "lower_log_month": -0.048309811885689766,
+            "mean_relative_annual": 0.015345490703377356,
+            "lower_relative_annual": -0.4399435756877865
+          }
+        },
+        "BTC-momentum-1": {
+          "own": {
+            "mean_log_month": -0.021804275764805314,
+            "lower_log_month": -0.07138316594260999,
+            "mean_relative_annual": -0.23022060807472267,
+            "lower_relative_annual": -0.5753958650545207
+          },
+          "global": {
+            "mean_log_month": 0.008346482631484587,
+            "lower_log_month": -0.041232407546320085,
+            "mean_relative_annual": 0.1053453184976631,
+            "lower_relative_annual": -0.3903003929438865
+          }
+        },
+        "ETH-momentum-1": {
+          "own": {
+            "mean_log_month": -0.029826904393394416,
+            "lower_log_month": -0.07940579457119909,
+            "mean_relative_annual": -0.3008729913273377,
+            "lower_relative_annual": -0.6143671526565212
+          },
+          "global": {
+            "mean_log_month": -0.020737642378392075,
+            "lower_log_month": -0.07031653255619674,
+            "mean_relative_annual": -0.22030441299136452,
+            "lower_relative_annual": -0.5699261714260784
+          }
+        },
+        "GOLD_ETC-momentum-1": {
+          "own": {
+            "mean_log_month": -0.0009628731563414422,
+            "lower_log_month": -0.05054176333414612,
+            "mean_relative_annual": -0.011487981254263806,
+            "lower_relative_annual": -0.4547447034754008
+          },
+          "global": {
+            "mean_log_month": 0.007456214486593956,
+            "lower_log_month": -0.04212267569121072,
+            "mean_relative_annual": 0.09359952692134577,
+            "lower_relative_annual": -0.3967792773149509
+          }
+        },
+        "EURUSD-momentum-1": {
+          "own": {
+            "mean_log_month": -0.0033184378901268763,
+            "lower_log_month": -0.05289732806793155,
+            "mean_relative_annual": -0.03903880888391326,
+            "lower_relative_annual": -0.4699415188947656
+          },
+          "global": {
+            "mean_log_month": -0.016040982652016936,
+            "lower_log_month": -0.06561987282982161,
+            "mean_relative_annual": -0.17509891089103072,
+            "lower_relative_annual": -0.5449911792511365
+          }
+        },
+        "GLOBAL-momentum-2": {
+          "own": {
+            "mean_log_month": -0.0032977938205784297,
+            "lower_log_month": -0.052876683998383106,
+            "mean_relative_annual": -0.03880072159863491,
+            "lower_relative_annual": -0.4698101918589063
+          },
+          "global": {
+            "mean_log_month": -0.0032977938205784297,
+            "lower_log_month": -0.052876683998383106,
+            "mean_relative_annual": -0.03880072159863491,
+            "lower_relative_annual": -0.4698101918589063
+          }
+        },
+        "SP500-momentum-2": {
+          "own": {
+            "mean_log_month": -0.003367530873998885,
+            "lower_log_month": -0.05294642105180356,
+            "mean_relative_annual": -0.03960475958937708,
+            "lower_relative_annual": -0.4702536927620268
+          },
+          "global": {
+            "mean_log_month": -0.0014388199789877722,
+            "lower_log_month": -0.05101771015679245,
+            "mean_relative_annual": -0.017117639297634078,
+            "lower_relative_annual": -0.45784997767294144
+          }
+        },
+        "NASDAQ100-momentum-2": {
+          "own": {
+            "mean_log_month": -0.006750348957820595,
+            "lower_log_month": -0.05632923913562527,
+            "mean_relative_annual": -0.07781017022771534,
+            "lower_relative_annual": -0.4913274906637289
+          },
+          "global": {
+            "mean_log_month": 0.0017934761011704607,
+            "lower_log_month": -0.04778541407663421,
+            "mean_relative_annual": 0.021754975681012607,
+            "lower_relative_annual": -0.43640815521157944
+          }
+        },
+        "BTC-momentum-2": {
+          "own": {
+            "mean_log_month": -0.011533328345605477,
+            "lower_log_month": -0.06111221852341015,
+            "mean_relative_annual": -0.12924962593550623,
+            "lower_relative_annual": -0.5197010816197635
+          },
+          "global": {
+            "mean_log_month": 0.01861743005068441,
+            "lower_log_month": -0.030961460127120265,
+            "mean_relative_annual": 0.25033205571409367,
+            "lower_relative_annual": -0.3103268722441717
+          }
+        },
+        "ETH-momentum-2": {
+          "own": {
+            "mean_log_month": -0.034984749025382005,
+            "lower_log_month": -0.08456363920318669,
+            "mean_relative_annual": -0.34283292192848314,
+            "lower_relative_annual": -0.6375119136389005
+          },
+          "global": {
+            "mean_log_month": -0.02589548701037966,
+            "lower_log_month": -0.07547437718818434,
+            "mean_relative_annual": -0.26709987692718795,
+            "lower_relative_annual": -0.5957381737897003
+          }
+        },
+        "GOLD_ETC-momentum-2": {
+          "own": {
+            "mean_log_month": -0.0007673128162260578,
+            "lower_log_month": -0.05034620299403073,
+            "mean_relative_annual": -0.009165492240537303,
+            "lower_relative_annual": -0.45346363717388904
+          },
+          "global": {
+            "mean_log_month": 0.00765177482670934,
+            "lower_log_month": -0.041927115351095334,
+            "mean_relative_annual": 0.0961689169120856,
+            "lower_relative_annual": -0.39536202241595053
+          }
+        },
+        "EURUSD-momentum-2": {
+          "own": {
+            "mean_log_month": -0.002355405562780701,
+            "lower_log_month": -0.051934295740585376,
+            "mean_relative_annual": -0.027869152442832404,
+            "lower_relative_annual": -0.4637804260406928
+          },
+          "global": {
+            "mean_log_month": -0.01507795032467076,
+            "lower_log_month": -0.06465684050247543,
+            "mean_relative_annual": -0.16551073829009624,
+            "lower_relative_annual": -0.53970242019155
+          }
+        },
+        "GLOBAL-breakout-1": {
+          "own": {
+            "mean_log_month": -0.010426268124610859,
+            "lower_log_month": -0.06000515830241553,
+            "mean_relative_annual": -0.11760477064077748,
+            "lower_relative_annual": -0.5132778728915885
+          },
+          "global": {
+            "mean_log_month": -0.010426268124610859,
+            "lower_log_month": -0.06000515830241553,
+            "mean_relative_annual": -0.11760477064077748,
+            "lower_relative_annual": -0.5132778728915885
+          }
+        },
+        "SP500-breakout-1": {
+          "own": {
+            "mean_log_month": -0.010240512503626523,
+            "lower_log_month": -0.0598194026814312,
+            "mean_relative_annual": -0.11563565832863078,
+            "lower_relative_annual": -0.5121917263427462
+          },
+          "global": {
+            "mean_log_month": -0.00831180160861541,
+            "lower_log_month": -0.05789069178642008,
+            "mean_relative_annual": -0.094928759235306,
+            "lower_relative_annual": -0.5007699669800613
+          }
+        },
+        "NASDAQ100-breakout-1": {
+          "own": {
+            "mean_log_month": -0.012080343679658469,
+            "lower_log_month": -0.06165923385746314,
+            "mean_relative_annual": -0.134946672927648,
+            "lower_relative_annual": -0.5228435270206361
+          },
+          "global": {
+            "mean_log_month": -0.003536518620667411,
+            "lower_log_month": -0.05311540879847208,
+            "mean_relative_annual": -0.04155032659182135,
+            "lower_relative_annual": -0.47132685190699314
+          }
+        },
+        "BTC-breakout-1": {
+          "own": {
+            "mean_log_month": -0.02673814158113377,
+            "lower_log_month": -0.07631703175893845,
+            "mean_relative_annual": -0.27447351319156504,
+            "lower_relative_annual": -0.5998054123781585
+          },
+          "global": {
+            "mean_log_month": 0.0034126168151561325,
+            "lower_log_month": -0.046166273362648544,
+            "mean_relative_annual": 0.04180147461989514,
+            "lower_relative_annual": -0.42535066727423554
+          }
+        },
+        "ETH-breakout-1": {
+          "own": {
+            "mean_log_month": -0.006228815495043774,
+            "lower_log_month": -0.05580770567284845,
+            "mean_relative_annual": -0.07202063825348282,
+            "lower_relative_annual": -0.4881340312889463
+          },
+          "global": {
+            "mean_log_month": 0.0028604465199585736,
+            "lower_log_month": -0.0467184436578461,
+            "mean_relative_annual": 0.03492127211983942,
+            "lower_relative_annual": -0.4291457317582033
+          }
+        },
+        "GOLD_ETC-breakout-1": {
+          "own": {
+            "mean_log_month": -0.011285370477530147,
+            "lower_log_month": -0.06086426065533482,
+            "mean_relative_annual": -0.12665485460957845,
+            "lower_relative_annual": -0.5182698265799639
+          },
+          "global": {
+            "mean_log_month": -0.0028662828345947513,
+            "lower_log_month": -0.052445173012399426,
+            "mean_relative_annual": -0.0338105964054182,
+            "lower_relative_annual": -0.4670576788491256
+          }
+        },
+        "EURUSD-breakout-1": {
+          "own": {
+            "mean_log_month": -0.0022712833925988595,
+            "lower_log_month": -0.051850173570403536,
+            "mean_relative_annual": -0.026887323885747313,
+            "lower_relative_annual": -0.4632388572879841
+          },
+          "global": {
+            "mean_log_month": -0.014993828154488924,
+            "lower_log_month": -0.0645727183322936,
+            "mean_relative_annual": -0.16466792439340072,
+            "lower_relative_annual": -0.5392375308098905
+          }
+        },
+        "GLOBAL-breakout-2": {
+          "own": {
+            "mean_log_month": -0.010517061494618719,
+            "lower_log_month": -0.06009595167242339,
+            "mean_relative_annual": -0.11856563474381603,
+            "lower_relative_annual": -0.5138078778196894
+          },
+          "global": {
+            "mean_log_month": -0.010517061494618719,
+            "lower_log_month": -0.06009595167242339,
+            "mean_relative_annual": -0.11856563474381603,
+            "lower_relative_annual": -0.5138078778196894
+          }
+        },
+        "SP500-breakout-2": {
+          "own": {
+            "mean_log_month": -0.00963958943529408,
+            "lower_log_month": -0.05921847961309876,
+            "mean_relative_annual": -0.10923539044656842,
+            "lower_relative_annual": -0.5086613899424881
+          },
+          "global": {
+            "mean_log_month": -0.007710878540282969,
+            "lower_log_month": -0.05728976871808764,
+            "mean_relative_annual": -0.0883786326412182,
+            "lower_relative_annual": -0.4971569697168974
+          }
+        },
+        "NASDAQ100-breakout-2": {
+          "own": {
+            "mean_log_month": -0.015239521468815171,
+            "lower_log_month": -0.06481841164661985,
+            "mean_relative_annual": -0.16712712343404873,
+            "lower_relative_annual": -0.5405940052651257
+          },
+          "global": {
+            "mean_log_month": -0.006695696409824112,
+            "lower_log_month": -0.05627458658762879,
+            "mean_relative_annual": -0.07720517157389042,
+            "lower_relative_annual": -0.4909937782615197
+          }
+        },
+        "BTC-breakout-2": {
+          "own": {
+            "mean_log_month": -0.04374887953387326,
+            "lower_log_month": -0.09332776971167794,
+            "mean_relative_annual": -0.4084366817667384,
+            "lower_relative_annual": -0.6736984210817982
+          },
+          "global": {
+            "mean_log_month": -0.013598121137583363,
+            "lower_log_month": -0.06317701131538804,
+            "mean_relative_annual": -0.15055956126771528,
+            "lower_relative_annual": -0.5314554709323251
+          }
+        },
+        "ETH-breakout-2": {
+          "own": {
+            "mean_log_month": -0.008454328111871722,
+            "lower_log_month": -0.0580332182896764,
+            "mean_relative_annual": -0.09647539590771727,
+            "lower_relative_annual": -0.5016230793564809
+          },
+          "global": {
+            "mean_log_month": 0.0006349339031306319,
+            "lower_log_month": -0.048943956274674044,
+            "mean_relative_annual": 0.007648306853381423,
+            "lower_relative_annual": -0.44418928052793527
+          }
+        },
+        "GOLD_ETC-breakout-2": {
+          "own": {
+            "mean_log_month": -0.00025908849962919277,
+            "lower_log_month": -0.049837978677433864,
+            "mean_relative_annual": -0.0031042338672504135,
+            "lower_relative_annual": -0.4501202956980492
+          },
+          "global": {
+            "mean_log_month": 0.008159999143306203,
+            "lower_log_month": -0.04141889103449847,
+            "mean_relative_annual": 0.10287454027717648,
+            "lower_relative_annual": -0.3916632543817954
+          }
+        },
+        "EURUSD-breakout-2": {
+          "own": {
+            "mean_log_month": -0.0014710147121415938,
+            "lower_log_month": -0.05104990488994627,
+            "mean_relative_annual": -0.01749728958036765,
+            "lower_relative_annual": -0.45805938972212445
+          },
+          "global": {
+            "mean_log_month": -0.014193559474031654,
+            "lower_log_month": -0.06377244965183633,
+            "mean_relative_annual": -0.1566074016616949,
+            "lower_relative_annual": -0.5347914111584612
+          }
+        },
+        "GLOBAL-reversion-1": {
+          "own": {
+            "mean_log_month": -0.010682245674492327,
+            "lower_log_month": -0.060261135852297004,
+            "mean_relative_annual": -0.12031109239320642,
+            "lower_relative_annual": -0.5147706582514308
+          },
+          "global": {
+            "mean_log_month": -0.010682245674492327,
+            "lower_log_month": -0.060261135852297004,
+            "mean_relative_annual": -0.12031109239320642,
+            "lower_relative_annual": -0.5147706582514308
+          }
+        },
+        "SP500-reversion-1": {
+          "own": {
+            "mean_log_month": -0.013150425642376035,
+            "lower_log_month": -0.06272931582018071,
+            "mean_relative_annual": -0.14598379307398035,
+            "lower_relative_annual": -0.5289315139181571
+          },
+          "global": {
+            "mean_log_month": -0.01122171474736492,
+            "lower_log_month": -0.060800604925169595,
+            "mean_relative_annual": -0.12598747867322121,
+            "lower_relative_annual": -0.5179017073693006
+          }
+        },
+        "NASDAQ100-reversion-1": {
+          "own": {
+            "mean_log_month": -0.019325095480815978,
+            "lower_log_month": -0.06890398565862066,
+            "mean_relative_annual": -0.2069754867401748,
+            "lower_relative_annual": -0.562574042673341
+          },
+          "global": {
+            "mean_log_month": -0.010781270421824923,
+            "lower_log_month": -0.0603601605996296,
+            "mean_relative_annual": -0.12135580321860595,
+            "lower_relative_annual": -0.5153469123586983
+          }
+        },
+        "BTC-reversion-1": {
+          "own": {
+            "mean_log_month": -0.04804452599972742,
+            "lower_log_month": -0.09762341617753209,
+            "mean_relative_annual": -0.4381578340269771,
+            "lower_relative_annual": -0.6900923701500872
+          },
+          "global": {
+            "mean_log_month": -0.017893767603437517,
+            "lower_log_month": -0.06747265778124219,
+            "mean_relative_annual": -0.19323690084814407,
+            "lower_relative_annual": -0.55499594895032
+          }
+        },
+        "ETH-reversion-1": {
+          "own": {
+            "mean_log_month": -0.03054516943628454,
+            "lower_log_month": -0.08012405961408922,
+            "mean_relative_annual": -0.3068729985001858,
+            "lower_relative_annual": -0.6176767084617527
+          },
+          "global": {
+            "mean_log_month": -0.021455907421282186,
+            "lower_log_month": -0.07103479759908686,
+            "mean_relative_annual": -0.22699587113367195,
+            "lower_relative_annual": -0.573617126037025
+          }
+        },
+        "GOLD_ETC-reversion-1": {
+          "own": {
+            "mean_log_month": -0.016771940491346934,
+            "lower_log_month": -0.06635083066915161,
+            "mean_relative_annual": -0.18230288490752775,
+            "lower_relative_annual": -0.5489648335052392
+          },
+          "global": {
+            "mean_log_month": -0.008352852848411533,
+            "lower_log_month": -0.057931743026216204,
+            "mean_relative_annual": -0.09537450099522722,
+            "lower_relative_annual": -0.5010158345576631
+          }
+        },
+        "EURUSD-reversion-1": {
+          "own": {
+            "mean_log_month": -0.002374004692011877,
+            "lower_log_month": -0.05195289486981655,
+            "mean_relative_annual": -0.02808609767913686,
+            "lower_relative_annual": -0.4639000912920075
+          },
+          "global": {
+            "mean_log_month": -0.015096549453901938,
+            "lower_log_month": -0.0646754396317066,
+            "mean_relative_annual": -0.16569696679064236,
+            "lower_relative_annual": -0.5398051423379286
+          }
+        },
+        "GLOBAL-reversion-2": {
+          "own": {
+            "mean_log_month": -0.008336395285688669,
+            "lower_log_month": -0.057915285463493345,
+            "mean_relative_annual": -0.09519582818200688,
+            "lower_relative_annual": -0.5009172800677775
+          },
+          "global": {
+            "mean_log_month": -0.008336395285688669,
+            "lower_log_month": -0.057915285463493345,
+            "mean_relative_annual": -0.09519582818200688,
+            "lower_relative_annual": -0.5009172800677775
+          }
+        },
+        "SP500-reversion-2": {
+          "own": {
+            "mean_log_month": -0.010597180918692243,
+            "lower_log_month": -0.06017607109649692,
+            "mean_relative_annual": -0.11941266766026815,
+            "lower_relative_annual": -0.5142750943787882
+          },
+          "global": {
+            "mean_log_month": -0.008668470023681131,
+            "lower_log_month": -0.058247360201485805,
+            "mean_relative_annual": -0.09879420513931458,
+            "lower_relative_annual": -0.5029021159197012
+          }
+        },
+        "NASDAQ100-reversion-2": {
+          "own": {
+            "mean_log_month": -0.015436000951187447,
+            "lower_log_month": -0.06501489112899211,
+            "mean_relative_annual": -0.16908851946101003,
+            "lower_relative_annual": -0.5416758955729845
+          },
+          "global": {
+            "mean_log_month": -0.006892175892196388,
+            "lower_log_month": -0.05647106607000106,
+            "mean_relative_annual": -0.0793783316816348,
+            "lower_relative_annual": -0.49219247593688736
+          }
+        },
+        "BTC-reversion-2": {
+          "own": {
+            "mean_log_month": -0.032505567263906424,
+            "lower_log_month": -0.0820844574417111,
+            "mean_relative_annual": -0.3229883562425495,
+            "lower_relative_annual": -0.6265658104633265
+          },
+          "global": {
+            "mean_log_month": -0.002354808867616529,
+            "lower_log_month": -0.0519336990454212,
+            "mean_relative_annual": -0.02786219162860337,
+            "lower_relative_annual": -0.46377658651142606
+          }
+        },
+        "ETH-reversion-2": {
+          "own": {
+            "mean_log_month": -0.01130554545181472,
+            "lower_log_month": -0.06088443562961939,
+            "mean_relative_annual": -0.12686626560747485,
+            "lower_relative_annual": -0.5183864391897861
+          },
+          "global": {
+            "mean_log_month": -0.002216283436812373,
+            "lower_log_month": -0.051795173614617045,
+            "mean_relative_annual": -0.02624485804557332,
+            "lower_relative_annual": -0.46288447828646667
+          }
+        },
+        "GOLD_ETC-reversion-2": {
+          "own": {
+            "mean_log_month": -0.021733795478907626,
+            "lower_log_month": -0.0713126856567123,
+            "mean_relative_annual": -0.2295692814199625,
+            "lower_relative_annual": -0.5750365984987875
+          },
+          "global": {
+            "mean_log_month": -0.01331470783597223,
+            "lower_log_month": -0.0628935980137769,
+            "mean_relative_annual": -0.1476657305251043,
+            "lower_relative_annual": -0.5298592571182974
+          }
+        },
+        "EURUSD-reversion-2": {
+          "own": {
+            "mean_log_month": -0.002885285919577789,
+            "lower_log_month": -0.052464176097382464,
+            "mean_relative_annual": -0.03403089823813147,
+            "lower_relative_annual": -0.467179195572082
+          },
+          "global": {
+            "mean_log_month": -0.01560783068146785,
+            "lower_log_month": -0.06518672085927252,
+            "mean_relative_annual": -0.1708000578425867,
+            "lower_relative_annual": -0.5426199664088089
+          }
+        },
+        "GLOBAL-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.00562020580256753,
+            "lower_log_month": -0.055199095980372204,
+            "mean_relative_annual": -0.06521850260622954,
+            "lower_relative_annual": -0.4843820278544816
+          },
+          "global": {
+            "mean_log_month": -0.00562020580256753,
+            "lower_log_month": -0.055199095980372204,
+            "mean_relative_annual": -0.06521850260622954,
+            "lower_relative_annual": -0.4843820278544816
+          }
+        },
+        "SP500-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.00651020820072597,
+            "lower_log_month": -0.05608909837853064,
+            "mean_relative_annual": -0.07514887318716713,
+            "lower_relative_annual": -0.4898595405736274
+          },
+          "global": {
+            "mean_log_month": -0.004581497305714857,
+            "lower_log_month": -0.054160387483519534,
+            "mean_relative_annual": -0.05349399854232588,
+            "lower_relative_annual": -0.4779148855044279
+          }
+        },
+        "NASDAQ100-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.010404650791172613,
+            "lower_log_month": -0.05998354096897729,
+            "mean_relative_annual": -0.11737584056614621,
+            "lower_relative_annual": -0.5131515968996336
+          },
+          "global": {
+            "mean_log_month": -0.0018608257321815573,
+            "lower_log_month": -0.05143971590998623,
+            "mean_relative_annual": -0.022082441767441396,
+            "lower_relative_annual": -0.4605885228717097
+          }
+        },
+        "BTC-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.04148880525171142,
+            "lower_log_month": -0.0910676954295161,
+            "mean_relative_annual": -0.3921734169946141,
+            "lower_relative_annual": -0.6647277347495932
+          },
+          "global": {
+            "mean_log_month": -0.011338046855421528,
+            "lower_log_month": -0.060916937033226204,
+            "mean_relative_annual": -0.12720673607140176,
+            "lower_relative_annual": -0.5185742399653416
+          }
+        },
+        "ETH-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.022891236402666645,
+            "lower_log_month": -0.07247012658047132,
+            "mean_relative_annual": -0.24019604796857608,
+            "lower_relative_annual": -0.5808982376449803
+          },
+          "global": {
+            "mean_log_month": -0.013801974387664291,
+            "lower_log_month": -0.06338086456546896,
+            "mean_relative_annual": -0.15263495610710012,
+            "lower_relative_annual": -0.5326002420702525
+          }
+        },
+        "GOLD_ETC-vol_budget-1": {
+          "own": {
+            "mean_log_month": -0.005101651332442733,
+            "lower_log_month": -0.054680541510247406,
+            "mean_relative_annual": -0.05938354548702388,
+            "lower_relative_annual": -0.4811635123342782
+          },
+          "global": {
+            "mean_log_month": 0.003317436310492664,
+            "lower_log_month": -0.04626145386731201,
+            "mean_relative_annual": 0.04061224361745898,
+            "lower_relative_annual": -0.42600663755135204
+          }
+        },
+        "EURUSD-vol_budget-1": {
+          "own": {
+            "mean_log_month": 4.2944695714892896e-05,
+            "lower_log_month": -0.04953594548208978,
+            "mean_relative_annual": 0.0005154691571675159,
+            "lower_relative_annual": -0.4481236965586536
+          },
+          "global": {
+            "mean_log_month": -0.012679600066175167,
+            "lower_log_month": -0.06225849024397984,
+            "mean_relative_annual": -0.1411450245773586,
+            "lower_relative_annual": -0.526262488047549
+          }
+        },
+        "GLOBAL-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.0032730593392782796,
+            "lower_log_month": -0.052851949517082955,
+            "mean_relative_annual": -0.03851538206744992,
+            "lower_relative_annual": -0.46965280086341404
+          },
+          "global": {
+            "mean_log_month": -0.0032730593392782796,
+            "lower_log_month": -0.052851949517082955,
+            "mean_relative_annual": -0.03851538206744992,
+            "lower_relative_annual": -0.46965280086341404
+          }
+        },
+        "SP500-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.003248115649133474,
+            "lower_log_month": -0.052827005826938146,
+            "mean_relative_annual": -0.03822754329836812,
+            "lower_relative_annual": -0.46949403130835476
+          },
+          "global": {
+            "mean_log_month": -0.0013194047541223626,
+            "lower_log_month": -0.05089829493192704,
+            "mean_relative_annual": -0.01570817625330884,
+            "lower_relative_annual": -0.45707252916892716
+          }
+        },
+        "NASDAQ100-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.007719338072071102,
+            "lower_log_month": -0.05729822824987578,
+            "mean_relative_annual": -0.08847117062340167,
+            "lower_relative_annual": -0.4972080129252331
+          },
+          "global": {
+            "mean_log_month": 0.0008244869869199543,
+            "lower_log_month": -0.04875440319088472,
+            "mean_relative_annual": 0.009942949731084812,
+            "lower_relative_annual": -0.4429235739315827
+          }
+        },
+        "BTC-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.03182001873469345,
+            "lower_log_month": -0.08139890891249812,
+            "mean_relative_annual": -0.31739589231025617,
+            "lower_relative_annual": -0.6234810522389653
+          },
+          "global": {
+            "mean_log_month": -0.0016692603384035464,
+            "lower_log_month": -0.05124815051620822,
+            "mean_relative_annual": -0.019831833981632678,
+            "lower_relative_annual": -0.45934710567865544
+          }
+        },
+        "ETH-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.02192482586406927,
+            "lower_log_month": -0.07150371604187394,
+            "mean_relative_annual": -0.23133336680691255,
+            "lower_relative_annual": -0.5760096538410753
+          },
+          "global": {
+            "mean_log_month": -0.012835563849066915,
+            "lower_log_month": -0.06241445402687159,
+            "mean_relative_annual": -0.142750924586228,
+            "lower_relative_annual": -0.5271482896047581
+          }
+        },
+        "GOLD_ETC-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.0011487205661301573,
+            "lower_log_month": -0.05072761074393483,
+            "mean_relative_annual": -0.013690073601354179,
+            "lower_relative_annual": -0.45595935994180453
+          },
+          "global": {
+            "mean_log_month": 0.007270367076805238,
+            "lower_log_month": -0.04230852310099944,
+            "mean_relative_annual": 0.09116333282016445,
+            "lower_relative_annual": -0.3981230624301957
+          }
+        },
+        "EURUSD-vol_budget-2": {
+          "own": {
+            "mean_log_month": 0.0,
+            "lower_log_month": -0.049578890177804674,
+            "mean_relative_annual": 0.0,
+            "lower_relative_annual": -0.4484080252089994
+          },
+          "global": {
+            "mean_log_month": -0.01272254476189006,
+            "lower_log_month": -0.062301434939694735,
+            "mean_relative_annual": -0.14158750974021492,
+            "lower_relative_annual": -0.5265065593123446
+          }
+        },
+        "GLOBAL-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.004904401614899684,
+            "lower_log_month": -0.05448329179270436,
+            "mean_relative_annual": -0.05715447246398097,
+            "lower_relative_annual": -0.47993397354354456
+          },
+          "global": {
+            "mean_log_month": -0.004904401614899684,
+            "lower_log_month": -0.05448329179270436,
+            "mean_relative_annual": -0.05715447246398097,
+            "lower_relative_annual": -0.47993397354354456
+          }
+        },
+        "SP500-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.004662401236687318,
+            "lower_log_month": -0.05424129141449199,
+            "mean_relative_annual": -0.05441246529924139,
+            "lower_relative_annual": -0.4784215043966548
+          },
+          "global": {
+            "mean_log_month": -0.002733690341676207,
+            "lower_log_month": -0.05231258051948088,
+            "mean_relative_annual": -0.03227205919925147,
+            "lower_relative_annual": -0.4662090340732866
+          }
+        },
+        "NASDAQ100-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.010611709491790947,
+            "lower_log_month": -0.06019059966959562,
+            "mean_relative_annual": -0.11956617840725894,
+            "lower_relative_annual": -0.5143597696748725
+          },
+          "global": {
+            "mean_log_month": -0.0020678844327998917,
+            "lower_log_month": -0.051646774610604566,
+            "mean_relative_annual": -0.024509261620932917,
+            "lower_relative_annual": -0.4619271372271591
+          }
+        },
+        "BTC-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.028329696369149934,
+            "lower_log_month": -0.07790858654695461,
+            "mean_relative_annual": -0.28819861236145583,
+            "lower_relative_annual": -0.6073760669334809
+          },
+          "global": {
+            "mean_log_month": 0.001821062027139971,
+            "lower_log_month": -0.047757828150664705,
+            "mean_relative_annual": 0.022093264355378773,
+            "lower_relative_annual": -0.4362215578936365
+          }
+        },
+        "ETH-ema_cross-1": {
+          "own": {
+            "mean_log_month": 0.003134074094791449,
+            "lower_log_month": -0.04644481608301323,
+            "mean_relative_annual": 0.03832505324590914,
+            "lower_relative_annual": -0.42726823340511816
+          },
+          "global": {
+            "mean_log_month": 0.0122233361097938,
+            "lower_log_month": -0.037355554068010874,
+            "mean_relative_annual": 0.15798338764422354,
+            "lower_relative_annual": -0.36126565643415004
+          }
+        },
+        "GOLD_ETC-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.0022199272188386837,
+            "lower_log_month": -0.05179881739664336,
+            "mean_relative_annual": -0.02628743493253254,
+            "lower_relative_annual": -0.462907963355625
+          },
+          "global": {
+            "mean_log_month": 0.006199160424096713,
+            "lower_log_month": -0.04337972975370796,
+            "mean_relative_annual": 0.07722676135620388,
+            "lower_relative_annual": -0.4058103634058176
+          }
+        },
+        "EURUSD-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.0016851257367279967,
+            "lower_log_month": -0.05126401591453267,
+            "mean_relative_annual": -0.020018425319539603,
+            "lower_relative_annual": -0.45945002796321044
+          },
+          "global": {
+            "mean_log_month": -0.014407670498618056,
+            "lower_log_month": -0.06398656067642274,
+            "mean_relative_annual": -0.15877157606984044,
+            "lower_relative_annual": -0.5359851523940423
+          }
+        },
+        "GLOBAL-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.007904915289013107,
+            "lower_log_month": -0.05748380546681778,
+            "mean_relative_annual": -0.0904988198722317,
+            "lower_relative_annual": -0.4983264479785787
+          },
+          "global": {
+            "mean_log_month": -0.007904915289013107,
+            "lower_log_month": -0.05748380546681778,
+            "mean_relative_annual": -0.0904988198722317,
+            "lower_relative_annual": -0.4983264479785787
+          }
+        },
+        "SP500-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.0037136040004413663,
+            "lower_log_month": -0.05329249417824604,
+            "mean_relative_annual": -0.0435848931671406,
+            "lower_relative_annual": -0.47244910250211725
+          },
+          "global": {
+            "mean_log_month": -0.001784893105430254,
+            "lower_log_month": -0.05136378328323493,
+            "mean_relative_annual": -0.021190965488995017,
+            "lower_relative_annual": -0.46009679171080214
+          }
+        },
+        "NASDAQ100-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.005723297150287892,
+            "lower_log_month": -0.05530218732809257,
+            "mean_relative_annual": -0.06637420221574139,
+            "lower_relative_annual": -0.4850195024843575
+          },
+          "global": {
+            "mean_log_month": 0.0028205279087031637,
+            "lower_log_month": -0.04675836226910151,
+            "mean_relative_annual": 0.03442563939983566,
+            "lower_relative_annual": -0.4294191187890012
+          }
+        },
+        "BTC-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.01959540113020123,
+            "lower_log_month": -0.0691742913080059,
+            "mean_relative_annual": -0.20954362746322264,
+            "lower_relative_annual": -0.5639906084863081
+          },
+          "global": {
+            "mean_log_month": 0.01055535726608867,
+            "lower_log_month": -0.03902353291171601,
+            "mean_relative_annual": 0.13503590772274732,
+            "lower_relative_annual": -0.37392330220051395
+          }
+        },
+        "ETH-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.01529308463561787,
+            "lower_log_month": -0.06487197481342255,
+            "mean_relative_annual": -0.16766228713100517,
+            "lower_relative_annual": -0.5408891972655664
+          },
+          "global": {
+            "mean_log_month": -0.006203822620615526,
+            "lower_log_month": -0.0557827127984202,
+            "mean_relative_annual": -0.07174228205411845,
+            "lower_relative_annual": -0.48798049224324364
+          }
+        },
+        "GOLD_ETC-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.0013173607055891364,
+            "lower_log_month": -0.050896250883393813,
+            "mean_relative_annual": -0.01568403267410301,
+            "lower_relative_annual": -0.4570592117643945
+          },
+          "global": {
+            "mean_log_month": 0.0071017269373462606,
+            "lower_log_month": -0.042477163240458415,
+            "mean_relative_annual": 0.08895739838810217,
+            "lower_relative_annual": -0.3993398381598364
+          }
+        },
+        "EURUSD-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.0017295832382594049,
+            "lower_log_month": -0.05130847341606408,
+            "mean_relative_annual": -0.020541096275559417,
+            "lower_relative_annual": -0.45973832906800727
+          },
+          "global": {
+            "mean_log_month": -0.014452128000149465,
+            "lower_log_month": -0.06403101817795415,
+            "mean_relative_annual": -0.15922024334678386,
+            "lower_relative_annual": -0.5362326336633556
+          }
+        },
+        "GLOBAL-drawdown-1": {
+          "own": {
+            "mean_log_month": -0.003937579510332388,
+            "lower_log_month": -0.053516469688137065,
+            "mean_relative_annual": -0.046152004535967905,
+            "lower_relative_annual": -0.4738651005315572
+          },
+          "global": {
+            "mean_log_month": -0.003937579510332388,
+            "lower_log_month": -0.053516469688137065,
+            "mean_relative_annual": -0.046152004535967905,
+            "lower_relative_annual": -0.4738651005315572
+          }
+        },
+        "SP500-drawdown-1": {
+          "own": {
+            "mean_log_month": -0.004215119399834401,
+            "lower_log_month": -0.05379400957763907,
+            "mean_relative_annual": -0.04932349072802456,
+            "lower_relative_annual": -0.4756144668632561
+          },
+          "global": {
+            "mean_log_month": -0.002286408504823289,
+            "lower_log_month": -0.051865298682627965,
+            "mean_relative_annual": -0.027063929119417532,
+            "lower_relative_annual": -0.46333627131758265
+          }
+        },
+        "NASDAQ100-drawdown-1": {
+          "own": {
+            "mean_log_month": -0.009182487248926759,
+            "lower_log_month": -0.05876137742673143,
+            "mean_relative_annual": -0.10433591997226707,
+            "lower_relative_annual": -0.505958881348138
+          },
+          "global": {
+            "mean_log_month": -0.0006386621899356996,
+            "lower_log_month": -0.05021755236774037,
+            "mean_relative_annual": -0.007634653124433545,
+            "lower_relative_annual": -0.45261923860275
+          }
+        },
+        "BTC-drawdown-1": {
+          "own": {
+            "mean_log_month": -0.03868721424326879,
+            "lower_log_month": -0.08826610442107347,
+            "mean_relative_annual": -0.3713914612285354,
+            "lower_relative_annual": -0.6532645747285626
+          },
+          "global": {
+            "mean_log_month": -0.00853645584697891,
+            "lower_log_month": -0.05811534602478358,
+            "mean_relative_annual": -0.09736541041859656,
+            "lower_relative_annual": -0.5021140042181294
+          }
+        },
+        "ETH-drawdown-1": {
+          "own": {
+            "mean_log_month": -0.023818919008870124,
+            "lower_log_month": -0.0733978091866748,
+            "mean_relative_annual": -0.24860742549660916,
+            "lower_relative_annual": -0.5855378859863806
+          },
+          "global": {
+            "mean_log_month": -0.014729656993867773,
+            "lower_log_month": -0.06430854717167245,
+            "mean_relative_annual": -0.1620156750006848,
+            "lower_relative_annual": -0.5377745713297242
+          }
+        },
+        "GOLD_ETC-drawdown-1": {
+          "own": {
+            "mean_log_month": 0.0,
+            "lower_log_month": -0.049578890177804674,
+            "mean_relative_annual": 0.0,
+            "lower_relative_annual": -0.4484080252089994
+          },
+          "global": {
+            "mean_log_month": 0.008419087642935398,
+            "lower_log_month": -0.041159802534869276,
+            "mean_relative_annual": 0.10630878146423431,
+            "lower_relative_annual": -0.3897689545035175
+          }
+        },
+        "EURUSD-drawdown-1": {
+          "own": {
+            "mean_log_month": 0.0,
+            "lower_log_month": -0.049578890177804674,
+            "mean_relative_annual": 0.0,
+            "lower_relative_annual": -0.4484080252089994
+          },
+          "global": {
+            "mean_log_month": -0.01272254476189006,
+            "lower_log_month": -0.062301434939694735,
+            "mean_relative_annual": -0.14158750974021492,
+            "lower_relative_annual": -0.5265065593123446
+          }
+        },
+        "GLOBAL-consensus-1": {
+          "own": {
+            "mean_log_month": -0.00323651111582491,
+            "lower_log_month": -0.052815401293629584,
+            "mean_relative_annual": -0.038093602926582884,
+            "lower_relative_annual": -0.46942015087417754
+          },
+          "global": {
+            "mean_log_month": -0.00323651111582491,
+            "lower_log_month": -0.052815401293629584,
+            "mean_relative_annual": -0.038093602926582884,
+            "lower_relative_annual": -0.46942015087417754
+          }
+        },
+        "SP500-consensus-1": {
+          "own": {
+            "mean_log_month": -0.003043974729868767,
+            "lower_log_month": -0.05262286490767344,
+            "mean_relative_annual": -0.03586860978768191,
+            "lower_relative_annual": -0.46819286251479475
+          },
+          "global": {
+            "mean_log_month": -0.001115263834857655,
+            "lower_log_month": -0.05069415401266233,
+            "mean_relative_annual": -0.013294009626731357,
+            "lower_relative_annual": -0.45574089423189873
+          }
+        },
+        "NASDAQ100-consensus-1": {
+          "own": {
+            "mean_log_month": -0.006946226024925509,
+            "lower_log_month": -0.05652511620273018,
+            "mean_relative_annual": -0.07997525475847021,
+            "lower_relative_annual": -0.49252173391563736
+          },
+          "global": {
+            "mean_log_month": 0.0015975990340655472,
+            "lower_log_month": -0.04798129114373913,
+            "mean_relative_annual": 0.019356135636750774,
+            "lower_relative_annual": -0.43773133612880166
+          }
+        },
+        "BTC-consensus-1": {
+          "own": {
+            "mean_log_month": -0.021014735662189192,
+            "lower_log_month": -0.07059362583999387,
+            "mean_relative_annual": -0.2228926883710603,
+            "lower_relative_annual": -0.5713538433540677
+          },
+          "global": {
+            "mean_log_month": 0.009136022734100692,
+            "lower_log_month": -0.040442867443703984,
+            "mean_relative_annual": 0.1158676601240236,
+            "lower_relative_annual": -0.3844963537467768
+          }
+        },
+        "ETH-consensus-1": {
+          "own": {
+            "mean_log_month": -0.02261674233828455,
+            "lower_log_month": -0.07219563251608922,
+            "mean_relative_annual": -0.23768918141614065,
+            "lower_relative_annual": -0.5795154701727848
+          },
+          "global": {
+            "mean_log_month": -0.013527480323282196,
+            "lower_log_month": -0.06310637050108688,
+            "mean_relative_annual": -0.1498391940153675,
+            "lower_relative_annual": -0.531058122137028
+          }
+        },
+        "M09-turnover-BTC-sma-1": {
+          "own": {
+            "mean_log_month": -0.026554892856311994,
+            "lower_log_month": -0.07613378303411666,
+            "mean_relative_annual": -0.2728763361087981,
+            "lower_relative_annual": -0.5989244223169842
+          },
+          "global": {
+            "mean_log_month": 0.0035958655399779046,
+            "lower_log_month": -0.04598302463782677,
+            "mean_relative_annual": 0.04409490080117118,
+            "lower_relative_annual": -0.4240856317978681
+          }
+        },
+        "M09-risk-ETH-sma-2": {
+          "own": {
+            "mean_log_month": -0.025525310198831332,
+            "lower_log_month": -0.07510420037663601,
+            "mean_relative_annual": -0.26383700368356605,
+            "lower_relative_annual": -0.5939383990937581
+          },
+          "global": {
+            "mean_log_month": -0.016436048183828975,
+            "lower_log_month": -0.06601493836163365,
+            "mean_relative_annual": -0.17900033552312355,
+            "lower_relative_annual": -0.5471431737684509
+          }
+        },
+        "M10-turnover-ETH-momentum-1": {
+          "own": {
+            "mean_log_month": -0.026832575011586125,
+            "lower_log_month": -0.07641146518939079,
+            "mean_relative_annual": -0.2752952149873172,
+            "lower_relative_annual": -0.6002586564943667
+          },
+          "global": {
+            "mean_log_month": -0.017743312996583768,
+            "lower_log_month": -0.06732220317438845,
+            "mean_relative_annual": -0.19177901046733545,
+            "lower_relative_annual": -0.554191788316141
+          }
+        },
+        "M10-risk-BTC-momentum-1": {
+          "own": {
+            "mean_log_month": -0.026282678196727527,
+            "lower_log_month": -0.0758615683745322,
+            "mean_relative_annual": -0.2704972478403843,
+            "lower_relative_annual": -0.5976121363208078
+          },
+          "global": {
+            "mean_log_month": 0.0038680801995623665,
+            "lower_log_month": -0.045710809978242305,
+            "mean_relative_annual": 0.04751109264440393,
+            "lower_relative_annual": -0.4222012877927945
+          }
+        },
+        "M11-turnover-ETH-breakout-1": {
+          "own": {
+            "mean_log_month": -0.013772319300002188,
+            "lower_log_month": -0.06335120947780687,
+            "mean_relative_annual": -0.15233335823091282,
+            "lower_relative_annual": -0.5324338831021336
+          },
+          "global": {
+            "mean_log_month": -0.004683057284999846,
+            "lower_log_month": -0.05426194746280452,
+            "mean_relative_annual": -0.054646821474412646,
+            "lower_relative_annual": -0.478550773382122
+          }
+        },
+        "M11-risk-ETH-momentum-2": {
+          "own": {
+            "mean_log_month": -0.03061117180812812,
+            "lower_log_month": -0.08019006198593279,
+            "mean_relative_annual": -0.3074217574681921,
+            "lower_relative_annual": -0.6179793995045995
+          },
+          "global": {
+            "mean_log_month": -0.021521909793125765,
+            "lower_log_month": -0.07110079997093044,
+            "mean_relative_annual": -0.2276078700128144,
+            "lower_relative_annual": -0.5739546997073411
+          }
+        },
+        "M12-turnover-BTC-reversion-1": {
+          "own": {
+            "mean_log_month": -0.04042669501979152,
+            "lower_log_month": -0.09000558519759619,
+            "mean_relative_annual": -0.3843768919245859,
+            "lower_relative_annual": -0.6604272340897088
+          },
+          "global": {
+            "mean_log_month": -0.010275936623501609,
+            "lower_log_month": -0.059854826801306285,
+            "mean_relative_annual": -0.1160115123786089,
+            "lower_relative_annual": -0.512399044420407
+          }
+        },
+        "M12-risk-ETH-reversion-1": {
+          "own": {
+            "mean_log_month": -0.028444995260085783,
+            "lower_log_month": -0.07802388543789046,
+            "mean_relative_annual": -0.2891827702972819,
+            "lower_relative_annual": -0.6079189205528095
+          },
+          "global": {
+            "mean_log_month": -0.019355733245083433,
+            "lower_log_month": -0.06893462342288811,
+            "mean_relative_annual": -0.20726699112778182,
+            "lower_relative_annual": -0.5627348341541615
+          }
+        },
+        "M13-turnover-BTC-reversion-2": {
+          "own": {
+            "mean_log_month": -0.03570905275050774,
+            "lower_log_month": -0.0852879429283124,
+            "mean_relative_annual": -0.3485200337006138,
+            "lower_relative_annual": -0.6406488788521469
+          },
+          "global": {
+            "mean_log_month": -0.0055582943542178374,
+            "lower_log_month": -0.055137184532022515,
+            "mean_relative_annual": -0.06452376044649537,
+            "lower_relative_annual": -0.48399881365462327
+          }
+        },
+        "M13-risk-ETH-reversion-2": {
+          "own": {
+            "mean_log_month": -0.014093365453539737,
+            "lower_log_month": -0.0636722556313444,
+            "mean_relative_annual": -0.155592757072633,
+            "lower_relative_annual": -0.5342317413458695
+          },
+          "global": {
+            "mean_log_month": -0.005004103438537393,
+            "lower_log_month": -0.05458299361634207,
+            "mean_relative_annual": -0.058281838948584005,
+            "lower_relative_annual": -0.4805558198491
+          }
+        },
+        "M14-turnover-ETH-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.020678177974216626,
+            "lower_log_month": -0.0702570681520213,
+            "mean_relative_annual": -0.2197478448367824,
+            "lower_relative_annual": -0.5696191728985867
+          },
+          "global": {
+            "mean_log_month": -0.011588915959214276,
+            "lower_log_month": -0.06116780613701895,
+            "mean_relative_annual": -0.12983026747922805,
+            "lower_relative_annual": -0.5200213588355107
+          }
+        },
+        "M14-risk-BTC-vol_budget-2": {
+          "own": {
+            "mean_log_month": -0.03182001873469345,
+            "lower_log_month": -0.08139890891249812,
+            "mean_relative_annual": -0.31739589231025617,
+            "lower_relative_annual": -0.6234810522389653
+          },
+          "global": {
+            "mean_log_month": -0.0016692603384035464,
+            "lower_log_month": -0.05124815051620822,
+            "mean_relative_annual": -0.019831833981632678,
+            "lower_relative_annual": -0.45934710567865544
+          }
+        },
+        "M15-turnover-ETH-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.002684900814622416,
+            "lower_log_month": -0.05226379099242709,
+            "mean_relative_annual": -0.031705313445315915,
+            "lower_relative_annual": -0.4658964216636689
+          },
+          "global": {
+            "mean_log_month": 0.006404361200379929,
+            "lower_log_month": -0.04317452897742474,
+            "mean_relative_annual": 0.07988260311093695,
+            "lower_relative_annual": -0.40434542240759197
+          }
+        },
+        "M15-risk-BTC-ema_cross-2": {
+          "own": {
+            "mean_log_month": -0.024690113524752536,
+            "lower_log_month": -0.07426900370255721,
+            "mean_relative_annual": -0.2564218162809615,
+            "lower_relative_annual": -0.5898482412309101
+          },
+          "global": {
+            "mean_log_month": 0.005460644871537358,
+            "lower_log_month": -0.04411824530626732,
+            "mean_relative_annual": 0.06772235387488452,
+            "lower_relative_annual": -0.4110529182976569
+          }
+        },
+        "M16-turnover-ETH-consensus-1": {
+          "own": {
+            "mean_log_month": -0.022147493676585653,
+            "lower_log_month": -0.07172638385439033,
+            "mean_relative_annual": -0.2333845130542602,
+            "lower_relative_annual": -0.5771410496502348
+          },
+          "global": {
+            "mean_log_month": -0.013058231661583306,
+            "lower_log_month": -0.06263712183938798,
+            "mean_relative_annual": -0.14503844839453092,
+            "lower_relative_annual": -0.5284100693795614
+          }
+        },
+        "M16-risk-BTC-consensus-1": {
+          "own": {
+            "mean_log_month": -0.021502791286188507,
+            "lower_log_month": -0.07108168146399318,
+            "mean_relative_annual": -0.22743064587248069,
+            "lower_relative_annual": -0.5738569442937937
+          },
+          "global": {
+            "mean_log_month": 0.0086479671101014,
+            "lower_log_month": -0.040930923067703275,
+            "mean_relative_annual": 0.10935149441167487,
+            "lower_relative_annual": -0.38809061846011667
+          }
+        },
+        "M17-risk-M09-turnover-BTC-sma-1": {
+          "own": {
+            "mean_log_month": -0.029787352339709725,
+            "lower_log_month": -0.0793662425175144,
+            "mean_relative_annual": -0.30054108966146,
+            "lower_relative_annual": -0.6141840783612033
+          },
+          "global": {
+            "mean_log_month": 0.0003634060565801571,
+            "lower_log_month": -0.04921548412122452,
+            "mean_relative_annual": 0.0043703951212439906,
+            "lower_relative_annual": -0.44599735033345556
+          }
+        },
+        "M18-risk-M10-turnover-ETH-momentum-1": {
+          "own": {
+            "mean_log_month": -0.024421713928972535,
+            "lower_log_month": -0.07400060410677721,
+            "mean_relative_annual": -0.2540230423676211,
+            "lower_relative_annual": -0.5885250967909735
+          },
+          "global": {
+            "mean_log_month": -0.015332451913970183,
+            "lower_log_month": -0.06491134209177486,
+            "mean_relative_annual": -0.1680553967148756,
+            "lower_relative_annual": -0.5411060333572427
+          }
+        },
+        "M20-turnover-M12-risk-ETH-reversion-1": {
+          "own": {
+            "mean_log_month": -0.030170617934679234,
+            "lower_log_month": -0.07974950811248391,
+            "mean_relative_annual": -0.30375064575452265,
+            "lower_relative_annual": -0.6159544437447783
+          },
+          "global": {
+            "mean_log_month": -0.021081355919676893,
+            "lower_log_month": -0.07066024609748156,
+            "mean_relative_annual": -0.22351369317934033,
+            "lower_relative_annual": -0.5716963846226215
+          }
+        },
+        "M20-risk-M12-turnover-BTC-reversion-1": {
+          "own": {
+            "mean_log_month": -0.04146555338403216,
+            "lower_log_month": -0.09104444356183683,
+            "mean_relative_annual": -0.39200379609233826,
+            "lower_relative_annual": -0.6646341732211409
+          },
+          "global": {
+            "mean_log_month": -0.011314794987742278,
+            "lower_log_month": -0.060893685165546954,
+            "mean_relative_annual": -0.12696317321142309,
+            "lower_relative_annual": -0.5184398926464202
+          }
+        },
+        "M21-turnover-M13-risk-ETH-reversion-2": {
+          "own": {
+            "mean_log_month": -0.02577223967814944,
+            "lower_log_month": -0.07535112985595412,
+            "mean_relative_annual": -0.2660151391591772,
+            "lower_relative_annual": -0.5951398411421128
+          },
+          "global": {
+            "mean_log_month": -0.016682977663147087,
+            "lower_log_month": -0.06626186784095175,
+            "mean_relative_annual": -0.18142948301302708,
+            "lower_relative_annual": -0.5484830720294653
+          }
+        },
+        "M23-risk-M15-turnover-ETH-ema_cross-1": {
+          "own": {
+            "mean_log_month": -0.006868925243311794,
+            "lower_log_month": -0.056447815421116466,
+            "mean_relative_annual": -0.07912143523125888,
+            "lower_relative_annual": -0.49205077391650776
+          },
+          "global": {
+            "mean_log_month": 0.0022203367716905533,
+            "lower_log_month": -0.04735855340611412,
+            "mean_relative_annual": 0.027002167294626664,
+            "lower_relative_annual": -0.4335138464273194
+          }
+        }
+      }
+    }
+  }
+}

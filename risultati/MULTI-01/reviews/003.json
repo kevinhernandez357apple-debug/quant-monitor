@@ -1,0 +1,62 @@
+{
+  "utc": "2026-11-28T15:09:00.464277+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "source_batch": 3,
+  "parent_result_sha256": "4fe3c119000af73c472e5067d3135132d9ca4c440bcf318a81bb48e99ccc0a31",
+  "reasons": [
+    {
+      "question": "turnover",
+      "decision": "preregister",
+      "parent": "ETH-breakout-1",
+      "child": "M11-turnover-ETH-breakout-1",
+      "generation": 1,
+      "evidence": {
+        "base": {
+          "fees": 19714.045826053676,
+          "orders": 39,
+          "dd": 0.42962372511830094,
+          "delta_own": 15025.616999727179,
+          "delta_global": 135265.32007970114
+        },
+        "stress": {
+          "fees": 27347.608088428613,
+          "orders": 39,
+          "dd": 0.44318287214423613,
+          "delta_own": 2489.3731446916645,
+          "delta_global": 121533.8866561788
+        }
+      },
+      "criterion": "At least 10 percent lower trading fees and own-PAC excess no worse than parent minus 500 USD in training for both tariffs.",
+      "hypothesis": "Can requiring three repeated signals for discrete rules, or a ten-point target band for varying weights, reduce trading costs?"
+    },
+    {
+      "question": "risk",
+      "decision": "preregister",
+      "parent": "ETH-momentum-2",
+      "child": "M11-risk-ETH-momentum-2",
+      "generation": 1,
+      "evidence": {
+        "base": {
+          "fees": 8639.20274532282,
+          "orders": 51,
+          "dd": 0.6865039609970428,
+          "delta_own": 13054.291159624845,
+          "delta_global": 133293.9942395988
+        },
+        "stress": {
+          "fees": 12174.483291028213,
+          "orders": 51,
+          "dd": 0.7022839404844285,
+          "delta_own": 5006.6602399784315,
+          "delta_global": 124051.17375146557
+        }
+      },
+      "criterion": "At least 3 percentage points reduction in drawdown and own-PAC excess no worse than parent minus 500 USD in training for both tariffs.",
+      "hypothesis": "Does a 75 percent maximum allocation reduce daily drawdown without exhausting the relative terminal outcome?"
+    }
+  ],
+  "policy_sha256": "dd11e30e1d20fcb69a68f288ae2f607ca9ae2b9a401bf0c07487a9e07967d835"
+}

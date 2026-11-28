@@ -1,0 +1,10 @@
+[Unit]
+Description=Quant Monitor - ricerca multiasset e osservazione dei nuovi prezzi
+[Timer]
+OnActiveSec=5s
+OnCalendar=*-*-* 19:40:00 UTC
+AccuracySec=1s
+Persistent=true
+Unit=quant-monitor-multiasset.service
+[Install]
+WantedBy=timers.target

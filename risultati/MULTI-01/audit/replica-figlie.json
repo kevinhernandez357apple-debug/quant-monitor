@@ -1,0 +1,86 @@
+{
+  "method": "Riesecuzione ex novo dal clone con snapshot congelato dei dati, motore e specifiche verificati. Identità esatta di tutti i campi economici e delle curve mensili per ogni figlia; i timestamp della seconda esecuzione sono propri del replay. Nessuna chiamata al timer o al servizio.",
+  "new_operational_receipts_created": 0,
+  "replayed_batches": 13,
+  "replayed_configurations": 22,
+  "rows": [
+    {
+      "batch": 9,
+      "configs": 2,
+      "full_outputs_sha256": "df6ad72263000fec07726022e872e38f718afaca4782e5431cba1a774a7d065a",
+      "run_key": "97be3e3b024551e524cb5c808761073fc76840f1a5b3811757cbe29ec39838fc"
+    },
+    {
+      "batch": 10,
+      "configs": 2,
+      "full_outputs_sha256": "efdd76cbe56dd90fa0651bd27428efaf10acbe8c987eb3a6b964f21b82238491",
+      "run_key": "41a7f74434d69d9dda1667da43fda04258628dfd73318da977ee143a04da8717"
+    },
+    {
+      "batch": 11,
+      "configs": 2,
+      "full_outputs_sha256": "79b7b0a1c29bdef9206f8e499f25d5acade1ab800ac44f9cfa5c6e268a010058",
+      "run_key": "b380bfd42aecdfdb3a21d5b99014461bc543f2cd29a476d3c33406b7dcfda6df"
+    },
+    {
+      "batch": 12,
+      "configs": 2,
+      "full_outputs_sha256": "b94c2804a7898ca2472150344ff0344af5049244f84cb262839ccc77432faa0a",
+      "run_key": "2f3a9c0d49343fb0e34183de4023ea8154170ac98bff85079ce95051a52c4262"
+    },
+    {
+      "batch": 13,
+      "configs": 2,
+      "full_outputs_sha256": "085ec58c93aa746d73e025e4b0a9927b03c19f417d7bbf45cf01b5a27c8b3240",
+      "run_key": "87102db7e18ce281a3faa24a528f281f963c1d5d99fe958ea1c9d738517294d2"
+    },
+    {
+      "batch": 14,
+      "configs": 2,
+      "full_outputs_sha256": "72247db16541f68794e8534dbdccc7b0d6412610b45a93b81cf11d5fa60d71f9",
+      "run_key": "25ea5de8137abb90bc8ab9c292d790080eab2df5359f741d0fd1fa930cc3885f"
+    },
+    {
+      "batch": 15,
+      "configs": 2,
+      "full_outputs_sha256": "80429a7fcc0735a84596687b3c6c19f65e05416c67488ecdf5d53ef82883386e",
+      "run_key": "5d8b594ef0b4c8e33f65b2ab62afafb5d38af5ff8a69675a4918954461a6ac59"
+    },
+    {
+      "batch": 16,
+      "configs": 2,
+      "full_outputs_sha256": "03ba719eb3f3c2b63f83f8e62e6d117493f1585e99c1639a8cbd1f8115ce6827",
+      "run_key": "7ef15ded4ed3af026325c8e44dcf7c81b73c7d8a4fd7ccbba6171c05c663435a"
+    },
+    {
+      "batch": 17,
+      "configs": 1,
+      "full_outputs_sha256": "c1e747ec66d9d6310c6021688fcf1200caf303790c3d19635f5d397e22566c78",
+      "run_key": "330fc36eed6ec6359897e32733b566079efb9585b94bcb15bd8d85aadcd89510"
+    },
+    {
+      "batch": 18,
+      "configs": 1,
+      "full_outputs_sha256": "3d4e9357a1956c0c15319200f250de4061fee8867ee046065c450f1d2c1f4cf6",
+      "run_key": "c6a7cbb7d65953764786900599433b37d919134d3a811eca1d2d6e033d9d26c1"
+    },
+    {
+      "batch": 20,
+      "configs": 2,
+      "full_outputs_sha256": "5464c2c68066fbf46df916f498e5b7e8572db05c1bf188a5dd80b36a3ed11d7c",
+      "run_key": "d35ee00f83afeca50d1b06ce5ac0d1cbcf5716201d6b47d3b726aa1f6f88e341"
+    },
+    {
+      "batch": 21,
+      "configs": 1,
+      "full_outputs_sha256": "39a1c20e2671415345002cc24f2f7cf0a4e7e889146bdb56b50c309bd366d95c",
+      "run_key": "fe23b162da87d1d8cccc958334e4697c6320124f897c2ea5346122d3f6639e88"
+    },
+    {
+      "batch": 23,
+      "configs": 1,
+      "full_outputs_sha256": "7a3629b04037764a9292cf08275bfb7dce78f587050fc3e55d4742c1deae314a",
+      "run_key": "4021fb0c1cc4e8e753a6a76dc7480b7f4d28df2be060186583cf5f42c678a661"
+    }
+  ]
+}

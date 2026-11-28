@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-11-27",
+  "built_utc": "2026-11-28T15:04:44.510435+00:00",
+  "instruments": {
+    "BTC": {
+      "first": "2015-01-01",
+      "last": "2026-11-27",
+      "overlap_revisions_kept_frozen": 0,
+      "raw_sha256": "9133ef62de12c68ce4c4bf497befcdd30e93605bc44a68470e92c6f84be4cb52",
+      "rows": 4349,
+      "rows_retained_from_previous": 0,
+      "sha256": "affe41c6eab1d28998b66fc3a3f0c0102c41be61640cdd374c0ebb4e25647e34",
+      "source_first": "2015-01-01",
+      "source_last": "2026-11-27",
+      "source_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&start_time=2015-01-01&end_time=2026-11-27&page_size=10000"
+    },
+    "ETH": {
+      "first": "2015-08-08",
+      "last": "2026-11-27",
+      "overlap_revisions_kept_frozen": 0,
+      "raw_sha256": "7306fe2273e22fdf62336015f0fa6ba30de6f749cfe628c68db02878f331176d",
+      "rows": 4130,
+      "rows_retained_from_previous": 0,
+      "sha256": "89526f3b2f8ecc63dbce1c4ca7efcd12000eba2964d12311605d819b2bfe7952",
+      "source_first": "2015-08-08",
+      "source_last": "2026-11-27",
+      "source_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=eth&metrics=PriceUSD&start_time=2015-01-01&end_time=2026-11-27&page_size=10000"
+    },
+    "EURUSD": {
+      "first": "2008-01-02",
+      "last": "2026-11-27",
+      "overlap_revisions_kept_frozen": 0,
+      "raw_sha256": "a42678ceee8f88e6a2b473c122cab79e2b09a5be6c378a1a6125162b8a16fea8",
+      "rows": 4842,
+      "rows_retained_from_previous": 0,
+      "sha256": "6a5ef32ca4556827ae8d27532cb65521b4352cc238aabbd4a706d4a1d988d419",
+      "source_first": "2008-01-02",
+      "source_last": "2026-11-27",
+      "source_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2008-01-01&format=csvdata"
+    },
+    "GLOBAL": {
+      "first": "2008-06-26",
+      "last": "2026-11-27",
+      "overlap_revisions_kept_frozen": 0,
+      "raw_sha256": "65a5cd2bcdf6a6434ab76f759bd1902e6ccfe1b2932d9bd5f3bda8e44049ae52",
+      "rows": 4635,
+      "rows_retained_from_previous": 0,
+      "sha256": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28",
+      "source_first": "2008-06-26",
+      "source_last": "2026-11-27",
+      "source_url": "https://etfiq.com/data/series/vt.json"
+    },
+    "GOLD_ETC": {
+      "first": "2020-11-27",
+      "last": "2026-11-27",
+      "overlap_revisions_kept_frozen": 0,
+      "raw_sha256": "3bb2bba36946347377b7300da5cb40a37823ddb28c75f21ec5c91f8ab550be64",
+      "rows": 1529,
+      "rows_retained_from_previous": 0,
+      "sha256": "c2f6da482f4d80d9dafd8d3d1288257a6e43e562afc00cc739c2e64250826ab1",
+      "source_first": "2020-11-27",
+      "source_last": "2026-11-27",
+      "source_url": "https://charts3.equitystory.com/chart/dbcommodities_new/English/history/"
+    },
+    "NASDAQ100": {
+      "first": "1999-03-10",
+      "last": "2026-11-27",
+      "overlap_revisions_kept_frozen": 0,
+      "raw_sha256": "d3b23dd862cc54ec92166597e3363b50fa91072b74a2b69ef513f74e67cf0fd1",
+      "rows": 6974,
+      "rows_retained_from_previous": 0,
+      "sha256": "52794bf1dda0723c30ac885f6cb253ba1e8dbd79476fad39bdf900621b8818a8",
+      "source_first": "1999-03-10",
+      "source_last": "2026-11-27",
+      "source_url": "https://etfiq.com/data/series/qqq.json"
+    },
+    "SP500": {
+      "first": "1993-01-29",
+      "last": "2026-11-27",
+      "overlap_revisions_kept_frozen": 0,
+      "raw_sha256": "e7ac35513f864a9c85444688af3d1d7c1b8d551eb57a7235d0bc2be7979b08ef",
+      "rows": 8516,
+      "rows_retained_from_previous": 0,
+      "sha256": "416d9d957cde691a87de1bdf9320c07fbf71435354bc7548213ec9cb5c9b4c5f",
+      "source_first": "1993-01-29",
+      "source_last": "2026-11-27",
+      "source_url": "https://etfiq.com/data/series/spy.json"
+    }
+  },
+  "previous": null,
+  "version": "3386c7aae4423a8ade2abb0ae9af8897d8a9eb04282198e0f409592ad282ea85",
+  "xetra_exclusions": {
+    "without_trades": 103
+  }
+}

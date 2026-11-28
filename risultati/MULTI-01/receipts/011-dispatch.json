@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-28T15:09:06.316488+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "batch": 11,
+  "design_sha": "f63f621a0b4dd0c0467cdd2640d02e836ecb4f0f53367503552aa97e9cb90e27",
+  "dataset_receipt": "658da9e8dcb4bdd5a392b45fadf9f33a2cc6160f192884ce85bebf23429eb95c",
+  "ids": [
+    "M11-risk-ETH-momentum-2",
+    "M11-turnover-ETH-breakout-1"
+  ]
+}

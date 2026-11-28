@@ -1,0 +1,14 @@
+{
+  "policy_sha256": "00c7c42a50b2bbc4651a9266d454cb9d07aab4b9c769a3a22b69dfb49b615089",
+  "implementation_sha256": "b1e5d55d472dc9a6d38c00a5f3db54d18687bfc88073e85dac0e3a0ca4cfeef2",
+  "selection_utc": "2026-11-28T15:09:09.892274+00:00",
+  "observations": 0,
+  "as_of_market": null,
+  "sessions_until_next_review": 63,
+  "reviewed_or_missed": 0,
+  "missed_windows": [],
+  "preregistered": 0,
+  "tested": 0,
+  "outcomes": [],
+  "pending": []
+}

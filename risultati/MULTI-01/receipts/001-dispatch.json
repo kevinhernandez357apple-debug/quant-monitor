@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-28T15:08:58.290043+00:00",
+  "origin": "systemd-service",
+  "unit": "quant-monitor-multiasset.service",
+  "invocation": "65e6851d18ad413b866a3b9a6a9dd741",
+  "timer_last_trigger": "Sat 2026-11-28 16:08:58 CET",
+  "batch": 1,
+  "design_sha": "6187b117585568edfb7f9e00056342e402797e594ceec4ca43c02506657f140b",
+  "dataset_receipt": "658da9e8dcb4bdd5a392b45fadf9f33a2cc6160f192884ce85bebf23429eb95c",
+  "ids": [
+    "BTC-sma-1",
+    "BTC-sma-2",
+    "ETH-sma-1",
+    "ETH-sma-2",
+    "EURUSD-sma-1",
+    "GLOBAL-sma-1",
+    "GLOBAL-sma-2",
+    "GOLD_ETC-sma-1",
+    "NASDAQ100-sma-1",
+    "NASDAQ100-sma-2",
+    "SP500-sma-1",
+    "SP500-sma-2"
+  ]
+}

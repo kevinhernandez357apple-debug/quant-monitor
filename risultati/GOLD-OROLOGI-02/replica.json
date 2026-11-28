@@ -1,0 +1,14 @@
+{
+  "completed_utc": "2026-11-28T15:03:24.902972+00:00",
+  "method": "Seconda esecuzione in directory vuota dal clone pubblico, tre comandi con le stesse preregistrazioni e gli input privati sul Debian. Confronto byte-per-byte dei sette artefatti, comprese le serie compresse.",
+  "identical": 7,
+  "sha256": {
+    "raw.json": "4bb3c8f6e6445dd76d0870386f34870da055ed2ebd41b85e642f22d01e88eec9",
+    "giorni.json.gz": "ea1f81b6fe629adaf9873433dddcd4b17967171f1f6f5212e470d32010ae5d08",
+    "transizioni.json": "7701e291e5cc1366549c0c599c374c8c7ec60deed45d29748e70f96300c80879",
+    "replay.json": "ef41e8e13f0713db38308ebe29a7d5ac5e22eab29f84edf59bab5384d113b250",
+    "estensione.json": "c550e97f90e06cbdfb9f463812a301b1b42dba9fac237af55cbc4b6fb4d51e28",
+    "estensione-ore.json": "84b5924e7076ff153faa938dd42704a6fb3e326204fd78d160b552d06b7c8216",
+    "estensione-ore-giorni.json.gz": "4cfb15844008180208027da029e4da6302d6c6da83773682a3eeb6187c83d36d"
+  }
+}
