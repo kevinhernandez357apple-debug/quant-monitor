@@ -663,6 +663,18 @@ def build_orders(bars,config):
     card=int(config["card"][1:])
     if config.get("status")=="blocked_data":
         raise ValueError(config["reason"])
+    if config.get("confirmation_reviews"):
+        from .adaptive_program import build_orders as confirm_orders
+        return confirm_orders(bars,config)
+    if 99 <= card <= 106:
+        from .astra_wave import build_orders as astra_orders
+        return astra_orders(bars,config)
+    if 107 <= card <= 110:
+        from .astra_followup import build_orders as followup_orders
+        return followup_orders(bars,config)
+    if 111 <= card <= 118:
+        from .wave_after_astra import build_orders as post_astra_orders
+        return post_astra_orders(bars,config)
     if config.get("variant"):
         from .variants import build_variant
         return build_variant(bars, config)

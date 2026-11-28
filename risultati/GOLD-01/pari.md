@@ -1,7 +1,8 @@
-# Pari al PAC · 0 configurazioni
+# Pari il PAC · 0 configurazioni
 
-[Indice GOLD-01](README.md) · [Sopra il PAC](sopra.md) · [Sotto il PAC](sotto.md) · [Saldo pari](pari.md)
+[Indice GOLD-01](README.md) · [Matrice di copertura](verifiche/astra/matrice-copertura.json)
 
-Scenario base con versamenti. La classifica ordina per differenza di saldo finale rispetto al PAC. I 15 anni civili richiesti vanno dal 2011 al 2025. Il saldo comprende anche i tratti iniziale e finale parziali.
+Saldo finale base con 500 USD mensili sullo stesso CFD oro, dal 21 maggio 2010 al 13 novembre 2026. Gli anni completi usano il TWR 2011–2025.
 
-Nessuna configurazione ha chiuso esattamente allo stesso saldo del PAC.
+| Configurazione | Tipo | Anni vinti | Saldo strategia USD | Δ sul PAC USD | Peggior Δ annuo pp | Drawdown |
+|---|---|---:|---:|---:|---:|---:|

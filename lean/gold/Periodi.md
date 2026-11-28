@@ -18,3 +18,9 @@ Registro del 28 novembre 2026. Le date civili indicate sono incluse, in UTC. Il 
 Il criterio economico copre tutti gli anni civili 2011–2025 sullo stesso conto. I due controlli nativi LEAN hanno osservato anche il 2022–2023. Restano archiviati il registro originale, le sue 107 configurazioni, i tentativi aggiunti e le prove pregresse su altre griglie. Configurazioni con curve comparabili entrano nello stesso bootstrap simultaneo per il periodo 2017–2025. Per il precedente confronto su 35 configurazioni senza curve omogenee si conserva il conteggio separato e il limite statistico.
 
 [Periodi del precedente confronto PAC](../../tradingview/studio_pac.py) · [Ricerca oro su Dukascopy](../../tradingview/StudioOro.md) · [Protocollo e soglia di rischio](protocollo.json) · [Calcolo del bootstrap cumulativo](inference.py)
+
+## Ciclo Astra del 28 novembre 2026
+
+Le perturbazioni e i controlli G099–G110 riutilizzano le stesse 15 annualità 2011–2025 e il 2026 parziale già osservato. Le cinque tranche A–H e le due ripetizioni della famiglia G105 fanno parte del registro degli esperimenti. I controlli appaiati, le repliche M15 sullo stesso feed e i ritardi sondano la robustezza. La scelta del genitore delle conferme G107–G110 usa risultati storici già disponibili e ha quindi carattere esplorativo. La correzione cumulativa riguarda le curve confrontabili della campagna. Nessuna finestra è stata riservata retroattivamente. Le campagne parziali sul funding BVI e Giappone documentano convenzioni e periodi separati.
+
+I due lotti G111–G114 e le prove di allocazione G115–G118 usano le stesse sedute già osservate. Il test temporale sui prefissi verifica che un ordine si possa calcolare con informazioni già disponibili. La valutazione di questi lotti resta esplorativa.

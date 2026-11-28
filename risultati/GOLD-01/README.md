@@ -1,12 +1,24 @@
 # GOLD-01 · Strategie sull’oro e PAC
 
+<!-- gold-astra:inizio -->
+Snapshot UTC **2026-11-28T13:08:01+00:00**. **251 configurazioni concluse**, 1506 scenari. Nello scenario base con versamenti, **51** saldi finali sopra il PAC, **200** sotto e **0** pari. Il criterio economico annuale e di rischio nello scenario base è superato da **0** configurazioni.
+
+I due conti partono da 10.000 USD il 21 maggio 2010 e rimangono aperti fino al 13 novembre 2026. Il confronto sul saldo primario include 500 USD al mese. Gli anni completi di valutazione sono 2011–2025. Le sei combinazioni di costo e versamento sono esecuzioni della stessa regola. L’archivio conserva risultati positivi e scarti.
+
+[Stato della coda e reintegri](verifiche/astra/stato-export.json) · [Matrice di copertura](verifiche/astra/matrice-copertura.json) · [Inferenza cumulativa](inferenza.json) · [Sopra il PAC](sopra.md) · [Sotto il PAC](sotto.md) · [Pari](pari.md) · [Cinque lotti misti e tranche successive](verifiche/astra/lotti/) · [Confronto con i controlli](verifiche/astra/confronti-appaiati.md) · [Controlli G088 e G097](verifiche/astra-controlli/README.md) · [Stress M15 e ritardo](verifiche/astra-robustezza/README.md). [Finanziamento storico](../GOLD-FUNDING-01/README.md) · [Report HTML](report.html).
+
+[Checkpoint 139](checkpoint-139/README.md) · [Checkpoint 219](checkpoint-219/README.md).
+<!-- gold-astra:fine -->
+
+## Checkpoint storico di 139 configurazioni
+
 **21 configurazioni hanno chiuso sopra il PAC, 118 sotto e nessuna alla pari. Nessuna delle 139 ha superato il PAC in tutti i 15 anni mantenendo il rischio richiesto.**
 
 | Classifica | Configurazioni | Criterio |
 | --- | --- | --- |
-| [Sopra il PAC](sopra.md) | 21 | Saldo finale maggiore del PAC |
-| [Sotto il PAC](sotto.md) | 118 | Saldo finale minore del PAC |
-| [Saldo pari](pari.md) | 0 | Saldo finale uguale al PAC |
+| [Sopra il PAC](checkpoint-139/sopra.md) | 21 | Saldo finale maggiore del PAC |
+| [Sotto il PAC](checkpoint-139/sotto.md) | 118 | Saldo finale minore del PAC |
+| [Saldo pari](checkpoint-139/pari.md) | 0 | Saldo finale uguale al PAC |
 
 Seleziona una configurazione nella classifica per vedere i rendimenti netti di strategia e PAC anno per anno, gli anni persi, il drawdown, le operazioni e i costi. La scheda confronta sei scenari di finanziamento, costi e versamenti.
 

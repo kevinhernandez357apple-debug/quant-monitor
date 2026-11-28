@@ -19,12 +19,12 @@ import time
 import traceback
 import numpy as np
 
-from . import catalog
+from . import catalog, intake
 
 CODE = Path(__file__).resolve().parent
 ROOT = Path.home()/".local/share/quant-monitor/gold/GOLD-01"
 GRID = ROOT.parent/"data/XAUUSD.npz"
-FILES = ("engine.py","signals.py","catalog.py","next_batch.py","variants.py","wave_trend.py","wave_alloc.py","after_wave.py","wave_controls.py","run_job.py","protocollo.json")
+FILES = ("engine.py","signals.py","catalog.py","next_batch.py","variants.py","wave_trend.py","wave_alloc.py","after_wave.py","wave_controls.py","astra_wave.py","astra_followup.py","adaptive_program.py","wave_after_astra.py","run_job.py","protocollo.json")
 SERVICE = "quant-monitor-gold.service"
 STAMP = lambda: datetime.now(timezone.utc).isoformat(timespec="seconds")
 SCHEMA = """
@@ -64,6 +64,7 @@ def connect(root):
     db.row_factory=sqlite3.Row
     db.execute("PRAGMA journal_mode=WAL")
     db.executescript(SCHEMA)
+    db.executescript(intake.SCHEMA)
     return db
 
 def state(db,k,default=""):
@@ -104,7 +105,7 @@ def freeze_inputs(grid):
                 prefix_cutoff_epoch=prefix,development_until="2016-12-31",selection_from="2017-01-01",
                 independent_historical_test=None, forward="Primo intero anno solare successivo a un congelamento prospettico")
 
-def register(root,grid,refresh=False):
+def register(root,grid,refresh=False,program=(),replacements=()):
     with lock(root,"register.lock"),closing(connect(root)) as db:
         frozen=freeze_inputs(grid)
         code={n:hash_path(CODE/n) for n in FILES}
@@ -125,6 +126,20 @@ def register(root,grid,refresh=False):
         added=0
         with db:
             db.execute("INSERT OR IGNORE INTO versions VALUES (?,?,?)",(version,canonical(frozen),STAMP()))
+            for cfg,replacement in replacements:
+                db.execute("INSERT OR IGNORE INTO proposal_replacements VALUES(?,?,?)",(cfg["id"],canonical(cfg),replacement))
+            for cfg in program:
+                encoded=canonical(cfg)
+                existing=db.execute("SELECT config FROM proposals WHERE alias=?",(cfg["id"],)).fetchone()
+                if existing and existing[0]!=encoded:
+                    raise ValueError("Proposta già congelata: "+cfg["id"])
+                if existing:
+                    continue
+                job=hash_obj([cfg,version])[:24]
+                atomic(root/"specs"/(job+".json"),dict(id=job,config=cfg,freeze=frozen))
+                db.execute("INSERT INTO proposals VALUES(?,?,?,?,?,'prepared',?)",
+                           (cfg["id"],job,cfg["research_batch"],version,encoded,STAMP()))
+                db.execute("INSERT OR IGNORE INTO cards VALUES(?,?,?,?)",(cfg["card"],cfg["family"],cfg["title"],encoded))
             for card in catalog.cards():
                 db.execute("INSERT INTO cards VALUES (?,?,?,?) ON CONFLICT(card) DO UPDATE SET family=excluded.family,title=excluded.title,definition=excluded.definition",
                            (card["card"],card["family"],card["title"],canonical(card)))
@@ -180,6 +195,10 @@ def recover(db,root):
 def choose(db,batch):
     ready=list(db.execute("SELECT * FROM jobs WHERE status='pending' AND ready_at<=? ORDER BY priority,rowid",(time.time(),)))
     if not ready:return None
+    tranches={r['job']:r['tranche'] for r in db.execute("SELECT job,tranche FROM proposals WHERE stage='released'")}
+    if ready[0]['id'] in tranches:
+        first=min(tranches[j['id']] for j in ready if j['id'] in tranches)
+        ready=[j for j in ready if tranches.get(j['id'])==first]
     seen={r[0] for r in db.execute("SELECT DISTINCT family FROM jobs WHERE batch=?",(batch,))}
     if len(seen)<4:
         fresh=[j for j in ready if j["family"] not in seen]
@@ -270,6 +289,8 @@ def batch_id(db):
 def snapshot(db):
     return dict(state={r[0]:r[1] for r in db.execute("SELECT * FROM state")},
                 counts=dict(db.execute("SELECT status,count(*) FROM jobs GROUP BY status")),
+                proposals=dict(db.execute("SELECT stage,count(*) FROM proposals GROUP BY stage")),
+                refills=db.execute("SELECT count(*) FROM intake_events").fetchone()[0],
                 families=db.execute("SELECT count(DISTINCT family) FROM jobs").fetchone()[0],
                 cards=db.execute("SELECT count(*) FROM cards").fetchone()[0],
                 ready=[dict(r) for r in db.execute("SELECT alias,card,family FROM jobs WHERE status='pending' ORDER BY priority LIMIT 12")],
@@ -303,7 +324,7 @@ def export_log(db,root):
     os.replace(f.name,root/"registro-esecuzioni.jsonl")
 
 
-def serve(root,once=False):
+def serve(root,once=False,grid=GRID):
     stopped=False
     def stop(*_):
         nonlocal stopped
@@ -319,8 +340,11 @@ def serve(root,once=False):
             live(db,root)
             while not stopped:
                 paused=state(db,"paused")=="1"
-                has=db.execute("SELECT count(*) FROM jobs WHERE status='pending' AND ready_at<=?",(time.time(),)).fetchone()[0]
                 healthy=shutil.disk_usage(root).free>8*1024**3
+                if not paused and healthy:
+                    intake.replenish(db,time.time())
+                    intake.plan_if_low(db,root,grid)
+                has=db.execute("SELECT count(*) FROM jobs WHERE status='pending' AND ready_at<=?",(time.time(),)).fetchone()[0]
                 status="paused" if paused else ("low_disk" if not healthy else "idle" if not has else "ready")
                 with db:set_state(db,heartbeat=STAMP(),current="",health=status)
                 live(db,root)
@@ -335,6 +359,7 @@ def serve(root,once=False):
                     with db:
                         db.execute("UPDATE batches SET finished=? WHERE finished IS NULL",(STAMP(),))
                 if changed:
+                    intake.analyse(db,root)
                     export_log(db,root)
                     try:
                         update_inference(db,root)
@@ -359,14 +384,15 @@ def serve(root,once=False):
 def main():
     os.umask(0o077)
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("action",choices=["register","serve","once","status","pause","resume","report"])
+    p.add_argument("action",choices=["register","prepare","serve","once","status","pause","resume","report"])
     p.add_argument("--root",type=Path,default=ROOT)
     p.add_argument("--grid",type=Path,default=GRID)
     p.add_argument("--job",help="Mettere in pausa una voce pending o ripristinare una voce in pausa esplicita")
     p.add_argument("--retest-changed",action="store_true",help="Registra versioni distinte con nuovi hash")
     a=p.parse_args();root=a.root.resolve()
     if a.action=="register":register(root,a.grid.resolve(),a.retest_changed)
-    elif a.action in ("serve","once"):serve(root,a.action=="once")
+    elif a.action=="prepare":print(json.dumps(intake.ensure_ready(root,a.grid.resolve())))
+    elif a.action in ("serve","once"):serve(root,a.action=="once",a.grid.resolve())
     else:
         with closing(connect(root)) as db:
             if a.action in ("pause","resume"):

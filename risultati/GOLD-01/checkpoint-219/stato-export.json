@@ -1,0 +1,1146 @@
+{
+  "utc": "2026-11-28T13:05:47+00:00",
+  "worker_state": {
+    "paused": "0",
+    "intake_maintenance": "",
+    "coordinator_pid": "4050433",
+    "current_version": "42860446e3bb2d171efe",
+    "last_registration": "2026-11-28T13:04:48+00:00",
+    "preparation": "32 varianti preparate a bassa scorta",
+    "prepare_retry_after": "0",
+    "current": "",
+    "health": "ready",
+    "heartbeat": "2026-11-28T13:05:47+00:00"
+  },
+  "status_counts": {
+    "rejected": 219,
+    "blocked_data": 5,
+    "paused": 1,
+    "pending": 16
+  },
+  "completed": 219,
+  "ids_sha256": "27e80c388570255b5073bf456a8ab86041569567f378ec1ba8f1ddd48477d4aa",
+  "scenarios": 1314,
+  "base_annual_pass": 0,
+  "base_final_counts": {
+    "sopra": 51,
+    "sotto": 168,
+    "pari": 0
+  },
+  "proposal_stages": {
+    "released": 96,
+    "prepared": 16
+  },
+  "counted_research_kinds": {
+    "storica": 135,
+    "controllo storico": 4,
+    "variant": 32,
+    "new_hypothesis": 2,
+    "execution_variant": 4,
+    "reserve_variant": 2,
+    "paired_control": 8,
+    "followup_variant": 32
+  },
+  "intake_events": [
+    {
+      "id": 1,
+      "utc": "2026-11-28T13:00:10+00:00",
+      "tranche": 1,
+      "before_count": 0,
+      "added": 8,
+      "after_count": 8,
+      "aliases": [
+        "G099-01-LF",
+        "G099-02-LF",
+        "G100-01-LF",
+        "G101-01-LF",
+        "G102-01-LF",
+        "G103-01-LF",
+        "G104-01-LF",
+        "G105-01-LF"
+      ]
+    },
+    {
+      "id": 2,
+      "utc": "2026-11-28T13:00:10+00:00",
+      "tranche": 2,
+      "before_count": 8,
+      "added": 8,
+      "after_count": 16,
+      "aliases": [
+        "G099-03-LF",
+        "G100-02-LF",
+        "G100-03-LF",
+        "G101-02-LF",
+        "G102-02-LF",
+        "G103-02-LF",
+        "G104-02-LF",
+        "G106-01-LF"
+      ]
+    },
+    {
+      "id": 3,
+      "utc": "2026-11-28T13:00:14+00:00",
+      "tranche": 3,
+      "before_count": 15,
+      "added": 8,
+      "after_count": 23,
+      "aliases": [
+        "G099-04-LF",
+        "G099-05-LF",
+        "G100-04-LF",
+        "G101-03-LF",
+        "G102-03-LF",
+        "G103-03-LF",
+        "G105-02-LF",
+        "G106-02-LF"
+      ]
+    },
+    {
+      "id": 4,
+      "utc": "2026-11-28T13:00:48+00:00",
+      "tranche": 4,
+      "before_count": 15,
+      "added": 8,
+      "after_count": 23,
+      "aliases": [
+        "G099-06-LF",
+        "G100-05-LF",
+        "G100-06-LF",
+        "G101-04-LF",
+        "G102-04-LF",
+        "G104-03-LF",
+        "G105-RES-01-LF",
+        "G106-03-LF"
+      ]
+    },
+    {
+      "id": 5,
+      "utc": "2026-11-28T13:01:20+00:00",
+      "tranche": 5,
+      "before_count": 15,
+      "added": 8,
+      "after_count": 23,
+      "aliases": [
+        "G099-07-LF",
+        "G099-08-LF",
+        "G100-07-LF",
+        "G100-08-LF",
+        "G103-04-LF",
+        "G104-04-LF",
+        "G105-RES-02-LF",
+        "G106-04-LF"
+      ]
+    },
+    {
+      "id": 6,
+      "utc": "2026-11-28T13:01:54+00:00",
+      "tranche": 8,
+      "before_count": 15,
+      "added": 8,
+      "after_count": 23,
+      "aliases": [
+        "G101-CTRL-MEAN-01-LF",
+        "G103-CTRL-STD-01-LF",
+        "G101-CTRL-MEAN-02-LF",
+        "G103-CTRL-STD-02-LF",
+        "G101-CTRL-MEAN-03-LF",
+        "G103-CTRL-STD-03-LF",
+        "G101-CTRL-MEAN-04-LF",
+        "G103-CTRL-STD-04-LF"
+      ]
+    },
+    {
+      "id": 7,
+      "utc": "2026-11-28T13:02:29+00:00",
+      "tranche": 9,
+      "before_count": 15,
+      "added": 8,
+      "after_count": 23,
+      "aliases": [
+        "G107-01-LF",
+        "G107-02-LF",
+        "G108-01-LF",
+        "G108-02-LF",
+        "G109-01-LF",
+        "G109-02-LF",
+        "G110-01-LF",
+        "G110-02-LF"
+      ]
+    },
+    {
+      "id": 8,
+      "utc": "2026-11-28T13:03:02+00:00",
+      "tranche": 10,
+      "before_count": 15,
+      "added": 8,
+      "after_count": 23,
+      "aliases": [
+        "G107-03-LF",
+        "G107-04-LF",
+        "G108-03-LF",
+        "G108-04-LF",
+        "G109-03-LF",
+        "G109-04-LF",
+        "G110-03-LF",
+        "G110-04-LF"
+      ]
+    },
+    {
+      "id": 9,
+      "utc": "2026-11-28T13:03:33+00:00",
+      "tranche": 11,
+      "before_count": 15,
+      "added": 8,
+      "after_count": 23,
+      "aliases": [
+        "G107-05-LF",
+        "G107-06-LF",
+        "G108-05-LF",
+        "G108-06-LF",
+        "G109-05-LF",
+        "G109-06-LF",
+        "G110-05-LF",
+        "G110-06-LF"
+      ]
+    },
+    {
+      "id": 10,
+      "utc": "2026-11-28T13:04:09+00:00",
+      "tranche": 12,
+      "before_count": 15,
+      "added": 8,
+      "after_count": 23,
+      "aliases": [
+        "G107-07-LF",
+        "G107-08-LF",
+        "G108-07-LF",
+        "G108-08-LF",
+        "G109-07-LF",
+        "G109-08-LF",
+        "G110-07-LF",
+        "G110-08-LF"
+      ]
+    },
+    {
+      "id": 11,
+      "utc": "2026-11-28T13:04:52+00:00",
+      "tranche": 13,
+      "before_count": 14,
+      "added": 8,
+      "after_count": 22,
+      "aliases": [
+        "G107-CONF-03-2-1-LF",
+        "G107-CONF-03-3-1-LF",
+        "G108-CONF-03-2-1-LF",
+        "G108-CONF-03-3-1-LF",
+        "G109-CONF-03-2-1-LF",
+        "G109-CONF-03-3-1-LF",
+        "G110-CONF-01-2-1-LF",
+        "G110-CONF-01-3-1-LF"
+      ]
+    },
+    {
+      "id": 12,
+      "utc": "2026-11-28T13:05:20+00:00",
+      "tranche": 14,
+      "before_count": 15,
+      "added": 8,
+      "after_count": 23,
+      "aliases": [
+        "G107-CONF-03-2-2-LF",
+        "G107-CONF-03-3-2-LF",
+        "G108-CONF-03-2-2-LF",
+        "G108-CONF-03-3-2-LF",
+        "G109-CONF-03-2-2-LF",
+        "G109-CONF-03-3-2-LF",
+        "G110-CONF-01-2-2-LF",
+        "G110-CONF-01-3-2-LF"
+      ]
+    }
+  ],
+  "prepared": [
+    {
+      "id": "1e8c3c90aa4aed72dbcd09e2",
+      "alias": "G099-01-LF",
+      "tranche": 1,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "d335ac9b7e7ec8bc0d0359a3",
+      "alias": "G099-02-LF",
+      "tranche": 1,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "9714b1050583428db1086453",
+      "alias": "G100-01-LF",
+      "tranche": 1,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "1e397da38ae2a8c01ea40f96",
+      "alias": "G101-01-LF",
+      "tranche": 1,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "af73090a267ddee80c06b578",
+      "alias": "G102-01-LF",
+      "tranche": 1,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "a6465e840a1b29abfbfb7b10",
+      "alias": "G103-01-LF",
+      "tranche": 1,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "18678a5a38716465d46dd6c4",
+      "alias": "G104-01-LF",
+      "tranche": 1,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "1c5cdbd570d279bdb54df931",
+      "alias": "G105-01-LF",
+      "tranche": 1,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "59add56040a330b6c9e9f584",
+      "alias": "G099-03-LF",
+      "tranche": 2,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "04134a46bbaacfaa7bb9b6f3",
+      "alias": "G100-02-LF",
+      "tranche": 2,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "ecd44632bd135ef11ae10b55",
+      "alias": "G100-03-LF",
+      "tranche": 2,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "f322d9c00015bb78300e3ea8",
+      "alias": "G101-02-LF",
+      "tranche": 2,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "2d9869cb93717fbbf42cd003",
+      "alias": "G102-02-LF",
+      "tranche": 2,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "3d74f39fbd64452c3b15a91e",
+      "alias": "G103-02-LF",
+      "tranche": 2,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "0edf10b44aeb25f33d9fc46e",
+      "alias": "G104-02-LF",
+      "tranche": 2,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "d5e0c93dd9008f7f8601b561",
+      "alias": "G106-01-LF",
+      "tranche": 2,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "cc4cda34854bd9da48e86d16",
+      "alias": "G099-04-LF",
+      "tranche": 3,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "2eebba6c2accc31e13e341cc",
+      "alias": "G099-05-LF",
+      "tranche": 3,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "ad78b5eda464e50f471e078a",
+      "alias": "G100-04-LF",
+      "tranche": 3,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "fb588a40dc92bc05c42c6239",
+      "alias": "G101-03-LF",
+      "tranche": 3,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "17499b54b53c8d18789be78d",
+      "alias": "G102-03-LF",
+      "tranche": 3,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "74246eb01b185b813bfaf247",
+      "alias": "G103-03-LF",
+      "tranche": 3,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "1723bdc118604ea347e5a1b6",
+      "alias": "G105-02-LF",
+      "tranche": 3,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "163ab9918c53d95f22409b00",
+      "alias": "G106-02-LF",
+      "tranche": 3,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "882c49d1b639071d0231e5e4",
+      "alias": "G099-06-LF",
+      "tranche": 4,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "291c8d64860f85fecfee2e25",
+      "alias": "G100-05-LF",
+      "tranche": 4,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "874fcb8601ac28865fa21531",
+      "alias": "G100-06-LF",
+      "tranche": 4,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "9d7bbc08c79d230af9afb0a7",
+      "alias": "G101-04-LF",
+      "tranche": 4,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "bdc98b32b59ad116df56265d",
+      "alias": "G102-04-LF",
+      "tranche": 4,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "c964710eea5c6826f02360c6",
+      "alias": "G104-03-LF",
+      "tranche": 4,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "996e7a5bb1cd20d70a421455",
+      "alias": "G105-RES-01-LF",
+      "tranche": 4,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "c8bba3bb8cc6682a143c876f",
+      "alias": "G106-03-LF",
+      "tranche": 4,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "b2708eda1b1c963f5955afbc",
+      "alias": "G099-07-LF",
+      "tranche": 5,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "27612202802606e55de49291",
+      "alias": "G099-08-LF",
+      "tranche": 5,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "c59e4c458c4167bf611eb2d5",
+      "alias": "G100-07-LF",
+      "tranche": 5,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "20e9e0789ebc0350a82739c1",
+      "alias": "G100-08-LF",
+      "tranche": 5,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "af6c9dcfaf5cee499178b908",
+      "alias": "G103-04-LF",
+      "tranche": 5,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "ac4195f6342427ed996d8d73",
+      "alias": "G104-04-LF",
+      "tranche": 5,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "c76af1d3f4105854a257c2d1",
+      "alias": "G105-RES-02-LF",
+      "tranche": 5,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "0f1403c025fc86e03d17672a",
+      "alias": "G106-04-LF",
+      "tranche": 5,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "006ed0da057b171a9194bf3d",
+      "alias": "G101-CTRL-MEAN-01-LF",
+      "tranche": 8,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "f3f7c00ecd862f1b1e984390",
+      "alias": "G103-CTRL-STD-01-LF",
+      "tranche": 8,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "099f79e7b3b7381971966877",
+      "alias": "G101-CTRL-MEAN-02-LF",
+      "tranche": 8,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "f89d56042146b1f4453b7426",
+      "alias": "G103-CTRL-STD-02-LF",
+      "tranche": 8,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "3fe30d0a4507aba20157327f",
+      "alias": "G101-CTRL-MEAN-03-LF",
+      "tranche": 8,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "9400831a7b1f0d2b5912ab73",
+      "alias": "G103-CTRL-STD-03-LF",
+      "tranche": 8,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "a29d7be3d3275415f1ee6f70",
+      "alias": "G101-CTRL-MEAN-04-LF",
+      "tranche": 8,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "17bba4f13097a141c3481ce7",
+      "alias": "G103-CTRL-STD-04-LF",
+      "tranche": 8,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "406fb698f5a5e20452630f61",
+      "alias": "G107-01-LF",
+      "tranche": 9,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "c466456ac67a2c5395b2e59e",
+      "alias": "G107-02-LF",
+      "tranche": 9,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "b6f313b30e5b10a631eb237d",
+      "alias": "G108-01-LF",
+      "tranche": 9,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "c99f4ba3a9ea7ee3e9ae2019",
+      "alias": "G108-02-LF",
+      "tranche": 9,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "fb46aa88446241267139438c",
+      "alias": "G109-01-LF",
+      "tranche": 9,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "2a7e2f9b5e779f856f8a68ee",
+      "alias": "G109-02-LF",
+      "tranche": 9,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "c5c95284655496e63ac32c72",
+      "alias": "G110-01-LF",
+      "tranche": 9,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "bf2542538efeaefd66940e40",
+      "alias": "G110-02-LF",
+      "tranche": 9,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "e21ad743f6fd0d797f5a96de",
+      "alias": "G107-03-LF",
+      "tranche": 10,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "22392f2c1d48f004dbc6cba8",
+      "alias": "G107-04-LF",
+      "tranche": 10,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "dc2f1858b6228a71c7081190",
+      "alias": "G108-03-LF",
+      "tranche": 10,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "49ac5a69faa8b42be942f5ec",
+      "alias": "G108-04-LF",
+      "tranche": 10,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "ad5102683a9bda4f7d683afa",
+      "alias": "G109-03-LF",
+      "tranche": 10,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "fbd8cc25f8a2e26d774cbd5d",
+      "alias": "G109-04-LF",
+      "tranche": 10,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "90880cd897c33209efacfe56",
+      "alias": "G110-03-LF",
+      "tranche": 10,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "5303c17e10de9acdb950a436",
+      "alias": "G110-04-LF",
+      "tranche": 10,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "6b3e9cbce5e60d88b5324f90",
+      "alias": "G107-05-LF",
+      "tranche": 11,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "ad8a1091d42e3e5758abcc44",
+      "alias": "G107-06-LF",
+      "tranche": 11,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "1fdd5bb7faab6d700228bc9d",
+      "alias": "G108-05-LF",
+      "tranche": 11,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "ef2643d352febf425dec4912",
+      "alias": "G108-06-LF",
+      "tranche": 11,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "9ae4e169d600f6210b942df4",
+      "alias": "G109-05-LF",
+      "tranche": 11,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "83a8ec394b9c7133da06c7c8",
+      "alias": "G109-06-LF",
+      "tranche": 11,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "5a2328cc5b063372c75910d2",
+      "alias": "G110-05-LF",
+      "tranche": 11,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "fb4ac4fc1f0364a67a17a3a1",
+      "alias": "G110-06-LF",
+      "tranche": 11,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "4a3f39aa00dd7e2c704e99e9",
+      "alias": "G107-07-LF",
+      "tranche": 12,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "6a9f29cbae7f9e6c230cd61b",
+      "alias": "G107-08-LF",
+      "tranche": 12,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "0547e0e6eca72605f2b28ce4",
+      "alias": "G108-07-LF",
+      "tranche": 12,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "f450046978c383896f1e41ec",
+      "alias": "G108-08-LF",
+      "tranche": 12,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "d4be1bc4e1f95a4db5b79fb6",
+      "alias": "G109-07-LF",
+      "tranche": 12,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "96ffa620e16a08cc70dff616",
+      "alias": "G109-08-LF",
+      "tranche": 12,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "cf8c5adcb03cb8d711710889",
+      "alias": "G110-07-LF",
+      "tranche": 12,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "61c98bf45a1ff4fd8455eee3",
+      "alias": "G110-08-LF",
+      "tranche": 12,
+      "version": "def0b166d7692e733601",
+      "stage": "released"
+    },
+    {
+      "id": "7174df779601ef53a32547fb",
+      "alias": "G107-CONF-03-2-1-LF",
+      "tranche": 13,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "ac667f29a801170b548b9093",
+      "alias": "G107-CONF-03-3-1-LF",
+      "tranche": 13,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "7fa28a96bd89cab52a7e7807",
+      "alias": "G108-CONF-03-2-1-LF",
+      "tranche": 13,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "c20016f888d92603be91428d",
+      "alias": "G108-CONF-03-3-1-LF",
+      "tranche": 13,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "57933d5c0527cee199b7ad3a",
+      "alias": "G109-CONF-03-2-1-LF",
+      "tranche": 13,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "864ca2ae36d3560d70d9b704",
+      "alias": "G109-CONF-03-3-1-LF",
+      "tranche": 13,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "8a90e8328fe948ab1c0bde89",
+      "alias": "G110-CONF-01-2-1-LF",
+      "tranche": 13,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "ae125db3c5fd60768f1ac09a",
+      "alias": "G110-CONF-01-3-1-LF",
+      "tranche": 13,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "b188722dc3bc027aeecb8d8e",
+      "alias": "G107-CONF-03-2-2-LF",
+      "tranche": 14,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "c301a635da0a628c2dd170c8",
+      "alias": "G107-CONF-03-3-2-LF",
+      "tranche": 14,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "76ba855325035dd596b6face",
+      "alias": "G108-CONF-03-2-2-LF",
+      "tranche": 14,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "425f986d764e1af68cfdc892",
+      "alias": "G108-CONF-03-3-2-LF",
+      "tranche": 14,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "ae0ce7656348cd4de4a943eb",
+      "alias": "G109-CONF-03-2-2-LF",
+      "tranche": 14,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "4a4ca57b9ecaed9239f9dd4e",
+      "alias": "G109-CONF-03-3-2-LF",
+      "tranche": 14,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "4c343591ee14f37b6f5ee179",
+      "alias": "G110-CONF-01-2-2-LF",
+      "tranche": 14,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "619a27037609ce2202942d8d",
+      "alias": "G110-CONF-01-3-2-LF",
+      "tranche": 14,
+      "version": "42860446e3bb2d171efe",
+      "stage": "released"
+    },
+    {
+      "id": "2050594757fa865951c4f906",
+      "alias": "G107-CONF-04-2-1-LF",
+      "tranche": 15,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "24fcb2a088ec1967ee5d061b",
+      "alias": "G107-CONF-04-3-1-LF",
+      "tranche": 15,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "08dcbdf45423135e9df9ddb8",
+      "alias": "G108-CONF-04-2-1-LF",
+      "tranche": 15,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "3a7f7de8658f3b6c83db6aa2",
+      "alias": "G108-CONF-04-3-1-LF",
+      "tranche": 15,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "9de4f701b8cba2bb812fca4b",
+      "alias": "G109-CONF-04-2-1-LF",
+      "tranche": 15,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "d8dc45bf4169e7973ae78da0",
+      "alias": "G109-CONF-04-3-1-LF",
+      "tranche": 15,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "97fa3f88e2a4696a73094c9d",
+      "alias": "G110-CONF-02-2-1-LF",
+      "tranche": 15,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "2972ffa35ed830a295c8cd88",
+      "alias": "G110-CONF-02-3-1-LF",
+      "tranche": 15,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "4c88c3ec983ae712ea451332",
+      "alias": "G107-CONF-04-2-2-LF",
+      "tranche": 16,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "f9bd4e3d52ffb17ab22735d9",
+      "alias": "G107-CONF-04-3-2-LF",
+      "tranche": 16,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "58905aeb86a618363d243f19",
+      "alias": "G108-CONF-04-2-2-LF",
+      "tranche": 16,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "25a6741ba9fe7ee143bcd90c",
+      "alias": "G108-CONF-04-3-2-LF",
+      "tranche": 16,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "398a6b30d2cdcda3517c6eae",
+      "alias": "G109-CONF-04-2-2-LF",
+      "tranche": 16,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "edc5c768de3fa8ac0f9bc49d",
+      "alias": "G109-CONF-04-3-2-LF",
+      "tranche": 16,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "ee817b1ba713b650a70f0a13",
+      "alias": "G110-CONF-02-2-2-LF",
+      "tranche": 16,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    },
+    {
+      "id": "e1db394bb64567afbe201d8a",
+      "alias": "G110-CONF-02-3-2-LF",
+      "tranche": 16,
+      "version": "42860446e3bb2d171efe",
+      "stage": "prepared"
+    }
+  ],
+  "queue": [
+    {
+      "id": "7174df779601ef53a32547fb",
+      "alias": "G107-CONF-03-2-1-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "ac667f29a801170b548b9093",
+      "alias": "G107-CONF-03-3-1-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "7fa28a96bd89cab52a7e7807",
+      "alias": "G108-CONF-03-2-1-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "c20016f888d92603be91428d",
+      "alias": "G108-CONF-03-3-1-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "57933d5c0527cee199b7ad3a",
+      "alias": "G109-CONF-03-2-1-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "864ca2ae36d3560d70d9b704",
+      "alias": "G109-CONF-03-3-1-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "8a90e8328fe948ab1c0bde89",
+      "alias": "G110-CONF-01-2-1-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "ae125db3c5fd60768f1ac09a",
+      "alias": "G110-CONF-01-3-1-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "b188722dc3bc027aeecb8d8e",
+      "alias": "G107-CONF-03-2-2-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "c301a635da0a628c2dd170c8",
+      "alias": "G107-CONF-03-3-2-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "76ba855325035dd596b6face",
+      "alias": "G108-CONF-03-2-2-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "425f986d764e1af68cfdc892",
+      "alias": "G108-CONF-03-3-2-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "ae0ce7656348cd4de4a943eb",
+      "alias": "G109-CONF-03-2-2-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "4a4ca57b9ecaed9239f9dd4e",
+      "alias": "G109-CONF-03-3-2-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "4c343591ee14f37b6f5ee179",
+      "alias": "G110-CONF-01-2-2-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    },
+    {
+      "id": "619a27037609ce2202942d8d",
+      "alias": "G110-CONF-01-3-2-LF",
+      "status": "pending",
+      "ready_at": 0.0
+    }
+  ]
+}

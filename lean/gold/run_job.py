@@ -114,7 +114,8 @@ def run(spec_path, destination):
         stage.mkdir()
         for scenario in ("base","adverse","neutral"):
             for monthly in (500,0):
-                run=evaluate(bars,orders,freeze["start"],freeze["end"],freeze["full_years"],monthly=monthly,scenario=scenario,max_drawdown=.35,plan=plan)
+                run=evaluate(bars,orders,freeze["start"],freeze["end"],freeze["full_years"],monthly=monthly,scenario=scenario,max_drawdown=.35,plan=plan,
+                             rebalance_band=cfg.get("rebalance_band",0.0))
                 tag=f"{scenario}-{monthly}"
                 run["reconciliation_error_usd"]={k:reconcile(run[k],scenario) for k in ("strategy","pac")}
                 large={k:{s:run[k][s] for s in ("curve","trades","funding","flows")} for k in ("strategy","pac")}

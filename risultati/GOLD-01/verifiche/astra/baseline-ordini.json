@@ -1,0 +1,1114 @@
+{
+  "G002-01-LF": {
+    "requests": "60f48322f22126a322d87225b52536b2fba6e8676b3478137e0bdb46d95197cd",
+    "calendar": "61115e9156c641583b5f7c69fed36e67518ab428f4330e947e4d316642ab1e29",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "f50d1ecf36e5207f1826b37a"
+  },
+  "G009-01-LF": {
+    "requests": "daa8a4f08db3d94bfa9bf732142eb8fd6aadbda714f28e75c77a2b296f01cd4a",
+    "calendar": "744c7a720644fde6726402b790ca04203782b6b44f07f17c400d0295967fc398",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "b0a4c82e8ad3e14dd62c9b9b"
+  },
+  "G017-01-LF": {
+    "requests": "2fc66f4ecca85a1d33f5ed8f94404e1aef4809f3de886ed036c7612f0e19762f",
+    "calendar": "871ac54a22adb1a1d53be11593600113b52ba7a524a96e903267555909959b77",
+    "assigned": 239,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "093baf40636825f6461a4780"
+  },
+  "G025-01-LF": {
+    "requests": "cb85df280311745d6c444e2bbe64eb1da17c83d8b9826cc72153807439c8a280",
+    "calendar": "7f8fa83a7c376a9c431f78ccab79a8af359c8b082e1083b48fcb390ff28679f4",
+    "assigned": 4360,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "a7fe06049b5c5d2ab1a59c80"
+  },
+  "G038-01-LF": {
+    "requests": "d59f4c9bfedc82dac5f9608cc5e1b07164adff36e67ecfc10b7549d4ea5c216a",
+    "calendar": "7b9b4171f4c48f6e4f34eabbe6640cebcefe6ca24995d2d5fc0455a62107bf75",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "721a7cadaf2b1989944f1b6c"
+  },
+  "G065-01-LF": {
+    "requests": "6691a0f6f3f3eed556dc7d5c33552121ccc7516198c3968dc79fc7c5010d7a49",
+    "calendar": "519d874ebc0528655b8550947bda2a05b5617f180f1e2a4db5717dc65ce87936",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "ac84473111ca623e5f6aebec"
+  },
+  "G068-01-LF": {
+    "requests": "ac1a0326447ed988d252e70f5fcfef53ed4c5b46872f8ec586291e2b0f0bd2fe",
+    "calendar": "3a4e9a6af35603d315ca8b9a493727607b5931a15eb4332f9c37c96ba571ad4f",
+    "assigned": 860,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "4a2478d849dec0bd4f995a54"
+  },
+  "G070-01-LF": {
+    "requests": "1445a92e61c566dba6c7b49d3d87e15d008f6e0e58155a477551e2c6d4d5c6eb",
+    "calendar": "881b3e5bb27ba181b3cdeea4252ad549587795de31409b5b32139804d2099f29",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "a4bbd1e0a9b4277e20125321"
+  },
+  "G001-01-LF": {
+    "requests": "fdbb283e8a013bfb3b155954f8d95c7460aa471b5fee9ae2c8ce3a91685ad430",
+    "calendar": "7bc633a5ca59e8b932d476795fa6f861061719473d05184b83b978262a593fce",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "34894bf06a7264a41ad96869"
+  },
+  "G033-01-LF": {
+    "requests": "971a84e006b029da8f7ddad2263e8a39fc1e96b97e25a0194bd906078bff4509",
+    "calendar": "12959a39f425c9f2849e573139431d4e482babceb06c2fa8ae15fd906e8de89a",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "52efcbd30870c1594d1ebec4"
+  },
+  "G041-01-LF": {
+    "requests": "3b287d41000a1bab70b81f210386f1ebe6ae1b969e92a45c58f538311afcd5ab",
+    "calendar": "6b51f815f66b71e5426170d2a74cfb045875bcc37d32a9451c1a31d6c5c74c84",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "9602d3ea7b260fb9968e4d1d"
+  },
+  "G049-01-LF": {
+    "requests": "b3641e6ea074733d0dfad94c0e97ce57925dcc5dedaa6d3eb4372aea184a1f56",
+    "calendar": "908e3e5a2ff38df8f479218f5da1cbd5b0a61a59be2a7fe3ffef391a06a5adb3",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "942d2a6afc2e8ddcdee1302a"
+  },
+  "G057-01-LF": {
+    "requests": "4e16354e773f138f1ab78d0ad86d8276e804f8b66f17b3475307e5058dc13b61",
+    "calendar": "a192e30c5f479a578b1a2bf4291e482c30690dc5563941454b2944c2af82f4dc",
+    "assigned": 4235,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "c6dae16129e92f4ad682b7a9"
+  },
+  "G010-01-LF": {
+    "requests": "47ae4bbb41fe06b5205ce3871bb64cbca92d97fef53aea9bbdc118c9b19488b0",
+    "calendar": "7a1a990f37f2f79f79563578f83eb564e3fd61952fc136b625a48d8e222f518e",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "05f7c591ea838ca099eb244b"
+  },
+  "G018-01-LF": {
+    "requests": "8fa6047e3d5d0181b964b28e4d7dae699a47305c5e407165506cd41da7e3adb0",
+    "calendar": "bc87a30f856b24831a7762a9b179dc97159fd5d2151351a18927131259c1cd5a",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "ed84bf66962251c151eede03"
+  },
+  "G026-01-LF": {
+    "requests": "955b01aa9d1e406d281cb04599ae02ba8e2bdbe44dd1197c9f8b11a0b8dfa2b9",
+    "calendar": "e3eaab54c50c6bd6083da66d866ab04367941f01e147736642db8831005da9d2",
+    "assigned": 3630,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "33ffc17f4f8d476ba9f51f06"
+  },
+  "G034-01-LF": {
+    "requests": "c396f7c50206ef76df3c0ddb83f77574a228a2a09750e73c7d8633284aaa6f63",
+    "calendar": "457bbd3a920ad75259c948917128ae36432dfa272294a4e13a3da26fd4b46efa",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "acfd7d000bdcfe63cda62949"
+  },
+  "G042-01-LF": {
+    "requests": "5c66088053c829885be78acd9961a8ad9919008d4c03fab655e3dcde224b51f1",
+    "calendar": "1a109ae2a4bd09979865e9a2c8664738830bad80c33244916dcf1e487c8af576",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "4643469d630800854c1aafcd"
+  },
+  "G058-01-LF": {
+    "requests": "22c2e5c9bfb30772f87e1d55c4a8f85f7561f81ea56c31a79c71a94e948604dd",
+    "calendar": "fa878a7dc91b1dd1fac32b0a675fb6ed60579fa72949268b1cef051c5f110764",
+    "assigned": 4213,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "08a811e4a7d690b0f619d9b1"
+  },
+  "G066-01-LF": {
+    "requests": "699dc73a08946c6439b72078c039a130025535d165dfee0252724f10745e581e",
+    "calendar": "7b2e3c0edd98f11635b2e6cc097d99d6c8309611eb5fee97926bdb7366487808",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "3412cc8fc86c59d3bc59e2d4"
+  },
+  "G003-01-LF": {
+    "requests": "4caec29e6dc38b5ae7050d53bc9e672bfbae4cd543b0d7fc1e82e777e34d97e9",
+    "calendar": "e4c2cd31268a2a4ff1e1302a5125291ce0fd6329ed85102c9c53c23751c4f8ea",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "59e34e9ad752cf7a1b5b6e1f"
+  },
+  "G011-01-LF": {
+    "requests": "e9397c3232b3dbf24dda2f6940b8530e23c0026c78cfc600d64a5abb6ba49894",
+    "calendar": "c4237ba3581c7520fee79434d64a5c23d01ab8d0e6ce22aca06250105ae4bd51",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "002e3793796d016edeec5fe2"
+  },
+  "G019-01-LF": {
+    "requests": "d288c086d6fa4495db20f1ee744e00e1ac91e368ceae0d99d80514764315a9ec",
+    "calendar": "4b77e341ef852329f3c6d0c523395f54a7fc1b4be5907b89aab51c2469cc21c4",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "eff57d2c0c8969c9852364d2"
+  },
+  "G027-01-LF": {
+    "requests": "ed843b334ff6776cec1b8d0001b56b0adf173a90b0e2d225b657df48638935c6",
+    "calendar": "481fd94a6fc43c4d6b0c9618b0dcb8cdc6bbfe263f04f372b2750f85b416d364",
+    "assigned": 3550,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "0d4a7582491c79557aafe86d"
+  },
+  "G035-01-LF": {
+    "requests": "7e72d256d176fb2b0a28ca43dd7fd833360ead712036dfc52f5d34f81f0f3d79",
+    "calendar": "a5d7657aa49af66be944c3e846e73470eb93046ada2760c6fe2790c4148ff230",
+    "assigned": 186,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "2c7e31a6d673af3e025fd508"
+  },
+  "G043-01-LF": {
+    "requests": "42cca1b37069b9df92d867d13219423b835cc20e51d0f4e68cb0e5bdb04f88b5",
+    "calendar": "e5b401a553b4afe6540a761c24e8c6af709cc32b95e1c57801cd83419e2eecc5",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "2b68e1341dfdf1b2a6b1a4ee"
+  },
+  "G059-01-LF": {
+    "requests": "61c027528a8e1541034bd0be593cb47e1af4b48d8d69a5ac3156da7ab1d87ed0",
+    "calendar": "48f117eddd92f3f8e8ecc2cbeb4e8b9b7ade02171349cc2fd25db1d4a6120a42",
+    "assigned": 4213,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "86a6dcc41b466a2e61891959"
+  },
+  "G067-01-LF": {
+    "requests": "e5e62916b4901ea830e5b50067b384d304c40ce30b57ab743c76f6c4048d63c9",
+    "calendar": "f01d93e3fc3a29f0e098da6d2a5ce343ad10035376430628a96b0d3d5963277b",
+    "assigned": 198,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "00ef1e45ad36f1c3f9bd1f95"
+  },
+  "G004-01-LF": {
+    "requests": "5d0d2fece9471c5e9ec50ed320fafff1d79cdaca8fd3a78fe8564169b38ee5ed",
+    "calendar": "f4a28118d76668961c9d6d47f65abf2a8213de531957eea0968023837b281e03",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "8a6bef35d96574cf33baa9d4"
+  },
+  "G012-01-LF": {
+    "requests": "96675f312b5fab3ed415ff66bf454f7cffdb1324555b28e6e08d35c0431def55",
+    "calendar": "9470da30fb221fce0d22bdc44024753ca730d82e783770cb7be282d2b326f6fd",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "78c8638ff76a5cba4acce66f"
+  },
+  "G020-01-LF": {
+    "requests": "b1fb34d62758a1422879a31f38b5ec9fc0913bc97bdeb991df9d88f84fd59820",
+    "calendar": "3518a50418328233c0ce4d55585ee6b27943d4d83ffd7217eb847971b006c877",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "3f69ded6d3d742c13cc4f49a"
+  },
+  "G028-01-LF": {
+    "requests": "6deb0b6d82e0558d65b1f84144a0943960aafd3e2513f95ea0fe1b7e5d37a029",
+    "calendar": "506ddffb04d041e1d90a2f1e1fcc06d5e306593ea77fdb822c32c3079740b1b9",
+    "assigned": 1468,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "93e5d29be65a4a046119df6f"
+  },
+  "G036-01-LF": {
+    "requests": "e6a24cd30aebcc6d67c82d075e0dec18b9567e7e2c6da0a160895108ca3d138e",
+    "calendar": "c863b47d70462b7f88473fff59ef7e65e84967133bcdb8f4cd27e52d2a1ebac0",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "234f096db9b1e1fa3ffdcbd8"
+  },
+  "G044-01-LF": {
+    "requests": "793074bf70e940215aac567b165afed88009dff0512faff5632a5f0d12b24eac",
+    "calendar": "6413790b429aa6aabac31f12537fdde4d71ac2568594f3930da33faeb7284758",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "d42011fd387cd8e61de09629"
+  },
+  "G060-01-LF": {
+    "requests": "1e73230b2481574c3b08a3a4a4d7f4ed3e0bdeee33ecf92096df05d204bff90d",
+    "calendar": "5b946b5e39de2500599105f9aa5fc5d5457e50b125b08d320d46574950a387a8",
+    "assigned": 4213,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "a1f4d7e681fbab76e43b7f80"
+  },
+  "G005-01-LF": {
+    "requests": "1a7a3c0da678ecba7211b90bcd9eb23d890408dadaa2349547e0036e3250427a",
+    "calendar": "8bff2e0c5471814bb74f9f1559c2e51bc9afdd7cb1c78a8801c29256d40f5e89",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "b4c1a30d68864a6c350e246f"
+  },
+  "G013-01-LF": {
+    "requests": "f41a3d876d879d944a8cf0a41d7b4b5fb01cfdca0cdbb365c9380feb1252e235",
+    "calendar": "0628e8f572c7a18b12b7e5524ecbae88713a29b204676c9e841593ba1e9c3cba",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "adcbac3560d075d712a843e2"
+  },
+  "G021-01-LF": {
+    "requests": "8407bf7a20692ead4dcfdb1ad361e142aa2fe6bacb67d0f43d9238d5f1a9860c",
+    "calendar": "e4ee3dc10aef2b19f8afc308505da082807361de7d74e5d5830f04467d595c8c",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "634f04ea710b6947e6739963"
+  },
+  "G029-01-LF": {
+    "requests": "b92b9bf64ad15bdf95f43601d45abf178baf1040f648b5fa53460ce5d1473902",
+    "calendar": "d1c1d653635421134aa2c049c9c6a9bd56cc21df8ef6f1b689ee3205171fade7",
+    "assigned": 4414,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "f68e3b3d91b4ac2246ce0283"
+  },
+  "G037-01-LF": {
+    "requests": "2d1aab460752b696b10d76e7f3a66a2ddc86a3f3929ba1e4328388c6cbc332e4",
+    "calendar": "d7e362093485ebb78ddfac8ac0014c9af1419db8e9754536de2875dc5e5fa6c4",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "8b55a85e44e339eaf0161263"
+  },
+  "G045-01-LF": {
+    "requests": "3fbe02841533884e9d0a795d4a4a72c83da5055c885d66bddf093a92b1dba2ba",
+    "calendar": "579257ae5c6458e140392dfadbd02e3ca2b65f550b80d30fceeb63d700b98973",
+    "assigned": 42845,
+    "rejected": 364,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "ea44314a1471b4a7009c1973"
+  },
+  "G053-01-LF": {
+    "requests": "e8e06ac76c6169293379b9872d4829d4305e344b6010bd3826a58381d4b19fa5",
+    "calendar": "d8fe6cc4802554775e778d129470edfeb25149e3a990c91a3c1a514692f24fec",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "2cd8f437d829214cd7c99ccb"
+  },
+  "G061-01-LF": {
+    "requests": "dc78f84d632de8faa7b9be148cb7ebba375dba7d74a88ae4a642c493a75c829d",
+    "calendar": "abf576f4f314327c4bdd30b3ed6c54ea7a4f71b2903a4b2de15223f4d18efe02",
+    "assigned": 4213,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "ca5e677397b1ae5bcb768276"
+  },
+  "G069-01-LF": {
+    "requests": "049aff5ea0158ac4d5b2bacb6448b978faaad471c17c43d64892729203ca6c67",
+    "calendar": "facbd98b8e99dfcf0c1093d7bf264f252bb9fba96167a8f73fb11553cf423925",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "9ee9b08c58808486307c00a9"
+  },
+  "G006-01-LF": {
+    "requests": "cf9c762a1888080edb499b95d14686f5c356023dfd1b1354a231c6f8636675d8",
+    "calendar": "5da07212ec6106dfcf3e2a93ce4484177362e844a24bdf2aace3fa1364f63663",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "aebaac839b27bece6c9d1017"
+  },
+  "G014-01-LF": {
+    "requests": "af67c2081b5122e0efd25dea308ba5634041b40a116a8568c5e868f3a3aad9e9",
+    "calendar": "d18914576cec46fc0a224f60b2e5d9faab45d493111dfa84c0521b29886a4a4b",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "88a753b82d3e329a91f69b7a"
+  },
+  "G022-01-LF": {
+    "requests": "a906c2b5e15fd99718d6d4434d130d764b68dd3a7ba8e491ab95c5459d99424e",
+    "calendar": "ec87290aa000856841304b9367f28f1bc08ac71aa89c6cdd83882f1c94b6d00d",
+    "assigned": 3384,
+    "rejected": 2,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "37a4186f03f29072cfb97c74"
+  },
+  "G030-01-LF": {
+    "requests": "365034924080f9b72bd10197fd8601142fd4b1a18f30fa2d11687e180aaee980",
+    "calendar": "d7bbe93df4e9bb313df95685fcb10bca6534930677ef8c0882c594ed20391915",
+    "assigned": 3954,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "ea72594cc0bcfcf5c36b7e84"
+  },
+  "G046-01-LF": {
+    "requests": "e265ec9858e2b352750317064ba9c8172313d2aad7d0f40a4296a5d259fe5b5f",
+    "calendar": "0e19de4b0ab833572c7b4e0ad2fa37c7817d99599a847b6ee9b6146f98cf80ea",
+    "assigned": 3710,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "c506bf66a62ba1bbbc9e7147"
+  },
+  "G062-01-LF": {
+    "requests": "a91fdf00bbb194672752bfa65fe18da96470ad6ec648a5f25014ddeff1f72e58",
+    "calendar": "d2a12d3f03a612751c9eaff4eb879626237cbd115fe232789a92d6261fb5f6a6",
+    "assigned": 4213,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "59c922219cda2db36dce1142"
+  },
+  "G007-01-LF": {
+    "requests": "6934ecf95344f44f19ab1c40706770285f5ebc58ea0b2b50aaab2ef8512dab64",
+    "calendar": "af74f2c245b2e0f22709302b8d15bfadcbc9243e81808273c3188511189fb5fc",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "1778b62ef0b68ca0ec5e2cef"
+  },
+  "G015-01-LF": {
+    "requests": "365ff0e2770e48ca3a9f1784c2d26b2473f4677f9adb2ccd46073f384e4c2bd2",
+    "calendar": "66215bcc350b3eb8a3b7fcebdfd03cbdc5f658979ccb6b8cab179897ff59c0f3",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "024819949fb81d0ce6a66a93"
+  },
+  "G023-01-LF": {
+    "requests": "c071cd63ae8f54a5989f65c843582d2192d4e6360cafd74f3fd58fb97cb447b6",
+    "calendar": "77edbb68d3a65b2bc06b63369310d6ed9ce924a63632550447c7b06b7303fa66",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "3613b0dd52317debec238a45"
+  },
+  "G031-01-LF": {
+    "requests": "2729e87b73a98c80b06b782f5b6317cbb95fe4c2db8d2029d53afdc279b55934",
+    "calendar": "15c0fb727bb26e2e84a2279423eb48be196c8397def79882857740d12ecff19c",
+    "assigned": 4214,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "f292cbc4bb659816dcb21b29"
+  },
+  "G039-01-LF": {
+    "requests": "87db10ae1adcb433833c959dadcfc92944b34b3fcb989dd71fc2d9657736a76c",
+    "calendar": "d93e038c296dcfa99c2a3ee059cb4a498ac09f790ae3e6d0ea5742340d1c6b3f",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "c61b5d178a751893aa74e0c9"
+  },
+  "G047-01-LF": {
+    "requests": "1a6e69f71ede946b573d86dc516ef64603a7684740e6fd0ada5b5992ded082cb",
+    "calendar": "7e6e4b1796a3fe624c08f746ef6edd752a8436e396e6baf7b24f9a73f7115d85",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "313cc57fd7270b7288f54d91"
+  },
+  "G063-01-LF": {
+    "requests": "e04c85c424a5415b82ae1cc04f3da2431d8366c9919e17181c43d788646753a5",
+    "calendar": "a7e4d2c13e8def31ec012841cc8318c260756166dfcc18835a6777826a617ad5",
+    "assigned": 4213,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "8f6ecbb020df971e4133d940"
+  },
+  "G071-01-LF": {
+    "requests": "021adad8ca2b44628d76a9fcb3f20a87cf80c37267061310b85a6b203291394e",
+    "calendar": "bcf1104d5c3728b8d4d564c0ff9a00813c5e9960fe34d2f89ef8a682c347b19e",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "f3a4fb6f697cbac89924dfe2"
+  },
+  "G008-01-LF": {
+    "requests": "cb1b7d429133d0284fe4a7da145cc8a9a573a634d81b3d31af50a8f5613628c9",
+    "calendar": "5697c08470e1c79787bcf0d1904b6805aaee4fff004d40f043fb1df206ed8363",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "4176e4f0ec2f8018d3457503"
+  },
+  "G016-01-LF": {
+    "requests": "c0c70089e134cf877ea93c9977f8971d29aedc79ab95d07775a57a92bd7aa119",
+    "calendar": "0c43b7eb080bf74b402ceaa6c68ae7216d783f0599ecb55fc1930ee1a8ef4365",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "95aa1bca8e8503ca1bfb7952"
+  },
+  "G024-01-LF": {
+    "requests": "21d01d933e610b1a0e6985e8721b067d944fc4a83fa38829d0c45a5cae0bc762",
+    "calendar": "9cce0949af4bb0ba7d2c9ccdee9f389cf5b689158e63ff677ac54e68d890ae82",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "3d5521482aff6f2df9407888"
+  },
+  "G032-01-LF": {
+    "requests": "bf59a3f18a3c1a5d7ce32816dc02cac422bad83e596cb844d4728842ef384c33",
+    "calendar": "f5e1f7499b14dcc3e725dd50c15914273e732bfcd83b45e90a6693b73118310b",
+    "assigned": 24,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "8bd7569200888223f2b251b5"
+  },
+  "G040-01-LF": {
+    "requests": "063585a4d016b3b31d3041fcee3eb90248c5ff0af82c0f8b47ca49672b094f75",
+    "calendar": "55d5b27019d029d2d3c7c63df419eb57f14bcdc8992f2e68e1652144d586bf39",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "1939eaf7255d385df46619e7"
+  },
+  "G048-01-LF": {
+    "requests": "04b3086510cf28e661d346838338221edf20db2b0298656f533eb5db2aff261d",
+    "calendar": "9129a225f2280c39141d77ab25b1dfe1b5ae8f1c022f9db44a8fd84734b7d22d",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "769275c9d3884b528efbba2a"
+  },
+  "G064-01-LF": {
+    "requests": "0bd69b2f31a95dfeec1d12658445cf2124428ea17bdd000ff42f856685e3a4a9",
+    "calendar": "57071293d6943a32acba0721f6cd52c7c785f8edadcb48ea4d8be5de55d0b0b4",
+    "assigned": 3922,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "032edda62c65e1ef26180b2c"
+  },
+  "G072-01-LF": {
+    "requests": "ff61d1fa0b2fe68ef835d97d13c15b9136a0164428b2d63deee381ee5c261d0d",
+    "calendar": "0886435202512856845aaa424d5bc4c138d13b8db747df2b16881ea9d9c4f1ef",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "c5c3f99eeb28aae3368c8f25"
+  },
+  "G073-01-LF": {
+    "requests": "40e271f99c1450273d3ef5fcd65cfcc1b5d8cad87677bf98f76503d151a17987",
+    "calendar": "505cd91decace1ad2d67d039489a853cd6757a4bd6dcf64fc5cf2bb8ed6a4f53",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "2c45ed5f6ae1d86dbf0e6bec"
+  },
+  "G074-01-LF": {
+    "requests": "0b6dd449c2d8649f97ebf85e90e8a05c3ac2d3aa35f5191fc9b9e30e3eb767a9",
+    "calendar": "8a4a185526ef171943e94f4d38c3188911b36dc33a25c07040c22db0d7e577dd",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "c8d29f68a4126b3a501121f5"
+  },
+  "G075-01-LF": {
+    "requests": "354f9a5a09b80c9e109579cc8cd339e8a3fae1b6d57bf7a60b580af213086945",
+    "calendar": "e1eb59a6eef4ad2d3ec28ffe084067dde4e7ad29834684d04ad5f48fb78c7637",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "c5030480bbd3356e88f5e0dc"
+  },
+  "G076-01-LF": {
+    "requests": "e80150a89712ae611a901e2cdcc937213b41b899a703273f71a6a31668ebcfbd",
+    "calendar": "d2d56425609276ebc3dc45664e5b7890c470bc4b0483d063cd538a11dff1eba4",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "db299fbfe6f86b387b35fda8"
+  },
+  "G002-02-LF": {
+    "requests": "f7354883c98188e5bd5c867ee0cbeab15e87cc81153d1a422263bcef21e7b1d0",
+    "calendar": "2761f20510f19a0477bc5e193002b6888a1420c5b27eb9babd357a8b7b1fa29e",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "66cfd0069664dd7c4d3fa216"
+  },
+  "G009-02-LF": {
+    "requests": "2df8b9c8889b87e97a39ca94319c19d82a680a6c408cbbcba14427038163987c",
+    "calendar": "73f421b501ba622fdf044d5703610b328de311d05c31cb10e04407aa4b9a4bb8",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "60c360a5dfe6304da50051d4"
+  },
+  "G017-02-LF": {
+    "requests": "1ec156caded6fc71f81ef8adc6af530cce5236767dbcbe2a9168ae4f8d55ed8d",
+    "calendar": "ed519cc5a1cdf12e811add49f9452c9ef13d8c04ec1a270201ecbf8d99349429",
+    "assigned": 293,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "b1d6f6ae8fa70b9ddb25fb46"
+  },
+  "G025-02-LF": {
+    "requests": "828a0982c3298419991eefc40772ce5e27d675d1eb3dd1af10434cff71bb4a1b",
+    "calendar": "129428d739f5805d283067b089a4f68f9983f4f693229e73e3abcebb1c4bb161",
+    "assigned": 3288,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "86fa55db44771b9cac587dc3"
+  },
+  "G068-02-LF": {
+    "requests": "695b1f0c87526c9314248a730f9c11a34f66cdaa74b7327345791285b01cf962",
+    "calendar": "7962c2119d831838609017c016cfaf605ab19145ab313399fcc615e4118572f7",
+    "assigned": 860,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "90ef24f98df0dabb44076f68"
+  },
+  "G070-02-LF": {
+    "requests": "62a1e461f1d8b0f3e38c99b35d68eba51b343ae2779c4726e207b4338bb79be7",
+    "calendar": "a4fe4d12b2e4da4c0f778f1ecc6cbb7657e316f3abb3339bb7dca22dc7061d8b",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "05c2b33c831d5863fc75473e"
+  },
+  "G001-02-LF": {
+    "requests": "babbbb574ea2f4837b1883c3284aad63e429cfc0e5d76b5a6faa8aea93ff6d1f",
+    "calendar": "f1cc11e8834aa5847013985aa43407255a6fd569def1e8140e3e4c15ae01868e",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "36b1d6193a54d29f75e109c2"
+  },
+  "G026-02-LF": {
+    "requests": "5ba60f7cccf2cf9af0f0948d84ea62295f0469aa4388b5578bd95f886b1a46a3",
+    "calendar": "98986a90f70ab9c8e633d310bf98aadd51c27d4a9e527dff105a0df1767984c0",
+    "assigned": 2338,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "384c475290934bf1b91eecd7"
+  },
+  "G003-02-LF": {
+    "requests": "a182d2ac9130386e48df9c711e9b1708bbc78c1a3072b6c3e330f5195df28949",
+    "calendar": "43cf9f1935e7a2378ce56032e4a61fefe774112e2caa052b8ee8d4940cae09e1",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "57060c4225d23315a8039e78"
+  },
+  "G019-02-LF": {
+    "requests": "f04a38f29d7e1c4e429f9352d3418ca162be38b411a511349f0755bc7978286a",
+    "calendar": "18950dfa3959e9bdebf805a1d8290fb4d4de7de24bb7da322b27c7377db88f7f",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "eb67091e0d5f47fd0d318ac5"
+  },
+  "G027-02-LS": {
+    "requests": "099feddcbaa5282b4fba39d6320eb926e451c90cbaea48f9393b4fc9a564505e",
+    "calendar": "098d73daeb669cbb3b6181c834dddf3ee56e7838bc267b5b9898ab6903bea7b1",
+    "assigned": 6562,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "fcdbe4cd0bc2cd9b78f16f0a"
+  },
+  "G067-02-LF": {
+    "requests": "a17047683f80cceb1a86fdca4940fe9470cf381c109f1eddec531b768ceb69eb",
+    "calendar": "3d45596db6e8626ce69fb5ef788048e3c8c7311b922a08109cff18af591786e4",
+    "assigned": 198,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "9b9bae9e2ddec1166706b0be"
+  },
+  "G013-02-LF": {
+    "requests": "2b8a89eb2add1619691676aa92ba8a4efa70daccc9d711c6769e6b641e1b828b",
+    "calendar": "912f930cf99c180fb97742a25bab301a6b8cddae737ae09560b27475c8403e04",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "59158e1e94698a44a4e1c591"
+  },
+  "G002-03-LF": {
+    "requests": "3770ad6e4fd75204deffaa8429fc00bbe2e5b8602cb524c49972d58511c14a78",
+    "calendar": "391b596558e2d0c3ddb29dd4bf7b317711f8064a47d5ace05e21a7efca2466ac",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "75a3566990f058fd6eb346a4"
+  },
+  "G009-03-LF": {
+    "requests": "1763094318fb12063467e62e0b3923a34c96df70834a62fcab0f4e3bc306d705",
+    "calendar": "a815e3553ba9301c7d3ad7521bb4262fe9c52a1c12cb57c41f57ad4b6e1885ca",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "025d7fdf36a27090749e2c92"
+  },
+  "G025-03-LS": {
+    "requests": "c706cec4f45134a1c284f3444d8b3374510d724b40dce8bbfcaeee1a1caab2d4",
+    "calendar": "7392fc0f116120c3b0349cff18dde2c3a44e7efd710238eea09ce43407ed58c0",
+    "assigned": 7720,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "f52420d851c20c6347465752"
+  },
+  "G068-03-LF": {
+    "requests": "82b84e16edbd24b40044beefd5f62c8409533a3fba4bed2c20462c53c41fd300",
+    "calendar": "42cebdc3cd696d9e92b85c1b8a87053d4c15065bce5d5d19f176341f3b22cbc9",
+    "assigned": 860,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "6bca64b466f0d2f86fa1ef7f"
+  },
+  "G026-03-LS": {
+    "requests": "188f2a9e5974bb98b55ff680697e171603d158fa0fe756a302349bb912aac541",
+    "calendar": "b2250f59ca4ecc781968a65f448cb1ec8e781095a6ee204520a2389fbb586530",
+    "assigned": 6602,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "d9a4ce59d61123594a4d8c5e"
+  },
+  "G003-03-LF": {
+    "requests": "19d80689a124bc09a0650da0d60f280c51c28fbedfd3833147055d3b609cd723",
+    "calendar": "3b8977b853e2f5a13df13a0fc868826a20502ee8411248e4c09b1934f1708860",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "bd7e40988636f9860e6d68b3"
+  },
+  "G067-03-LF": {
+    "requests": "0c759702738ba41c3141d8894587889c7e578849015a729e43dce05c90836b5a",
+    "calendar": "8e4e66e20c8d9ec24e20d64b57fcd24e48eecb765f5ce17f62c20119f912b446",
+    "assigned": 198,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "f6b03c2d3b99f92b892b1be8"
+  },
+  "G002-04-LS": {
+    "requests": "580f4563bd7c3b4db22bf21c54e94592aa46e57ff65a55ea510c2c6188e5ddcf",
+    "calendar": "b1e3318b4522115f512e0d607fea3987e401fc51b3ec1b415c1d122a383a7a83",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "e7fcf50cf7d10062b2a3e2cd"
+  },
+  "G009-04-LS": {
+    "requests": "d352f978a0e690260b12128272b4641dcfad14a0266a74d295e3b5d160822fd9",
+    "calendar": "690d77b1d969a7f22eff5f22c89726cdee76c9a3426544a4a9796e5a8bdd62ef",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "d2590286a8318caf3f609e14"
+  },
+  "G003-04-LS": {
+    "requests": "21f0b676503b5156e1e84db3bbec459f8aad440ee271967dd13b7d27d5f98c0c",
+    "calendar": "0e2a894db3ec6a744f0f7632f42a4c9e69ae51b3fb47762a1b57c92c234eae1d",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "a4ee5a77c4b04da6d8db9584"
+  },
+  "G009-H4-LF": {
+    "requests": "a768d642e2dc462ca7f4891400659569e1623fc7f191eb746c5a050ba5573ebe",
+    "calendar": "ed2491ad0be7ec07dfca15a29ed0da8ef8d6e49a8dd4580af804a6456936a55c",
+    "assigned": 21889,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "bae7ba1259d43a18711e20be"
+  },
+  "G038-H4-LF": {
+    "requests": "be634d0e1f725149c8a8006fce741855aa43fcf8fd27214670041208f3f07e00",
+    "calendar": "f935c5131e8e712b41f7415d13cddb1d4281359b1c3ddce0d1e142dfd8a5d524",
+    "assigned": 21889,
+    "rejected": 0,
+    "version": "08a5dd0eccd6b5b1f43a",
+    "job": "408f3c4e1aa1af308419600d"
+  },
+  "G025-30M-H1-LF": {
+    "requests": "e5865452bd6031419c569e9fda349450e11f591f11056a51e1b3684081a3c865",
+    "calendar": "5c9275bbdc6656ab61cbb3b2c1772534c58d0045ddaa5bf7f5dcc79bba909f91",
+    "assigned": 5122,
+    "rejected": 0,
+    "version": "afd695d706c305fbd32d",
+    "job": "3095ccbfd6ccee46af735e2c"
+  },
+  "G052-ratio60-lag2-LF": {
+    "requests": "51c307be7c37475c00261a23c1806904b0a904309bb8d6e5abc1c5ac1588ef79",
+    "calendar": "c35838f9344f9c4ecf0a71b0cb5ca0b2c8360be48328759ba6005bce3eafc0bf",
+    "assigned": 4282,
+    "rejected": 0,
+    "version": "bdf6a6167f38abe5020e",
+    "job": "1a6fd14663b8080f0eac289d"
+  },
+  "G077-01-LF": {
+    "requests": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+    "calendar": "047f6e153b7e42c99fa344cf37304066ce41ce3ccbd1f79282f0add97c7aec2d",
+    "assigned": 198,
+    "rejected": 0,
+    "version": "c303f03137802a9c297b",
+    "job": "bc45815a61da06e2bc0bca63"
+  },
+  "G078-01-LF": {
+    "requests": "346179167c8dda55cd698592cc570adbb7972f41476e84ad99a951379cefe27e",
+    "calendar": "f013a83a617407788276f787ee58cc710fbb3b45e1d6f8b8f9790016d5fd7b22",
+    "assigned": 4282,
+    "rejected": 0,
+    "version": "c303f03137802a9c297b",
+    "job": "04b7afebdc608e6170814ae6"
+  },
+  "G079-01-LF": {
+    "requests": "1205f371e81e6dec827186fb8fbfda1f8a66789f714122c5e30318a3de49d0ea",
+    "calendar": "29d55ced109a0c9de6015ba319303861e60490752803313af4621f16b22f4719",
+    "assigned": 2,
+    "rejected": 0,
+    "version": "c303f03137802a9c297b",
+    "job": "b6322ae998fcc6adc7a04954"
+  },
+  "G080-01-LF": {
+    "requests": "5145951a242083c996060123d551fe19e86209ecf51e9efd6b3ea1098768973f",
+    "calendar": "af6c087c64a02a36ab813ae5d80e944e4c0ab1b536e7b3e6441aff2d26c76da8",
+    "assigned": 2025,
+    "rejected": 81,
+    "version": "c303f03137802a9c297b",
+    "job": "efad1ba5a9bba9a814d964bf"
+  },
+  "G081-01-LF": {
+    "requests": "8c0e678ccade0dda843417ed4cc9d21480fcd1762cd409657be772d054232c7a",
+    "calendar": "b955b48a77aaaeb46de74b05605ceb2a517cbc351327dce5c0608e152ffefa5a",
+    "assigned": 860,
+    "rejected": 0,
+    "version": "c303f03137802a9c297b",
+    "job": "06086286f6cf2005cf26b96e"
+  },
+  "G082-01-LF": {
+    "requests": "27becc85d02970ca6a195e06baeff56e6b5b121dde08394ecc29ef5e5a92821b",
+    "calendar": "926e535db731de18120368d7815395df903e86400918d0d11683640685e0075a",
+    "assigned": 1613,
+    "rejected": 0,
+    "version": "c303f03137802a9c297b",
+    "job": "21ceabf4bafb15ecc3110c24"
+  },
+  "G067-04-LF": {
+    "requests": "dc5ac93c8c10074495abef21007515acd78d3f7c158061b7060b9e52e0fb30ac",
+    "calendar": "ada83473dc30f260cbef28081194478369e6fa07b75ce997f8cc97029092ad8f",
+    "assigned": 198,
+    "rejected": 0,
+    "version": "c303f03137802a9c297b",
+    "job": "48b89b99ba85637fff5a69bd"
+  },
+  "G002-20x100-SO": {
+    "requests": "b50000462b64632bd67f423c5cb69dbb6bfdcd1726e4ac5969b5b45288359166",
+    "calendar": "b95b8af86f04a4a43291a45a8e0235e9a6fc248eb65e14b8e12d94d6a664de1b",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "5f0b40d5ff8ab6441866",
+    "job": "283cd521f1a7b5548f97cffc"
+  },
+  "G025-60M-SO": {
+    "requests": "d1d615479f7f6a8c80c9be3455ae198ac4340d69d03efaf03766bdbcb4252e4b",
+    "calendar": "dc6c02a68d4d3b8d6dae31cd3b7aa9a55ca837c7a2ed645525e42ab701ac6267",
+    "assigned": 7720,
+    "rejected": 0,
+    "version": "5f0b40d5ff8ab6441866",
+    "job": "6de0a04ff778dac8cd3ad038"
+  },
+  "G017-20Z2-TR-LF": {
+    "requests": "5bd2d02bb4acd0188b7366c5cbad54bc4a23c0cb60ea48627668031f78449970",
+    "calendar": "b10141df90c59c580dd1987dd173c08df667a6f1a838ccc85a4d30cbb39db21f",
+    "assigned": 267,
+    "rejected": 0,
+    "version": "5f0b40d5ff8ab6441866",
+    "job": "3ed4a2218078aabbc2d17588"
+  },
+  "G089-01-LF": {
+    "requests": "1e3d427e41d42154d56ad766238f84a2dd432a9b1a9cb723cc69dcbad50399e3",
+    "calendar": "1d732b6354eca483acce817386127a6cac775995ffa22c0b76749817162975f4",
+    "assigned": 1538,
+    "rejected": 48,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "819427abb69b444a4130953a"
+  },
+  "G090-01-LF": {
+    "requests": "98dc0c35a3b2b1f29b2f93048ff6ec47e635ac6a8ecda812aa7f086408a7224c",
+    "calendar": "1545e04a8c04f8a6a7146ea22b02b216a4bc54016df4daac6366e26e65dc2cdd",
+    "assigned": 50,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "3176b499df9a6beb84ad3daf"
+  },
+  "G091-01-LF": {
+    "requests": "08671b70a2582be518bf1271001c65f63e7a358b8b607a39433c275c859b6df7",
+    "calendar": "f034443d30cfeeca86e2343cfd4073e5bfdc1161b594427e7c6d2bb76954353f",
+    "assigned": 860,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "5dae55c9ac2fb7ccec7fa0c6"
+  },
+  "G092-01-LF": {
+    "requests": "0d3185c7b5afc06dea689bc44f6603027ec02d2e6940b6f48ac24c6276194598",
+    "calendar": "ca77b6dcffdff4ceb3248fa8db1f1092d178758162dedb66ae80abb14d856581",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "8628d88139438bf79f0f7e39"
+  },
+  "G093-01-LF": {
+    "requests": "4def294633acff8eec6ba1da5cb5b3b20267b5c77ba26dedcb481c920327c100",
+    "calendar": "9b08c9c4a1ce4c2781c275064e0f7f2dd4e9964c9417d5c2b84b68e9d6783bb0",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "8a193d1d37a7d70ad264f844"
+  },
+  "G094-01-LF": {
+    "requests": "579bef97b14c9914a463aef4024826910dc952c804def602dbab71ff66d6809e",
+    "calendar": "9e68a5445c8d1c4ef7bd6dd074d8c0dfd1bc664c623289e8790bfe7cd7ee8625",
+    "assigned": 778,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "27dd7f206eb35d0f8a8cb22d"
+  },
+  "G083-01-LF": {
+    "requests": "530c4d3312a9b5b17d239acbaef49e927105b39e707a0e05a647d6bec0f755f0",
+    "calendar": "82f0d5763bb3faca22f8cf0ac25e7380154082952a33bcda1062a2cb71867141",
+    "assigned": 4241,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "fef941690f43b9ae80c30bc0"
+  },
+  "G089-02-LF": {
+    "requests": "dc6a461b826adc45bbfa1315dc21aa72aa35a1be536da60ec5f39fcd355402cb",
+    "calendar": "6f66663522705001b656c2318dd3bdd69110b1494ebe0fbc5dd026ed7598d493",
+    "assigned": 379,
+    "rejected": 19,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "fbc698aa77600d56cbc6961b"
+  },
+  "G084-01-LF": {
+    "requests": "0cfdaff04566082babee17d0cc8473c6f26bbb94f629e5bb4968f5df539e8ab1",
+    "calendar": "7ece017ede88ed649008480c87009382316d83a6108b8f876f3902152ac21eb6",
+    "assigned": 4243,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "bcfc653659147ca574a8e8c7"
+  },
+  "G090-02-LF": {
+    "requests": "22f3197244ea2d8f37725aceb0391241785c61e4905de6b0a8d93c82493e9f11",
+    "calendar": "2a9834bc09931ad52a8105d73f0067de62f7110ffc3ebfb49cf0fd4e2b81e6a8",
+    "assigned": 20,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "3df39a1b2938d82a51ab139a"
+  },
+  "G085-01-LF": {
+    "requests": "2cf6dc72af2d29fdcbfbac4a7a8b09c8d59f92048fe07a8f782e01739e1f6aed",
+    "calendar": "41a408e532f98860f740bf9d750113ab250633996870dd2bc7ba386eb4efb50d",
+    "assigned": 4249,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "b21f3f402029863e849f8d12"
+  },
+  "G091-02-LF": {
+    "requests": "32aa2f591360cf7865fc6ce06816fd91f13d5834425f314f2809283902acc2e9",
+    "calendar": "4b333f630b6d6f46d0196b11eace39230dc900397b1da436dbf463b0ed0240d2",
+    "assigned": 860,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "654429cb338f602652c43e20"
+  },
+  "G086-01-LF": {
+    "requests": "dcbc14c9cad5eda82fa355ae1dbd6ad9e3b6f146f9a32cd4bf70986a0675c4c7",
+    "calendar": "b166e7ed1d4583ec943eed06e8ab64b4345c8f4e76fe1e2b000d44cb884788d1",
+    "assigned": 4252,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "7ddf2d5f75f50252fabf8dc4"
+  },
+  "G092-02-LF": {
+    "requests": "3847c9e63de40735df6c04723db53c3a9e16ba1cd203881a7737e65924973d8b",
+    "calendar": "388897a5076b841b158007dbab19b2787538478c637a9a070820a29c3101c4b3",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "5f5c39ae8f098f3c18507028"
+  },
+  "G087-01-LF": {
+    "requests": "134e319689bdcdeaf898cd41000500fb49b2a0beb37fdd65796d15f5f6890414",
+    "calendar": "88d6c928ed426478fc6269fc634168a9b2d287ef36070bdd0e58cb7c5eb71845",
+    "assigned": 4252,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "49ada474e68d2b380bbea58e"
+  },
+  "G093-02-LF": {
+    "requests": "a37d8ab580c06def0bae3538958c67bdbbf625ae97cfa58ac64973bc16c5d748",
+    "calendar": "0bc3d448a1dd2d55c07e328e66fba6acbf3517e294ab00df630de23f93aeae12",
+    "assigned": 4237,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "b9a5b133b92bf57da52aefcc"
+  },
+  "G088-01-LF": {
+    "requests": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+    "calendar": "a82b64f3193a385e1409f9c09e0082c501fdbf77341d6dddc8a077905d471ee0",
+    "assigned": 847,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "1e958480a509f0503781bb25"
+  },
+  "G094-02-LF": {
+    "requests": "098c05289df407f9ad2455a653db9747d0a75faa3007847f3397fc7d26d95cdd",
+    "calendar": "893c11611f451e75cacfc0e477fccb6d20d9695305d85e2666c8c02aecae2e28",
+    "assigned": 778,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "2258c624914c6047e7e7873a"
+  },
+  "G083-02-LF": {
+    "requests": "37678763ff90c9d7ce43889df2201cc732c3593e91be68c3b7b482169ceaf5ba",
+    "calendar": "5c425dbd3145f6b06b66477f09a945606c8756b4892341c4447269bcbc10ae67",
+    "assigned": 4241,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "f49bd3bcdf5f5937e0ac5f2a"
+  },
+  "G084-02-LF": {
+    "requests": "7fa14408b06ed41230dbd18d853f62ad0bc44b9922744a71ab7eb79dca312312",
+    "calendar": "9069727e232e593152fd9c3f05b7bf56789e9b5da3ba804dd042250fa561438f",
+    "assigned": 4243,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "174fde561aeb52e325eb0136"
+  },
+  "G085-02-LF": {
+    "requests": "2b1202cad3c3685b3cc3638d45375eddb9e4bcbe5ed0265db7dd914b54b8e5a3",
+    "calendar": "ad8c1a39265a3f684a17014e18c85265cb2240dfdd1d9db520a0401a0c4d5342",
+    "assigned": 4248,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "4892a40f00fabc68f5381913"
+  },
+  "G086-02-LF": {
+    "requests": "5fc8d75895c4e3afc61dcc677d29179875733b8c6e2936b6f2450e2fdce3381e",
+    "calendar": "e02ff5e574aab3dfd05c22794006d78d92d1863c621cfcf6021bcaac5c3ec34c",
+    "assigned": 4252,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "de18f73d4d4a1d93bf90e4be"
+  },
+  "G087-02-LF": {
+    "requests": "eeffa60ccd64e71ba464e7d301abe6216133f08a995db60ad70c60794379819c",
+    "calendar": "2b5d67c0ab21e52d9a0134ea12f11cfcaa3ccfaf76dc0b8ee13991d64b1df10e",
+    "assigned": 4250,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "71db9f04924ea60270353fcb"
+  },
+  "G088-02-LF": {
+    "requests": "eb17bad1a21cb20f4206900b6b1b06da93e8256213e2b29a4751bed70223a8b5",
+    "calendar": "9945d159ef5a5aa34c21450d6ee74f0973d19c477466a7bb1c473d1d49729459",
+    "assigned": 849,
+    "rejected": 0,
+    "version": "0eaa9393bb1c3ac5d13d",
+    "job": "c29421b1eac3305a6a1afe8b"
+  },
+  "G095-01-LF": {
+    "requests": "84e4adcd908199d03ef08e48ca2148d8014cf7e32af42c3de284844b8f9bab47",
+    "calendar": "f70d4fad8a0e22883bc5beb0eb75dd8d2ce6328ae60a263fbb2edcd4f3d6c652",
+    "assigned": 2711,
+    "rejected": 100,
+    "version": "af074386d7025b422670",
+    "job": "fa50b6045b49f76573b1e9b3"
+  },
+  "G096-01-LF": {
+    "requests": "49d64fc6d9fc26abe0ff4aeb94505ba37b907f9e2e9601f8be04b7d14fb80329",
+    "calendar": "d57f77e4a08a9272530275b6785db5d21f96b751ee00d87915248f7f58923c81",
+    "assigned": 5883,
+    "rejected": 0,
+    "version": "af074386d7025b422670",
+    "job": "5e07636c6dc7d91a3d2f1591"
+  },
+  "G097-01-LF": {
+    "requests": "cc62a885e54fc3b70ac14bd693a3760ce07672f08a79bc328585750b50c1d916",
+    "calendar": "1a1a3a3338bd326e2c50098106fead7423b07fed237009d3989daa3398c8f947",
+    "assigned": 4246,
+    "rejected": 0,
+    "version": "af074386d7025b422670",
+    "job": "11f6658c4449cbced19f828d"
+  },
+  "G098-01-LF": {
+    "requests": "4be114975a0f675f0b5d9a1bb61c9514d559bc82fe253526a831da096866b2dc",
+    "calendar": "0a204448b12290fd0a5bc33c6aac63cbbbc0f3ddce359cdf4795f08d89c00c14",
+    "assigned": 4251,
+    "rejected": 0,
+    "version": "af074386d7025b422670",
+    "job": "891e487b4de283ae0de3ff81"
+  },
+  "G096-CTRL-FULL-LF": {
+    "requests": "4e42f1ace67919c775874ad700d67a0362351928b9427a07b514b7ffc38bf810",
+    "calendar": "320f4364653cc10faff8867a4a1437a20497e4cca1f7a78fe85722550bfebc78",
+    "assigned": 5883,
+    "rejected": 0,
+    "version": "b39a7e65e58521020d37",
+    "job": "111ca8438fff052807bcb53c"
+  },
+  "G090-CTRL-NOSPREAD-LF": {
+    "requests": "cd31e00eeda828bb680588269faed3a41bcb14390ef582aa8209fbde9c12da4e",
+    "calendar": "2541ea0cda58364a18001eb1245eb7d958d9066fb9a511b6d0eca93b4033b5f7",
+    "assigned": 4079,
+    "rejected": 175,
+    "version": "b39a7e65e58521020d37",
+    "job": "04c14eb1666f408a724adb31"
+  },
+  "G094-CTRL-WEEKDAY14-LF": {
+    "requests": "0d0fa67576561bf04a491c2e4e7ce873f23de00d31c3ec58a1bddec80e55d147",
+    "calendar": "a9d2c65ea2a3cd985234634e6b356976380ad8d29d5a2edeecbe03856f653d85",
+    "assigned": 8408,
+    "rejected": 0,
+    "version": "b39a7e65e58521020d37",
+    "job": "93fafac5f847722a27fde1cd"
+  },
+  "G089-CTRL-FIRST-LF": {
+    "requests": "d72ee4e393c99619b51d686d37c1964292cc4fe9793ee553a6c7435455da758b",
+    "calendar": "2cabf125dc5b1a8debbaf14e9682abc92eb6623d0144aad7d7f0ca5640bdbd81",
+    "assigned": 3153,
+    "rejected": 109,
+    "version": "b39a7e65e58521020d37",
+    "job": "741bdc9c623ff2d4ce7710c2"
+  }
+}

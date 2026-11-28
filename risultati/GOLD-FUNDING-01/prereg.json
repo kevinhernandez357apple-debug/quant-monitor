@@ -1,0 +1,36 @@
+{
+  "id": "GOLD-FUNDING-01",
+  "registered_utc": "2026-11-28T12:54:05.678426+00:00",
+  "snapshot": "04409ca7421e4d156a7c2285e2a0c9eb37c9550b",
+  "aliases": [
+    "G074-01-LF",
+    "G077-01-LF",
+    "G002-01-LF",
+    "G088-01-LF",
+    "G096-01-LF"
+  ],
+  "monthly_usd": [
+    500,
+    0
+  ],
+  "initial_usd": 10000,
+  "main_scenarios": [
+    "BVI-1oz",
+    "JP-1oz"
+  ],
+  "additional_registered_contract_sensitivity": "BVI-0.1oz",
+  "case_definition": "One full available overlap for each primary series. Start each USD research account flat. Replay frozen orders from the first eligible decision in the overlap. Use last available feed quote for the historical Japanese annual-rate mark and report lag. A separate JP-fresh-1oz diagnostic uses the longest uninterrupted window with <= 600 seconds mark age on every positive-settlement cutoff, selected only by clock coverage; ties prefer earliest. All timelines stop with the final market observation no later than 2026-11-13. BVI USD amounts require no estimated mark.",
+  "methods": [
+    "Flat 5%/2% long/short financing ACT/365 using GOLD-01 base calendar and costs",
+    "Apply signed posted financing to unchanged base trade quantities and reconstruct cash NAV, flows, TWR and drawdown without changing any trade",
+    "Recompute both account cash, NAV, order sizes, margin and fills on every published rollover"
+  ],
+  "missing": "Any unobserved rate or unmatched required date aborts. Weekends validated explicitly. Calendar coverage is distinct from availability of the proprietary JP broker fixing and JPY FX. The JP book is a USD pre-conversion proxy only.",
+  "unit_note": "JPY client amounts, intraday corporate margin schedule, BVI account-specific executions, and historical validity of minimum lot specs are not established. All cases retain risk margin and 1x exposure/costs of the research protocol. BVI sensitivity takes current 0.001 MT5 lots = 0.1 oz for both accounts.",
+  "inputs": {
+    "oanda-jp-xauusd.csv": "31caa1bdc8f55eb6efba7837ca7339fc865147e06c0f3c659e05e8ecffb9e439",
+    "oanda-jp-calendar.json": "b56751586a85768254c76581ba321fc13e3bd13e5ef289b8b6bae1816e239c05",
+    "oanda-bvi-manifest.json": "1f67b582c84a8527e6a927c12eca97ec3d809a5f38bde2c28c3e9b1f2b69c089",
+    "oanda-bvi-xauusd.csv": "d15d5b5078aac4d4c1e30fa66498d0e8742b1974db9272f0b9dc024739f2032b"
+  }
+}

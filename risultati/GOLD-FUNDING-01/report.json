@@ -1,0 +1,5508 @@
+{
+  "campaign": "GOLD-FUNDING-01",
+  "registered_utc": "2026-11-28T12:54:05.678426+00:00",
+  "methods": [
+    "constant",
+    "fixed",
+    "posted"
+  ],
+  "source_inputs": {
+    "oanda-jp-xauusd.csv": "31caa1bdc8f55eb6efba7837ca7339fc865147e06c0f3c659e05e8ecffb9e439",
+    "oanda-jp-calendar.json": "b56751586a85768254c76581ba321fc13e3bd13e5ef289b8b6bae1816e239c05",
+    "oanda-bvi-manifest.json": "1f67b582c84a8527e6a927c12eca97ec3d809a5f38bde2c28c3e9b1f2b69c089",
+    "oanda-bvi-xauusd.csv": "d15d5b5078aac4d4c1e30fa66498d0e8742b1974db9272f0b9dc024739f2032b"
+  },
+  "source_terms": {
+    "bvi": {
+      "entity": "OANDA Global Markets Ltd",
+      "contract": "XAU/USD, public division 13 group 1",
+      "tariff": "signed USD per 10 troy ounces, includes posted settlement days",
+      "minimum_oz_current": 0.1,
+      "oz_per_mt_lot": 100,
+      "official_minimum_lots_mt5": 0.001,
+      "calendar": "https://www.oanda.com/bvi-en/cfds/financing-costs/",
+      "lot_source": "https://www.oanda.com/bvi-en/cfds/hours-of-operation/",
+      "minimum_source": "https://help.oanda.com/bvi/en/faqs/minimum-trade-size.htm"
+    },
+    "jp": {
+      "entity": "OANDA Securities Japan",
+      "contract": "XAUUSD, commodities MT calendar",
+      "tariff": "signed annual percent ACT/360 on the NY cutoff mark, before JPY conversion",
+      "minimum_oz_current": 1,
+      "oz_per_mt_lot": 100,
+      "official_minimum_lots_mt": 0.01,
+      "calendar": "https://www.oanda.jp/commodity/financing",
+      "lot_source": "https://www.oanda.jp/commodity/lineup/",
+      "minimum_source": "https://help.oanda.jp/oanda/faq/show/1608?site_domain=default"
+    }
+  },
+  "profiles": {
+    "BVI-1oz": {
+      "entity": "bvi",
+      "step_oz": 1.0,
+      "start": "2025-11-28",
+      "end": "2026-11-13",
+      "feed_first_epoch": 1764288000.218,
+      "feed_last_epoch": 1794607199.0,
+      "positive_settlement_dates": 236,
+      "max_mark_age_seconds": 86460.0569999218,
+      "positive_dates_with_mark_older_than_10min": 9,
+      "first_day_initial_position": "flat",
+      "execution_fees_usd_per_oz_side": 0.05,
+      "slippage_usd_per_oz_side": 0.05
+    },
+    "JP-1oz": {
+      "entity": "jp",
+      "step_oz": 1.0,
+      "start": "2022-08-01",
+      "end": "2026-11-13",
+      "feed_first_epoch": 1659312000.461,
+      "feed_last_epoch": 1794607199.0,
+      "positive_settlement_dates": 1051,
+      "max_mark_age_seconds": 259271.76099991798,
+      "positive_dates_with_mark_older_than_10min": 90,
+      "first_day_initial_position": "flat",
+      "execution_fees_usd_per_oz_side": 0.05,
+      "slippage_usd_per_oz_side": 0.05
+    },
+    "BVI-0.1oz": {
+      "entity": "bvi",
+      "step_oz": 0.1,
+      "start": "2025-11-28",
+      "end": "2026-11-13",
+      "feed_first_epoch": 1764288000.218,
+      "feed_last_epoch": 1794607199.0,
+      "positive_settlement_dates": 236,
+      "max_mark_age_seconds": 86460.0569999218,
+      "positive_dates_with_mark_older_than_10min": 9,
+      "first_day_initial_position": "flat",
+      "execution_fees_usd_per_oz_side": 0.05,
+      "slippage_usd_per_oz_side": 0.05
+    },
+    "JP-fresh-1oz": {
+      "entity": "jp",
+      "step_oz": 1.0,
+      "start": "2024-02-20",
+      "end": "2024-05-26",
+      "feed_first_epoch": 1708387200.786,
+      "feed_last_epoch": 1716767997.207,
+      "positive_settlement_dates": 65,
+      "max_mark_age_seconds": 1.8659999370574951,
+      "positive_dates_with_mark_older_than_10min": 0,
+      "first_day_initial_position": "flat",
+      "execution_fees_usd_per_oz_side": 0.05,
+      "slippage_usd_per_oz_side": 0.05
+    }
+  },
+  "results": [
+    {
+      "case": "BVI-1oz",
+      "monthly": 500,
+      "alias": "G074-01-LF",
+      "job": "c8d29f68a4126b3a501121f5",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "0b6dd449c2d8649f97ebf85e90e8a05c3ac2d3aa35f5191fc9b9e30e3eb767a9",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "8398f1441a542eb01c00e11bbaccd36e3c0460febe53517ba6a13185c1573e64",
+      "strategy": {
+        "constant": {
+          "final": 13966.247939315068,
+          "twr": -0.12379501613264476,
+          "drawdown": 0.2942616688813282,
+          "executions": 10,
+          "turnover": 54640.048,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.999047299043613,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 6.854000000000724,
+            "commission": 0.6499999999999999,
+            "slippage": 0.6499999999999999,
+            "spread_stress": 0.0,
+            "funding": 517.4050606849315
+          },
+          "exposure": 0.8144196542657636
+        },
+        "fixed": {
+          "final": 13924.385999999999,
+          "twr": -0.12712223292931757,
+          "drawdown": 0.2961927214518303,
+          "funding_cost_usd": 559.2669999999998
+        },
+        "posted": {
+          "final": 13925.678999999996,
+          "twr": -0.12702552134246747,
+          "drawdown": 0.2961146804153054,
+          "executions": 8,
+          "turnover": 46507.308000000005,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9970338368094498,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 5.31400000000076,
+            "commission": 0.5499999999999999,
+            "slippage": 0.5499999999999999,
+            "spread_stress": 0.0,
+            "funding": 559.2539999999998
+          },
+          "exposure": 0.8138794307347031
+        },
+        "changed_fill_events": 4,
+        "fixed_to_posted_usd": 1.2929999999978463,
+        "checks": {
+          "constant": {
+            "fills_checked": 10,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -1.8189894035458565e-12
+          },
+          "posted": {
+            "fills_checked": 8,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 1.8189894035458565e-12
+          }
+        },
+        "ledger_sha256": "19bad633814e1d9c3d7b6027f11a0ce877a51d1f1c3d97b8334fa54b605b673c",
+        "ledger": "BVI-1oz-G074-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 14261.743495958903,
+          "twr": -0.10164902431472633,
+          "drawdown": 0.2761759534529915,
+          "executions": 2,
+          "turnover": 12861.9015,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9715120539607691,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 1.0135000000004766,
+            "commission": 0.15000000000000002,
+            "slippage": 0.15000000000000002,
+            "spread_stress": 0.0,
+            "funding": 524.4765040410958
+          },
+          "exposure": 0.8203080462640261
+        },
+        "fixed": {
+          "final": 14219.650999999998,
+          "twr": -0.10500477019865173,
+          "drawdown": 0.2781109087955155,
+          "funding_cost_usd": 566.5689999999997
+        },
+        "posted": {
+          "final": 14219.651,
+          "twr": -0.1050047701986514,
+          "drawdown": 0.27811090879551537,
+          "executions": 2,
+          "turnover": 12861.9015,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.973294751857225,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 1.0135000000004766,
+            "commission": 0.15000000000000002,
+            "slippage": 0.15000000000000002,
+            "spread_stress": 0.0,
+            "funding": 566.5689999999997
+          },
+          "exposure": 0.8217766415884888
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 9.094947017729282e-13
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "f703fb407e3763b675783ddd1e2e15e433096adadab11f21b589fa62ee8502f8",
+        "ledger": "BVI-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": -295.4955566438348,
+        "fixed": -295.2649999999994,
+        "posted": -293.9720000000034
+      }
+    },
+    {
+      "case": "BVI-1oz",
+      "monthly": 0,
+      "alias": "G074-01-LF",
+      "job": "c8d29f68a4126b3a501121f5",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "0b6dd449c2d8649f97ebf85e90e8a05c3ac2d3aa35f5191fc9b9e30e3eb767a9",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "8398f1441a542eb01c00e11bbaccd36e3c0460febe53517ba6a13185c1573e64",
+      "strategy": {
+        "constant": {
+          "final": 8820.473259657534,
+          "twr": -0.11795267403424659,
+          "drawdown": 0.3017452843195475,
+          "executions": 6,
+          "turnover": 29883.354,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8736689455873138,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 3.3310000000005857,
+            "commission": 0.35,
+            "slippage": 0.35,
+            "spread_stress": 0.0,
+            "funding": 426.3717403424658
+          },
+          "exposure": 0.8603621071911443
+        },
+        "fixed": {
+          "final": 8783.937,
+          "twr": -0.12160630000000006,
+          "drawdown": 0.3038698347074662,
+          "funding_cost_usd": 462.9079999999999
+        },
+        "posted": {
+          "final": 8783.936999999998,
+          "twr": -0.12160630000000017,
+          "drawdown": 0.3038698347074661,
+          "executions": 6,
+          "turnover": 29883.354,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8760183967919989,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 3.3310000000005857,
+            "commission": 0.35,
+            "slippage": 0.35,
+            "spread_stress": 0.0,
+            "funding": 462.9079999999999
+          },
+          "exposure": 0.8623391849264406
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 6,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -9.094947017729282e-13
+          },
+          "posted": {
+            "fills_checked": 6,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "cc3f6396c2627cfe98660982b8663c9ea8b8c209d557db2daff6ed827e563049",
+        "ledger": "BVI-1oz-G074-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 9010.944386849316,
+          "twr": -0.09890556131506834,
+          "drawdown": 0.2864706942823281,
+          "executions": 1,
+          "turnover": 8326.48,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8327529268687855,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.43000000000029104,
+            "commission": 0.1,
+            "slippage": 0.1,
+            "spread_stress": 0.0,
+            "funding": 428.23561315068497
+          },
+          "exposure": 0.859935859611612
+        },
+        "fixed": {
+          "final": 8974.332000000002,
+          "twr": -0.10256679999999974,
+          "drawdown": 0.2885843604294209,
+          "funding_cost_usd": 464.84799999999996
+        },
+        "posted": {
+          "final": 8974.332,
+          "twr": -0.10256679999999996,
+          "drawdown": 0.28858436042942104,
+          "executions": 1,
+          "turnover": 8326.48,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8327529268687855,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.43000000000029104,
+            "commission": 0.1,
+            "slippage": 0.1,
+            "spread_stress": 0.0,
+            "funding": 464.84799999999996
+          },
+          "exposure": 0.8618865093017113
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -6.821210263296962e-13
+          }
+        },
+        "ledger_sha256": "1714c1f33847d479f988511fd1ff2fb1758d0073a1cd4deea1fc67d884a07877",
+        "ledger": "BVI-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": -190.47112719178222,
+        "fixed": -190.39500000000226,
+        "posted": -190.39500000000226
+      }
+    },
+    {
+      "case": "JP-1oz",
+      "monthly": 500,
+      "alias": "G074-01-LF",
+      "job": "c8d29f68a4126b3a501121f5",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "0b6dd449c2d8649f97ebf85e90e8a05c3ac2d3aa35f5191fc9b9e30e3eb767a9",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "8398f1441a542eb01c00e11bbaccd36e3c0460febe53517ba6a13185c1573e64",
+      "strategy": {
+        "constant": {
+          "final": 50122.71780417809,
+          "twr": 0.7032538684914502,
+          "drawdown": 0.32601526403902303,
+          "executions": 31,
+          "turnover": 232423.2035,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9995293269758401,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 29.43650000000332,
+            "commission": 3.799999999999999,
+            "slippage": 3.799999999999999,
+            "spread_stress": 0.0,
+            "funding": 6467.445195821922
+          },
+          "exposure": 0.9385342913004665
+        },
+        "fixed": {
+          "final": 49142.02775007404,
+          "twr": 0.6557797789775444,
+          "drawdown": 0.33201405646709903,
+          "funding_cost_usd": 7448.135249925976
+        },
+        "posted": {
+          "final": 47828.32540551362,
+          "twr": 0.5985882084256686,
+          "drawdown": 0.3265708289236524,
+          "executions": 29,
+          "turnover": 231908.77650000004,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9996309772092163,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 38.16250000000184,
+            "commission": 3.5999999999999996,
+            "slippage": 3.5999999999999996,
+            "spread_stress": 0.0,
+            "funding": 7197.331594486394
+          },
+          "exposure": 0.936266782812159
+        },
+        "changed_fill_events": 26,
+        "fixed_to_posted_usd": -1313.702344560421,
+        "checks": {
+          "constant": {
+            "fills_checked": 31,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -2.1827872842550278e-11
+          },
+          "posted": {
+            "fills_checked": 29,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.0913936421275139e-11
+          }
+        },
+        "ledger_sha256": "177f15718cbfae44c8be9a72995d1d40553df91a6798bd0250fac120f83660df",
+        "ledger": "JP-1oz-G074-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 51240.21113116439,
+          "twr": 0.746141409673047,
+          "drawdown": 0.3122443825911987,
+          "executions": 9,
+          "turnover": 28150.506500000003,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9994480814387147,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 5.087500000000205,
+            "commission": 0.65,
+            "slippage": 0.65,
+            "spread_stress": 0.0,
+            "funding": 6583.779868835624
+          },
+          "exposure": 0.9522035277809627
+        },
+        "fixed": {
+          "final": 50244.89719321056,
+          "twr": 0.6980288396317178,
+          "drawdown": 0.3181810677746504,
+          "funding_cost_usd": 7579.093806789439
+        },
+        "posted": {
+          "final": 49157.90903534014,
+          "twr": 0.6475467902949501,
+          "drawdown": 0.3207442002145533,
+          "executions": 8,
+          "turnover": 25628.420000000002,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9991880031482314,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 5.55600000000004,
+            "commission": 0.6,
+            "slippage": 0.6,
+            "spread_stress": 0.0,
+            "funding": 7304.654964659865
+          },
+          "exposure": 0.9467057182785099
+        },
+        "changed_fill_events": 9,
+        "fixed_to_posted_usd": -1086.9881578704226,
+        "checks": {
+          "constant": {
+            "fills_checked": 9,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.0459189070388675e-11
+          },
+          "posted": {
+            "fills_checked": 8,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -4.092726157978177e-12
+          }
+        },
+        "ledger_sha256": "a8f8c173ca3dfb6e5d3c95a5d5c332f25716c70fdfe0b1cb1bf55814a209db9b",
+        "ledger": "JP-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": -1117.4933269862959,
+        "fixed": -1102.869443136522,
+        "posted": -1329.5836298265203
+      }
+    },
+    {
+      "case": "JP-1oz",
+      "monthly": 0,
+      "alias": "G074-01-LF",
+      "job": "c8d29f68a4126b3a501121f5",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "0b6dd449c2d8649f97ebf85e90e8a05c3ac2d3aa35f5191fc9b9e30e3eb767a9",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "8398f1441a542eb01c00e11bbaccd36e3c0460febe53517ba6a13185c1573e64",
+      "strategy": {
+        "constant": {
+          "final": 16201.574834931507,
+          "twr": 0.6201574834931507,
+          "drawdown": 0.3199926098270518,
+          "executions": 17,
+          "turnover": 95845.529,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9979945811463853,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 11.656000000001313,
+            "commission": 1.8000000000000007,
+            "slippage": 1.8000000000000007,
+            "spread_stress": 0.0,
+            "funding": 2712.756165068495
+          },
+          "exposure": 0.9108530990928791
+        },
+        "fixed": {
+          "final": 15761.856329203196,
+          "twr": 0.5761856329203197,
+          "drawdown": 0.327426936100634,
+          "funding_cost_usd": 3152.474670796803
+        },
+        "posted": {
+          "final": 15550.191323179579,
+          "twr": 0.5550191323179579,
+          "drawdown": 0.3305788812231659,
+          "executions": 16,
+          "turnover": 93119.34850000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9985835457084397,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 11.269500000001244,
+            "commission": 1.7000000000000008,
+            "slippage": 1.7000000000000008,
+            "spread_stress": 0.0,
+            "funding": 3078.357676820414
+          },
+          "exposure": 0.9098882008719057
+        },
+        "changed_fill_events": 8,
+        "fixed_to_posted_usd": -211.66500602361702,
+        "checks": {
+          "constant": {
+            "fills_checked": 17,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -7.275957614183426e-12
+          },
+          "posted": {
+            "fills_checked": 16,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 5.4569682106375694e-12
+          }
+        },
+        "ledger_sha256": "91d5b002d08bae4efb9e0e02277b71c637ef30d14078477c467094974476de8c",
+        "ledger": "JP-1oz-G074-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 17495.522240753427,
+          "twr": 0.7495522240753427,
+          "drawdown": 0.34082507546740903,
+          "executions": 1,
+          "turnover": 8816.890000000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.882001228434866,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2700000000000955,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 3101.5427592465767
+          },
+          "exposure": 0.9883969144892257
+        },
+        "fixed": {
+          "final": 17020.32369964792,
+          "twr": 0.7020323699647921,
+          "drawdown": 0.3485836297530266,
+          "funding_cost_usd": 3576.7413003520846
+        },
+        "posted": {
+          "final": 17020.32369964792,
+          "twr": 0.7020323699647921,
+          "drawdown": 0.3485836297530265,
+          "executions": 1,
+          "turnover": 8816.890000000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.882001228434866,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2700000000000955,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 3576.7413003520846
+          },
+          "exposure": 1.0024299475910676
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.5916157281026244e-12
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -4.092726157978177e-12
+          }
+        },
+        "ledger_sha256": "069526f66c7913124d0727f571d628a34a343c749ee7274a73de05ae0cadd9a4",
+        "ledger": "JP-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": -1293.9474058219203,
+        "fixed": -1258.467370444725,
+        "posted": -1470.132376468342
+      }
+    },
+    {
+      "case": "BVI-0.1oz",
+      "monthly": 500,
+      "alias": "G074-01-LF",
+      "job": "c8d29f68a4126b3a501121f5",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "0b6dd449c2d8649f97ebf85e90e8a05c3ac2d3aa35f5191fc9b9e30e3eb767a9",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "8398f1441a542eb01c00e11bbaccd36e3c0460febe53517ba6a13185c1573e64",
+      "strategy": {
+        "constant": {
+          "final": 13864.107477938356,
+          "twr": -0.1259557834913927,
+          "drawdown": 0.3337823999121239,
+          "executions": 23,
+          "turnover": 51065.57835,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9995074026130013,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 6.41955000000047,
+            "commission": 0.5950000000000002,
+            "slippage": 0.5950000000000002,
+            "spread_stress": 0.0,
+            "funding": 629.5321220616446
+          },
+          "exposure": 0.9806158309013189
+        },
+        "fixed": {
+          "final": 13812.6363,
+          "twr": -0.13007758380155077,
+          "drawdown": 0.3360779832237666,
+          "funding_cost_usd": 681.0032999999996
+        },
+        "posted": {
+          "final": 13837.933599999998,
+          "twr": -0.12822853711684057,
+          "drawdown": 0.3346655516895143,
+          "executions": 20,
+          "turnover": 49047.46170000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9998414714566569,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 6.231500000000409,
+            "commission": 0.5750000000000002,
+            "slippage": 0.5750000000000002,
+            "spread_stress": 0.0,
+            "funding": 677.1076999999997
+          },
+          "exposure": 0.9769187342365478
+        },
+        "changed_fill_events": 10,
+        "fixed_to_posted_usd": 25.29729999999836,
+        "checks": {
+          "constant": {
+            "fills_checked": 23,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 1.8189894035458565e-12
+          },
+          "posted": {
+            "fills_checked": 20,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 1.8189894035458565e-12
+          }
+        },
+        "ledger_sha256": "f235e5e55f33f3eb239f8d2852499a159dc39dfb4dd77d2e8a72510713b0e357",
+        "ledger": "BVI-0.1oz-G074-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 14149.796630547944,
+          "twr": -0.10435937382073779,
+          "drawdown": 0.3171204241427993,
+          "executions": 11,
+          "turnover": 15186.892,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9999373653661068,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.522799999999961,
+            "commission": 0.18000000000000008,
+            "slippage": 0.18000000000000008,
+            "spread_stress": 0.0,
+            "funding": 639.7505694520546
+          },
+          "exposure": 0.9905422539901275
+        },
+        "fixed": {
+          "final": 14098.1349,
+          "twr": -0.10850252591137777,
+          "drawdown": 0.31941119353361236,
+          "funding_cost_usd": 691.4123000000002
+        },
+        "posted": {
+          "final": 14116.5561,
+          "twr": -0.10705943114070637,
+          "drawdown": 0.31830885534662023,
+          "executions": 12,
+          "turnover": 15172.299149999999,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.503949999999975,
+            "commission": 0.18000000000000008,
+            "slippage": 0.18000000000000008,
+            "spread_stress": 0.0,
+            "funding": 687.6028000000001
+          },
+          "exposure": 0.9861339450715643
+        },
+        "changed_fill_events": 2,
+        "fixed_to_posted_usd": 18.42120000000068,
+        "checks": {
+          "constant": {
+            "fills_checked": 11,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 5.684341886080801e-13
+          },
+          "posted": {
+            "fills_checked": 12,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 4.263256414560601e-13
+          }
+        },
+        "ledger_sha256": "8f940390c466e2884875529a080a5e01bcebb2a470da8521c8fcff92d5ce2ff4",
+        "ledger": "BVI-0.1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": -285.68915260958784,
+        "fixed": -285.498599999999,
+        "posted": -278.6225000000013
+      }
+    },
+    {
+      "case": "BVI-0.1oz",
+      "monthly": 0,
+      "alias": "G074-01-LF",
+      "job": "c8d29f68a4126b3a501121f5",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "0b6dd449c2d8649f97ebf85e90e8a05c3ac2d3aa35f5191fc9b9e30e3eb767a9",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "8398f1441a542eb01c00e11bbaccd36e3c0460febe53517ba6a13185c1573e64",
+      "strategy": {
+        "constant": {
+          "final": 8682.739076678085,
+          "twr": -0.13172609233219157,
+          "drawdown": 0.333686527208092,
+          "executions": 7,
+          "turnover": 35467.85385,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 3.9382500000003233,
+            "commission": 0.41500000000000004,
+            "slippage": 0.41500000000000004,
+            "spread_stress": 0.0,
+            "funding": 481.7254233219179
+          },
+          "exposure": 0.9668166882393293
+        },
+        "fixed": {
+          "final": 8641.161800000002,
+          "twr": -0.13588381999999988,
+          "drawdown": 0.3360566730691633,
+          "funding_cost_usd": 523.3027000000002
+        },
+        "posted": {
+          "final": 8641.161799999998,
+          "twr": -0.1358838200000002,
+          "drawdown": 0.33605667306916354,
+          "executions": 7,
+          "turnover": 35467.85385,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 3.9382500000003233,
+            "commission": 0.41500000000000004,
+            "slippage": 0.41500000000000004,
+            "spread_stress": 0.0,
+            "funding": 523.3027000000002
+          },
+          "exposure": 0.9693578600242825
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -3.637978807091713e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 7,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -1.8189894035458565e-12
+          },
+          "posted": {
+            "fills_checked": 7,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 1.8189894035458565e-12
+          }
+        },
+        "ledger_sha256": "998900baad3933ab006bb47a44890bfdac57538d025888e4c2c14283af1cbd40",
+        "ledger": "BVI-0.1oz-G074-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 8813.13326421918,
+          "twr": -0.11868667357808205,
+          "drawdown": 0.33005745656448515,
+          "executions": 1,
+          "turnover": 9991.776,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5160000000000764,
+            "commission": 0.12000000000000002,
+            "slippage": 0.12000000000000002,
+            "spread_stress": 0.0,
+            "funding": 513.882735780822
+          },
+          "exposure": 1.0255905551750368
+        },
+        "fixed": {
+          "final": 8769.198400000001,
+          "twr": -0.12308015999999988,
+          "drawdown": 0.3325487763336138,
+          "funding_cost_usd": 557.8175999999999
+        },
+        "posted": {
+          "final": 8769.198400000001,
+          "twr": -0.12308015999999988,
+          "drawdown": 0.3325487763336139,
+          "executions": 1,
+          "turnover": 9991.776,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5160000000000764,
+            "commission": 0.12000000000000002,
+            "slippage": 0.12000000000000002,
+            "spread_stress": 0.0,
+            "funding": 557.8175999999999
+          },
+          "exposure": 1.0283891863866244
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -1.1368683772161603e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          }
+        },
+        "ledger_sha256": "ad7f77aeef5e3a5b4a929df4c8d893464ce34eb4b5482a9862b393a221b8c844",
+        "ledger": "BVI-0.1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": -130.39418754109465,
+        "fixed": -128.03659999999945,
+        "posted": -128.0366000000031
+      }
+    },
+    {
+      "case": "JP-fresh-1oz",
+      "monthly": 500,
+      "alias": "G074-01-LF",
+      "job": "c8d29f68a4126b3a501121f5",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "0b6dd449c2d8649f97ebf85e90e8a05c3ac2d3aa35f5191fc9b9e30e3eb767a9",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "8398f1441a542eb01c00e11bbaccd36e3c0460febe53517ba6a13185c1573e64",
+      "strategy": {
+        "constant": {
+          "final": 12943.075000958906,
+          "twr": 0.13572432373038334,
+          "drawdown": 0.039969692093107745,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9646648102241845,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 146.2399990410959
+          },
+          "exposure": 0.9242296324755087
+        },
+        "fixed": {
+          "final": 12894.323303647503,
+          "twr": 0.1312259056084204,
+          "drawdown": 0.040446311073433105,
+          "funding_cost_usd": 194.99169635249996
+        },
+        "posted": {
+          "final": 12894.323303647501,
+          "twr": 0.13122590560842018,
+          "drawdown": 0.04044631107343266,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9650484119237206,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 194.99169635249996
+          },
+          "exposure": 0.9259610409492202
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 4.547473508864641e-13
+          }
+        },
+        "ledger_sha256": "f048f6d7556879d8b9af5e84d2949473bb8183ca5fd59fcb832013c8e9700d29",
+        "ledger": "JP-fresh-1oz-G074-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 12943.075000958906,
+          "twr": 0.13572432373038334,
+          "drawdown": 0.039969692093107745,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9646648102241845,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 146.2399990410959
+          },
+          "exposure": 0.9242296324755087
+        },
+        "fixed": {
+          "final": 12894.323303647503,
+          "twr": 0.1312259056084204,
+          "drawdown": 0.040446311073433105,
+          "funding_cost_usd": 194.99169635249996
+        },
+        "posted": {
+          "final": 12894.323303647501,
+          "twr": 0.13122590560842018,
+          "drawdown": 0.04044631107343266,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9650484119237206,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 194.99169635249996
+          },
+          "exposure": 0.9259610409492202
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 4.547473508864641e-13
+          }
+        },
+        "ledger_sha256": "c3a8c5cabdcf91da0b337f2a95047b4331a90ed2f6b31bb2d73257886283c4dc",
+        "ledger": "JP-fresh-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 0.0,
+        "fixed": 0.0,
+        "posted": 0.0
+      }
+    },
+    {
+      "case": "JP-fresh-1oz",
+      "monthly": 0,
+      "alias": "G074-01-LF",
+      "job": "c8d29f68a4126b3a501121f5",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "0b6dd449c2d8649f97ebf85e90e8a05c3ac2d3aa35f5191fc9b9e30e3eb767a9",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "8398f1441a542eb01c00e11bbaccd36e3c0460febe53517ba6a13185c1573e64",
+      "strategy": {
+        "constant": {
+          "final": 11174.309068767123,
+          "twr": 0.11743090687671232,
+          "drawdown": 0.03570025230428986,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 119.66293123287673
+          },
+          "exposure": 0.8275570762833004
+        },
+        "fixed": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892274,
+          "funding_cost_usd": 159.50667950944444
+        },
+        "posted": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892385,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 159.50667950944444
+          },
+          "exposure": 0.8290192925882006
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "228e64f7b74b289d87b7cd31b300d41d0d35a9795015f7250a679b618437fa2d",
+        "ledger": "JP-fresh-1oz-G074-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 11174.309068767123,
+          "twr": 0.11743090687671232,
+          "drawdown": 0.03570025230428986,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 119.66293123287673
+          },
+          "exposure": 0.8275570762833004
+        },
+        "fixed": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892274,
+          "funding_cost_usd": 159.50667950944444
+        },
+        "posted": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892385,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 159.50667950944444
+          },
+          "exposure": 0.8290192925882006
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "85f99343d93e677767bfd60ca92ee2b26652bfa73019a09d7f59faaccdc344a6",
+        "ledger": "JP-fresh-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 0.0,
+        "fixed": 0.0,
+        "posted": 0.0
+      }
+    },
+    {
+      "case": "BVI-1oz",
+      "monthly": 500,
+      "alias": "G077-01-LF",
+      "job": "bc45815a61da06e2bc0bca63",
+      "release": "c303f03137802a9c297b",
+      "signal_sha256": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "83f9b28b58de7ac86d3f1251c1b80d0c7cd9c49ef721bf8989f2fb3079d88e0e",
+      "strategy": {
+        "constant": {
+          "final": 14749.651393904109,
+          "twr": -0.07733427011594107,
+          "drawdown": 0.2504182373055591,
+          "executions": 3,
+          "turnover": 24997.591500000002,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9796515910213448,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.1785000000006676,
+            "commission": 0.30000000000000004,
+            "slippage": 0.30000000000000004,
+            "spread_stress": 0.0,
+            "funding": 286.57860609589056
+          },
+          "exposure": 0.47303668882983013
+        },
+        "fixed": {
+          "final": 14722.445,
+          "twr": -0.07970525054146094,
+          "drawdown": 0.2515365556785659,
+          "funding_cost_usd": 313.7849999999999
+        },
+        "posted": {
+          "final": 14722.445,
+          "twr": -0.07970525054146094,
+          "drawdown": 0.2515365556785659,
+          "executions": 3,
+          "turnover": 24997.591500000002,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9814400993798785,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.1785000000006676,
+            "commission": 0.30000000000000004,
+            "slippage": 0.30000000000000004,
+            "spread_stress": 0.0,
+            "funding": 313.7849999999999
+          },
+          "exposure": 0.47369313327118656
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 3,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 3,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "830897b58167b63b718a5f9e4cec80435f7f397bb9d9522ff63cc94e5400c54a",
+        "ledger": "BVI-1oz-G077-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 14261.743495958903,
+          "twr": -0.10164902431472633,
+          "drawdown": 0.2761759534529915,
+          "executions": 2,
+          "turnover": 12861.9015,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9715120539607691,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 1.0135000000004766,
+            "commission": 0.15000000000000002,
+            "slippage": 0.15000000000000002,
+            "spread_stress": 0.0,
+            "funding": 524.4765040410958
+          },
+          "exposure": 0.8203080462640261
+        },
+        "fixed": {
+          "final": 14219.650999999998,
+          "twr": -0.10500477019865173,
+          "drawdown": 0.2781109087955155,
+          "funding_cost_usd": 566.5689999999997
+        },
+        "posted": {
+          "final": 14219.651,
+          "twr": -0.1050047701986514,
+          "drawdown": 0.27811090879551537,
+          "executions": 2,
+          "turnover": 12861.9015,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.973294751857225,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 1.0135000000004766,
+            "commission": 0.15000000000000002,
+            "slippage": 0.15000000000000002,
+            "spread_stress": 0.0,
+            "funding": 566.5689999999997
+          },
+          "exposure": 0.8217766415884888
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 9.094947017729282e-13
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "f703fb407e3763b675783ddd1e2e15e433096adadab11f21b589fa62ee8502f8",
+        "ledger": "BVI-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 487.90789794520606,
+        "fixed": 502.7940000000017,
+        "posted": 502.79399999999987
+      }
+    },
+    {
+      "case": "BVI-1oz",
+      "monthly": 0,
+      "alias": "G077-01-LF",
+      "job": "bc45815a61da06e2bc0bca63",
+      "release": "c303f03137802a9c297b",
+      "signal_sha256": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "83f9b28b58de7ac86d3f1251c1b80d0c7cd9c49ef721bf8989f2fb3079d88e0e",
+      "strategy": {
+        "constant": {
+          "final": 9297.428307123288,
+          "twr": -0.07025716928767123,
+          "drawdown": 0.25768722204913874,
+          "executions": 2,
+          "turnover": 16456.07,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8445153663356831,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2500000000004547,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 269.25169287671235
+          },
+          "exposure": 0.5238731688754201
+        },
+        "fixed": {
+          "final": 9270.854,
+          "twr": -0.07291460000000005,
+          "drawdown": 0.25898174948789965,
+          "funding_cost_usd": 295.826
+        },
+        "posted": {
+          "final": 9270.854,
+          "twr": -0.07291460000000005,
+          "drawdown": 0.25898174948789965,
+          "executions": 2,
+          "turnover": 16456.07,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8445153663356831,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2500000000004547,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 295.826
+          },
+          "exposure": 0.5247569661628786
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "12ee934f4f55575c302d4ae844ba340669f1a184f9b6415fb4a2f313629dfc7c",
+        "ledger": "BVI-1oz-G077-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 9010.944386849316,
+          "twr": -0.09890556131506834,
+          "drawdown": 0.2864706942823281,
+          "executions": 1,
+          "turnover": 8326.48,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8327529268687855,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.43000000000029104,
+            "commission": 0.1,
+            "slippage": 0.1,
+            "spread_stress": 0.0,
+            "funding": 428.23561315068497
+          },
+          "exposure": 0.859935859611612
+        },
+        "fixed": {
+          "final": 8974.332000000002,
+          "twr": -0.10256679999999974,
+          "drawdown": 0.2885843604294209,
+          "funding_cost_usd": 464.84799999999996
+        },
+        "posted": {
+          "final": 8974.332,
+          "twr": -0.10256679999999996,
+          "drawdown": 0.28858436042942104,
+          "executions": 1,
+          "turnover": 8326.48,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8327529268687855,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.43000000000029104,
+            "commission": 0.1,
+            "slippage": 0.1,
+            "spread_stress": 0.0,
+            "funding": 464.84799999999996
+          },
+          "exposure": 0.8618865093017113
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -6.821210263296962e-13
+          }
+        },
+        "ledger_sha256": "1714c1f33847d479f988511fd1ff2fb1758d0073a1cd4deea1fc67d884a07877",
+        "ledger": "BVI-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 286.4839202739713,
+        "fixed": 296.5219999999972,
+        "posted": 296.521999999999
+      }
+    },
+    {
+      "case": "JP-1oz",
+      "monthly": 500,
+      "alias": "G077-01-LF",
+      "job": "bc45815a61da06e2bc0bca63",
+      "release": "c303f03137802a9c297b",
+      "signal_sha256": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "83f9b28b58de7ac86d3f1251c1b80d0c7cd9c49ef721bf8989f2fb3079d88e0e",
+      "strategy": {
+        "constant": {
+          "final": 50552.87722013699,
+          "twr": 0.6444566805118399,
+          "drawdown": 0.2739880054853231,
+          "executions": 9,
+          "turnover": 97796.3075,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9969315340509423,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 14.180499999999597,
+            "commission": 1.9000000000000004,
+            "slippage": 1.9000000000000004,
+            "spread_stress": 0.0,
+            "funding": 4811.170779863015
+          },
+          "exposure": 0.7338407137126106
+        },
+        "fixed": {
+          "final": 49737.03953003875,
+          "twr": 0.603194857809715,
+          "drawdown": 0.27823370958780536,
+          "funding_cost_usd": 5627.008469961249
+        },
+        "posted": {
+          "final": 49613.11181454764,
+          "twr": 0.5974652515377876,
+          "drawdown": 0.27877254658704576,
+          "executions": 9,
+          "turnover": 97965.5575,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9965869948951219,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 13.90349999999978,
+            "commission": 1.9000000000000004,
+            "slippage": 1.9000000000000004,
+            "spread_stress": 0.0,
+            "funding": 5581.9631854523595
+          },
+          "exposure": 0.7381622765945122
+        },
+        "changed_fill_events": 4,
+        "fixed_to_posted_usd": -123.92771549111058,
+        "checks": {
+          "constant": {
+            "fills_checked": 9,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 9,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -7.275957614183426e-12
+          }
+        },
+        "ledger_sha256": "6a4ff2f7db78aabde6ba481fd1919590f2b43d63487166f645b9822b8ea66938",
+        "ledger": "JP-1oz-G077-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 51240.21113116439,
+          "twr": 0.746141409673047,
+          "drawdown": 0.3122443825911987,
+          "executions": 9,
+          "turnover": 28150.506500000003,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9994480814387147,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 5.087500000000205,
+            "commission": 0.65,
+            "slippage": 0.65,
+            "spread_stress": 0.0,
+            "funding": 6583.779868835624
+          },
+          "exposure": 0.9522035277809627
+        },
+        "fixed": {
+          "final": 50244.89719321056,
+          "twr": 0.6980288396317178,
+          "drawdown": 0.3181810677746504,
+          "funding_cost_usd": 7579.093806789439
+        },
+        "posted": {
+          "final": 49157.90903534014,
+          "twr": 0.6475467902949501,
+          "drawdown": 0.3207442002145533,
+          "executions": 8,
+          "turnover": 25628.420000000002,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9991880031482314,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 5.55600000000004,
+            "commission": 0.6,
+            "slippage": 0.6,
+            "spread_stress": 0.0,
+            "funding": 7304.654964659865
+          },
+          "exposure": 0.9467057182785099
+        },
+        "changed_fill_events": 9,
+        "fixed_to_posted_usd": -1086.9881578704226,
+        "checks": {
+          "constant": {
+            "fills_checked": 9,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.0459189070388675e-11
+          },
+          "posted": {
+            "fills_checked": 8,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -4.092726157978177e-12
+          }
+        },
+        "ledger_sha256": "a8f8c173ca3dfb6e5d3c95a5d5c332f25716c70fdfe0b1cb1bf55814a209db9b",
+        "ledger": "JP-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": -687.3339110274028,
+        "fixed": -507.8576631718097,
+        "posted": 455.2027792075023
+      }
+    },
+    {
+      "case": "JP-1oz",
+      "monthly": 0,
+      "alias": "G077-01-LF",
+      "job": "bc45815a61da06e2bc0bca63",
+      "release": "c303f03137802a9c297b",
+      "signal_sha256": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "83f9b28b58de7ac86d3f1251c1b80d0c7cd9c49ef721bf8989f2fb3079d88e0e",
+      "strategy": {
+        "constant": {
+          "final": 16469.358237945205,
+          "twr": 0.6469358237945206,
+          "drawdown": 0.2637068629958721,
+          "executions": 5,
+          "turnover": 43086.104,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9148725094775746,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 8.180999999999699,
+            "commission": 0.9,
+            "slippage": 0.9,
+            "spread_stress": 0.0,
+            "funding": 2007.0847620547936
+          },
+          "exposure": 0.7149809619806489
+        },
+        "fixed": {
+          "final": 16104.172263720973,
+          "twr": 0.6104172263720973,
+          "drawdown": 0.26886988453512894,
+          "funding_cost_usd": 2372.270736279026
+        },
+        "posted": {
+          "final": 16394.51560594556,
+          "twr": 0.6394515605945559,
+          "drawdown": 0.25566997690466764,
+          "executions": 5,
+          "turnover": 43293.521,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9148725094775746,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 8.710999999999444,
+            "commission": 0.9,
+            "slippage": 0.9,
+            "spread_stress": 0.0,
+            "funding": 2288.814394054442
+          },
+          "exposure": 0.7058379750459685
+        },
+        "changed_fill_events": 2,
+        "fixed_to_posted_usd": 290.3433422245853,
+        "checks": {
+          "constant": {
+            "fills_checked": 5,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 5,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "90b36166ffbc61ca5dbf11a054abc0a907b07b80cd265fa3e9f8d4895e99a3a0",
+        "ledger": "JP-1oz-G077-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 17495.522240753427,
+          "twr": 0.7495522240753427,
+          "drawdown": 0.34082507546740903,
+          "executions": 1,
+          "turnover": 8816.890000000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.882001228434866,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2700000000000955,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 3101.5427592465767
+          },
+          "exposure": 0.9883969144892257
+        },
+        "fixed": {
+          "final": 17020.32369964792,
+          "twr": 0.7020323699647921,
+          "drawdown": 0.3485836297530266,
+          "funding_cost_usd": 3576.7413003520846
+        },
+        "posted": {
+          "final": 17020.32369964792,
+          "twr": 0.7020323699647921,
+          "drawdown": 0.3485836297530265,
+          "executions": 1,
+          "turnover": 8816.890000000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.882001228434866,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2700000000000955,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 3576.7413003520846
+          },
+          "exposure": 1.0024299475910676
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.5916157281026244e-12
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -4.092726157978177e-12
+          }
+        },
+        "ledger_sha256": "069526f66c7913124d0727f571d628a34a343c749ee7274a73de05ae0cadd9a4",
+        "ledger": "JP-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": -1026.164002808222,
+        "fixed": -916.1514359269477,
+        "posted": -625.8080937023624
+      }
+    },
+    {
+      "case": "BVI-0.1oz",
+      "monthly": 500,
+      "alias": "G077-01-LF",
+      "job": "bc45815a61da06e2bc0bca63",
+      "release": "c303f03137802a9c297b",
+      "signal_sha256": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "83f9b28b58de7ac86d3f1251c1b80d0c7cd9c49ef721bf8989f2fb3079d88e0e",
+      "strategy": {
+        "constant": {
+          "final": 14688.320692438358,
+          "twr": -0.07946557609724925,
+          "drawdown": 0.2849565677817266,
+          "executions": 8,
+          "turnover": 24982.764000000003,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9839967365743791,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.266400000000715,
+            "commission": 0.30000000000000004,
+            "slippage": 0.30000000000000004,
+            "spread_stress": 0.0,
+            "funding": 362.6489075616439
+          },
+          "exposure": 0.5911369178133477
+        },
+        "fixed": {
+          "final": 14654.392700000002,
+          "twr": -0.08242127637874208,
+          "drawdown": 0.28636040947219565,
+          "funding_cost_usd": 396.5768999999998
+        },
+        "posted": {
+          "final": 14654.392700000002,
+          "twr": -0.08242127637874208,
+          "drawdown": 0.28636040947219565,
+          "executions": 8,
+          "turnover": 24982.764000000003,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9862814726930131,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.266400000000715,
+            "commission": 0.30000000000000004,
+            "slippage": 0.30000000000000004,
+            "spread_stress": 0.0,
+            "funding": 396.5768999999998
+          },
+          "exposure": 0.5921489173687932
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 8,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -1.8189894035458565e-12
+          },
+          "posted": {
+            "fills_checked": 8,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -1.8189894035458565e-12
+          }
+        },
+        "ledger_sha256": "04031b82972f1ee01993681cb950fa287c534c8c95cef00b84d0376b1b2f7d71",
+        "ledger": "BVI-0.1oz-G077-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 14149.796630547944,
+          "twr": -0.10435937382073779,
+          "drawdown": 0.3171204241427993,
+          "executions": 11,
+          "turnover": 15186.892,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9999373653661068,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.522799999999961,
+            "commission": 0.18000000000000008,
+            "slippage": 0.18000000000000008,
+            "spread_stress": 0.0,
+            "funding": 639.7505694520546
+          },
+          "exposure": 0.9905422539901275
+        },
+        "fixed": {
+          "final": 14098.1349,
+          "twr": -0.10850252591137777,
+          "drawdown": 0.31941119353361236,
+          "funding_cost_usd": 691.4123000000002
+        },
+        "posted": {
+          "final": 14116.5561,
+          "twr": -0.10705943114070637,
+          "drawdown": 0.31830885534662023,
+          "executions": 12,
+          "turnover": 15172.299149999999,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.503949999999975,
+            "commission": 0.18000000000000008,
+            "slippage": 0.18000000000000008,
+            "spread_stress": 0.0,
+            "funding": 687.6028000000001
+          },
+          "exposure": 0.9861339450715643
+        },
+        "changed_fill_events": 2,
+        "fixed_to_posted_usd": 18.42120000000068,
+        "checks": {
+          "constant": {
+            "fills_checked": 11,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 5.684341886080801e-13
+          },
+          "posted": {
+            "fills_checked": 12,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 4.263256414560601e-13
+          }
+        },
+        "ledger_sha256": "8f940390c466e2884875529a080a5e01bcebb2a470da8521c8fcff92d5ce2ff4",
+        "ledger": "BVI-0.1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 538.5240618904136,
+        "fixed": 556.257800000003,
+        "posted": 537.8366000000024
+      }
+    },
+    {
+      "case": "BVI-0.1oz",
+      "monthly": 0,
+      "alias": "G077-01-LF",
+      "job": "bc45815a61da06e2bc0bca63",
+      "release": "c303f03137802a9c297b",
+      "signal_sha256": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "83f9b28b58de7ac86d3f1251c1b80d0c7cd9c49ef721bf8989f2fb3079d88e0e",
+      "strategy": {
+        "constant": {
+          "final": 9192.04255319178,
+          "twr": -0.08079574468082196,
+          "drawdown": 0.28769739260838045,
+          "executions": 2,
+          "turnover": 18924.4805,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9712148183502477,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.4375000000006537,
+            "commission": 0.23000000000000004,
+            "slippage": 0.23000000000000004,
+            "spread_stress": 0.0,
+            "funding": 309.6394468082193
+          },
+          "exposure": 0.597042311899656
+        },
+        "fixed": {
+          "final": 9161.4821,
+          "twr": -0.08385179000000009,
+          "drawdown": 0.2891794165317192,
+          "funding_cost_usd": 340.1999
+        },
+        "posted": {
+          "final": 9216.1863,
+          "twr": -0.07838137,
+          "drawdown": 0.28486870477789616,
+          "executions": 3,
+          "turnover": 18977.41265,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9712148183502477,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.4613500000006638,
+            "commission": 0.23000000000000004,
+            "slippage": 0.23000000000000004,
+            "spread_stress": 0.0,
+            "funding": 338.404
+          },
+          "exposure": 0.5941863993402806
+        },
+        "changed_fill_events": 2,
+        "fixed_to_posted_usd": 54.70420000000013,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 3,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "eecd24bc36ab41c132daad90a1138417f104c74c5c0563116b10765e62a2deff",
+        "ledger": "BVI-0.1oz-G077-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 8813.13326421918,
+          "twr": -0.11868667357808205,
+          "drawdown": 0.33005745656448515,
+          "executions": 1,
+          "turnover": 9991.776,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5160000000000764,
+            "commission": 0.12000000000000002,
+            "slippage": 0.12000000000000002,
+            "spread_stress": 0.0,
+            "funding": 513.882735780822
+          },
+          "exposure": 1.0255905551750368
+        },
+        "fixed": {
+          "final": 8769.198400000001,
+          "twr": -0.12308015999999988,
+          "drawdown": 0.3325487763336138,
+          "funding_cost_usd": 557.8175999999999
+        },
+        "posted": {
+          "final": 8769.198400000001,
+          "twr": -0.12308015999999988,
+          "drawdown": 0.3325487763336139,
+          "executions": 1,
+          "turnover": 9991.776,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5160000000000764,
+            "commission": 0.12000000000000002,
+            "slippage": 0.12000000000000002,
+            "spread_stress": 0.0,
+            "funding": 557.8175999999999
+          },
+          "exposure": 1.0283891863866244
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -1.1368683772161603e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          }
+        },
+        "ledger_sha256": "ad7f77aeef5e3a5b4a929df4c8d893464ce34eb4b5482a9862b393a221b8c844",
+        "ledger": "BVI-0.1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 378.90928897260164,
+        "fixed": 392.28369999999813,
+        "posted": 446.98789999999826
+      }
+    },
+    {
+      "case": "JP-fresh-1oz",
+      "monthly": 500,
+      "alias": "G077-01-LF",
+      "job": "bc45815a61da06e2bc0bca63",
+      "release": "c303f03137802a9c297b",
+      "signal_sha256": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "83f9b28b58de7ac86d3f1251c1b80d0c7cd9c49ef721bf8989f2fb3079d88e0e",
+      "strategy": {
+        "constant": {
+          "final": 12843.829660958905,
+          "twr": 0.1257357342634069,
+          "drawdown": 0.04028325026545565,
+          "executions": 1,
+          "turnover": 10221.825,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9737853672477852,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 1.0000000000002274,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 132.88533904109588
+          },
+          "exposure": 0.8478499495301145
+        },
+        "fixed": {
+          "final": 12799.289915784724,
+          "twr": 0.12166481292961606,
+          "drawdown": 0.04075074503630549,
+          "funding_cost_usd": 177.42508421527774
+        },
+        "posted": {
+          "final": 12799.289915784722,
+          "twr": 0.12166481292961584,
+          "drawdown": 0.04075074503630538,
+          "executions": 1,
+          "turnover": 10221.825,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9737853672477852,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 1.0000000000002274,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 177.42508421527774
+          },
+          "exposure": 0.8492950771877326
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 2.2737367544323206e-13
+          }
+        },
+        "ledger_sha256": "0e4dfb872bad8e5bc259c68282a24828d063b5cb87e8373d32408a458762b8e9",
+        "ledger": "JP-fresh-1oz-G077-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 12943.075000958906,
+          "twr": 0.13572432373038334,
+          "drawdown": 0.039969692093107745,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9646648102241845,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 146.2399990410959
+          },
+          "exposure": 0.9242296324755087
+        },
+        "fixed": {
+          "final": 12894.323303647503,
+          "twr": 0.1312259056084204,
+          "drawdown": 0.040446311073433105,
+          "funding_cost_usd": 194.99169635249996
+        },
+        "posted": {
+          "final": 12894.323303647501,
+          "twr": 0.13122590560842018,
+          "drawdown": 0.04044631107343266,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9650484119237206,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 194.99169635249996
+          },
+          "exposure": 0.9259610409492202
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 4.547473508864641e-13
+          }
+        },
+        "ledger_sha256": "c3a8c5cabdcf91da0b337f2a95047b4331a90ed2f6b31bb2d73257886283c4dc",
+        "ledger": "JP-fresh-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": -99.2453400000013,
+        "fixed": -95.03338786277891,
+        "posted": -95.03338786277891
+      }
+    },
+    {
+      "case": "JP-fresh-1oz",
+      "monthly": 0,
+      "alias": "G077-01-LF",
+      "job": "bc45815a61da06e2bc0bca63",
+      "release": "c303f03137802a9c297b",
+      "signal_sha256": "6284c6bb7f53ba8bc6a595d7d90def5364b75183a3289a96df7f848ba72fc869",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "83f9b28b58de7ac86d3f1251c1b80d0c7cd9c49ef721bf8989f2fb3079d88e0e",
+      "strategy": {
+        "constant": {
+          "final": 11075.063728767123,
+          "twr": 0.10750637287671228,
+          "drawdown": 0.03601322476697033,
+          "executions": 1,
+          "turnover": 8177.46,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.817942306153477,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.8000000000001819,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 106.30827123287672
+          },
+          "exposure": 0.7510141738162693
+        },
+        "fixed": {
+          "final": 11039.431932627778,
+          "twr": 0.1039431932627779,
+          "drawdown": 0.036423505185375404,
+          "funding_cost_usd": 141.94006737222222
+        },
+        "posted": {
+          "final": 11039.431932627776,
+          "twr": 0.10394319326277768,
+          "drawdown": 0.036423505185375626,
+          "executions": 1,
+          "turnover": 8177.46,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.817942306153477,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.8000000000001819,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 141.94006737222222
+          },
+          "exposure": 0.7521954537253334
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "d13b086bc1cf73e9add765150f7a0229325e2035b78d3a3d12d0d40e3f20e9cd",
+        "ledger": "JP-fresh-1oz-G077-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 11174.309068767123,
+          "twr": 0.11743090687671232,
+          "drawdown": 0.03570025230428986,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 119.66293123287673
+          },
+          "exposure": 0.8275570762833004
+        },
+        "fixed": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892274,
+          "funding_cost_usd": 159.50667950944444
+        },
+        "posted": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892385,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 159.50667950944444
+          },
+          "exposure": 0.8290192925882006
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "85f99343d93e677767bfd60ca92ee2b26652bfa73019a09d7f59faaccdc344a6",
+        "ledger": "JP-fresh-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": -99.24533999999949,
+        "fixed": -95.03338786277709,
+        "posted": -95.03338786277891
+      }
+    },
+    {
+      "case": "BVI-1oz",
+      "monthly": 500,
+      "alias": "G002-01-LF",
+      "job": "f50d1ecf36e5207f1826b37a",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "60f48322f22126a322d87225b52536b2fba6e8676b3478137e0bdb46d95197cd",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "c0cfd279412e6ee42f38bfc8e887d2a1e52ad5aa16e312a28a324806dea34850",
+      "strategy": {
+        "constant": {
+          "final": 15564.322919383561,
+          "twr": -0.001904065065501337,
+          "drawdown": 0.19711271869233438,
+          "executions": 4,
+          "turnover": 44029.887,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8887249766303034,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 3.4570000000003347,
+            "commission": 0.5,
+            "slippage": 0.5,
+            "spread_stress": 0.0,
+            "funding": 240.27708061643833
+          },
+          "exposure": 0.3940678012157258
+        },
+        "fixed": {
+          "final": 15537.76,
+          "twr": -0.004201142033977812,
+          "drawdown": 0.19803149167418266,
+          "funding_cost_usd": 266.8399999999999
+        },
+        "posted": {
+          "final": 15537.760000000004,
+          "twr": -0.0042011420339775896,
+          "drawdown": 0.19803149167418277,
+          "executions": 4,
+          "turnover": 44029.887,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8900564010686408,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 3.4570000000003347,
+            "commission": 0.5,
+            "slippage": 0.5,
+            "spread_stress": 0.0,
+            "funding": 266.8399999999999
+          },
+          "exposure": 0.3945303484974049
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 3.637978807091713e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 4,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 4,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -3.637978807091713e-12
+          }
+        },
+        "ledger_sha256": "e585783380d734a44252685375cf8c80a9fc2e4f6b014c05bb4ab36144a946ca",
+        "ledger": "BVI-1oz-G002-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 14261.743495958903,
+          "twr": -0.10164902431472633,
+          "drawdown": 0.2761759534529915,
+          "executions": 2,
+          "turnover": 12861.9015,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9715120539607691,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 1.0135000000004766,
+            "commission": 0.15000000000000002,
+            "slippage": 0.15000000000000002,
+            "spread_stress": 0.0,
+            "funding": 524.4765040410958
+          },
+          "exposure": 0.8203080462640261
+        },
+        "fixed": {
+          "final": 14219.650999999998,
+          "twr": -0.10500477019865173,
+          "drawdown": 0.2781109087955155,
+          "funding_cost_usd": 566.5689999999997
+        },
+        "posted": {
+          "final": 14219.651,
+          "twr": -0.1050047701986514,
+          "drawdown": 0.27811090879551537,
+          "executions": 2,
+          "turnover": 12861.9015,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.973294751857225,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 1.0135000000004766,
+            "commission": 0.15000000000000002,
+            "slippage": 0.15000000000000002,
+            "spread_stress": 0.0,
+            "funding": 566.5689999999997
+          },
+          "exposure": 0.8217766415884888
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 9.094947017729282e-13
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "f703fb407e3763b675783ddd1e2e15e433096adadab11f21b589fa62ee8502f8",
+        "ledger": "BVI-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 1302.5794234246587,
+        "fixed": 1318.1090000000022,
+        "posted": 1318.109000000004
+      }
+    },
+    {
+      "case": "BVI-1oz",
+      "monthly": 0,
+      "alias": "G002-01-LF",
+      "job": "f50d1ecf36e5207f1826b37a",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "60f48322f22126a322d87225b52536b2fba6e8676b3478137e0bdb46d95197cd",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "c0cfd279412e6ee42f38bfc8e887d2a1e52ad5aa16e312a28a324806dea34850",
+      "strategy": {
+        "constant": {
+          "final": 10047.124246164381,
+          "twr": 0.00471242461643806,
+          "drawdown": 0.20551363203748196,
+          "executions": 4,
+          "turnover": 35300.807,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8345731122714668,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 2.907000000000153,
+            "commission": 0.4,
+            "slippage": 0.4,
+            "spread_stress": 0.0,
+            "funding": 218.43575383561637
+          },
+          "exposure": 0.42589956759419223
+        },
+        "fixed": {
+          "final": 10021.681999999997,
+          "twr": 0.0021681999999996204,
+          "drawdown": 0.2065767993946096,
+          "funding_cost_usd": 243.87800000000001
+        },
+        "posted": {
+          "final": 10021.681999999999,
+          "twr": 0.0021681999999998425,
+          "drawdown": 0.2065767993946095,
+          "executions": 4,
+          "turnover": 35300.807,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8363353630822331,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 2.907000000000153,
+            "commission": 0.4,
+            "slippage": 0.4,
+            "spread_stress": 0.0,
+            "funding": 243.87800000000001
+          },
+          "exposure": 0.4265178896513844
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 4,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 4,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -1.8189894035458565e-12
+          }
+        },
+        "ledger_sha256": "8f369ab62f5c71806ca83dde235ddcc48ffa4dca965b8420da5cd63584230d11",
+        "ledger": "BVI-1oz-G002-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 9010.944386849316,
+          "twr": -0.09890556131506834,
+          "drawdown": 0.2864706942823281,
+          "executions": 1,
+          "turnover": 8326.48,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8327529268687855,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.43000000000029104,
+            "commission": 0.1,
+            "slippage": 0.1,
+            "spread_stress": 0.0,
+            "funding": 428.23561315068497
+          },
+          "exposure": 0.859935859611612
+        },
+        "fixed": {
+          "final": 8974.332000000002,
+          "twr": -0.10256679999999974,
+          "drawdown": 0.2885843604294209,
+          "funding_cost_usd": 464.84799999999996
+        },
+        "posted": {
+          "final": 8974.332,
+          "twr": -0.10256679999999996,
+          "drawdown": 0.28858436042942104,
+          "executions": 1,
+          "turnover": 8326.48,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8327529268687855,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.43000000000029104,
+            "commission": 0.1,
+            "slippage": 0.1,
+            "spread_stress": 0.0,
+            "funding": 464.84799999999996
+          },
+          "exposure": 0.8618865093017113
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -6.821210263296962e-13
+          }
+        },
+        "ledger_sha256": "1714c1f33847d479f988511fd1ff2fb1758d0073a1cd4deea1fc67d884a07877",
+        "ledger": "BVI-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 1036.1798593150652,
+        "fixed": 1047.349999999995,
+        "posted": 1047.3499999999985
+      }
+    },
+    {
+      "case": "JP-1oz",
+      "monthly": 500,
+      "alias": "G002-01-LF",
+      "job": "f50d1ecf36e5207f1826b37a",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "60f48322f22126a322d87225b52536b2fba6e8676b3478137e0bdb46d95197cd",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "c0cfd279412e6ee42f38bfc8e887d2a1e52ad5aa16e312a28a324806dea34850",
+      "strategy": {
+        "constant": {
+          "final": 56523.07810171233,
+          "twr": 0.9422870808292652,
+          "drawdown": 0.2312791844937827,
+          "executions": 17,
+          "turnover": 242423.276,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9999472883719972,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 24.675999999999817,
+            "commission": 3.6000000000000005,
+            "slippage": 3.6000000000000005,
+            "spread_stress": 0.0,
+            "funding": 4809.135898287666
+          },
+          "exposure": 0.7020721866273264
+        },
+        "fixed": {
+          "final": 55680.849092792225,
+          "twr": 0.898748702076408,
+          "drawdown": 0.2348926152738996,
+          "funding_cost_usd": 5651.364907207778
+        },
+        "posted": {
+          "final": 54906.99066976487,
+          "twr": 0.8678680095686728,
+          "drawdown": 0.22332404435960795,
+          "executions": 16,
+          "turnover": 236586.0625,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9972677810705012,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 23.70949999999948,
+            "commission": 3.5,
+            "slippage": 3.5,
+            "spread_stress": 0.0,
+            "funding": 5472.7893302351395
+          },
+          "exposure": 0.6967803610023735
+        },
+        "changed_fill_events": 16,
+        "fixed_to_posted_usd": -773.8584230273555,
+        "checks": {
+          "constant": {
+            "fills_checked": 17,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 7.275957614183426e-12
+          },
+          "posted": {
+            "fills_checked": 16,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "7bb0b2ac75eaee69c8d8eb821a056e67ce8d2c28188cf476d5e9472d6bcc33ab",
+        "ledger": "JP-1oz-G002-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 51240.21113116439,
+          "twr": 0.746141409673047,
+          "drawdown": 0.3122443825911987,
+          "executions": 9,
+          "turnover": 28150.506500000003,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9994480814387147,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 5.087500000000205,
+            "commission": 0.65,
+            "slippage": 0.65,
+            "spread_stress": 0.0,
+            "funding": 6583.779868835624
+          },
+          "exposure": 0.9522035277809627
+        },
+        "fixed": {
+          "final": 50244.89719321056,
+          "twr": 0.6980288396317178,
+          "drawdown": 0.3181810677746504,
+          "funding_cost_usd": 7579.093806789439
+        },
+        "posted": {
+          "final": 49157.90903534014,
+          "twr": 0.6475467902949501,
+          "drawdown": 0.3207442002145533,
+          "executions": 8,
+          "turnover": 25628.420000000002,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9991880031482314,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 5.55600000000004,
+            "commission": 0.6,
+            "slippage": 0.6,
+            "spread_stress": 0.0,
+            "funding": 7304.654964659865
+          },
+          "exposure": 0.9467057182785099
+        },
+        "changed_fill_events": 9,
+        "fixed_to_posted_usd": -1086.9881578704226,
+        "checks": {
+          "constant": {
+            "fills_checked": 9,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.0459189070388675e-11
+          },
+          "posted": {
+            "fills_checked": 8,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -4.092726157978177e-12
+          }
+        },
+        "ledger_sha256": "a8f8c173ca3dfb6e5d3c95a5d5c332f25716c70fdfe0b1cb1bf55814a209db9b",
+        "ledger": "JP-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 5282.866970547941,
+        "fixed": 5435.951899581662,
+        "posted": 5749.081634424729
+      }
+    },
+    {
+      "case": "JP-1oz",
+      "monthly": 0,
+      "alias": "G002-01-LF",
+      "job": "f50d1ecf36e5207f1826b37a",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "60f48322f22126a322d87225b52536b2fba6e8676b3478137e0bdb46d95197cd",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "c0cfd279412e6ee42f38bfc8e887d2a1e52ad5aa16e312a28a324806dea34850",
+      "strategy": {
+        "constant": {
+          "final": 18694.257504794514,
+          "twr": 0.8694257504794514,
+          "drawdown": 0.2175815874482766,
+          "executions": 9,
+          "turnover": 90181.95300000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9978189189854207,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 9.069999999999482,
+            "commission": 1.5,
+            "slippage": 1.5,
+            "spread_stress": 0.0,
+            "funding": 1997.4854952054786
+          },
+          "exposure": 0.667131858483093
+        },
+        "fixed": {
+          "final": 18311.128162537076,
+          "twr": 0.8311128162537076,
+          "drawdown": 0.221895972293099,
+          "funding_cost_usd": 2380.6148374629156
+        },
+        "posted": {
+          "final": 18063.546192631107,
+          "twr": 0.8063546192631108,
+          "drawdown": 0.22426025690163232,
+          "executions": 7,
+          "turnover": 84549.00099999999,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9522776719584758,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 8.581999999999653,
+            "commission": 1.4,
+            "slippage": 1.4,
+            "spread_stress": 0.0,
+            "funding": 2324.162807368888
+          },
+          "exposure": 0.6654460751179223
+        },
+        "changed_fill_events": 4,
+        "fixed_to_posted_usd": -247.58196990596844,
+        "checks": {
+          "constant": {
+            "fills_checked": 9,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 7.275957614183426e-12
+          },
+          "posted": {
+            "fills_checked": 7,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 3.637978807091713e-12
+          }
+        },
+        "ledger_sha256": "82929f393005f8ad1410eef2d5ad74585776b1bbcf5c33ac34c2b9030c442cb9",
+        "ledger": "JP-1oz-G002-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 17495.522240753427,
+          "twr": 0.7495522240753427,
+          "drawdown": 0.34082507546740903,
+          "executions": 1,
+          "turnover": 8816.890000000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.882001228434866,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2700000000000955,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 3101.5427592465767
+          },
+          "exposure": 0.9883969144892257
+        },
+        "fixed": {
+          "final": 17020.32369964792,
+          "twr": 0.7020323699647921,
+          "drawdown": 0.3485836297530266,
+          "funding_cost_usd": 3576.7413003520846
+        },
+        "posted": {
+          "final": 17020.32369964792,
+          "twr": 0.7020323699647921,
+          "drawdown": 0.3485836297530265,
+          "executions": 1,
+          "turnover": 8816.890000000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.882001228434866,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2700000000000955,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 3576.7413003520846
+          },
+          "exposure": 1.0024299475910676
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.5916157281026244e-12
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -4.092726157978177e-12
+          }
+        },
+        "ledger_sha256": "069526f66c7913124d0727f571d628a34a343c749ee7274a73de05ae0cadd9a4",
+        "ledger": "JP-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 1198.7352640410863,
+        "fixed": 1290.8044628891548,
+        "posted": 1043.2224929831864
+      }
+    },
+    {
+      "case": "BVI-0.1oz",
+      "monthly": 500,
+      "alias": "G002-01-LF",
+      "job": "f50d1ecf36e5207f1826b37a",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "60f48322f22126a322d87225b52536b2fba6e8676b3478137e0bdb46d95197cd",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "c0cfd279412e6ee42f38bfc8e887d2a1e52ad5aa16e312a28a324806dea34850",
+      "strategy": {
+        "constant": {
+          "final": 15625.763464835614,
+          "twr": 0.009457794579899259,
+          "drawdown": 0.23164432172279037,
+          "executions": 13,
+          "turnover": 58441.074499999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9995065617807783,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 5.010199999999429,
+            "commission": 0.6600000000000001,
+            "slippage": 0.6600000000000001,
+            "spread_stress": 0.0,
+            "funding": 308.89913516438367
+          },
+          "exposure": 0.4970935044397611
+        },
+        "fixed": {
+          "final": 15591.695699999998,
+          "twr": 0.006509529068226216,
+          "drawdown": 0.2328257929314217,
+          "funding_cost_usd": 342.96689999999955
+        },
+        "posted": {
+          "final": 15584.129799999999,
+          "twr": 0.0059004315617221526,
+          "drawdown": 0.23329104318194493,
+          "executions": 12,
+          "turnover": 57371.14214999999,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 4.911849999999475,
+            "commission": 0.6500000000000001,
+            "slippage": 0.6500000000000001,
+            "spread_stress": 0.0,
+            "funding": 341.5507999999995
+          },
+          "exposure": 0.49584187889668513
+        },
+        "changed_fill_events": 6,
+        "fixed_to_posted_usd": -7.565899999999601,
+        "checks": {
+          "constant": {
+            "fills_checked": 13,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 1.8189894035458565e-12
+          },
+          "posted": {
+            "fills_checked": 12,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 1.8189894035458565e-12
+          }
+        },
+        "ledger_sha256": "ea78e94b1dc5902ce8cc0adadc0baeb7feb005b714729eb759242bd5400399b7",
+        "ledger": "BVI-0.1oz-G002-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 14149.796630547944,
+          "twr": -0.10435937382073779,
+          "drawdown": 0.3171204241427993,
+          "executions": 11,
+          "turnover": 15186.892,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9999373653661068,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.522799999999961,
+            "commission": 0.18000000000000008,
+            "slippage": 0.18000000000000008,
+            "spread_stress": 0.0,
+            "funding": 639.7505694520546
+          },
+          "exposure": 0.9905422539901275
+        },
+        "fixed": {
+          "final": 14098.1349,
+          "twr": -0.10850252591137777,
+          "drawdown": 0.31941119353361236,
+          "funding_cost_usd": 691.4123000000002
+        },
+        "posted": {
+          "final": 14116.5561,
+          "twr": -0.10705943114070637,
+          "drawdown": 0.31830885534662023,
+          "executions": 12,
+          "turnover": 15172.299149999999,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.503949999999975,
+            "commission": 0.18000000000000008,
+            "slippage": 0.18000000000000008,
+            "spread_stress": 0.0,
+            "funding": 687.6028000000001
+          },
+          "exposure": 0.9861339450715643
+        },
+        "changed_fill_events": 2,
+        "fixed_to_posted_usd": 18.42120000000068,
+        "checks": {
+          "constant": {
+            "fills_checked": 11,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 5.684341886080801e-13
+          },
+          "posted": {
+            "fills_checked": 12,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 4.263256414560601e-13
+          }
+        },
+        "ledger_sha256": "8f940390c466e2884875529a080a5e01bcebb2a470da8521c8fcff92d5ce2ff4",
+        "ledger": "BVI-0.1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 1475.9668342876703,
+        "fixed": 1493.5607999999993,
+        "posted": 1467.573699999999
+      }
+    },
+    {
+      "case": "BVI-0.1oz",
+      "monthly": 0,
+      "alias": "G002-01-LF",
+      "job": "f50d1ecf36e5207f1826b37a",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "60f48322f22126a322d87225b52536b2fba6e8676b3478137e0bdb46d95197cd",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "c0cfd279412e6ee42f38bfc8e887d2a1e52ad5aa16e312a28a324806dea34850",
+      "strategy": {
+        "constant": {
+          "final": 10009.896640178084,
+          "twr": 0.0009896640178084226,
+          "drawdown": 0.2329175821394871,
+          "executions": 5,
+          "turnover": 42305.89735,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 3.461349999999527,
+            "commission": 0.4800000000000001,
+            "slippage": 0.4800000000000001,
+            "spread_stress": 0.0,
+            "funding": 253.73135982191786
+          },
+          "exposure": 0.48946355134095537
+        },
+        "fixed": {
+          "final": 9980.4374,
+          "twr": -0.001956259999999932,
+          "drawdown": 0.23414352534724747,
+          "funding_cost_usd": 283.19059999999996
+        },
+        "posted": {
+          "final": 9980.4374,
+          "twr": -0.001956259999999932,
+          "drawdown": 0.23414352534724747,
+          "executions": 5,
+          "turnover": 42305.89735,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 3.461349999999527,
+            "commission": 0.4800000000000001,
+            "slippage": 0.4800000000000001,
+            "spread_stress": 0.0,
+            "funding": 283.19059999999996
+          },
+          "exposure": 0.49027869847985395
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 5,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 5,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "1637d397a017ca9530eb45e689c6845423a24d4093ff3c326afc25a35d9b5fda",
+        "ledger": "BVI-0.1oz-G002-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 8813.13326421918,
+          "twr": -0.11868667357808205,
+          "drawdown": 0.33005745656448515,
+          "executions": 1,
+          "turnover": 9991.776,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5160000000000764,
+            "commission": 0.12000000000000002,
+            "slippage": 0.12000000000000002,
+            "spread_stress": 0.0,
+            "funding": 513.882735780822
+          },
+          "exposure": 1.0255905551750368
+        },
+        "fixed": {
+          "final": 8769.198400000001,
+          "twr": -0.12308015999999988,
+          "drawdown": 0.3325487763336138,
+          "funding_cost_usd": 557.8175999999999
+        },
+        "posted": {
+          "final": 8769.198400000001,
+          "twr": -0.12308015999999988,
+          "drawdown": 0.3325487763336139,
+          "executions": 1,
+          "turnover": 9991.776,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5160000000000764,
+            "commission": 0.12000000000000002,
+            "slippage": 0.12000000000000002,
+            "spread_stress": 0.0,
+            "funding": 557.8175999999999
+          },
+          "exposure": 1.0283891863866244
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -1.1368683772161603e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          }
+        },
+        "ledger_sha256": "ad7f77aeef5e3a5b4a929df4c8d893464ce34eb4b5482a9862b393a221b8c844",
+        "ledger": "BVI-0.1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 1196.7633759589044,
+        "fixed": 1211.2389999999996,
+        "posted": 1211.2389999999996
+      }
+    },
+    {
+      "case": "JP-fresh-1oz",
+      "monthly": 500,
+      "alias": "G002-01-LF",
+      "job": "f50d1ecf36e5207f1826b37a",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "60f48322f22126a322d87225b52536b2fba6e8676b3478137e0bdb46d95197cd",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "c0cfd279412e6ee42f38bfc8e887d2a1e52ad5aa16e312a28a324806dea34850",
+      "strategy": {
+        "constant": {
+          "final": 12943.075000958906,
+          "twr": 0.13572432373038334,
+          "drawdown": 0.039969692093107745,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9646648102241845,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 146.2399990410959
+          },
+          "exposure": 0.9242296324755087
+        },
+        "fixed": {
+          "final": 12894.323303647503,
+          "twr": 0.1312259056084204,
+          "drawdown": 0.040446311073433105,
+          "funding_cost_usd": 194.99169635249996
+        },
+        "posted": {
+          "final": 12894.323303647501,
+          "twr": 0.13122590560842018,
+          "drawdown": 0.04044631107343266,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9650484119237206,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 194.99169635249996
+          },
+          "exposure": 0.9259610409492202
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 4.547473508864641e-13
+          }
+        },
+        "ledger_sha256": "e8194ece9bae29ca4c1f8bf256c53d6e45b84a47ff9fb6c95503a04ef7d9c6f6",
+        "ledger": "JP-fresh-1oz-G002-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 12943.075000958906,
+          "twr": 0.13572432373038334,
+          "drawdown": 0.039969692093107745,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9646648102241845,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 146.2399990410959
+          },
+          "exposure": 0.9242296324755087
+        },
+        "fixed": {
+          "final": 12894.323303647503,
+          "twr": 0.1312259056084204,
+          "drawdown": 0.040446311073433105,
+          "funding_cost_usd": 194.99169635249996
+        },
+        "posted": {
+          "final": 12894.323303647501,
+          "twr": 0.13122590560842018,
+          "drawdown": 0.04044631107343266,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9650484119237206,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 194.99169635249996
+          },
+          "exposure": 0.9259610409492202
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 4.547473508864641e-13
+          }
+        },
+        "ledger_sha256": "c3a8c5cabdcf91da0b337f2a95047b4331a90ed2f6b31bb2d73257886283c4dc",
+        "ledger": "JP-fresh-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 0.0,
+        "fixed": 0.0,
+        "posted": 0.0
+      }
+    },
+    {
+      "case": "JP-fresh-1oz",
+      "monthly": 0,
+      "alias": "G002-01-LF",
+      "job": "f50d1ecf36e5207f1826b37a",
+      "release": "08a5dd0eccd6b5b1f43a",
+      "signal_sha256": "60f48322f22126a322d87225b52536b2fba6e8676b3478137e0bdb46d95197cd",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "c0cfd279412e6ee42f38bfc8e887d2a1e52ad5aa16e312a28a324806dea34850",
+      "strategy": {
+        "constant": {
+          "final": 11174.309068767123,
+          "twr": 0.11743090687671232,
+          "drawdown": 0.03570025230428986,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 119.66293123287673
+          },
+          "exposure": 0.8275570762833004
+        },
+        "fixed": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892274,
+          "funding_cost_usd": 159.50667950944444
+        },
+        "posted": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892385,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 159.50667950944444
+          },
+          "exposure": 0.8290192925882006
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "d7e59a604054ee992dea90364c0b22375ed937966de5b3691b70bc8751c21979",
+        "ledger": "JP-fresh-1oz-G002-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 11174.309068767123,
+          "twr": 0.11743090687671232,
+          "drawdown": 0.03570025230428986,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 119.66293123287673
+          },
+          "exposure": 0.8275570762833004
+        },
+        "fixed": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892274,
+          "funding_cost_usd": 159.50667950944444
+        },
+        "posted": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892385,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 159.50667950944444
+          },
+          "exposure": 0.8290192925882006
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "85f99343d93e677767bfd60ca92ee2b26652bfa73019a09d7f59faaccdc344a6",
+        "ledger": "JP-fresh-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 0.0,
+        "fixed": 0.0,
+        "posted": 0.0
+      }
+    },
+    {
+      "case": "BVI-1oz",
+      "monthly": 500,
+      "alias": "G088-01-LF",
+      "job": "1e958480a509f0503781bb25",
+      "release": "0eaa9393bb1c3ac5d13d",
+      "signal_sha256": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "1aa760487d8e6c8f41391105ed1cabf3650566a329c6ae6bd3443a27785ec407",
+      "strategy": {
+        "constant": {
+          "final": 15173.967634999997,
+          "twr": -0.04523349199854443,
+          "drawdown": 0.24676645782176698,
+          "executions": 5,
+          "turnover": 51998.866,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9735536562542895,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 4.863000000001648,
+            "commission": 0.6000000000000001,
+            "slippage": 0.6000000000000001,
+            "spread_stress": 0.0,
+            "funding": 302.96336500000007
+          },
+          "exposure": 0.4983462965456561
+        },
+        "fixed": {
+          "final": 15147.417999999998,
+          "twr": -0.04753760263021034,
+          "drawdown": 0.2478545320524289,
+          "funding_cost_usd": 329.5129999999998
+        },
+        "posted": {
+          "final": 15147.418,
+          "twr": -0.04753760263021023,
+          "drawdown": 0.2478545320524288,
+          "executions": 5,
+          "turnover": 51998.866,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.975242375646596,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 4.863000000001648,
+            "commission": 0.6000000000000001,
+            "slippage": 0.6000000000000001,
+            "spread_stress": 0.0,
+            "funding": 329.5129999999998
+          },
+          "exposure": 0.49900988435251337
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 5,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 1.8189894035458565e-12
+          },
+          "posted": {
+            "fills_checked": 5,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "3bbefc1c64e8a341386b347dc51d903e3c3e97e476300ad5693974e8c1cc5aa8",
+        "ledger": "BVI-1oz-G088-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 14261.743495958903,
+          "twr": -0.10164902431472633,
+          "drawdown": 0.2761759534529915,
+          "executions": 2,
+          "turnover": 12861.9015,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9715120539607691,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 1.0135000000004766,
+            "commission": 0.15000000000000002,
+            "slippage": 0.15000000000000002,
+            "spread_stress": 0.0,
+            "funding": 524.4765040410958
+          },
+          "exposure": 0.8203080462640261
+        },
+        "fixed": {
+          "final": 14219.650999999998,
+          "twr": -0.10500477019865173,
+          "drawdown": 0.2781109087955155,
+          "funding_cost_usd": 566.5689999999997
+        },
+        "posted": {
+          "final": 14219.651,
+          "twr": -0.1050047701986514,
+          "drawdown": 0.27811090879551537,
+          "executions": 2,
+          "turnover": 12861.9015,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.973294751857225,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 1.0135000000004766,
+            "commission": 0.15000000000000002,
+            "slippage": 0.15000000000000002,
+            "spread_stress": 0.0,
+            "funding": 566.5689999999997
+          },
+          "exposure": 0.8217766415884888
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 9.094947017729282e-13
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "f703fb407e3763b675783ddd1e2e15e433096adadab11f21b589fa62ee8502f8",
+        "ledger": "BVI-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 912.2241390410945,
+        "fixed": 927.7669999999998,
+        "posted": 927.7669999999998
+      }
+    },
+    {
+      "case": "BVI-1oz",
+      "monthly": 0,
+      "alias": "G088-01-LF",
+      "job": "1e958480a509f0503781bb25",
+      "release": "0eaa9393bb1c3ac5d13d",
+      "signal_sha256": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "1aa760487d8e6c8f41391105ed1cabf3650566a329c6ae6bd3443a27785ec407",
+      "strategy": {
+        "constant": {
+          "final": 9558.26596876712,
+          "twr": -0.04417340312328799,
+          "drawdown": 0.2569758672650415,
+          "executions": 4,
+          "turnover": 34480.426,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9251232873668838,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 3.0860000000011496,
+            "commission": 0.4,
+            "slippage": 0.4,
+            "spread_stress": 0.0,
+            "funding": 278.66203123287676
+          },
+          "exposure": 0.5481824282680736
+        },
+        "fixed": {
+          "final": 9532.587999999998,
+          "twr": -0.04674120000000026,
+          "drawdown": 0.2582365658419947,
+          "funding_cost_usd": 304.34000000000003
+        },
+        "posted": {
+          "final": 9532.587999999996,
+          "twr": -0.04674120000000037,
+          "drawdown": 0.2582365658419947,
+          "executions": 4,
+          "turnover": 34480.426,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9275754393428083,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 3.0860000000011496,
+            "commission": 0.4,
+            "slippage": 0.4,
+            "spread_stress": 0.0,
+            "funding": 304.34000000000003
+          },
+          "exposure": 0.5490800931818703
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 4,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 4,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "7cbd26e1f4e1af6daab79623016fd5dcbc8cf07150a1a3f3f800beeb14bd4d32",
+        "ledger": "BVI-1oz-G088-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 9010.944386849316,
+          "twr": -0.09890556131506834,
+          "drawdown": 0.2864706942823281,
+          "executions": 1,
+          "turnover": 8326.48,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8327529268687855,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.43000000000029104,
+            "commission": 0.1,
+            "slippage": 0.1,
+            "spread_stress": 0.0,
+            "funding": 428.23561315068497
+          },
+          "exposure": 0.859935859611612
+        },
+        "fixed": {
+          "final": 8974.332000000002,
+          "twr": -0.10256679999999974,
+          "drawdown": 0.2885843604294209,
+          "funding_cost_usd": 464.84799999999996
+        },
+        "posted": {
+          "final": 8974.332,
+          "twr": -0.10256679999999996,
+          "drawdown": 0.28858436042942104,
+          "executions": 1,
+          "turnover": 8326.48,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8327529268687855,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.43000000000029104,
+            "commission": 0.1,
+            "slippage": 0.1,
+            "spread_stress": 0.0,
+            "funding": 464.84799999999996
+          },
+          "exposure": 0.8618865093017113
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -6.821210263296962e-13
+          }
+        },
+        "ledger_sha256": "1714c1f33847d479f988511fd1ff2fb1758d0073a1cd4deea1fc67d884a07877",
+        "ledger": "BVI-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 547.321581917804,
+        "fixed": 558.2559999999958,
+        "posted": 558.2559999999958
+      }
+    },
+    {
+      "case": "JP-1oz",
+      "monthly": 500,
+      "alias": "G088-01-LF",
+      "job": "1e958480a509f0503781bb25",
+      "release": "0eaa9393bb1c3ac5d13d",
+      "signal_sha256": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "1aa760487d8e6c8f41391105ed1cabf3650566a329c6ae6bd3443a27785ec407",
+      "strategy": {
+        "constant": {
+          "final": 51538.698806575354,
+          "twr": 0.6661746610360011,
+          "drawdown": 0.27508399519120563,
+          "executions": 19,
+          "turnover": 314501.65449999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9951502311933886,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 29.68750000000489,
+            "commission": 5.999999999999999,
+            "slippage": 5.999999999999999,
+            "spread_stress": 0.0,
+            "funding": 4671.221193424659
+          },
+          "exposure": 0.6816073612918803
+        },
+        "fixed": {
+          "final": 50778.554324138204,
+          "twr": 0.6289136312606747,
+          "drawdown": 0.27909767830941323,
+          "funding_cost_usd": 5431.365675861803
+        },
+        "posted": {
+          "final": 50265.74144185168,
+          "twr": 0.6056196763383386,
+          "drawdown": 0.2813549356537559,
+          "executions": 23,
+          "turnover": 326116.2465,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9984239858350622,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 31.514500000004887,
+            "commission": 6.199999999999998,
+            "slippage": 6.199999999999998,
+            "spread_stress": 0.0,
+            "funding": 5350.459558148328
+          },
+          "exposure": 0.6834676548727638
+        },
+        "changed_fill_events": 8,
+        "fixed_to_posted_usd": -512.8128822865256,
+        "checks": {
+          "constant": {
+            "fills_checked": 19,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 23,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 7.275957614183426e-12
+          }
+        },
+        "ledger_sha256": "4cc98352b77875198d3cda4b813dca194bfc1d77b5a6b1a463a44719fbf43b4b",
+        "ledger": "JP-1oz-G088-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 51240.21113116439,
+          "twr": 0.746141409673047,
+          "drawdown": 0.3122443825911987,
+          "executions": 9,
+          "turnover": 28150.506500000003,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9994480814387147,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 5.087500000000205,
+            "commission": 0.65,
+            "slippage": 0.65,
+            "spread_stress": 0.0,
+            "funding": 6583.779868835624
+          },
+          "exposure": 0.9522035277809627
+        },
+        "fixed": {
+          "final": 50244.89719321056,
+          "twr": 0.6980288396317178,
+          "drawdown": 0.3181810677746504,
+          "funding_cost_usd": 7579.093806789439
+        },
+        "posted": {
+          "final": 49157.90903534014,
+          "twr": 0.6475467902949501,
+          "drawdown": 0.3207442002145533,
+          "executions": 8,
+          "turnover": 25628.420000000002,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9991880031482314,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 5.55600000000004,
+            "commission": 0.6,
+            "slippage": 0.6,
+            "spread_stress": 0.0,
+            "funding": 7304.654964659865
+          },
+          "exposure": 0.9467057182785099
+        },
+        "changed_fill_events": 9,
+        "fixed_to_posted_usd": -1086.9881578704226,
+        "checks": {
+          "constant": {
+            "fills_checked": 9,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.0459189070388675e-11
+          },
+          "posted": {
+            "fills_checked": 8,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -4.092726157978177e-12
+          }
+        },
+        "ledger_sha256": "a8f8c173ca3dfb6e5d3c95a5d5c332f25716c70fdfe0b1cb1bf55814a209db9b",
+        "ledger": "JP-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 298.4876754109646,
+        "fixed": 533.6571309276405,
+        "posted": 1107.8324065115376
+      }
+    },
+    {
+      "case": "JP-1oz",
+      "monthly": 0,
+      "alias": "G088-01-LF",
+      "job": "1e958480a509f0503781bb25",
+      "release": "0eaa9393bb1c3ac5d13d",
+      "signal_sha256": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "1aa760487d8e6c8f41391105ed1cabf3650566a329c6ae6bd3443a27785ec407",
+      "strategy": {
+        "constant": {
+          "final": 16592.051623835618,
+          "twr": 0.6592051623835617,
+          "drawdown": 0.2737807319583385,
+          "executions": 20,
+          "turnover": 167595.406,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9978242265281425,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 16.76700000000085,
+            "commission": 3.2999999999999994,
+            "slippage": 3.2999999999999994,
+            "spread_stress": 0.0,
+            "funding": 1891.8103761643827
+          },
+          "exposure": 0.6704843745205374
+        },
+        "fixed": {
+          "final": 16259.044199659445,
+          "twr": 0.6259044199659445,
+          "drawdown": 0.27869579585247684,
+          "funding_cost_usd": 2224.8178003405533
+        },
+        "posted": {
+          "final": 16283.364501055565,
+          "twr": 0.6283364501055564,
+          "drawdown": 0.23353631828170485,
+          "executions": 17,
+          "turnover": 148305.3875,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9956622890384367,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 14.257500000000732,
+            "commission": 3.0999999999999996,
+            "slippage": 3.0999999999999996,
+            "spread_stress": 0.0,
+            "funding": 2114.5184989444438
+          },
+          "exposure": 0.65486095931749
+        },
+        "changed_fill_events": 10,
+        "fixed_to_posted_usd": 24.32030139611925,
+        "checks": {
+          "constant": {
+            "fills_checked": 20,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 17,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -7.275957614183426e-12
+          }
+        },
+        "ledger_sha256": "778f6416c73ce53580d8c79caac55b2ab27331a8ca6fd496f202302ea8914339",
+        "ledger": "JP-1oz-G088-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 17495.522240753427,
+          "twr": 0.7495522240753427,
+          "drawdown": 0.34082507546740903,
+          "executions": 1,
+          "turnover": 8816.890000000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.882001228434866,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2700000000000955,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 3101.5427592465767
+          },
+          "exposure": 0.9883969144892257
+        },
+        "fixed": {
+          "final": 17020.32369964792,
+          "twr": 0.7020323699647921,
+          "drawdown": 0.3485836297530266,
+          "funding_cost_usd": 3576.7413003520846
+        },
+        "posted": {
+          "final": 17020.32369964792,
+          "twr": 0.7020323699647921,
+          "drawdown": 0.3485836297530265,
+          "executions": 1,
+          "turnover": 8816.890000000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.882001228434866,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2700000000000955,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 3576.7413003520846
+          },
+          "exposure": 1.0024299475910676
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.5916157281026244e-12
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -4.092726157978177e-12
+          }
+        },
+        "ledger_sha256": "069526f66c7913124d0727f571d628a34a343c749ee7274a73de05ae0cadd9a4",
+        "ledger": "JP-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": -903.4706169178098,
+        "fixed": -761.2794999884754,
+        "posted": -736.9591985923562
+      }
+    },
+    {
+      "case": "BVI-0.1oz",
+      "monthly": 500,
+      "alias": "G088-01-LF",
+      "job": "1e958480a509f0503781bb25",
+      "release": "0eaa9393bb1c3ac5d13d",
+      "signal_sha256": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "1aa760487d8e6c8f41391105ed1cabf3650566a329c6ae6bd3443a27785ec407",
+      "strategy": {
+        "constant": {
+          "final": 15081.891856842465,
+          "twr": -0.04948249730640397,
+          "drawdown": 0.28303929957411,
+          "executions": 10,
+          "turnover": 52900.216550000005,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9798347059717969,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 4.853650000001181,
+            "commission": 0.6100000000000001,
+            "slippage": 0.6100000000000001,
+            "spread_stress": 0.0,
+            "funding": 378.2829431575344
+          },
+          "exposure": 0.6150699974857545
+        },
+        "fixed": {
+          "final": 15048.5797,
+          "twr": -0.05237284647159268,
+          "drawdown": 0.2844257564581788,
+          "funding_cost_usd": 411.59509999999966
+        },
+        "posted": {
+          "final": 15048.5797,
+          "twr": -0.05237284647159268,
+          "drawdown": 0.2844257564581788,
+          "executions": 10,
+          "turnover": 52900.216550000005,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.982028874515424,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 4.853650000001181,
+            "commission": 0.6100000000000001,
+            "slippage": 0.6100000000000001,
+            "spread_stress": 0.0,
+            "funding": 411.59509999999966
+          },
+          "exposure": 0.6160851662251
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 10,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 1.8189894035458565e-12
+          },
+          "posted": {
+            "fills_checked": 10,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "08903ea60a7530467d6a5df43f23b2bff93c031c7dba9ad4184b87ea2be908eb",
+        "ledger": "BVI-0.1oz-G088-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 14149.796630547944,
+          "twr": -0.10435937382073779,
+          "drawdown": 0.3171204241427993,
+          "executions": 11,
+          "turnover": 15186.892,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9999373653661068,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.522799999999961,
+            "commission": 0.18000000000000008,
+            "slippage": 0.18000000000000008,
+            "spread_stress": 0.0,
+            "funding": 639.7505694520546
+          },
+          "exposure": 0.9905422539901275
+        },
+        "fixed": {
+          "final": 14098.1349,
+          "twr": -0.10850252591137777,
+          "drawdown": 0.31941119353361236,
+          "funding_cost_usd": 691.4123000000002
+        },
+        "posted": {
+          "final": 14116.5561,
+          "twr": -0.10705943114070637,
+          "drawdown": 0.31830885534662023,
+          "executions": 12,
+          "turnover": 15172.299149999999,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.503949999999975,
+            "commission": 0.18000000000000008,
+            "slippage": 0.18000000000000008,
+            "spread_stress": 0.0,
+            "funding": 687.6028000000001
+          },
+          "exposure": 0.9861339450715643
+        },
+        "changed_fill_events": 2,
+        "fixed_to_posted_usd": 18.42120000000068,
+        "checks": {
+          "constant": {
+            "fills_checked": 11,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 5.684341886080801e-13
+          },
+          "posted": {
+            "fills_checked": 12,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 4.263256414560601e-13
+          }
+        },
+        "ledger_sha256": "8f940390c466e2884875529a080a5e01bcebb2a470da8521c8fcff92d5ce2ff4",
+        "ledger": "BVI-0.1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 932.0952262945211,
+        "fixed": 950.4448000000011,
+        "posted": 932.0236000000004
+      }
+    },
+    {
+      "case": "BVI-0.1oz",
+      "monthly": 0,
+      "alias": "G088-01-LF",
+      "job": "1e958480a509f0503781bb25",
+      "release": "0eaa9393bb1c3ac5d13d",
+      "signal_sha256": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "1aa760487d8e6c8f41391105ed1cabf3650566a329c6ae6bd3443a27785ec407",
+      "strategy": {
+        "constant": {
+          "final": 9498.946160109592,
+          "twr": -0.05010538398904085,
+          "drawdown": 0.2868109864969587,
+          "executions": 4,
+          "turnover": 37877.3789,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.977057854076572,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 3.393900000000656,
+            "commission": 0.4400000000000001,
+            "slippage": 0.4400000000000001,
+            "spread_stress": 0.0,
+            "funding": 319.6170398904111
+          },
+          "exposure": 0.6231375962754607
+        },
+        "fixed": {
+          "final": 9469.439600000003,
+          "twr": -0.05305603999999964,
+          "drawdown": 0.2882506339428804,
+          "funding_cost_usd": 349.12360000000007
+        },
+        "posted": {
+          "final": 9487.238700000002,
+          "twr": -0.051276129999999864,
+          "drawdown": 0.28673330561292953,
+          "executions": 6,
+          "turnover": 38697.880900000004,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9991317967258103,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 3.491600000000659,
+            "commission": 0.4500000000000001,
+            "slippage": 0.4500000000000001,
+            "spread_stress": 0.0,
+            "funding": 348.7178000000001
+          },
+          "exposure": 0.6233288569941056
+        },
+        "changed_fill_events": 2,
+        "fixed_to_posted_usd": 17.79909999999836,
+        "checks": {
+          "constant": {
+            "fills_checked": 4,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 6,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "4b2fa58f3fa8a436a4c545f96e58f6e49195e2c06a65baaeb54e317e09665adb",
+        "ledger": "BVI-0.1oz-G088-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 8813.13326421918,
+          "twr": -0.11868667357808205,
+          "drawdown": 0.33005745656448515,
+          "executions": 1,
+          "turnover": 9991.776,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5160000000000764,
+            "commission": 0.12000000000000002,
+            "slippage": 0.12000000000000002,
+            "spread_stress": 0.0,
+            "funding": 513.882735780822
+          },
+          "exposure": 1.0255905551750368
+        },
+        "fixed": {
+          "final": 8769.198400000001,
+          "twr": -0.12308015999999988,
+          "drawdown": 0.3325487763336138,
+          "funding_cost_usd": 557.8175999999999
+        },
+        "posted": {
+          "final": 8769.198400000001,
+          "twr": -0.12308015999999988,
+          "drawdown": 0.3325487763336139,
+          "executions": 1,
+          "turnover": 9991.776,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5160000000000764,
+            "commission": 0.12000000000000002,
+            "slippage": 0.12000000000000002,
+            "spread_stress": 0.0,
+            "funding": 557.8175999999999
+          },
+          "exposure": 1.0283891863866244
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -1.1368683772161603e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          }
+        },
+        "ledger_sha256": "ad7f77aeef5e3a5b4a929df4c8d893464ce34eb4b5482a9862b393a221b8c844",
+        "ledger": "BVI-0.1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 685.8128958904126,
+        "fixed": 700.2412000000022,
+        "posted": 718.0403000000006
+      }
+    },
+    {
+      "case": "JP-fresh-1oz",
+      "monthly": 500,
+      "alias": "G088-01-LF",
+      "job": "1e958480a509f0503781bb25",
+      "release": "0eaa9393bb1c3ac5d13d",
+      "signal_sha256": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "1aa760487d8e6c8f41391105ed1cabf3650566a329c6ae6bd3443a27785ec407",
+      "strategy": {
+        "constant": {
+          "final": 12914.144450273974,
+          "twr": 0.13280898721486478,
+          "drawdown": 0.040060590766682336,
+          "executions": 2,
+          "turnover": 10143.765,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9673058107756567,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.9400000000002819,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 140.6905497260274
+          },
+          "exposure": 0.9014367603907995
+        },
+        "fixed": {
+          "final": 12867.040753697502,
+          "twr": 0.12847751358199755,
+          "drawdown": 0.04053324266757574,
+          "funding_cost_usd": 187.79424630249994
+        },
+        "posted": {
+          "final": 12867.0407536975,
+          "twr": 0.12847751358199733,
+          "drawdown": 0.04053324266757585,
+          "executions": 2,
+          "turnover": 10143.765,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9675405654923587,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.9400000000002819,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 187.79424630249994
+          },
+          "exposure": 0.9030496322269476
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 4.547473508864641e-13
+          }
+        },
+        "ledger_sha256": "1e10804c8c6e2ec422e91bea4294912cd1910278992e98516dd9e130cf997476",
+        "ledger": "JP-fresh-1oz-G088-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 12943.075000958906,
+          "twr": 0.13572432373038334,
+          "drawdown": 0.039969692093107745,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9646648102241845,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 146.2399990410959
+          },
+          "exposure": 0.9242296324755087
+        },
+        "fixed": {
+          "final": 12894.323303647503,
+          "twr": 0.1312259056084204,
+          "drawdown": 0.040446311073433105,
+          "funding_cost_usd": 194.99169635249996
+        },
+        "posted": {
+          "final": 12894.323303647501,
+          "twr": 0.13122590560842018,
+          "drawdown": 0.04044631107343266,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9650484119237206,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 194.99169635249996
+          },
+          "exposure": 0.9259610409492202
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 4.547473508864641e-13
+          }
+        },
+        "ledger_sha256": "c3a8c5cabdcf91da0b337f2a95047b4331a90ed2f6b31bb2d73257886283c4dc",
+        "ledger": "JP-fresh-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": -28.930550684932314,
+        "fixed": -27.28254995000134,
+        "posted": -27.28254995000134
+      }
+    },
+    {
+      "case": "JP-fresh-1oz",
+      "monthly": 0,
+      "alias": "G088-01-LF",
+      "job": "1e958480a509f0503781bb25",
+      "release": "0eaa9393bb1c3ac5d13d",
+      "signal_sha256": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "1aa760487d8e6c8f41391105ed1cabf3650566a329c6ae6bd3443a27785ec407",
+      "strategy": {
+        "constant": {
+          "final": 11145.37851808219,
+          "twr": 0.11453785180821896,
+          "drawdown": 0.03579092229725589,
+          "executions": 1,
+          "turnover": 8099.4,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8101247084335227,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.7400000000002365,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 114.11348191780823
+          },
+          "exposure": 0.804715758989367
+        },
+        "fixed": {
+          "final": 11107.182770540554,
+          "twr": 0.11071827705405535,
+          "drawdown": 0.0362064377687773,
+          "funding_cost_usd": 152.30922945944445
+        },
+        "posted": {
+          "final": 11107.182770540556,
+          "twr": 0.11071827705405557,
+          "drawdown": 0.0362064377687773,
+          "executions": 1,
+          "turnover": 8099.4,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8101247084335227,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.7400000000002365,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 152.30922945944445
+          },
+          "exposure": 0.8060617709707404
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "e10289dfb2c12c314aa0721b61acba505360ecc15d0cde510476f48734a74eeb",
+        "ledger": "JP-fresh-1oz-G088-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 11174.309068767123,
+          "twr": 0.11743090687671232,
+          "drawdown": 0.03570025230428986,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 119.66293123287673
+          },
+          "exposure": 0.8275570762833004
+        },
+        "fixed": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892274,
+          "funding_cost_usd": 159.50667950944444
+        },
+        "posted": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892385,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 159.50667950944444
+          },
+          "exposure": 0.8290192925882006
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "85f99343d93e677767bfd60ca92ee2b26652bfa73019a09d7f59faaccdc344a6",
+        "ledger": "JP-fresh-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": -28.930550684932314,
+        "fixed": -27.28254995000134,
+        "posted": -27.28254994999952
+      }
+    },
+    {
+      "case": "BVI-1oz",
+      "monthly": 500,
+      "alias": "G096-01-LF",
+      "job": "5e07636c6dc7d91a3d2f1591",
+      "release": "af074386d7025b422670",
+      "signal_sha256": "49d64fc6d9fc26abe0ff4aeb94505ba37b907f9e2e9601f8be04b7d14fb80329",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "77ae00de2f957d6fa68da5e756b392b4fce954dae442493630df3fa03c0b9245",
+      "strategy": {
+        "constant": {
+          "final": 14395.953089383554,
+          "twr": -0.0919861816501899,
+          "drawdown": 0.2653295322397964,
+          "executions": 8,
+          "turnover": 42135.471000000005,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9971506155852763,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 6.777000000000044,
+            "commission": 0.44999999999999996,
+            "slippage": 0.44999999999999996,
+            "spread_stress": 0.0,
+            "funding": 523.7039106164383
+          },
+          "exposure": 0.8137762104517823
+        },
+        "fixed": {
+          "final": 14354.043999999993,
+          "twr": -0.09533005177061582,
+          "drawdown": 0.26725151110814893,
+          "funding_cost_usd": 565.6129999999997
+        },
+        "posted": {
+          "final": 14354.043999999994,
+          "twr": -0.09533005177061571,
+          "drawdown": 0.26725151110814904,
+          "executions": 8,
+          "turnover": 42135.471000000005,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.999063144052941,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 6.777000000000044,
+            "commission": 0.44999999999999996,
+            "slippage": 0.44999999999999996,
+            "spread_stress": 0.0,
+            "funding": 565.6129999999997
+          },
+          "exposure": 0.8152168640686632
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 8,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 1.3642420526593924e-12
+          },
+          "posted": {
+            "fills_checked": 8,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 9.094947017729282e-13
+          }
+        },
+        "ledger_sha256": "21d4480a4f350b988f47754c0013bd6bd47cc90ac56b32a3595cc524fb6902e0",
+        "ledger": "BVI-1oz-G096-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 14261.743495958903,
+          "twr": -0.10164902431472633,
+          "drawdown": 0.2761759534529915,
+          "executions": 2,
+          "turnover": 12861.9015,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9715120539607691,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 1.0135000000004766,
+            "commission": 0.15000000000000002,
+            "slippage": 0.15000000000000002,
+            "spread_stress": 0.0,
+            "funding": 524.4765040410958
+          },
+          "exposure": 0.8203080462640261
+        },
+        "fixed": {
+          "final": 14219.650999999998,
+          "twr": -0.10500477019865173,
+          "drawdown": 0.2781109087955155,
+          "funding_cost_usd": 566.5689999999997
+        },
+        "posted": {
+          "final": 14219.651,
+          "twr": -0.1050047701986514,
+          "drawdown": 0.27811090879551537,
+          "executions": 2,
+          "turnover": 12861.9015,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.973294751857225,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 1.0135000000004766,
+            "commission": 0.15000000000000002,
+            "slippage": 0.15000000000000002,
+            "spread_stress": 0.0,
+            "funding": 566.5689999999997
+          },
+          "exposure": 0.8217766415884888
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 9.094947017729282e-13
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "f703fb407e3763b675783ddd1e2e15e433096adadab11f21b589fa62ee8502f8",
+        "ledger": "BVI-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 134.20959342465176,
+        "fixed": 134.39299999999457,
+        "posted": 134.39299999999457
+      }
+    },
+    {
+      "case": "BVI-1oz",
+      "monthly": 0,
+      "alias": "G096-01-LF",
+      "job": "5e07636c6dc7d91a3d2f1591",
+      "release": "af074386d7025b422670",
+      "signal_sha256": "49d64fc6d9fc26abe0ff4aeb94505ba37b907f9e2e9601f8be04b7d14fb80329",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "77ae00de2f957d6fa68da5e756b392b4fce954dae442493630df3fa03c0b9245",
+      "strategy": {
+        "constant": {
+          "final": 9285.45051150684,
+          "twr": -0.07145494884931591,
+          "drawdown": 0.2617592523311265,
+          "executions": 23,
+          "turnover": 112906.64,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8780536771280986,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 26.29300000000103,
+            "commission": 1.2000000000000004,
+            "slippage": 1.2000000000000004,
+            "spread_stress": 0.0,
+            "funding": 421.0634884931507
+          },
+          "exposure": 0.8184932963730593
+        },
+        "fixed": {
+          "final": 9249.075999999992,
+          "twr": -0.07509240000000084,
+          "drawdown": 0.2638350063554672,
+          "funding_cost_usd": 457.438
+        },
+        "posted": {
+          "final": 9249.075999999988,
+          "twr": -0.07509240000000117,
+          "drawdown": 0.2638350063554673,
+          "executions": 23,
+          "turnover": 112906.64,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8794529924742509,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 26.29300000000103,
+            "commission": 1.2000000000000004,
+            "slippage": 1.2000000000000004,
+            "spread_stress": 0.0,
+            "funding": 457.438
+          },
+          "exposure": 0.8202941764656513
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -3.637978807091713e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 23,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -9.094947017729282e-13
+          },
+          "posted": {
+            "fills_checked": 23,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 9.094947017729282e-13
+          }
+        },
+        "ledger_sha256": "a0b4b900b586cd90eb0262712615b5cbc371e1f4fd8a9645db1c21d17bd331be",
+        "ledger": "BVI-1oz-G096-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 9010.944386849316,
+          "twr": -0.09890556131506834,
+          "drawdown": 0.2864706942823281,
+          "executions": 1,
+          "turnover": 8326.48,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8327529268687855,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.43000000000029104,
+            "commission": 0.1,
+            "slippage": 0.1,
+            "spread_stress": 0.0,
+            "funding": 428.23561315068497
+          },
+          "exposure": 0.859935859611612
+        },
+        "fixed": {
+          "final": 8974.332000000002,
+          "twr": -0.10256679999999974,
+          "drawdown": 0.2885843604294209,
+          "funding_cost_usd": 464.84799999999996
+        },
+        "posted": {
+          "final": 8974.332,
+          "twr": -0.10256679999999996,
+          "drawdown": 0.28858436042942104,
+          "executions": 1,
+          "turnover": 8326.48,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8327529268687855,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.43000000000029104,
+            "commission": 0.1,
+            "slippage": 0.1,
+            "spread_stress": 0.0,
+            "funding": 464.84799999999996
+          },
+          "exposure": 0.8618865093017113
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -6.821210263296962e-13
+          }
+        },
+        "ledger_sha256": "1714c1f33847d479f988511fd1ff2fb1758d0073a1cd4deea1fc67d884a07877",
+        "ledger": "BVI-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 274.5061246575242,
+        "fixed": 274.7439999999897,
+        "posted": 274.74399999998786
+      }
+    },
+    {
+      "case": "JP-1oz",
+      "monthly": 500,
+      "alias": "G096-01-LF",
+      "job": "5e07636c6dc7d91a3d2f1591",
+      "release": "af074386d7025b422670",
+      "signal_sha256": "49d64fc6d9fc26abe0ff4aeb94505ba37b907f9e2e9601f8be04b7d14fb80329",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "77ae00de2f957d6fa68da5e756b392b4fce954dae442493630df3fa03c0b9245",
+      "strategy": {
+        "constant": {
+          "final": 51988.262082671245,
+          "twr": 0.770641955546707,
+          "drawdown": 0.30001271923666817,
+          "executions": 45,
+          "turnover": 400373.90550000005,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9999218905523901,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 96.45150000000194,
+            "commission": 4.749999999999999,
+            "slippage": 4.749999999999999,
+            "spread_stress": 0.0,
+            "funding": 6563.443917328772
+          },
+          "exposure": 0.946815403043081
+        },
+        "fixed": {
+          "final": 50999.370880845985,
+          "twr": 0.7226418953973981,
+          "drawdown": 0.3057901731244774,
+          "funding_cost_usd": 7552.335119154021
+        },
+        "posted": {
+          "final": 50211.41612363679,
+          "twr": 0.6848743656094998,
+          "drawdown": 0.2959937146910624,
+          "executions": 34,
+          "turnover": 405571.0315,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9988026304678496,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 95.38250000000392,
+            "commission": 4.600000000000003,
+            "slippage": 4.600000000000003,
+            "spread_stress": 0.0,
+            "funding": 7247.407876363195
+          },
+          "exposure": 0.9374838726650987
+        },
+        "changed_fill_events": 37,
+        "fixed_to_posted_usd": -787.9547572091979,
+        "checks": {
+          "constant": {
+            "fills_checked": 45,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -7.503331289626658e-12
+          },
+          "posted": {
+            "fills_checked": 34,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -5.9117155615240335e-12
+          }
+        },
+        "ledger_sha256": "f813c80bf3815c2c320d4fd9c15ad80d09b5b8c75e3fd1227127994ad26bb7d4",
+        "ledger": "JP-1oz-G096-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 51240.21113116439,
+          "twr": 0.746141409673047,
+          "drawdown": 0.3122443825911987,
+          "executions": 9,
+          "turnover": 28150.506500000003,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9994480814387147,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 5.087500000000205,
+            "commission": 0.65,
+            "slippage": 0.65,
+            "spread_stress": 0.0,
+            "funding": 6583.779868835624
+          },
+          "exposure": 0.9522035277809627
+        },
+        "fixed": {
+          "final": 50244.89719321056,
+          "twr": 0.6980288396317178,
+          "drawdown": 0.3181810677746504,
+          "funding_cost_usd": 7579.093806789439
+        },
+        "posted": {
+          "final": 49157.90903534014,
+          "twr": 0.6475467902949501,
+          "drawdown": 0.3207442002145533,
+          "executions": 8,
+          "turnover": 25628.420000000002,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9991880031482314,
+          "contributed": 35500.0,
+          "costs": {
+            "spread": 5.55600000000004,
+            "commission": 0.6,
+            "slippage": 0.6,
+            "spread_stress": 0.0,
+            "funding": 7304.654964659865
+          },
+          "exposure": 0.9467057182785099
+        },
+        "changed_fill_events": 9,
+        "fixed_to_posted_usd": -1086.9881578704226,
+        "checks": {
+          "constant": {
+            "fills_checked": 9,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.0459189070388675e-11
+          },
+          "posted": {
+            "fills_checked": 8,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -4.092726157978177e-12
+          }
+        },
+        "ledger_sha256": "a8f8c173ca3dfb6e5d3c95a5d5c332f25716c70fdfe0b1cb1bf55814a209db9b",
+        "ledger": "JP-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 748.0509515068552,
+        "fixed": 754.4736876354218,
+        "posted": 1053.5070882966465
+      }
+    },
+    {
+      "case": "JP-1oz",
+      "monthly": 0,
+      "alias": "G096-01-LF",
+      "job": "5e07636c6dc7d91a3d2f1591",
+      "release": "af074386d7025b422670",
+      "signal_sha256": "49d64fc6d9fc26abe0ff4aeb94505ba37b907f9e2e9601f8be04b7d14fb80329",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "77ae00de2f957d6fa68da5e756b392b4fce954dae442493630df3fa03c0b9245",
+      "strategy": {
+        "constant": {
+          "final": 16890.00030102739,
+          "twr": 0.689000030102739,
+          "drawdown": 0.2903499537981572,
+          "executions": 26,
+          "turnover": 121274.9465,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9991323561761715,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 28.368500000001518,
+            "commission": 1.5000000000000007,
+            "slippage": 1.5000000000000007,
+            "spread_stress": 0.0,
+            "funding": 2711.184698972606
+          },
+          "exposure": 0.909383914587493
+        },
+        "fixed": {
+          "final": 16453.648982447772,
+          "twr": 0.6453648982447773,
+          "drawdown": 0.2972485714667702,
+          "funding_cost_usd": 3147.536017552219
+        },
+        "posted": {
+          "final": 16262.232272695546,
+          "twr": 0.6262232272695547,
+          "drawdown": 0.30122963244958445,
+          "executions": 26,
+          "turnover": 136139.32850000003,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9547496744899864,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 37.66350000000136,
+            "commission": 1.6000000000000008,
+            "slippage": 1.6000000000000008,
+            "spread_stress": 0.0,
+            "funding": 3088.3697273044418
+          },
+          "exposure": 0.9092564288177345
+        },
+        "changed_fill_events": 8,
+        "fixed_to_posted_usd": -191.41670975222587,
+        "checks": {
+          "constant": {
+            "fills_checked": 26,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -5.4569682106375694e-12
+          },
+          "posted": {
+            "fills_checked": 26,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": 1.1368683772161603e-12
+          }
+        },
+        "ledger_sha256": "f332f9f3b122f8960d14ef3b9ebdf12d806c3800acd6f95c49693dd7af2fc4f2",
+        "ledger": "JP-1oz-G096-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 17495.522240753427,
+          "twr": 0.7495522240753427,
+          "drawdown": 0.34082507546740903,
+          "executions": 1,
+          "turnover": 8816.890000000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.882001228434866,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2700000000000955,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 3101.5427592465767
+          },
+          "exposure": 0.9883969144892257
+        },
+        "fixed": {
+          "final": 17020.32369964792,
+          "twr": 0.7020323699647921,
+          "drawdown": 0.3485836297530266,
+          "funding_cost_usd": 3576.7413003520846
+        },
+        "posted": {
+          "final": 17020.32369964792,
+          "twr": 0.7020323699647921,
+          "drawdown": 0.3485836297530265,
+          "executions": 1,
+          "turnover": 8816.890000000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.882001228434866,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 1.2700000000000955,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 3576.7413003520846
+          },
+          "exposure": 1.0024299475910676
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -1.5916157281026244e-12
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 1119,
+            "final_cash_residual_usd": -4.092726157978177e-12
+          }
+        },
+        "ledger_sha256": "069526f66c7913124d0727f571d628a34a343c749ee7274a73de05ae0cadd9a4",
+        "ledger": "JP-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": -605.5219397260371,
+        "fixed": -566.6747172001487,
+        "posted": -758.0914269523746
+      }
+    },
+    {
+      "case": "BVI-0.1oz",
+      "monthly": 500,
+      "alias": "G096-01-LF",
+      "job": "5e07636c6dc7d91a3d2f1591",
+      "release": "af074386d7025b422670",
+      "signal_sha256": "49d64fc6d9fc26abe0ff4aeb94505ba37b907f9e2e9601f8be04b7d14fb80329",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "77ae00de2f957d6fa68da5e756b392b4fce954dae442493630df3fa03c0b9245",
+      "strategy": {
+        "constant": {
+          "final": 14187.253579506847,
+          "twr": -0.10272992251134205,
+          "drawdown": 0.3072638135741891,
+          "executions": 39,
+          "turnover": 95953.07870000006,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9992010418090495,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 23.227700000001306,
+            "commission": 1.03,
+            "slippage": 1.03,
+            "spread_stress": 0.0,
+            "funding": 630.4426204931506
+          },
+          "exposure": 0.9667754538599955
+        },
+        "fixed": {
+          "final": 14136.078099999997,
+          "twr": -0.10682563370621478,
+          "drawdown": 0.3095535012510968,
+          "funding_cost_usd": 681.6181000000005
+        },
+        "posted": {
+          "final": 14142.724599999996,
+          "twr": -0.10646551850215613,
+          "drawdown": 0.3083956486304339,
+          "executions": 45,
+          "turnover": 100490.06254999999,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9998905024184733,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 24.546350000001297,
+            "commission": 1.0799999999999998,
+            "slippage": 1.0799999999999998,
+            "spread_stress": 0.0,
+            "funding": 679.6345000000003
+          },
+          "exposure": 0.9661072840113963
+        },
+        "changed_fill_events": 22,
+        "fixed_to_posted_usd": 6.646499999998923,
+        "checks": {
+          "constant": {
+            "fills_checked": 39,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 3.524291969370097e-12
+          },
+          "posted": {
+            "fills_checked": 45,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 4.263256414560601e-13
+          }
+        },
+        "ledger_sha256": "7077754dc5e47bcdbe546de3c760240f8d2694f63362fe25908409a2d8ee17b3",
+        "ledger": "BVI-0.1oz-G096-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 14149.796630547944,
+          "twr": -0.10435937382073779,
+          "drawdown": 0.3171204241427993,
+          "executions": 11,
+          "turnover": 15186.892,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9999373653661068,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.522799999999961,
+            "commission": 0.18000000000000008,
+            "slippage": 0.18000000000000008,
+            "spread_stress": 0.0,
+            "funding": 639.7505694520546
+          },
+          "exposure": 0.9905422539901275
+        },
+        "fixed": {
+          "final": 14098.1349,
+          "twr": -0.10850252591137777,
+          "drawdown": 0.31941119353361236,
+          "funding_cost_usd": 691.4123000000002
+        },
+        "posted": {
+          "final": 14116.5561,
+          "twr": -0.10705943114070637,
+          "drawdown": 0.31830885534662023,
+          "executions": 12,
+          "turnover": 15172.299149999999,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 16000.0,
+          "costs": {
+            "spread": 2.503949999999975,
+            "commission": 0.18000000000000008,
+            "slippage": 0.18000000000000008,
+            "spread_stress": 0.0,
+            "funding": 687.6028000000001
+          },
+          "exposure": 0.9861339450715643
+        },
+        "changed_fill_events": 2,
+        "fixed_to_posted_usd": 18.42120000000068,
+        "checks": {
+          "constant": {
+            "fills_checked": 11,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 5.684341886080801e-13
+          },
+          "posted": {
+            "fills_checked": 12,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 4.263256414560601e-13
+          }
+        },
+        "ledger_sha256": "8f940390c466e2884875529a080a5e01bcebb2a470da8521c8fcff92d5ce2ff4",
+        "ledger": "BVI-0.1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": 37.45694895890301,
+        "fixed": 37.94319999999789,
+        "posted": 26.16849999999613
+      }
+    },
+    {
+      "case": "BVI-0.1oz",
+      "monthly": 0,
+      "alias": "G096-01-LF",
+      "job": "5e07636c6dc7d91a3d2f1591",
+      "release": "af074386d7025b422670",
+      "signal_sha256": "49d64fc6d9fc26abe0ff4aeb94505ba37b907f9e2e9601f8be04b7d14fb80329",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "77ae00de2f957d6fa68da5e756b392b4fce954dae442493630df3fa03c0b9245",
+      "strategy": {
+        "constant": {
+          "final": 8990.55114376027,
+          "twr": -0.10094488562397297,
+          "drawdown": 0.3065550020226063,
+          "executions": 29,
+          "turnover": 76387.94015000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9862055329802741,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 17.648550000001222,
+            "commission": 0.8150000000000005,
+            "slippage": 0.8150000000000005,
+            "spread_stress": 0.0,
+            "funding": 487.89125623972603
+          },
+          "exposure": 0.9602752233657997
+        },
+        "fixed": {
+          "final": 8948.638999999997,
+          "twr": -0.10513610000000029,
+          "drawdown": 0.308933286489827,
+          "funding_cost_usd": 529.8034
+        },
+        "posted": {
+          "final": 8948.639,
+          "twr": -0.10513610000000007,
+          "drawdown": 0.30893328648982676,
+          "executions": 29,
+          "turnover": 76387.94015000001,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.987971317726694,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 17.648550000001222,
+            "commission": 0.8150000000000005,
+            "slippage": 0.8150000000000005,
+            "spread_stress": 0.0,
+            "funding": 529.8034
+          },
+          "exposure": 0.9627468434861007
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 29,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": 9.166001291305292e-13
+          },
+          "posted": {
+            "fills_checked": 29,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.3092638912203256e-13
+          }
+        },
+        "ledger_sha256": "872b061a0cce8aef91a7557ce8722f81279711d251e9d6e1b38a7e47bd3edcc2",
+        "ledger": "BVI-0.1oz-G096-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 8813.13326421918,
+          "twr": -0.11868667357808205,
+          "drawdown": 0.33005745656448515,
+          "executions": 1,
+          "turnover": 9991.776,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5160000000000764,
+            "commission": 0.12000000000000002,
+            "slippage": 0.12000000000000002,
+            "spread_stress": 0.0,
+            "funding": 513.882735780822
+          },
+          "exposure": 1.0255905551750368
+        },
+        "fixed": {
+          "final": 8769.198400000001,
+          "twr": -0.12308015999999988,
+          "drawdown": 0.3325487763336138,
+          "funding_cost_usd": 557.8175999999999
+        },
+        "posted": {
+          "final": 8769.198400000001,
+          "twr": -0.12308015999999988,
+          "drawdown": 0.3325487763336139,
+          "executions": 1,
+          "turnover": 9991.776,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9993286984992131,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5160000000000764,
+            "commission": 0.12000000000000002,
+            "slippage": 0.12000000000000002,
+            "spread_stress": 0.0,
+            "funding": 557.8175999999999
+          },
+          "exposure": 1.0283891863866244
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -1.1368683772161603e-13
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 250,
+            "final_cash_residual_usd": -2.2737367544323206e-13
+          }
+        },
+        "ledger_sha256": "ad7f77aeef5e3a5b4a929df4c8d893464ce34eb4b5482a9862b393a221b8c844",
+        "ledger": "BVI-0.1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": 177.41787954109168,
+        "fixed": 179.44059999999627,
+        "posted": 179.44059999999808
+      }
+    },
+    {
+      "case": "JP-fresh-1oz",
+      "monthly": 500,
+      "alias": "G096-01-LF",
+      "job": "5e07636c6dc7d91a3d2f1591",
+      "release": "af074386d7025b422670",
+      "signal_sha256": "49d64fc6d9fc26abe0ff4aeb94505ba37b907f9e2e9601f8be04b7d14fb80329",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "77ae00de2f957d6fa68da5e756b392b4fce954dae442493630df3fa03c0b9245",
+      "strategy": {
+        "constant": {
+          "final": 12928.487000958905,
+          "twr": 0.13426089346298165,
+          "drawdown": 0.040015475407735424,
+          "executions": 2,
+          "turnover": 10124.089,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9659926154324519,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7240000000000464,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 146.2399990410959
+          },
+          "exposure": 0.9232051247929709
+        },
+        "fixed": {
+          "final": 12879.735303647501,
+          "twr": 0.12976292034470305,
+          "drawdown": 0.04049274702300165,
+          "funding_cost_usd": 194.99169635249996
+        },
+        "posted": {
+          "final": 12879.735303647501,
+          "twr": 0.12976292034470305,
+          "drawdown": 0.04049274702300165,
+          "executions": 2,
+          "turnover": 10124.089,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.966377031416172,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7240000000000464,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 194.99169635249996
+          },
+          "exposure": 0.9249404365955715
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 2.2737367544323206e-13
+          }
+        },
+        "ledger_sha256": "fe0b4817d0764f4984de13254c5b501196b5c1a2d22e3be3e7c6acf1ae809694",
+        "ledger": "JP-fresh-1oz-G096-01-LF-500.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 12943.075000958906,
+          "twr": 0.13572432373038334,
+          "drawdown": 0.039969692093107745,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9646648102241845,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 146.2399990410959
+          },
+          "exposure": 0.9242296324755087
+        },
+        "fixed": {
+          "final": 12894.323303647503,
+          "twr": 0.1312259056084204,
+          "drawdown": 0.040446311073433105,
+          "funding_cost_usd": 194.99169635249996
+        },
+        "posted": {
+          "final": 12894.323303647501,
+          "twr": 0.13122590560842018,
+          "drawdown": 0.04044631107343266,
+          "executions": 2,
+          "turnover": 10109.425,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.9650484119237206,
+          "contributed": 11500.0,
+          "costs": {
+            "spread": 0.7999999999999545,
+            "commission": 0.25,
+            "slippage": 0.25,
+            "spread_stress": 0.0,
+            "funding": 194.99169635249996
+          },
+          "exposure": 0.9259610409492202
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": -1.8189894035458565e-12,
+        "checks": {
+          "constant": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 2,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 4.547473508864641e-13
+          }
+        },
+        "ledger_sha256": "c3a8c5cabdcf91da0b337f2a95047b4331a90ed2f6b31bb2d73257886283c4dc",
+        "ledger": "JP-fresh-1oz-PAC-500.json.gz"
+      },
+      "delta_usd": {
+        "constant": -14.588000000001557,
+        "fixed": -14.588000000001557,
+        "posted": -14.587999999999738
+      }
+    },
+    {
+      "case": "JP-fresh-1oz",
+      "monthly": 0,
+      "alias": "G096-01-LF",
+      "job": "5e07636c6dc7d91a3d2f1591",
+      "release": "af074386d7025b422670",
+      "signal_sha256": "49d64fc6d9fc26abe0ff4aeb94505ba37b907f9e2e9601f8be04b7d14fb80329",
+      "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "spec_sha256": "77ae00de2f957d6fa68da5e756b392b4fce954dae442493630df3fa03c0b9245",
+      "strategy": {
+        "constant": {
+          "final": 11160.961068767123,
+          "twr": 0.11609610687671235,
+          "drawdown": 0.035742028547910754,
+          "executions": 1,
+          "turnover": 8078.433999999999,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8080007985555586,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5740000000000691,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 119.66293123287673
+          },
+          "exposure": 0.8268389462953722
+        },
+        "fixed": {
+          "final": 11121.117320490555,
+          "twr": 0.11211173204905545,
+          "drawdown": 0.03616211315328455,
+          "funding_cost_usd": 159.50667950944444
+        },
+        "posted": {
+          "final": 11121.117320490555,
+          "twr": 0.11211173204905545,
+          "drawdown": 0.03616211315328455,
+          "executions": 1,
+          "turnover": 8078.433999999999,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8080007985555586,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.5740000000000691,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 159.50667950944444
+          },
+          "exposure": 0.8283046881575933
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "5ef86af0be325342d32368134c5d2a8bde9819dc2f3b08a42dc32c603428f70f",
+        "ledger": "JP-fresh-1oz-G096-01-LF-0.json.gz"
+      },
+      "pac": {
+        "constant": {
+          "final": 11174.309068767123,
+          "twr": 0.11743090687671232,
+          "drawdown": 0.03570025230428986,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 119.66293123287673
+          },
+          "exposure": 0.8275570762833004
+        },
+        "fixed": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892274,
+          "funding_cost_usd": 159.50667950944444
+        },
+        "posted": {
+          "final": 11134.465320490555,
+          "twr": 0.11344653204905564,
+          "drawdown": 0.036119755953892385,
+          "executions": 1,
+          "turnover": 8065.0599999999995,
+          "margin_closeouts": 0,
+          "peak_entry_exposure": 0.8066673334666933,
+          "contributed": 10000.0,
+          "costs": {
+            "spread": 0.599999999999909,
+            "commission": 0.2,
+            "slippage": 0.2,
+            "spread_stress": 0.0,
+            "funding": 159.50667950944444
+          },
+          "exposure": 0.8290192925882006
+        },
+        "changed_fill_events": 0,
+        "fixed_to_posted_usd": 0.0,
+        "checks": {
+          "constant": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          },
+          "posted": {
+            "fills_checked": 1,
+            "scheduled_resets_checked": 69,
+            "final_cash_residual_usd": 0.0
+          }
+        },
+        "ledger_sha256": "85f99343d93e677767bfd60ca92ee2b26652bfa73019a09d7f59faaccdc344a6",
+        "ledger": "JP-fresh-1oz-PAC-0.json.gz"
+      },
+      "delta_usd": {
+        "constant": -13.347999999999956,
+        "fixed": -13.347999999999956,
+        "posted": -13.347999999999956
+      }
+    }
+  ],
+  "driver_sha256": "76dc704247a7503b02182c6d2ffc83b4cfa5378d08f754ddc9a6fd74a8320a71",
+  "engine_sha256": "8f3d7e29067e9962c890cbe40d7afb3d6bb0ec77669665c1df32f8fed8fc7886",
+  "limitations": [
+    "USD denominated research instrument and HistData execution. JP native client JPY FX and broker cutoff fixes unavailable.",
+    "JP full interval uses the latest observed mark before cutoff including holiday/stale marks. JP-fresh reports the longest continuous interval with all positive dates within ten minutes.",
+    "BVI posted cash amounts are rounded per 10 oz. Costs, margin and execution remain research assumptions; current minimum sizes do not establish a historical terms series.",
+    "All intervals are observed. New accounts are flat at inception and wait for the next scheduled strategy instruction. Results do not confirm any annual GOLD-01 candidate."
+  ],
+  "completed_utc": "2026-11-28T12:57:36.348211+00:00"
+}

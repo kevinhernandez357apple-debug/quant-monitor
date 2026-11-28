@@ -1,18 +1,18 @@
 {
   "version": "GOLD-01-selezione-2017-2025-v1",
-  "jobset": "a1bba6674bd70eacb56b7b33106ace3b64188d4d005a30376ae49a89ab1bbe12",
-  "completed": 139,
-  "analysed": 139,
+  "jobset": "09ae44c9bd0aa5fb8e09dbd08697b5a0190efc8eb264e93bda22ada847c6535f",
+  "completed": 251,
+  "analysed": 251,
   "families": {
-    "E": 14,
-    "I": 21,
-    "A": 23,
-    "H": 10,
-    "F": 12,
-    "B": 18,
+    "E": 30,
+    "H": 18,
+    "A": 47,
+    "I": 37,
+    "F": 28,
+    "B": 38,
     "G": 3,
-    "C": 15,
-    "D": 23
+    "C": 23,
+    "D": 27
   },
   "replicates": 999,
   "seed": 28112026,
@@ -33,90 +33,138 @@
     "5e07636c6dc7d91a3d2f1591",
     "111ca8438fff052807bcb53c",
     "c8d29f68a4126b3a501121f5",
+    "27612202802606e55de49291",
+    "7174df779601ef53a32547fb",
+    "ac667f29a801170b548b9093",
     "48b89b99ba85637fff5a69bd",
     "bc45815a61da06e2bc0bca63",
     "1e958480a509f0503781bb25",
+    "59add56040a330b6c9e9f584",
+    "b188722dc3bc027aeecb8d8e",
     "2b68e1341dfdf1b2a6b1a4ee",
     "adcbac3560d075d712a843e2",
     "db299fbfe6f86b387b35fda8",
+    "c301a635da0a628c2dd170c8",
     "4892a40f00fabc68f5381913",
     "b21f3f402029863e849f8d12",
+    "c59e4c458c4167bf611eb2d5",
     "bd7e40988636f9860e6d68b3",
+    "3fe30d0a4507aba20157327f",
+    "2eebba6c2accc31e13e341cc",
+    "b2708eda1b1c963f5955afbc",
+    "ef2643d352febf425dec4912",
     "06086286f6cf2005cf26b96e",
     "52efcbd30870c1594d1ebec4",
     "86a6dcc41b466a2e61891959",
     "c506bf66a62ba1bbbc9e7147",
+    "ae125db3c5fd60768f1ac09a",
+    "c5c95284655496e63ac32c72",
+    "619a27037609ce2202942d8d",
+    "4c343591ee14f37b6f5ee179",
     "5dae55c9ac2fb7ccec7fa0c6",
     "654429cb338f602652c43e20",
-    "05f7c591ea838ca099eb244b",
+    "08dcbdf45423135e9df9ddb8",
     "002e3793796d016edeec5fe2",
     "9602d3ea7b260fb9968e4d1d",
-    "aebaac839b27bece6c9d1017",
-    "769275c9d3884b528efbba2a",
-    "2cd8f437d829214cd7c99ccb",
     "04b7afebdc608e6170814ae6",
+    "2050594757fa865951c4f906",
     "313cc57fd7270b7288f54d91",
     "ac84473111ca623e5f6aebec",
+    "ecd44632bd135ef11ae10b55",
+    "006ed0da057b171a9194bf3d",
+    "a29d7be3d3275415f1ee6f70",
     "9ee9b08c58808486307c00a9",
-    "34894bf06a7264a41ad96869",
-    "1778b62ef0b68ca0ec5e2cef",
+    "f322d9c00015bb78300e3ea8",
+    "996e7a5bb1cd20d70a421455",
+    "882c49d1b639071d0231e5e4",
+    "cc4cda34854bd9da48e86d16",
+    "04134a46bbaacfaa7bb9b6f3",
+    "9d7bbc08c79d230af9afb0a7",
+    "1c5cdbd570d279bdb54df931",
+    "af73090a267ddee80c06b578",
     "60c360a5dfe6304da50051d4",
+    "bdc98b32b59ad116df56265d",
+    "2d9869cb93717fbbf42cd003",
     "fef941690f43b9ae80c30bc0",
-    "bae7ba1259d43a18711e20be",
+    "c76af1d3f4105854a257c2d1",
+    "874fcb8601ac28865fa21531",
+    "425f986d764e1af68cfdc892",
+    "58905aeb86a618363d243f19",
+    "bf2542538efeaefd66940e40",
+    "5303c17e10de9acdb950a436",
+    "cf8c5adcb03cb8d711710889",
+    "e1db394bb64567afbe201d8a",
+    "90880cd897c33209efacfe56",
     "2c45ed5f6ae1d86dbf0e6bec",
     "90ef24f98df0dabb44076f68",
-    "721a7cadaf2b1989944f1b6c",
     "024819949fb81d0ce6a66a93",
-    "b9a5b133b92bf57da52aefcc",
-    "59158e1e94698a44a4e1c591",
+    "f3f7c00ecd862f1b1e984390",
+    "f9bd4e3d52ffb17ab22735d9",
     "634f04ea710b6947e6739963",
+    "6a9f29cbae7f9e6c230cd61b",
+    "24fcb2a088ec1967ee5d061b",
+    "74246eb01b185b813bfaf247",
     "3f69ded6d3d742c13cc4f49a",
     "fbc698aa77600d56cbc6961b",
     "3412cc8fc86c59d3bc59e2d4",
+    "d5e0c93dd9008f7f8601b561",
+    "20e9e0789ebc0350a82739c1",
     "8a6bef35d96574cf33baa9d4",
+    "ad78b5eda464e50f471e078a",
+    "1723bdc118604ea347e5a1b6",
     "f50d1ecf36e5207f1826b37a",
     "c5030480bbd3356e88f5e0dc",
+    "5a2328cc5b063372c75910d2",
     "bcfc653659147ca574a8e8c7",
     "f6b03c2d3b99f92b892b1be8",
+    "17499b54b53c8d18789be78d",
     "66cfd0069664dd7c4d3fa216",
+    "76ba855325035dd596b6face",
+    "d335ac9b7e7ec8bc0d0359a3",
     "025d7fdf36a27090749e2c92",
-    "032edda62c65e1ef26180b2c",
-    "942d2a6afc2e8ddcdee1302a",
-    "f49bd3bcdf5f5937e0ac5f2a",
+    "61c98bf45a1ff4fd8455eee3",
+    "0547e0e6eca72605f2b28ce4",
+    "25a6741ba9fe7ee143bcd90c",
     "9b9bae9e2ddec1166706b0be",
-    "1939eaf7255d385df46619e7",
+    "97fa3f88e2a4696a73094c9d",
+    "3a7f7de8658f3b6c83db6aa2",
     "00ef1e45ad36f1c3f9bd1f95",
-    "eff57d2c0c8969c9852364d2",
     "eb67091e0d5f47fd0d318ac5",
-    "71db9f04924ea60270353fcb",
-    "ed84bf66962251c151eede03",
     "de18f73d4d4a1d93bf90e4be",
     "7ddf2d5f75f50252fabf8dc4",
+    "0edf10b44aeb25f33d9fc46e",
     "3ed4a2218078aabbc2d17588",
     "093baf40636825f6461a4780",
     "2c7e31a6d673af3e025fd508",
     "8bd7569200888223f2b251b5",
     "3176b499df9a6beb84ad3daf",
+    "af6c9dcfaf5cee499178b908",
     "b6322ae998fcc6adc7a04954",
     "59c922219cda2db36dce1142",
+    "17bba4f13097a141c3481ce7",
     "3df39a1b2938d82a51ab139a",
-    "a4bbd1e0a9b4277e20125321",
+    "c8bba3bb8cc6682a143c876f",
+    "0f1403c025fc86e03d17672a",
     "05c2b33c831d5863fc75473e",
+    "163ab9918c53d95f22409b00",
+    "1e8c3c90aa4aed72dbcd09e2",
     "36b1d6193a54d29f75e109c2",
-    "174fde561aeb52e325eb0136",
+    "1e397da38ae2a8c01ea40f96",
     "75a3566990f058fd6eb346a4",
-    "f3a4fb6f697cbac89924dfe2",
-    "6bca64b466f0d2f86fa1ef7f"
+    "398a6b30d2cdcda3517c6eae",
+    "f450046978c383896f1e41ec",
+    "6bca64b466f0d2f86fa1ef7f",
+    "edc5c768de3fa8ac0f9bc49d"
   ],
   "groups": [
     {
       "dates_sha256": "b1ec753db3644726aee942e4f013024187d20f8e59e096a2b53e7706a9b6a92d",
-      "n": 139,
+      "n": 251,
       "first": "2017-01-02",
       "last": "2025-12-31",
       "sessions": 2348,
       "confidence_in_group": 0.95,
-      "critical": 0.0004404948919593009
+      "critical": 0.0004444043595182392
     }
   ],
   "omitted": [],
@@ -163,8 +211,8 @@
         -4.825425528291646e-05,
         3.3440629737001127e-06
       ],
-      "lower_simultaneous_log_daily": -0.00045635591959643343,
-      "lower_simultaneous_annual_log": -0.11500169173830123
+      "lower_simultaneous_log_daily": -0.00046026538715537174,
+      "lower_simultaneous_annual_log": -0.11598687756315368
     },
     {
       "id": "111ca8438fff052807bcb53c",
@@ -208,8 +256,8 @@
         -1.2837602145154172e-06,
         1.7854800238800498e-06
       ],
-      "lower_simultaneous_log_daily": -0.00044017108088728537,
-      "lower_simultaneous_annual_log": -0.11092311238359591
+      "lower_simultaneous_log_daily": -0.0004440805484462237,
+      "lower_simultaneous_annual_log": -0.11190829820844836
     },
     {
       "id": "c8d29f68a4126b3a501121f5",
@@ -253,8 +301,143 @@
         -4.581554853926568e-05,
         4.925557669615295e-05
       ],
-      "lower_simultaneous_log_daily": -0.00043936424802559147,
-      "lower_simultaneous_annual_log": -0.11071979050244905
+      "lower_simultaneous_log_daily": -0.0004432737155845298,
+      "lower_simultaneous_annual_log": -0.1117049763273015
+    },
+    {
+      "id": "27612202802606e55de49291",
+      "config": "G099-08-LF",
+      "family": "H",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2020,
+        2021,
+        2022,
+        2024
+      ],
+      "years_lost": [
+        2016,
+        2017,
+        2019,
+        2023,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 10,
+      "worst_excess_pp": -13.171922298035588,
+      "end_delta_usd": 26440.148836027394,
+      "drawdown": 0.2840333884688663,
+      "turnover": 3433168.6344999983,
+      "costs_usd": 37162.54554260268,
+      "robust_worst_pp": -45.61513316820949,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -3.895811142464823e-05,
+      "marginal_interval_daily": [
+        -0.00022448410909797325,
+        0.00014875165481873371
+      ],
+      "lower_simultaneous_log_daily": -0.00048336247094288743,
+      "lower_simultaneous_annual_log": -0.12180734267760764
+    },
+    {
+      "id": "7174df779601ef53a32547fb",
+      "config": "G107-CONF-03-2-1-LF",
+      "family": "A",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2021,
+        2022,
+        2023
+      ],
+      "years_lost": [
+        2011,
+        2019,
+        2020,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 10,
+      "worst_excess_pp": -44.14453588964329,
+      "end_delta_usd": -52627.728961095985,
+      "drawdown": 0.32634313921362745,
+      "turnover": 19325438.656,
+      "costs_usd": 22220.35683972601,
+      "robust_worst_pp": -88.13165691341949,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00015531705281975544,
+      "marginal_interval_daily": [
+        -0.0004481368791524517,
+        0.00014187882662973232
+      ],
+      "lower_simultaneous_log_daily": -0.0005997214123379946,
+      "lower_simultaneous_annual_log": -0.15112979590917464
+    },
+    {
+      "id": "ac667f29a801170b548b9093",
+      "config": "G107-CONF-03-3-1-LF",
+      "family": "A",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2021,
+        2022,
+        2023
+      ],
+      "years_lost": [
+        2011,
+        2019,
+        2020,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 10,
+      "worst_excess_pp": -50.56485462242863,
+      "end_delta_usd": -46214.299271369775,
+      "drawdown": 0.27750576624242307,
+      "turnover": 15725433.658499999,
+      "costs_usd": 20494.86465000002,
+      "robust_worst_pp": -93.49840132183671,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00018052670138548805,
+      "marginal_interval_daily": [
+        -0.00046549468081851604,
+        0.00012081557308383885
+      ],
+      "lower_simultaneous_log_daily": -0.0006249310609037273,
+      "lower_simultaneous_annual_log": -0.15748262734773927
     },
     {
       "id": "48b89b99ba85637fff5a69bd",
@@ -298,8 +481,8 @@
         -2.1706160032866282e-08,
         3.2823405709863693e-06
       ],
-      "lower_simultaneous_log_daily": -0.00043904039881960616,
-      "lower_simultaneous_annual_log": -0.11063818050254075
+      "lower_simultaneous_log_daily": -0.00044294986637854447,
+      "lower_simultaneous_annual_log": -0.11162336632739321
     },
     {
       "id": "bc45815a61da06e2bc0bca63",
@@ -343,8 +526,8 @@
         -0.0002520901494101225,
         2.660470710364504e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005536249237336506,
-      "lower_simultaneous_annual_log": -0.13951348078087997
+      "lower_simultaneous_log_daily": -0.000557534391292589,
+      "lower_simultaneous_annual_log": -0.14049866660573243
     },
     {
       "id": "1e958480a509f0503781bb25",
@@ -388,8 +571,53 @@
         -0.00022200727243998946,
         0.0001529134346834055
       ],
-      "lower_simultaneous_log_daily": -0.00048036780259765066,
-      "lower_simultaneous_annual_log": -0.12105268625460797
+      "lower_simultaneous_log_daily": -0.000484277270156589,
+      "lower_simultaneous_annual_log": -0.12203787207946043
+    },
+    {
+      "id": "59add56040a330b6c9e9f584",
+      "config": "G099-03-LF",
+      "family": "H",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2022,
+        2024,
+        2025
+      ],
+      "years_lost": [
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023
+      ],
+      "years_missing": [],
+      "n_wins": 9,
+      "worst_excess_pp": -12.546765807556548,
+      "end_delta_usd": -2543.3088560958568,
+      "drawdown": 0.38686396791758293,
+      "turnover": 3106466.6835,
+      "costs_usd": 36265.327234726115,
+      "robust_worst_pp": -46.15631954786803,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -7.338003999458271e-05,
+      "marginal_interval_daily": [
+        -0.00022972440891801989,
+        9.180199833486483e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005177843995128219,
+      "lower_simultaneous_annual_log": -0.13048166867723113
     },
     {
       "id": "59e34e9ad752cf7a1b5b6e1f",
@@ -433,8 +661,53 @@
         -0.0002552844824786804,
         8.938892559903747e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005263906247161693,
-      "lower_simultaneous_annual_log": -0.13265043742847465
+      "lower_simultaneous_log_daily": -0.0005303000922751075,
+      "lower_simultaneous_annual_log": -0.1336356232533271
+    },
+    {
+      "id": "b188722dc3bc027aeecb8d8e",
+      "config": "G107-CONF-03-2-2-LF",
+      "family": "A",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2021,
+        2022,
+        2023
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2019,
+        2020,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 9,
+      "worst_excess_pp": -40.90208673902196,
+      "end_delta_usd": -51369.87637047944,
+      "drawdown": 0.3610349975085827,
+      "turnover": 14852748.874000004,
+      "costs_usd": 23670.324249109544,
+      "robust_worst_pp": -84.91647792220849,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00016802365072567124,
+      "marginal_interval_daily": [
+        -0.00045484897354611486,
+        0.0001144703980598782
+      ],
+      "lower_simultaneous_log_daily": -0.0006124280102439105,
+      "lower_simultaneous_annual_log": -0.15433185858146545
     },
     {
       "id": "2b68e1341dfdf1b2a6b1a4ee",
@@ -478,8 +751,8 @@
         -0.0005264200663911459,
         7.039825696285164e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006704629676776583,
-      "lower_simultaneous_annual_log": -0.1689566678547699
+      "lower_simultaneous_log_daily": -0.0006743724352365967,
+      "lower_simultaneous_annual_log": -0.16994185367962236
     },
     {
       "id": "adcbac3560d075d712a843e2",
@@ -523,8 +796,8 @@
         -0.0004916669579503258,
         6.735850548600794e-05
       ],
-      "lower_simultaneous_log_daily": -0.000665115640134976,
-      "lower_simultaneous_annual_log": -0.16760914131401397
+      "lower_simultaneous_log_daily": -0.0006690251076939143,
+      "lower_simultaneous_annual_log": -0.1685943271388664
     },
     {
       "id": "db299fbfe6f86b387b35fda8",
@@ -568,8 +841,53 @@
         -0.0004904189486097482,
         -4.1891375669937875e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007152775086420493,
-      "lower_simultaneous_annual_log": -0.18024993217779642
+      "lower_simultaneous_log_daily": -0.0007191869762009876,
+      "lower_simultaneous_annual_log": -0.18123511800264888
+    },
+    {
+      "id": "c301a635da0a628c2dd170c8",
+      "config": "G107-CONF-03-3-2-LF",
+      "family": "A",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2021,
+        2022,
+        2023
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2019,
+        2020,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 9,
+      "worst_excess_pp": -50.530490217129255,
+      "end_delta_usd": -45009.68813547953,
+      "drawdown": 0.33088891855620395,
+      "turnover": 12894591.160500001,
+      "costs_usd": 22149.684514109576,
+      "robust_worst_pp": -93.30515092898031,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00020740286258705905,
+      "marginal_interval_daily": [
+        -0.000499371789965606,
+        9.308265555340536e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006518072221052983,
+      "lower_simultaneous_annual_log": -0.16425541997053517
     },
     {
       "id": "4892a40f00fabc68f5381913",
@@ -613,8 +931,8 @@
         -0.0005834726531577118,
         -7.905932833853749e-05
       ],
-      "lower_simultaneous_log_daily": -0.000765300865586022,
-      "lower_simultaneous_annual_log": -0.19285581812767755
+      "lower_simultaneous_log_daily": -0.0007692103331449604,
+      "lower_simultaneous_annual_log": -0.19384100395253
     },
     {
       "id": "b21f3f402029863e849f8d12",
@@ -658,8 +976,53 @@
         -0.0006666286393301607,
         -0.00010467570451474011
       ],
-      "lower_simultaneous_log_daily": -0.0008259827790327355,
-      "lower_simultaneous_annual_log": -0.20814766031624934
+      "lower_simultaneous_log_daily": -0.0008298922465916738,
+      "lower_simultaneous_annual_log": -0.20913284614110178
+    },
+    {
+      "id": "c59e4c458c4167bf611eb2d5",
+      "config": "G100-07-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2016,
+        2018,
+        2019,
+        2022,
+        2023
+      ],
+      "years_lost": [
+        2012,
+        2015,
+        2017,
+        2020,
+        2021,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -3.408050759293002,
+      "end_delta_usd": 22432.259299589175,
+      "drawdown": 0.44659345633887526,
+      "turnover": 3748744.0004999978,
+      "costs_usd": 47222.53007904118,
+      "robust_worst_pp": -50.0214921115852,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -1.7174674560908344e-05,
+      "marginal_interval_daily": [
+        -7.694123695961714e-05,
+        4.2046196165047534e-05
+      ],
+      "lower_simultaneous_log_daily": -0.00046157903407914754,
+      "lower_simultaneous_annual_log": -0.11631791658794519
     },
     {
       "id": "bd7e40988636f9860e6d68b3",
@@ -703,8 +1066,188 @@
         -0.00024616814173080825,
         8.609971112742746e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005188937509256282,
-      "lower_simultaneous_annual_log": -0.1307612252332583
+      "lower_simultaneous_log_daily": -0.0005228032184845664,
+      "lower_simultaneous_annual_log": -0.13174641105811075
+    },
+    {
+      "id": "3fe30d0a4507aba20157327f",
+      "config": "G101-CTRL-MEAN-03-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2016,
+        2018,
+        2019,
+        2021,
+        2025
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2017,
+        2020,
+        2022,
+        2023,
+        2024
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -9.744765998278826,
+      "end_delta_usd": 26491.31524712316,
+      "drawdown": 0.31055035850671475,
+      "turnover": 3538124.281000001,
+      "costs_usd": 41235.55463150688,
+      "robust_worst_pp": -43.578037826492924,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -7.810323049654711e-05,
+      "marginal_interval_daily": [
+        -0.0002432073842297911,
+        6.97691455131565e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005225075900147863,
+      "lower_simultaneous_annual_log": -0.13167191268372616
+    },
+    {
+      "id": "2eebba6c2accc31e13e341cc",
+      "config": "G099-05-LF",
+      "family": "H",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2015,
+        2018,
+        2020,
+        2021,
+        2024
+      ],
+      "years_lost": [
+        2014,
+        2016,
+        2017,
+        2019,
+        2022,
+        2023,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -10.892963977239933,
+      "end_delta_usd": 18725.074499657523,
+      "drawdown": 0.32898152116542767,
+      "turnover": 3168165.2235,
+      "costs_usd": 35887.267878972576,
+      "robust_worst_pp": -44.654547888244764,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -5.643053108068053e-05,
+      "marginal_interval_daily": [
+        -0.00024152858514515785,
+        0.00012502491710284703
+      ],
+      "lower_simultaneous_log_daily": -0.0005008348905989197,
+      "lower_simultaneous_annual_log": -0.12621039243092777
+    },
+    {
+      "id": "b2708eda1b1c963f5955afbc",
+      "config": "G099-07-LF",
+      "family": "H",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2015,
+        2018,
+        2020,
+        2022,
+        2024
+      ],
+      "years_lost": [
+        2014,
+        2016,
+        2017,
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -12.22922074873235,
+      "end_delta_usd": 19487.087202123308,
+      "drawdown": 0.3106454243586573,
+      "turnover": 3838294.4814999998,
+      "costs_usd": 36904.82917650684,
+      "robust_worst_pp": -44.243540945484085,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -5.424428422894584e-05,
+      "marginal_interval_daily": [
+        -0.00023837016299580323,
+        0.00012687207041111524
+      ],
+      "lower_simultaneous_log_daily": -0.0004986486437471851,
+      "lower_simultaneous_annual_log": -0.12565945822429064
+    },
+    {
+      "id": "ef2643d352febf425dec4912",
+      "config": "G108-06-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2021,
+        2022,
+        2025
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -12.90138333410158,
+      "end_delta_usd": 9758.922388561565,
+      "drawdown": 0.41648704305913564,
+      "turnover": 6673230.024499995,
+      "costs_usd": 33248.36299006846,
+      "robust_worst_pp": -44.9422707102199,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -9.401062242366554e-05,
+      "marginal_interval_daily": [
+        -0.00028267020960234324,
+        9.105777784651271e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005384149819419047,
+      "lower_simultaneous_annual_log": -0.13568057544936
     },
     {
       "id": "a1f4d7e681fbab76e43b7f80",
@@ -748,8 +1291,8 @@
         -0.0002210160688893517,
         0.00017662825869099543
       ],
-      "lower_simultaneous_log_daily": -0.0004700252409732509,
-      "lower_simultaneous_annual_log": -0.11844636072525923
+      "lower_simultaneous_log_daily": -0.0004739347085321892,
+      "lower_simultaneous_annual_log": -0.11943154655011168
     },
     {
       "id": "06086286f6cf2005cf26b96e",
@@ -793,8 +1336,8 @@
         -0.00016838819210824,
         0.00019679348044114548
       ],
-      "lower_simultaneous_log_daily": -0.0004344518147582979,
-      "lower_simultaneous_annual_log": -0.10948185731909107
+      "lower_simultaneous_log_daily": -0.0004383612823172362,
+      "lower_simultaneous_annual_log": -0.11046704314394352
     },
     {
       "id": "52efcbd30870c1594d1ebec4",
@@ -838,8 +1381,53 @@
         -0.0003838921411973226,
         7.411685295737854e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005932835655403134,
-      "lower_simultaneous_annual_log": -0.14950745851615896
+      "lower_simultaneous_log_daily": -0.0005971930330992516,
+      "lower_simultaneous_annual_log": -0.15049264434101142
+    },
+    {
+      "id": "291c8d64860f85fecfee2e25",
+      "config": "G100-05-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -19.138177989889037,
+      "end_delta_usd": 4845.80151876717,
+      "drawdown": 0.37714419302144486,
+      "turnover": 3937277.238500003,
+      "costs_usd": 35917.30985986303,
+      "robust_worst_pp": -68.75781254939662,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -7.114332750584637e-05,
+      "marginal_interval_daily": [
+        -0.0001781265654860855,
+        3.359924262619256e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005155476870240856,
+      "lower_simultaneous_annual_log": -0.12991801713006956
     },
     {
       "id": "86a6dcc41b466a2e61891959",
@@ -883,8 +1471,8 @@
         -0.0005114417949597844,
         4.501335637274719e-05
       ],
-      "lower_simultaneous_log_daily": -0.00068083465915107,
-      "lower_simultaneous_annual_log": -0.17157033410606964
+      "lower_simultaneous_log_daily": -0.0006847441267100084,
+      "lower_simultaneous_annual_log": -0.1725555199309221
     },
     {
       "id": "c506bf66a62ba1bbbc9e7147",
@@ -928,8 +1516,233 @@
         -0.000293631053125141,
         0.00013474660343728952
       ],
-      "lower_simultaneous_log_daily": -0.0005203225313353745,
-      "lower_simultaneous_annual_log": -0.13112127789651437
+      "lower_simultaneous_log_daily": -0.0005242319988943128,
+      "lower_simultaneous_annual_log": -0.1321064637213668
+    },
+    {
+      "id": "fb588a40dc92bc05c42c6239",
+      "config": "G101-03-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2020,
+        2024,
+        2025
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2021,
+        2022,
+        2023
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -25.986718754452,
+      "end_delta_usd": -4497.9057187671715,
+      "drawdown": 0.46599862469387576,
+      "turnover": 3245296.5394999995,
+      "costs_usd": 36342.63709739728,
+      "robust_worst_pp": -45.04775553947742,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -9.153520103317947e-05,
+      "marginal_interval_daily": [
+        -0.00023197181351368204,
+        3.9331939274277077e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005359395605514187,
+      "lower_simultaneous_annual_log": -0.13505676925895752
+    },
+    {
+      "id": "ae125db3c5fd60768f1ac09a",
+      "config": "G110-CONF-01-3-1-LF",
+      "family": "E",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2019,
+        2022
+      ],
+      "years_lost": [
+        2016,
+        2017,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -27.914164759009708,
+      "end_delta_usd": -40281.97385767124,
+      "drawdown": 0.4439785524246037,
+      "turnover": 13441642.485499999,
+      "costs_usd": 25975.180236301367,
+      "robust_worst_pp": -66.91652371498193,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00023133152386718592,
+      "marginal_interval_daily": [
+        -0.0004593876810448346,
+        -1.065891614272252e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006757358833854251,
+      "lower_simultaneous_annual_log": -0.17028544261312714
+    },
+    {
+      "id": "c5c95284655496e63ac32c72",
+      "config": "G110-01-LF",
+      "family": "E",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2019,
+        2022
+      ],
+      "years_lost": [
+        2016,
+        2017,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -29.9194280880957,
+      "end_delta_usd": -33674.895417807915,
+      "drawdown": 0.3934675028338219,
+      "turnover": 21800975.146500003,
+      "costs_usd": 32743.37779643841,
+      "robust_worst_pp": -58.78999273696894,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00020473054505455447,
+      "marginal_interval_daily": [
+        -0.00039551303919014723,
+        -1.280826278438984e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006491349045727936,
+      "lower_simultaneous_annual_log": -0.163581995952344
+    },
+    {
+      "id": "619a27037609ce2202942d8d",
+      "config": "G110-CONF-01-3-2-LF",
+      "family": "E",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2019,
+        2022
+      ],
+      "years_lost": [
+        2016,
+        2017,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -30.06791637323808,
+      "end_delta_usd": -52301.74625643829,
+      "drawdown": 0.5088998921403023,
+      "turnover": 10640241.221999992,
+      "costs_usd": 25799.313135068514,
+      "robust_worst_pp": -68.45232712039679,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0002860312795369566,
+      "marginal_interval_daily": [
+        -0.0005044937218053164,
+        -7.470351483364991e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007304356390551958,
+      "lower_simultaneous_annual_log": -0.18406978104190932
+    },
+    {
+      "id": "4c343591ee14f37b6f5ee179",
+      "config": "G110-CONF-01-2-2-LF",
+      "family": "E",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2019,
+        2022
+      ],
+      "years_lost": [
+        2016,
+        2017,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -30.863379543032288,
+      "end_delta_usd": -62181.47119273973,
+      "drawdown": 0.4908151390849961,
+      "turnover": 12318655.969499998,
+      "costs_usd": 27952.857571369896,
+      "robust_worst_pp": -71.8083991291099,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00029587563038268184,
+      "marginal_interval_daily": [
+        -0.0005077351726970781,
+        -9.134595803101772e-05
+      ],
+      "lower_simultaneous_log_daily": -0.000740279989900921,
+      "lower_simultaneous_annual_log": -0.1865505574550321
     },
     {
       "id": "5dae55c9ac2fb7ccec7fa0c6",
@@ -973,8 +1786,8 @@
         -0.0003360452561538397,
         -2.0077157255872083e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006195023750720076,
-      "lower_simultaneous_annual_log": -0.1561145985181459
+      "lower_simultaneous_log_daily": -0.0006234118426309459,
+      "lower_simultaneous_annual_log": -0.15709978434299834
     },
     {
       "id": "654429cb338f602652c43e20",
@@ -1018,8 +1831,53 @@
         -0.00033719046008261796,
         -1.893753987061802e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006195516266987464,
-      "lower_simultaneous_annual_log": -0.1561270099280841
+      "lower_simultaneous_log_daily": -0.0006234610942576847,
+      "lower_simultaneous_annual_log": -0.15711219575293656
+    },
+    {
+      "id": "08dcbdf45423135e9df9ddb8",
+      "config": "G108-CONF-04-2-1-LF",
+      "family": "B",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -35.25371385313656,
+      "end_delta_usd": -15432.830275684915,
+      "drawdown": 0.1588745708366931,
+      "turnover": 8479740.625500001,
+      "costs_usd": 11441.799654315071,
+      "robust_worst_pp": -79.20397835256911,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00024334417607663628,
+      "marginal_interval_daily": [
+        -0.0005107999709366059,
+        3.27231374816936e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006877485355948755,
+      "lower_simultaneous_annual_log": -0.17331263096990862
     },
     {
       "id": "05f7c591ea838ca099eb244b",
@@ -1063,8 +1921,8 @@
         -0.00045873393344463047,
         -2.310156207308152e-06
       ],
-      "lower_simultaneous_log_daily": -0.0006838909725363445,
-      "lower_simultaneous_annual_log": -0.1723405250791588
+      "lower_simultaneous_log_daily": -0.0006878004400952828,
+      "lower_simultaneous_annual_log": -0.17332571090401128
     },
     {
       "id": "002e3793796d016edeec5fe2",
@@ -1108,8 +1966,8 @@
         -0.0005008680125987735,
         5.598371880180891e-06
       ],
-      "lower_simultaneous_log_daily": -0.0006845241050129936,
-      "lower_simultaneous_annual_log": -0.1725000744632744
+      "lower_simultaneous_log_daily": -0.0006884335725719319,
+      "lower_simultaneous_annual_log": -0.17348526028812686
     },
     {
       "id": "9602d3ea7b260fb9968e4d1d",
@@ -1153,8 +2011,8 @@
         -0.0005129619628397646,
         7.336662001509573e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006619752319023532,
-      "lower_simultaneous_annual_log": -0.166817758439393
+      "lower_simultaneous_log_daily": -0.0006658846994612916,
+      "lower_simultaneous_annual_log": -0.16780294426424547
     },
     {
       "id": "c61b5d178a751893aa74e0c9",
@@ -1198,8 +2056,8 @@
         -0.0005257757922769985,
         5.440198027512229e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006795546502201033,
-      "lower_simultaneous_annual_log": -0.17124777185546602
+      "lower_simultaneous_log_daily": -0.0006834641177790416,
+      "lower_simultaneous_annual_log": -0.1722329576803185
     },
     {
       "id": "aebaac839b27bece6c9d1017",
@@ -1243,8 +2101,8 @@
         -0.0005891254313643828,
         -4.798901995746898e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007512887483138874,
-      "lower_simultaneous_annual_log": -0.18932476457509964
+      "lower_simultaneous_log_daily": -0.0007551982158728258,
+      "lower_simultaneous_annual_log": -0.1903099503999521
     },
     {
       "id": "11f6658c4449cbced19f828d",
@@ -1288,8 +2146,53 @@
         -0.0005065297146475451,
         -6.37425105695134e-05
       ],
-      "lower_simultaneous_log_daily": -0.000732319032755517,
-      "lower_simultaneous_annual_log": -0.18454439625439029
+      "lower_simultaneous_log_daily": -0.0007362285003144552,
+      "lower_simultaneous_annual_log": -0.18552958207924272
+    },
+    {
+      "id": "c20016f888d92603be91428d",
+      "config": "G108-CONF-03-3-1-LF",
+      "family": "B",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -43.18135861741932,
+      "end_delta_usd": -54480.31737924661,
+      "drawdown": 0.23606741331294423,
+      "turnover": 15980687.425500005,
+      "costs_usd": 12297.758757876736,
+      "robust_worst_pp": -85.93483522907097,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00036760977215567796,
+      "marginal_interval_daily": [
+        -0.0006728546905305847,
+        -8.095463582744649e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0008120141316739172,
+      "lower_simultaneous_annual_log": -0.20462756118182715
     },
     {
       "id": "b0a4c82e8ad3e14dd62c9b9b",
@@ -1333,8 +2236,8 @@
         -0.0004988961491352936,
         -5.428484282741784e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007242874437364969,
-      "lower_simultaneous_annual_log": -0.18252043582159722
+      "lower_simultaneous_log_daily": -0.0007281969112954352,
+      "lower_simultaneous_annual_log": -0.18350562164644968
     },
     {
       "id": "8b55a85e44e339eaf0161263",
@@ -1378,8 +2281,8 @@
         -0.000551625039440742,
         -6.975737394412204e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007428288403413899,
-      "lower_simultaneous_annual_log": -0.18719286776603025
+      "lower_simultaneous_log_daily": -0.0007467383079003282,
+      "lower_simultaneous_annual_log": -0.18817805359088272
     },
     {
       "id": "769275c9d3884b528efbba2a",
@@ -1423,8 +2326,53 @@
         -0.0006283081130775098,
         -3.8857928673615815e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007768783005405071,
-      "lower_simultaneous_annual_log": -0.1957733317362078
+      "lower_simultaneous_log_daily": -0.0007807877680994454,
+      "lower_simultaneous_annual_log": -0.19675851756106025
+    },
+    {
+      "id": "c466456ac67a2c5395b2e59e",
+      "config": "G107-02-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2017,
+        2018,
+        2020,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2019,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -45.270840164817486,
+      "end_delta_usd": -41304.13814417833,
+      "drawdown": 0.3290526836373914,
+      "turnover": 11469991.456500009,
+      "costs_usd": 25766.937522808177,
+      "robust_worst_pp": -89.07148806708693,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00016115267024909875,
+      "marginal_interval_daily": [
+        -0.00046408562947171004,
+        0.00015166596770366448
+      ],
+      "lower_simultaneous_log_daily": -0.000605557029767338,
+      "lower_simultaneous_annual_log": -0.15260037150136915
     },
     {
       "id": "4176e4f0ec2f8018d3457503",
@@ -1468,8 +2416,8 @@
         -0.0005781698773384314,
         -7.703739896479667e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007681582623699652,
-      "lower_simultaneous_annual_log": -0.19357588211723123
+      "lower_simultaneous_log_daily": -0.0007720677299289035,
+      "lower_simultaneous_annual_log": -0.1945610679420837
     },
     {
       "id": "2cd8f437d829214cd7c99ccb",
@@ -1513,8 +2461,8 @@
         -0.0005432310470170085,
         2.3007410956771585e-05
       ],
-      "lower_simultaneous_log_daily": -0.000713152321268286,
-      "lower_simultaneous_annual_log": -0.17971438495960806
+      "lower_simultaneous_log_daily": -0.0007170617888272243,
+      "lower_simultaneous_annual_log": -0.18069957078446053
     },
     {
       "id": "04b7afebdc608e6170814ae6",
@@ -1558,8 +2506,143 @@
         -0.0006226744243049002,
         -8.611231703480956e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007975136465610104,
-      "lower_simultaneous_annual_log": -0.2009734389333746
+      "lower_simultaneous_log_daily": -0.0008014231141199487,
+      "lower_simultaneous_annual_log": -0.20195862475822707
+    },
+    {
+      "id": "4a3f39aa00dd7e2c704e99e9",
+      "config": "G107-07-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2017,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2016,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -48.858871303744,
+      "end_delta_usd": -47040.60116630141,
+      "drawdown": 0.44200494215064334,
+      "turnover": 11597378.02750001,
+      "costs_usd": 16043.120544931544,
+      "robust_worst_pp": -92.51356878055435,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0002535889660407821,
+      "marginal_interval_daily": [
+        -0.000542543660537858,
+        3.6213882985327264e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006979933255590213,
+      "lower_simultaneous_annual_log": -0.17589431804087338
+    },
+    {
+      "id": "22392f2c1d48f004dbc6cba8",
+      "config": "G107-04-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -49.28012721064332,
+      "end_delta_usd": -48355.81594520551,
+      "drawdown": 0.3264125494340905,
+      "turnover": 11270779.941000003,
+      "costs_usd": 24064.826823835563,
+      "robust_worst_pp": -92.14711194428429,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00019510853648196282,
+      "marginal_interval_daily": [
+        -0.0004935695454560376,
+        0.00012924536555483656
+      ],
+      "lower_simultaneous_log_daily": -0.000639512896000202,
+      "lower_simultaneous_annual_log": -0.16115724979205093
+    },
+    {
+      "id": "2050594757fa865951c4f906",
+      "config": "G107-CONF-04-2-1-LF",
+      "family": "A",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2017,
+        2018,
+        2021,
+        2022,
+        2023
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2019,
+        2020,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 8,
+      "worst_excess_pp": -53.885837003918134,
+      "end_delta_usd": -69685.85804219183,
+      "drawdown": 0.2261771170475959,
+      "turnover": 7299815.700999998,
+      "costs_usd": 17019.093920821935,
+      "robust_worst_pp": -95.89396312391607,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003137625108671384,
+      "marginal_interval_daily": [
+        -0.0005933051191950243,
+        -1.8638976216324205e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007581668703853776,
+      "lower_simultaneous_annual_log": -0.19105805133711515
     },
     {
       "id": "313cc57fd7270b7288f54d91",
@@ -1603,8 +2686,8 @@
         -0.0007105749143845561,
         -7.53272255752665e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008454698343014801,
-      "lower_simultaneous_annual_log": -0.213058398243973
+      "lower_simultaneous_log_daily": -0.0008493793018604183,
+      "lower_simultaneous_annual_log": -0.21404358406882543
     },
     {
       "id": "ac84473111ca623e5f6aebec",
@@ -1648,8 +2731,143 @@
         -4.3449555329767645e-06,
         1.8320086114390542e-06
       ],
-      "lower_simultaneous_log_daily": -0.000441714430751677,
-      "lower_simultaneous_annual_log": -0.11131203654942261
+      "lower_simultaneous_log_daily": -0.0004456238983106153,
+      "lower_simultaneous_annual_log": -0.11229722237427506
+    },
+    {
+      "id": "ecd44632bd135ef11ae10b55",
+      "config": "G100-03-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2015,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -3.200005655831739,
+      "end_delta_usd": 10888.428267945215,
+      "drawdown": 0.44514823392825686,
+      "turnover": 5615222.216000002,
+      "costs_usd": 47378.85261068503,
+      "robust_worst_pp": -51.262935878788696,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -1.9751578195202265e-05,
+      "marginal_interval_daily": [
+        -9.853143933073136e-05,
+        4.927212334241087e-05
+      ],
+      "lower_simultaneous_log_daily": -0.00046415593771344146,
+      "lower_simultaneous_annual_log": -0.11696729630378724
+    },
+    {
+      "id": "006ed0da057b171a9194bf3d",
+      "config": "G101-CTRL-MEAN-01-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2016,
+        2018,
+        2021,
+        2024
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2017,
+        2019,
+        2020,
+        2022,
+        2023,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -8.952764137755054,
+      "end_delta_usd": 4517.960179177986,
+      "drawdown": 0.3938064889002669,
+      "turnover": 5204332.958,
+      "costs_usd": 36512.04469945212,
+      "robust_worst_pp": -53.07741566934068,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -5.9089690785777277e-05,
+      "marginal_interval_daily": [
+        -0.0002377441634502046,
+        0.00011640387853150545
+      ],
+      "lower_simultaneous_log_daily": -0.0005034940503040164,
+      "lower_simultaneous_annual_log": -0.12688050067661213
+    },
+    {
+      "id": "a29d7be3d3275415f1ee6f70",
+      "config": "G101-CTRL-MEAN-04-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2019,
+        2020
+      ],
+      "years_lost": [
+        2012,
+        2017,
+        2018,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -9.704897167890126,
+      "end_delta_usd": 10694.320790684957,
+      "drawdown": 0.3232062254829584,
+      "turnover": 2081125.7974999999,
+      "costs_usd": 40689.41458794515,
+      "robust_worst_pp": -44.144136103589695,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00011599831790786511,
+      "marginal_interval_daily": [
+        -0.0002720973702921217,
+        4.056585886162401e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005604026774261044,
+      "lower_simultaneous_annual_log": -0.1412214747113783
     },
     {
       "id": "9ee9b08c58808486307c00a9",
@@ -1693,8 +2911,233 @@
         -0.00013728054202698242,
         5.566970125651367e-05
       ],
-      "lower_simultaneous_log_daily": -0.0004815565519236146,
-      "lower_simultaneous_annual_log": -0.12135225108475088
+      "lower_simultaneous_log_daily": -0.00048546601948255293,
+      "lower_simultaneous_annual_log": -0.12233743690960334
+    },
+    {
+      "id": "f322d9c00015bb78300e3ea8",
+      "config": "G101-02-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2018,
+        2019,
+        2024,
+        2025
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2016,
+        2017,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -11.760808255314704,
+      "end_delta_usd": 92.56304061642732,
+      "drawdown": 0.4178529234095262,
+      "turnover": 2555791.8479999993,
+      "costs_usd": 36447.18083801381,
+      "robust_worst_pp": -42.94881376343347,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -5.957172648995443e-05,
+      "marginal_interval_daily": [
+        -0.00020997066505585343,
+        9.272058930623128e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005039760860081937,
+      "lower_simultaneous_annual_log": -0.1270019736740648
+    },
+    {
+      "id": "996e7a5bb1cd20d70a421455",
+      "config": "G105-RES-01-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -12.197872229176276,
+      "end_delta_usd": 14362.952141643793,
+      "drawdown": 0.35905691335737067,
+      "turnover": 1580255.0140000002,
+      "costs_usd": 33660.94673698633,
+      "robust_worst_pp": -57.9996384342218,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -9.251746714122643e-05,
+      "marginal_interval_daily": [
+        -0.00023438852920902275,
+        4.870729731451807e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005369218266594656,
+      "lower_simultaneous_annual_log": -0.13530430031818533
+    },
+    {
+      "id": "fb4ac4fc1f0364a67a17a3a1",
+      "config": "G110-06-LF",
+      "family": "E",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2016,
+        2018,
+        2019,
+        2023
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2017,
+        2020,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -12.551992766019527,
+      "end_delta_usd": 21184.768376712367,
+      "drawdown": 0.3100279850972518,
+      "turnover": 5985310.531,
+      "costs_usd": 37212.117501917826,
+      "robust_worst_pp": -57.93756768351417,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00010278771871100055,
+      "marginal_interval_daily": [
+        -0.00028667308820749663,
+        6.615510699656866e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005471920782292398,
+      "lower_simultaneous_annual_log": -0.13789240371376843
+    },
+    {
+      "id": "882c49d1b639071d0231e5e4",
+      "config": "G099-06-LF",
+      "family": "H",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2018,
+        2020,
+        2021,
+        2024
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2016,
+        2017,
+        2019,
+        2022,
+        2023,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -13.2228388626491,
+      "end_delta_usd": 29563.068562739645,
+      "drawdown": 0.3345775110072595,
+      "turnover": 3231696.255000001,
+      "costs_usd": 36660.23631589039,
+      "robust_worst_pp": -43.95702015869123,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -3.6907344354975765e-05,
+      "marginal_interval_daily": [
+        -0.00021868945464393003,
+        0.00014409773471107032
+      ],
+      "lower_simultaneous_log_daily": -0.000481311703873215,
+      "lower_simultaneous_annual_log": -0.12129054937605017
+    },
+    {
+      "id": "cc4cda34854bd9da48e86d16",
+      "config": "G099-04-LF",
+      "family": "H",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2025
+      ],
+      "years_lost": [
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -13.442209811724638,
+      "end_delta_usd": 8091.957899109577,
+      "drawdown": 0.3169995728828159,
+      "turnover": 2996631.4554999997,
+      "costs_usd": 31616.8864795206,
+      "robust_worst_pp": -51.3948223556508,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -8.748817013820626e-05,
+      "marginal_interval_daily": [
+        -0.00028900169529946833,
+        0.00012748561471104285
+      ],
+      "lower_simultaneous_log_daily": -0.0005318925296564455,
+      "lower_simultaneous_annual_log": -0.13403691747342428
     },
     {
       "id": "08a811e4a7d690b0f619d9b1",
@@ -1738,8 +3181,8 @@
         -0.0003231285303223728,
         0.00011437448655663584
       ],
-      "lower_simultaneous_log_daily": -0.000545416666628771,
-      "lower_simultaneous_annual_log": -0.1374449999904503
+      "lower_simultaneous_log_daily": -0.0005493261341877094,
+      "lower_simultaneous_annual_log": -0.13843018581530275
     },
     {
       "id": "34894bf06a7264a41ad96869",
@@ -1783,8 +3226,8 @@
         -0.00024454961628753933,
         7.348919736685761e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005294682495813653,
-      "lower_simultaneous_annual_log": -0.13342599889450404
+      "lower_simultaneous_log_daily": -0.0005333777171403035,
+      "lower_simultaneous_annual_log": -0.13441118471935648
     },
     {
       "id": "1778b62ef0b68ca0ec5e2cef",
@@ -1828,8 +3271,188 @@
         -0.0003057060138306383,
         4.853260753933729e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005743125793557393,
-      "lower_simultaneous_annual_log": -0.1447267699976463
+      "lower_simultaneous_log_daily": -0.0005782220469146775,
+      "lower_simultaneous_annual_log": -0.14571195582249874
+    },
+    {
+      "id": "04134a46bbaacfaa7bb9b6f3",
+      "config": "G100-02-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -15.393692278752159,
+      "end_delta_usd": -9899.938507534302,
+      "drawdown": 0.2808213497612604,
+      "turnover": 2769947.8054999993,
+      "costs_usd": 28635.133886164356,
+      "robust_worst_pp": -60.85683782376823,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00019397894382102018,
+      "marginal_interval_daily": [
+        -0.00034608417022315494,
+        -3.503370942006981e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006383833033392594,
+      "lower_simultaneous_annual_log": -0.16087259244149335
+    },
+    {
+      "id": "9d7bbc08c79d230af9afb0a7",
+      "config": "G101-04-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2020,
+        2024,
+        2025
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2021,
+        2022,
+        2023
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -16.335454327792675,
+      "end_delta_usd": -2660.253718082211,
+      "drawdown": 0.374899298730865,
+      "turnover": 1620081.4574999998,
+      "costs_usd": 37949.11509671245,
+      "robust_worst_pp": -46.749085128867485,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -9.466583919345243e-05,
+      "marginal_interval_daily": [
+        -0.00022676773746284993,
+        3.657806020772428e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005390701987116916,
+      "lower_simultaneous_annual_log": -0.1358456900753463
+    },
+    {
+      "id": "1c5cdbd570d279bdb54df931",
+      "config": "G105-01-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -17.393785188369428,
+      "end_delta_usd": 6575.73094006849,
+      "drawdown": 0.33399121520471897,
+      "turnover": 1467291.362500001,
+      "costs_usd": 32494.368438561687,
+      "robust_worst_pp": -62.065194698497116,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0001181591093757981,
+      "marginal_interval_daily": [
+        -0.00025719423718495064,
+        3.204309197572123e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005625634688940373,
+      "lower_simultaneous_annual_log": -0.1417659941612974
+    },
+    {
+      "id": "af73090a267ddee80c06b578",
+      "config": "G102-01-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -17.85246536179763,
+      "end_delta_usd": 20230.880854315124,
+      "drawdown": 0.23540957067739499,
+      "turnover": 6253115.733500003,
+      "costs_usd": 28057.253524315056,
+      "robust_worst_pp": -63.08103835597674,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00014311748107558953,
+      "marginal_interval_daily": [
+        -0.00033935435857322704,
+        6.51321019362081e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005875218405938287,
+      "lower_simultaneous_annual_log": -0.14805550382964483
     },
     {
       "id": "60c360a5dfe6304da50051d4",
@@ -1873,8 +3496,98 @@
         -0.0003965224152084614,
         4.0762168614112134e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006275675119038505,
-      "lower_simultaneous_annual_log": -0.15814701299977033
+      "lower_simultaneous_log_daily": -0.0006314769794627887,
+      "lower_simultaneous_annual_log": -0.15913219882462276
+    },
+    {
+      "id": "bdc98b32b59ad116df56265d",
+      "config": "G102-04-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2016,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -18.549317891621577,
+      "end_delta_usd": 10056.683762054745,
+      "drawdown": 0.3056246009170972,
+      "turnover": 2997963.164,
+      "costs_usd": 28331.494116575395,
+      "robust_worst_pp": -59.7997558170418,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00015900141564738156,
+      "marginal_interval_daily": [
+        -0.00035168417136490794,
+        4.567077364626356e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006034057751656207,
+      "lower_simultaneous_annual_log": -0.15205825534173642
+    },
+    {
+      "id": "2d9869cb93717fbbf42cd003",
+      "config": "G102-02-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -19.30550849175563,
+      "end_delta_usd": 15530.561489657499,
+      "drawdown": 0.3007614593275123,
+      "turnover": 5439547.102500001,
+      "costs_usd": 26251.814888972593,
+      "robust_worst_pp": -64.9744013782316,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0001469152906646898,
+      "marginal_interval_daily": [
+        -0.0003412021282381551,
+        6.86194483362082e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005913196501829291,
+      "lower_simultaneous_annual_log": -0.14901255184609813
     },
     {
       "id": "fef941690f43b9ae80c30bc0",
@@ -1918,8 +3631,8 @@
         -0.00041241757674516285,
         -6.0055285450564e-06
       ],
-      "lower_simultaneous_log_daily": -0.0006521618429993371,
-      "lower_simultaneous_annual_log": -0.16434478443583295
+      "lower_simultaneous_log_daily": -0.0006560713105582753,
+      "lower_simultaneous_annual_log": -0.16532997026068538
     },
     {
       "id": "8f6ecbb020df971e4133d940",
@@ -1963,8 +3676,233 @@
         -0.0003829982891425748,
         5.562420011876799e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006059834996623005,
-      "lower_simultaneous_annual_log": -0.15270784191489972
+      "lower_simultaneous_log_daily": -0.0006098929672212389,
+      "lower_simultaneous_annual_log": -0.15369302773975219
+    },
+    {
+      "id": "c76af1d3f4105854a257c2d1",
+      "config": "G105-RES-02-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -20.030714129821405,
+      "end_delta_usd": -7443.820035342505,
+      "drawdown": 0.3094251534172924,
+      "turnover": 2180082.5335000004,
+      "costs_usd": 30254.24041397257,
+      "robust_worst_pp": -69.61906145947027,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00015111375031147338,
+      "marginal_interval_daily": [
+        -0.0002993084057652781,
+        5.532097956301312e-07
+      ],
+      "lower_simultaneous_log_daily": -0.0005955181098297126,
+      "lower_simultaneous_annual_log": -0.15007056367708757
+    },
+    {
+      "id": "874fcb8601ac28865fa21531",
+      "config": "G100-06-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -20.095922728306558,
+      "end_delta_usd": -7851.5637919861765,
+      "drawdown": 0.24965848108576716,
+      "turnover": 2015177.9204999998,
+      "costs_usd": 27135.786170616364,
+      "robust_worst_pp": -69.84978737432439,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00018944914740852225,
+      "marginal_interval_daily": [
+        -0.00034514733095204937,
+        -2.6416007121085892e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006338535069267614,
+      "lower_simultaneous_annual_log": -0.15973108374554387
+    },
+    {
+      "id": "83a8ec394b9c7133da06c7c8",
+      "config": "G109-06-LF",
+      "family": "F",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2019,
+        2021
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2020,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -21.695213463489125,
+      "end_delta_usd": -44221.407656917756,
+      "drawdown": 0.45971634894180136,
+      "turnover": 5692243.616000002,
+      "costs_usd": 24652.77853554794,
+      "robust_worst_pp": -69.69121279636083,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00023328951487685,
+      "marginal_interval_daily": [
+        -0.0004517991195222751,
+        6.416021915875526e-07
+      ],
+      "lower_simultaneous_log_daily": -0.0006776938743950891,
+      "lower_simultaneous_annual_log": -0.17077885634756246
+    },
+    {
+      "id": "425f986d764e1af68cfdc892",
+      "config": "G108-CONF-03-3-2-LF",
+      "family": "B",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -22.757687091226476,
+      "end_delta_usd": -41691.616039794506,
+      "drawdown": 0.24017081479980396,
+      "turnover": 13800243.176500004,
+      "costs_usd": 15181.286418424655,
+      "robust_worst_pp": -67.20554506295669,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00026340384475607515,
+      "marginal_interval_daily": [
+        -0.0005085843242147402,
+        2.187164663025917e-06
+      ],
+      "lower_simultaneous_log_daily": -0.0007078082042743144,
+      "lower_simultaneous_annual_log": -0.1783676674771272
+    },
+    {
+      "id": "58905aeb86a618363d243f19",
+      "config": "G108-CONF-04-2-2-LF",
+      "family": "B",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -23.622837893777437,
+      "end_delta_usd": -20563.995085616538,
+      "drawdown": 0.24583684213318135,
+      "turnover": 6345909.078500004,
+      "costs_usd": 17159.787464246623,
+      "robust_worst_pp": -68.15040697200392,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00022524013489085934,
+      "marginal_interval_daily": [
+        -0.00047720021871109204,
+        3.48224053330164e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006696444944090986,
+      "lower_simultaneous_annual_log": -0.16875041259109283
     },
     {
       "id": "b4c1a30d68864a6c350e246f",
@@ -2008,8 +3946,188 @@
         -0.00033967195165069205,
         5.408015310348419e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005941530484238156,
-      "lower_simultaneous_annual_log": -0.14972656820280153
+      "lower_simultaneous_log_daily": -0.0005980625159827538,
+      "lower_simultaneous_annual_log": -0.15071175402765397
+    },
+    {
+      "id": "bf2542538efeaefd66940e40",
+      "config": "G110-02-LF",
+      "family": "E",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -25.626357527218268,
+      "end_delta_usd": -50454.4711526028,
+      "drawdown": 0.5398692253262287,
+      "turnover": 9661867.0085,
+      "costs_usd": 26818.671531232874,
+      "robust_worst_pp": -62.50225742276785,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00025957747372104144,
+      "marginal_interval_daily": [
+        -0.0004599920353237246,
+        -5.874226697668906e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007039818332392806,
+      "lower_simultaneous_annual_log": -0.17740342197629871
+    },
+    {
+      "id": "5303c17e10de9acdb950a436",
+      "config": "G110-04-LF",
+      "family": "E",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2019,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -25.896003549114145,
+      "end_delta_usd": -55671.62316253428,
+      "drawdown": 0.5527089624723367,
+      "turnover": 8948337.220000003,
+      "costs_usd": 22989.422041164355,
+      "robust_worst_pp": -58.3254512737424,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00026904748782637154,
+      "marginal_interval_daily": [
+        -0.0004906242715075889,
+        -4.86988111995643e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007134518473446107,
+      "lower_simultaneous_annual_log": -0.17978986553084192
+    },
+    {
+      "id": "cf8c5adcb03cb8d711710889",
+      "config": "G110-07-LF",
+      "family": "E",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -26.974244854738437,
+      "end_delta_usd": -11637.911636232806,
+      "drawdown": 0.35003274377193383,
+      "turnover": 14348361.216999996,
+      "costs_usd": 27378.807514862885,
+      "robust_worst_pp": -56.857023000684336,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0002214601706197509,
+      "marginal_interval_daily": [
+        -0.00047281271629456123,
+        1.863379590217931e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006658645301379901,
+      "lower_simultaneous_annual_log": -0.1677978615947735
+    },
+    {
+      "id": "e1db394bb64567afbe201d8a",
+      "config": "G110-CONF-02-3-2-LF",
+      "family": "E",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -28.541410866283854,
+      "end_delta_usd": -20120.968069383525,
+      "drawdown": 0.3519237358301984,
+      "turnover": 5852602.6145,
+      "costs_usd": 26465.426448013648,
+      "robust_worst_pp": -60.3883563531507,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00019674124169639142,
+      "marginal_interval_daily": [
+        -0.00041383324100778123,
+        3.8583538489465834e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006411456012146307,
+      "lower_simultaneous_annual_log": -0.16156869150608694
     },
     {
       "id": "88a753b82d3e329a91f69b7a",
@@ -2053,8 +4171,53 @@
         -0.00035739814190490816,
         8.115096587709023e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005858031430535579,
-      "lower_simultaneous_annual_log": -0.1476223920494966
+      "lower_simultaneous_log_daily": -0.0005897126106124963,
+      "lower_simultaneous_annual_log": -0.14860757787434906
+    },
+    {
+      "id": "8a90e8328fe948ab1c0bde89",
+      "config": "G110-CONF-01-2-1-LF",
+      "family": "E",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -29.45972689109182,
+      "end_delta_usd": -52870.12998452081,
+      "drawdown": 0.4411160373049189,
+      "turnover": 15874674.927000001,
+      "costs_usd": 27576.87986315076,
+      "robust_worst_pp": -65.87514242425063,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00025162228298959965,
+      "marginal_interval_daily": [
+        -0.00047137761562070755,
+        -3.781406642335539e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006960266425078388,
+      "lower_simultaneous_annual_log": -0.17539871391197537
     },
     {
       "id": "bae7ba1259d43a18711e20be",
@@ -2098,8 +4261,53 @@
         -0.0004094107023900725,
         2.3720251157271186e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006307864309005021,
-      "lower_simultaneous_annual_log": -0.1589581805869265
+      "lower_simultaneous_log_daily": -0.0006346958984594404,
+      "lower_simultaneous_annual_log": -0.15994336641177898
+    },
+    {
+      "id": "90880cd897c33209efacfe56",
+      "config": "G110-03-LF",
+      "family": "E",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -32.59367984415093,
+      "end_delta_usd": -37050.28700006883,
+      "drawdown": 0.3620083468509654,
+      "turnover": 21745998.336500008,
+      "costs_usd": 27927.331378698633,
+      "robust_worst_pp": -56.32474543480108,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00023422082701277832,
+      "marginal_interval_daily": [
+        -0.0004542487947485103,
+        -2.350520657903454e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006786251865310175,
+      "lower_simultaneous_annual_log": -0.17101354700581642
     },
     {
       "id": "2c45ed5f6ae1d86dbf0e6bec",
@@ -2143,8 +4351,8 @@
         -0.0005002607364248643,
         -4.089808808579778e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007124999314982946,
-      "lower_simultaneous_annual_log": -0.17954998273757025
+      "lower_simultaneous_log_daily": -0.0007164093990572329,
+      "lower_simultaneous_annual_log": -0.1805351685624227
     },
     {
       "id": "90ef24f98df0dabb44076f68",
@@ -2188,8 +4396,53 @@
         -0.00039331584089673406,
         -1.5074238660779551e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006499539196700283,
-      "lower_simultaneous_annual_log": -0.16378838775684712
+      "lower_simultaneous_log_daily": -0.0006538633872289666,
+      "lower_simultaneous_annual_log": -0.16477357358169958
+    },
+    {
+      "id": "7fa28a96bd89cab52a7e7807",
+      "config": "G108-CONF-03-2-1-LF",
+      "family": "B",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -39.552499779668324,
+      "end_delta_usd": -58059.572084657906,
+      "drawdown": 0.3772042898231983,
+      "turnover": 19579005.93950001,
+      "costs_usd": 14616.515463287711,
+      "robust_worst_pp": -83.72707440708609,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00038206479157298895,
+      "marginal_interval_daily": [
+        -0.0006390343090934946,
+        -0.0001016445632221097
+      ],
+      "lower_simultaneous_log_daily": -0.0008264691510912281,
+      "lower_simultaneous_annual_log": -0.2082702260749895
     },
     {
       "id": "721a7cadaf2b1989944f1b6c",
@@ -2233,8 +4486,98 @@
         -0.0006210534023890357,
         -4.133047647669137e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007718247618952001,
-      "lower_simultaneous_annual_log": -0.19449983999759043
+      "lower_simultaneous_log_daily": -0.0007757342294541383,
+      "lower_simultaneous_annual_log": -0.19548502582244287
+    },
+    {
+      "id": "e21ad743f6fd0d797f5a96de",
+      "config": "G107-03-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2017,
+        2018,
+        2021
+      ],
+      "years_lost": [
+        2011,
+        2016,
+        2019,
+        2020,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -43.26467233950162,
+      "end_delta_usd": -49922.370718081875,
+      "drawdown": 0.28601676041267254,
+      "turnover": 26103175.066000026,
+      "costs_usd": 26224.862596712315,
+      "robust_worst_pp": -87.42014723530434,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00018449751138379704,
+      "marginal_interval_daily": [
+        -0.000470406534223171,
+        0.00010393186356794845
+      ],
+      "lower_simultaneous_log_daily": -0.0006289018709020362,
+      "lower_simultaneous_annual_log": -0.1584832714673131
+    },
+    {
+      "id": "406fb698f5a5e20452630f61",
+      "config": "G107-01-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -44.149030769095354,
+      "end_delta_usd": -57174.69886869872,
+      "drawdown": 0.30628538340220546,
+      "turnover": 21535257.790500008,
+      "costs_usd": 25519.156247328796,
+      "robust_worst_pp": -87.54555853504094,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00023362068731110116,
+      "marginal_interval_daily": [
+        -0.0005135342437229967,
+        4.5322455694842006e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006780250468293404,
+      "lower_simultaneous_annual_log": -0.1708623118009938
     },
     {
       "id": "8a193d1d37a7d70ad264f844",
@@ -2278,8 +4621,8 @@
         -0.00048124231803957764,
         -6.135669335104228e-05
       ],
-      "lower_simultaneous_log_daily": -0.000712035011371712,
-      "lower_simultaneous_annual_log": -0.17943282286567144
+      "lower_simultaneous_log_daily": -0.0007159444789306504,
+      "lower_simultaneous_annual_log": -0.1804180086905239
     },
     {
       "id": "024819949fb81d0ce6a66a93",
@@ -2323,8 +4666,8 @@
         -0.0006623182714853564,
         -5.967695215123865e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008030457420202216,
-      "lower_simultaneous_annual_log": -0.20236752698909585
+      "lower_simultaneous_log_daily": -0.00080695520957916,
+      "lower_simultaneous_annual_log": -0.20335271281394832
     },
     {
       "id": "b9a5b133b92bf57da52aefcc",
@@ -2368,8 +4711,53 @@
         -0.0004903287784539213,
         -1.3936350193726819e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006975427360587047,
-      "lower_simultaneous_annual_log": -0.17578076948679358
+      "lower_simultaneous_log_daily": -0.000701452203617643,
+      "lower_simultaneous_annual_log": -0.17676595531164604
+    },
+    {
+      "id": "f3f7c00ecd862f1b1e984390",
+      "config": "G103-CTRL-STD-01-LF",
+      "family": "C",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -47.05515478331852,
+      "end_delta_usd": -54553.693918767254,
+      "drawdown": 0.37732778510698795,
+      "turnover": 12027584.564000009,
+      "costs_usd": 7665.361797397277,
+      "robust_worst_pp": -90.01676442315608,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003387508669250398,
+      "marginal_interval_daily": [
+        -0.0006637586273989299,
+        -7.272590014575597e-06
+      ],
+      "lower_simultaneous_log_daily": -0.0007831552264432791,
+      "lower_simultaneous_annual_log": -0.19735511706370631
     },
     {
       "id": "acfd7d000bdcfe63cda62949",
@@ -2413,8 +4801,53 @@
         -0.0006108495143317036,
         -5.463871152684076e-06
       ],
-      "lower_simultaneous_log_daily": -0.000754372468700877,
-      "lower_simultaneous_annual_log": -0.190101862112621
+      "lower_simultaneous_log_daily": -0.0007582819362598153,
+      "lower_simultaneous_annual_log": -0.19108704793747347
+    },
+    {
+      "id": "ad8a1091d42e3e5758abcc44",
+      "config": "G107-06-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2017,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2016,
+        2018,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -49.02613552708357,
+      "end_delta_usd": -45374.54856828763,
+      "drawdown": 0.41321413678739305,
+      "turnover": 5103239.737999999,
+      "costs_usd": 18328.369446917783,
+      "robust_worst_pp": -92.11933323435728,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00023395379389069048,
+      "marginal_interval_daily": [
+        -0.0005261551225893309,
+        4.2525472614639444e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006783581534089297,
+      "lower_simultaneous_annual_log": -0.17094625465905028
     },
     {
       "id": "59158e1e94698a44a4e1c591",
@@ -2458,8 +4891,98 @@
         -0.0006594283737472492,
         -4.795984508189342e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008059157055082304,
-      "lower_simultaneous_annual_log": -0.20309075778807406
+      "lower_simultaneous_log_daily": -0.0008098251730671688,
+      "lower_simultaneous_annual_log": -0.20407594361292652
+    },
+    {
+      "id": "4c88c3ec983ae712ea451332",
+      "config": "G107-CONF-04-2-2-LF",
+      "family": "A",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2017,
+        2021,
+        2023
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2018,
+        2019,
+        2020,
+        2022,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -50.49139349349283,
+      "end_delta_usd": -62339.847789589054,
+      "drawdown": 0.4920768212562131,
+      "turnover": 5757143.104000001,
+      "costs_usd": 19740.634668219147,
+      "robust_worst_pp": -92.58744487631867,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00022775128107703594,
+      "marginal_interval_daily": [
+        -0.0004970255392069538,
+        5.0504431118533244e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006721556405952752,
+      "lower_simultaneous_annual_log": -0.16938322143000936
+    },
+    {
+      "id": "f9bd4e3d52ffb17ab22735d9",
+      "config": "G107-CONF-04-3-2-LF",
+      "family": "A",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2021,
+        2022,
+        2023
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -51.58479105173732,
+      "end_delta_usd": -77556.86879890405,
+      "drawdown": 0.5625248105247682,
+      "turnover": 4483220.313,
+      "costs_usd": 14362.848677534228,
+      "robust_worst_pp": -94.4892194461573,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00032111904685810764,
+      "marginal_interval_daily": [
+        -0.0005959002669455461,
+        -3.8618089085723575e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007655234063763468,
+      "lower_simultaneous_annual_log": -0.1929118984068394
     },
     {
       "id": "1a6fd14663b8080f0eac289d",
@@ -2505,8 +5028,8 @@
         -0.0006144637629518419,
         -2.022644023227522e-05
       ],
-      "lower_simultaneous_log_daily": -0.000762101542144042,
-      "lower_simultaneous_annual_log": -0.19204958862029858
+      "lower_simultaneous_log_daily": -0.0007660110097029803,
+      "lower_simultaneous_annual_log": -0.19303477444515105
     },
     {
       "id": "634f04ea710b6947e6739963",
@@ -2550,8 +5073,188 @@
         -0.0006207555127077812,
         3.971039318030103e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007392865653864807,
-      "lower_simultaneous_annual_log": -0.18630021447739314
+      "lower_simultaneous_log_daily": -0.000743196032945419,
+      "lower_simultaneous_annual_log": -0.18728540030224558
+    },
+    {
+      "id": "6a9f29cbae7f9e6c230cd61b",
+      "config": "G107-08-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2017,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -52.505761266016535,
+      "end_delta_usd": -42827.60860561638,
+      "drawdown": 0.4423714656506357,
+      "turnover": 5462954.579,
+      "costs_usd": 15240.906484246569,
+      "robust_worst_pp": -94.74996323687945,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0002305893610743135,
+      "marginal_interval_daily": [
+        -0.0005118875278618851,
+        8.267535645947239e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006749937205925527,
+      "lower_simultaneous_annual_log": -0.1700984175893233
+    },
+    {
+      "id": "864ca2ae36d3560d70d9b704",
+      "config": "G109-CONF-03-3-1-LF",
+      "family": "F",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -52.69188862467442,
+      "end_delta_usd": -63840.464783219155,
+      "drawdown": 0.33729868856766543,
+      "turnover": 23967323.095500022,
+      "costs_usd": 8925.646161849267,
+      "robust_worst_pp": -95.95195457556578,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00043760228447160793,
+      "marginal_interval_daily": [
+        -0.0007352777722492898,
+        -0.0001124801126454771
+      ],
+      "lower_simultaneous_log_daily": -0.0008820066439898472,
+      "lower_simultaneous_annual_log": -0.2222656742854415
+    },
+    {
+      "id": "24fcb2a088ec1967ee5d061b",
+      "config": "G107-CONF-04-3-1-LF",
+      "family": "A",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -55.4535759067865,
+      "end_delta_usd": -75014.9182,
+      "drawdown": 0.2479136352053164,
+      "turnover": 6382770.625,
+      "costs_usd": 12951.941078630161,
+      "robust_worst_pp": -97.41471039569629,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00036482165347362833,
+      "marginal_interval_daily": [
+        -0.0006550606425760611,
+        -7.282294769544771e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0008092260129918675,
+      "lower_simultaneous_annual_log": -0.2039249552739506
+    },
+    {
+      "id": "74246eb01b185b813bfaf247",
+      "config": "G103-03-LF",
+      "family": "C",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 7,
+      "worst_excess_pp": -55.89666653658296,
+      "end_delta_usd": -52137.45727815066,
+      "drawdown": 0.2406211095338534,
+      "turnover": 7726846.471,
+      "costs_usd": 5366.4721567808265,
+      "robust_worst_pp": -97.92738718781354,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003480284484136703,
+      "marginal_interval_daily": [
+        -0.0006617556162038347,
+        -2.8097343219671104e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007924328079319096,
+      "lower_simultaneous_annual_log": -0.1996930675988412
     },
     {
       "id": "3f69ded6d3d742c13cc4f49a",
@@ -2595,8 +5298,8 @@
         -0.0007348352594139291,
         -0.00010753588702521046
       ],
-      "lower_simultaneous_log_daily": -0.0008524982783099188,
-      "lower_simultaneous_annual_log": -0.21482956613409954
+      "lower_simultaneous_log_daily": -0.0008564077458688571,
+      "lower_simultaneous_annual_log": -0.215814751958952
     },
     {
       "id": "fbc698aa77600d56cbc6961b",
@@ -2640,8 +5343,8 @@
         -0.0006890356794049861,
         -6.378460961951273e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008248285176458245,
-      "lower_simultaneous_annual_log": -0.2078567864467478
+      "lower_simultaneous_log_daily": -0.0008287379852047629,
+      "lower_simultaneous_annual_log": -0.20884197227160026
     },
     {
       "id": "f292cbc4bb659816dcb21b29",
@@ -2685,8 +5388,8 @@
         -0.0008340302464059433,
         -0.00023479520208904005
       ],
-      "lower_simultaneous_log_daily": -0.0009769617310300825,
-      "lower_simultaneous_annual_log": -0.2461943562195808
+      "lower_simultaneous_log_daily": -0.0009808711985890208,
+      "lower_simultaneous_annual_log": -0.24717954204443324
     },
     {
       "id": "234f096db9b1e1fa3ffdcbd8",
@@ -2730,8 +5433,8 @@
         -0.0007375260211506047,
         -5.995387144522025e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008462255041086506,
-      "lower_simultaneous_annual_log": -0.21324882703537995
+      "lower_simultaneous_log_daily": -0.000850134971667589,
+      "lower_simultaneous_annual_log": -0.21423401286023241
     },
     {
       "id": "3412cc8fc86c59d3bc59e2d4",
@@ -2775,8 +5478,98 @@
         -2.3728539553427664e-06,
         6.676993928431641e-07
       ],
-      "lower_simultaneous_log_daily": -0.00044131363909187223,
-      "lower_simultaneous_annual_log": -0.1112110370511518
+      "lower_simultaneous_log_daily": -0.00044522310665081054,
+      "lower_simultaneous_annual_log": -0.11219622287600425
+    },
+    {
+      "id": "d5e0c93dd9008f7f8601b561",
+      "config": "G106-01-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -6.154532822538683,
+      "end_delta_usd": 13087.505416369939,
+      "drawdown": 0.48250299383818673,
+      "turnover": 1380630.591,
+      "costs_usd": 43624.40346226028,
+      "robust_worst_pp": -45.665471429932246,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -3.0179072860727136e-05,
+      "marginal_interval_daily": [
+        -0.00012059550520211343,
+        5.616499011645561e-05
+      ],
+      "lower_simultaneous_log_daily": -0.00047458343237896634,
+      "lower_simultaneous_annual_log": -0.11959502495949952
+    },
+    {
+      "id": "20e9e0789ebc0350a82739c1",
+      "config": "G100-08-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018
+      ],
+      "years_lost": [
+        2012,
+        2017,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -9.576326573533978,
+      "end_delta_usd": 11999.97250486302,
+      "drawdown": 0.2948347757790005,
+      "turnover": 2081640.7635000004,
+      "costs_usd": 35849.21787376716,
+      "robust_worst_pp": -55.37635222183446,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00013711259929934994,
+      "marginal_interval_daily": [
+        -0.00027343724206234507,
+        4.865296971761567e-06
+      ],
+      "lower_simultaneous_log_daily": -0.0005815169588175891,
+      "lower_simultaneous_annual_log": -0.14654227362203245
     },
     {
       "id": "8a6bef35d96574cf33baa9d4",
@@ -2820,8 +5613,98 @@
         -0.0002396762440246814,
         0.00012289702143090294
       ],
-      "lower_simultaneous_log_daily": -0.0004917782345319196,
-      "lower_simultaneous_annual_log": -0.12392811510204374
+      "lower_simultaneous_log_daily": -0.000495687702090858,
+      "lower_simultaneous_annual_log": -0.1249133009268962
+    },
+    {
+      "id": "ad78b5eda464e50f471e078a",
+      "config": "G100-04-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018
+      ],
+      "years_lost": [
+        2012,
+        2017,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -9.854506531932117,
+      "end_delta_usd": 3462.842146506795,
+      "drawdown": 0.3054492313167463,
+      "turnover": 2586425.9199999995,
+      "costs_usd": 35849.76773212331,
+      "robust_worst_pp": -52.970108133730285,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0001451438273901991,
+      "marginal_interval_daily": [
+        -0.0002851502249091455,
+        7.1583307330200325e-09
+      ],
+      "lower_simultaneous_log_daily": -0.0005895481869084383,
+      "lower_simultaneous_annual_log": -0.14856614310092647
+    },
+    {
+      "id": "1723bdc118604ea347e5a1b6",
+      "config": "G105-02-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -10.881143657403447,
+      "end_delta_usd": 4091.317405958951,
+      "drawdown": 0.36524447734966603,
+      "turnover": 1307216.469999999,
+      "costs_usd": 34263.404472671304,
+      "robust_worst_pp": -54.956185594209764,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -8.72908803529709e-05,
+      "marginal_interval_daily": [
+        -0.00022174858420066066,
+        5.188047885123948e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005316952398712101,
+      "lower_simultaneous_annual_log": -0.13398720044754495
     },
     {
       "id": "f50d1ecf36e5207f1826b37a",
@@ -2865,8 +5748,8 @@
         -0.00023704560728479216,
         0.00010786984897822685
       ],
-      "lower_simultaneous_log_daily": -0.0005020336111979925,
-      "lower_simultaneous_annual_log": -0.1265124700218941
+      "lower_simultaneous_log_daily": -0.0005059430787569308,
+      "lower_simultaneous_annual_log": -0.12749765584674655
     },
     {
       "id": "c5030480bbd3356e88f5e0dc",
@@ -2910,8 +5793,98 @@
         -0.00026221442551059565,
         0.00010302600134065958
       ],
-      "lower_simultaneous_log_daily": -0.000528635913848405,
-      "lower_simultaneous_annual_log": -0.13321625028979805
+      "lower_simultaneous_log_daily": -0.0005325453814073433,
+      "lower_simultaneous_annual_log": -0.1342014361146505
+    },
+    {
+      "id": "5a2328cc5b063372c75910d2",
+      "config": "G110-05-LF",
+      "family": "E",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2018,
+        2022,
+        2023
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -12.946479730695316,
+      "end_delta_usd": 15195.08508609599,
+      "drawdown": 0.35844290389756384,
+      "turnover": 10923079.899999997,
+      "costs_usd": 35869.89979253426,
+      "robust_worst_pp": -53.24653341168562,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00012377826254480228,
+      "marginal_interval_daily": [
+        -0.00028912851176049313,
+        3.58658087071481e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005681826220630415,
+      "lower_simultaneous_annual_log": -0.14318202075988645
+    },
+    {
+      "id": "1fdd5bb7faab6d700228bc9d",
+      "config": "G108-05-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2017,
+        2018,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -14.357051163533674,
+      "end_delta_usd": -9992.802244589402,
+      "drawdown": 0.421871462942608,
+      "turnover": 18244696.728499994,
+      "costs_usd": 33966.81462321916,
+      "robust_worst_pp": -57.62574153981088,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00014349685543139175,
+      "marginal_interval_daily": [
+        -0.0003219318498660793,
+        3.674219977119562e-05
+      ],
+      "lower_simultaneous_log_daily": -0.000587901214949631,
+      "lower_simultaneous_annual_log": -0.148151106167307
     },
     {
       "id": "5f5c39ae8f098f3c18507028",
@@ -2955,8 +5928,8 @@
         -0.00013570293572111,
         3.14528566724291e-05
       ],
-      "lower_simultaneous_log_daily": -0.0004918013584560073,
-      "lower_simultaneous_annual_log": -0.12393394233091384
+      "lower_simultaneous_log_daily": -0.0004957108260149457,
+      "lower_simultaneous_annual_log": -0.1249191281557663
     },
     {
       "id": "bcfc653659147ca574a8e8c7",
@@ -3000,8 +5973,53 @@
         -0.00028730331350692494,
         6.117021975103972e-05
       ],
-      "lower_simultaneous_log_daily": -0.000552793415809361,
-      "lower_simultaneous_annual_log": -0.13930394078395897
+      "lower_simultaneous_log_daily": -0.0005567028833682994,
+      "lower_simultaneous_annual_log": -0.14028912660881143
+    },
+    {
+      "id": "099f79e7b3b7381971966877",
+      "config": "G101-CTRL-MEAN-02-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2018,
+        2021,
+        2022,
+        2024
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2015,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -15.121340795387471,
+      "end_delta_usd": 25524.575219588936,
+      "drawdown": 0.490476761699864,
+      "turnover": 2601463.5425000004,
+      "costs_usd": 32957.0921590411,
+      "robust_worst_pp": -62.749243341447155,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -3.687950768873558e-05,
+      "marginal_interval_daily": [
+        -0.00020275852599611747,
+        0.00014103971675952565
+      ],
+      "lower_simultaneous_log_daily": -0.0004812838672069748,
+      "lower_simultaneous_annual_log": -0.12128353453615764
     },
     {
       "id": "f6b03c2d3b99f92b892b1be8",
@@ -3045,8 +6063,53 @@
         -0.00016408551623826344,
         -6.673440673541485e-06
       ],
-      "lower_simultaneous_log_daily": -0.0005271397871656605,
-      "lower_simultaneous_annual_log": -0.13283922636574644
+      "lower_simultaneous_log_daily": -0.0005310492547245987,
+      "lower_simultaneous_annual_log": -0.13382441219059887
+    },
+    {
+      "id": "17499b54b53c8d18789be78d",
+      "config": "G102-03-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -16.274766729476518,
+      "end_delta_usd": 8673.484566575265,
+      "drawdown": 0.3597138535910108,
+      "turnover": 3388781.9864999996,
+      "costs_usd": 29020.827812054817,
+      "robust_worst_pp": -59.24462845117158,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0001417917847278302,
+      "marginal_interval_daily": [
+        -0.0003362261320244714,
+        5.240600433354198e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005861961442460694,
+      "lower_simultaneous_annual_log": -0.14772142835000948
     },
     {
       "id": "66cfd0069664dd7c4d3fa216",
@@ -3090,8 +6153,8 @@
         -0.0003393267423327738,
         4.3965166753962265e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005894577167215074,
-      "lower_simultaneous_annual_log": -0.14854334461381985
+      "lower_simultaneous_log_daily": -0.0005933671842804456,
+      "lower_simultaneous_annual_log": -0.1495285304386723
     },
     {
       "id": "ca5e677397b1ae5bcb768276",
@@ -3135,8 +6198,98 @@
         -0.00020546721623307756,
         0.000143044521639614
       ],
-      "lower_simultaneous_log_daily": -0.00047655127156778993,
-      "lower_simultaneous_annual_log": -0.12009092043508306
+      "lower_simultaneous_log_daily": -0.00048046073912672824,
+      "lower_simultaneous_annual_log": -0.12107610625993552
+    },
+    {
+      "id": "76ba855325035dd596b6face",
+      "config": "G108-CONF-03-2-2-LF",
+      "family": "B",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -20.374519827185377,
+      "end_delta_usd": -53580.39015897259,
+      "drawdown": 0.37695269330638026,
+      "turnover": 15481543.450000001,
+      "costs_usd": 17064.044037602758,
+      "robust_worst_pp": -68.32486032661451,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00029986364373591666,
+      "marginal_interval_daily": [
+        -0.0005375608332005525,
+        -2.6231486828975797e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007442680032541558,
+      "lower_simultaneous_annual_log": -0.18755553682004728
+    },
+    {
+      "id": "d335ac9b7e7ec8bc0d0359a3",
+      "config": "G099-02-LF",
+      "family": "H",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -20.598345688426434,
+      "end_delta_usd": -11255.942466027336,
+      "drawdown": 0.39038678296451956,
+      "turnover": 2281758.7480000006,
+      "costs_usd": 32870.244344657556,
+      "robust_worst_pp": -41.865907825292226,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00010386551477377772,
+      "marginal_interval_daily": [
+        -0.0002859071435990997,
+        8.68220682925227e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005482698742920169,
+      "lower_simultaneous_annual_log": -0.13816400832158826
     },
     {
       "id": "025d7fdf36a27090749e2c92",
@@ -3180,8 +6333,8 @@
         -0.0004753487078815984,
         8.980373881196755e-06
       ],
-      "lower_simultaneous_log_daily": -0.0006702999509709317,
-      "lower_simultaneous_annual_log": -0.1689155876446748
+      "lower_simultaneous_log_daily": -0.00067420941852987,
+      "lower_simultaneous_annual_log": -0.16990077346952723
     },
     {
       "id": "032edda62c65e1ef26180b2c",
@@ -3225,8 +6378,8 @@
         -0.0005166937891484358,
         4.852515746192757e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006738212775025526,
-      "lower_simultaneous_annual_log": -0.16980296193064326
+      "lower_simultaneous_log_daily": -0.000677730745061491,
+      "lower_simultaneous_annual_log": -0.17078814775549572
     },
     {
       "id": "d42011fd387cd8e61de09629",
@@ -3270,8 +6423,143 @@
         -0.00033000367818655454,
         1.6890078724491135e-05
       ],
-      "lower_simultaneous_log_daily": -0.000603830425515995,
-      "lower_simultaneous_annual_log": -0.15216526723003074
+      "lower_simultaneous_log_daily": -0.0006077398930749333,
+      "lower_simultaneous_annual_log": -0.15315045305488317
+    },
+    {
+      "id": "61c98bf45a1ff4fd8455eee3",
+      "config": "G110-08-LF",
+      "family": "E",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -24.007850170096045,
+      "end_delta_usd": -16514.46654835611,
+      "drawdown": 0.39384817326972943,
+      "turnover": 5438648.3215000015,
+      "costs_usd": 23406.54492698632,
+      "robust_worst_pp": -56.61881765575198,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00022975908804991855,
+      "marginal_interval_daily": [
+        -0.0004773989152650511,
+        7.43973720411577e-06
+      ],
+      "lower_simultaneous_log_daily": -0.0006741634475681577,
+      "lower_simultaneous_annual_log": -0.16988918878717577
+    },
+    {
+      "id": "0547e0e6eca72605f2b28ce4",
+      "config": "G108-07-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -25.651224269049845,
+      "end_delta_usd": -2698.3682047259063,
+      "drawdown": 0.30601018654766976,
+      "turnover": 10064528.181500003,
+      "costs_usd": 13241.388583356158,
+      "robust_worst_pp": -74.997567176651,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00024791569098768886,
+      "marginal_interval_daily": [
+        -0.0005146461847353251,
+        3.341444239597524e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006923200505059281,
+      "lower_simultaneous_annual_log": -0.17446465272749387
+    },
+    {
+      "id": "25a6741ba9fe7ee143bcd90c",
+      "config": "G108-CONF-04-3-2-LF",
+      "family": "B",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -25.7996579385928,
+      "end_delta_usd": -30555.78015260276,
+      "drawdown": 0.19151807652247566,
+      "turnover": 2539020.104,
+      "costs_usd": 8979.925031232908,
+      "robust_worst_pp": -71.83429800032646,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.000265155364886397,
+      "marginal_interval_daily": [
+        -0.0005261447524686332,
+        2.1858939341231965e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007095597244046362,
+      "lower_simultaneous_annual_log": -0.17880905054996832
     },
     {
       "id": "a4ee5a77c4b04da6d8db9584",
@@ -3315,8 +6603,53 @@
         -0.0006254574219328282,
         6.042079854394558e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007254597511044427,
-      "lower_simultaneous_annual_log": -0.18281585727831956
+      "lower_simultaneous_log_daily": -0.000729369218663381,
+      "lower_simultaneous_annual_log": -0.18380104310317202
+    },
+    {
+      "id": "ae0ce7656348cd4de4a943eb",
+      "config": "G109-CONF-03-2-2-LF",
+      "family": "F",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -27.249466497076103,
+      "end_delta_usd": -45190.739466438434,
+      "drawdown": 0.5098343250032626,
+      "turnover": 26475702.1245,
+      "costs_usd": 25657.978845068512,
+      "robust_worst_pp": -72.83347340019691,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0002898761981225894,
+      "marginal_interval_daily": [
+        -0.0005292948046551312,
+        -5.527435130943418e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007342805576408286,
+      "lower_simultaneous_annual_log": -0.18503870052548882
     },
     {
       "id": "8628d88139438bf79f0f7e39",
@@ -3360,8 +6693,8 @@
         -0.0002776165683887875,
         5.1878314747111505e-05
       ],
-      "lower_simultaneous_log_daily": -0.000552836467282931,
-      "lower_simultaneous_annual_log": -0.13931478975529862
+      "lower_simultaneous_log_daily": -0.0005567459348418693,
+      "lower_simultaneous_annual_log": -0.14029997558015106
     },
     {
       "id": "57060c4225d23315a8039e78",
@@ -3405,8 +6738,53 @@
         -0.00041643096225890935,
         -2.0126207000901212e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006629567098572083,
-      "lower_simultaneous_annual_log": -0.1670650908840165
+      "lower_simultaneous_log_daily": -0.0006668661774161466,
+      "lower_simultaneous_annual_log": -0.16805027670886893
+    },
+    {
+      "id": "fb46aa88446241267139438c",
+      "config": "G109-01-LF",
+      "family": "F",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2015,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -28.515712509332904,
+      "end_delta_usd": -91303.65713472656,
+      "drawdown": 0.6445068172240821,
+      "turnover": 100572973.9025,
+      "costs_usd": 40636.52951335622,
+      "robust_worst_pp": -77.39196174919935,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003398422002405617,
+      "marginal_interval_daily": [
+        -0.0005554614552442433,
+        -0.00010918260122456957
+      ],
+      "lower_simultaneous_log_daily": -0.0007842465597588009,
+      "lower_simultaneous_annual_log": -0.1976301330592178
     },
     {
       "id": "942d2a6afc2e8ddcdee1302a",
@@ -3450,8 +6828,53 @@
         -0.00047743948861123586,
         4.23640009645961e-06
       ],
-      "lower_simultaneous_log_daily": -0.0006829946640313111,
-      "lower_simultaneous_annual_log": -0.1721146553358904
+      "lower_simultaneous_log_daily": -0.0006869041315902494,
+      "lower_simultaneous_annual_log": -0.17309984116074287
+    },
+    {
+      "id": "49ac5a69faa8b42be942f5ec",
+      "config": "G108-04-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -29.462262174816665,
+      "end_delta_usd": -29074.729155822104,
+      "drawdown": 0.29296030805008433,
+      "turnover": 13835499.279500004,
+      "costs_usd": 18493.812534452038,
+      "robust_worst_pp": -79.12065329095996,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00024089926144151436,
+      "marginal_interval_daily": [
+        -0.00047966957143386816,
+        3.035335350294037e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006853036209597536,
+      "lower_simultaneous_annual_log": -0.1726965124818579
     },
     {
       "id": "f49bd3bcdf5f5937e0ac5f2a",
@@ -3495,8 +6918,53 @@
         -0.0004980261069959306,
         -3.054089264377282e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007098563603062919,
-      "lower_simultaneous_annual_log": -0.17888380279718555
+      "lower_simultaneous_log_daily": -0.0007137658278652302,
+      "lower_simultaneous_annual_log": -0.179868988622038
+    },
+    {
+      "id": "2972ffa35ed830a295c8cd88",
+      "config": "G110-CONF-02-3-1-LF",
+      "family": "E",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -29.997114079520916,
+      "end_delta_usd": -54784.45029773972,
+      "drawdown": 0.47998738477298875,
+      "turnover": 6281290.350000001,
+      "costs_usd": 17399.73817636985,
+      "robust_worst_pp": -73.13588474352379,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003109859106726468,
+      "marginal_interval_daily": [
+        -0.0005523282620030683,
+        -5.211414192818325e-05
+      ],
+      "lower_simultaneous_log_daily": -0.000755390270190886,
+      "lower_simultaneous_annual_log": -0.19035834808810329
     },
     {
       "id": "9b9bae9e2ddec1166706b0be",
@@ -3540,8 +7008,53 @@
         -0.0003323543283143107,
         -1.252399026637573e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006164624984005254,
-      "lower_simultaneous_annual_log": -0.1553485495969324
+      "lower_simultaneous_log_daily": -0.0006203719659594638,
+      "lower_simultaneous_annual_log": -0.15633373542178486
+    },
+    {
+      "id": "97fa3f88e2a4696a73094c9d",
+      "config": "G110-CONF-02-2-1-LF",
+      "family": "E",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -31.278295388537835,
+      "end_delta_usd": -60352.794677876635,
+      "drawdown": 0.5691545584907312,
+      "turnover": 7059199.756500001,
+      "costs_usd": 19862.492056506802,
+      "robust_worst_pp": -60.09331542570533,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.000338433225689904,
+      "marginal_interval_daily": [
+        -0.0005604754758341108,
+        -0.00011856457675635612
+      ],
+      "lower_simultaneous_log_daily": -0.0007828375852081432,
+      "lower_simultaneous_annual_log": -0.1972750714724521
     },
     {
       "id": "95aa1bca8e8503ca1bfb7952",
@@ -3585,8 +7098,8 @@
         -0.00044781369222767316,
         -5.6632583652497056e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007026137621948048,
-      "lower_simultaneous_annual_log": -0.1770586680730908
+      "lower_simultaneous_log_daily": -0.0007065232297537431,
+      "lower_simultaneous_annual_log": -0.17804385389794325
     },
     {
       "id": "1939eaf7255d385df46619e7",
@@ -3630,8 +7143,188 @@
         -0.0004573828441777208,
         6.320626720656459e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006412891922280578,
-      "lower_simultaneous_annual_log": -0.16160487644147056
+      "lower_simultaneous_log_daily": -0.0006451986597869961,
+      "lower_simultaneous_annual_log": -0.16259006226632303
+    },
+    {
+      "id": "dc2f1858b6228a71c7081190",
+      "config": "G108-03-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -34.55125170661943,
+      "end_delta_usd": -45689.876897328446,
+      "drawdown": 0.3134404526764012,
+      "turnover": 32415058.3815,
+      "costs_usd": 20882.579275958942,
+      "robust_worst_pp": -79.94706458758962,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00034967348880399484,
+      "marginal_interval_daily": [
+        -0.0005898621847900628,
+        -0.00010824387100596959
+      ],
+      "lower_simultaneous_log_daily": -0.0007940778483222341,
+      "lower_simultaneous_annual_log": -0.20010761777720298
+    },
+    {
+      "id": "57933d5c0527cee199b7ad3a",
+      "config": "G109-CONF-03-2-1-LF",
+      "family": "F",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2018,
+        2021
+      ],
+      "years_lost": [
+        2011,
+        2016,
+        2017,
+        2019,
+        2020,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -36.31601963487194,
+      "end_delta_usd": -71263.41233013684,
+      "drawdown": 0.4580041002288726,
+      "turnover": 48982012.82400007,
+      "costs_usd": 18354.262208767177,
+      "robust_worst_pp": -80.03743160406351,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0004310480215182142,
+      "marginal_interval_daily": [
+        -0.0006929732441269108,
+        -0.00014023094261987005
+      ],
+      "lower_simultaneous_log_daily": -0.0008754523810364533,
+      "lower_simultaneous_annual_log": -0.22061400002118625
+    },
+    {
+      "id": "4a4ca57b9ecaed9239f9dd4e",
+      "config": "G109-CONF-03-3-2-LF",
+      "family": "F",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -37.10236295181743,
+      "end_delta_usd": -47876.95195034263,
+      "drawdown": 0.45432646905634844,
+      "turnover": 11909784.836000001,
+      "costs_usd": 16002.510828972632,
+      "robust_worst_pp": -79.96717779834326,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.000310328089821039,
+      "marginal_interval_daily": [
+        -0.0005822452343434853,
+        -4.9217559077021643e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007547324493392782,
+      "lower_simultaneous_annual_log": -0.1901925772334981
+    },
+    {
+      "id": "3a7f7de8658f3b6c83db6aa2",
+      "config": "G108-CONF-04-3-1-LF",
+      "family": "B",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -38.46590230607061,
+      "end_delta_usd": -28642.60679301378,
+      "drawdown": 0.14766241165725036,
+      "turnover": 3558610.1745000007,
+      "costs_usd": 5937.228171643872,
+      "robust_worst_pp": -81.00488355127118,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.000251824634468031,
+      "marginal_interval_daily": [
+        -0.0005318164263461443,
+        5.667364183192769e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006962289939862702,
+      "lower_simultaneous_annual_log": -0.17544970648454009
     },
     {
       "id": "21ceabf4bafb15ecc3110c24",
@@ -3675,8 +7368,8 @@
         -0.0007063997136966729,
         -0.00011735909485332348
       ],
-      "lower_simultaneous_log_daily": -0.0008678304234270497,
-      "lower_simultaneous_annual_log": -0.21869326670361652
+      "lower_simultaneous_log_daily": -0.0008717398909859881,
+      "lower_simultaneous_annual_log": -0.219678452528469
     },
     {
       "id": "00ef1e45ad36f1c3f9bd1f95",
@@ -3720,8 +7413,8 @@
         -0.0005052229821585165,
         -2.4410417227297814e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007113051668269628,
-      "lower_simultaneous_annual_log": -0.17924890204039462
+      "lower_simultaneous_log_daily": -0.0007152146343859012,
+      "lower_simultaneous_annual_log": -0.18023408786524708
     },
     {
       "id": "eff57d2c0c8969c9852364d2",
@@ -3765,8 +7458,8 @@
         -0.0006054161075486574,
         4.8169887445526644e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007127348381481223,
-      "lower_simultaneous_annual_log": -0.17960917921332684
+      "lower_simultaneous_log_daily": -0.0007166443057070607,
+      "lower_simultaneous_annual_log": -0.1805943650381793
     },
     {
       "id": "eb67091e0d5f47fd0d318ac5",
@@ -3810,8 +7503,98 @@
         -0.0006037244895175997,
         5.529829889517409e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007153252491424644,
-      "lower_simultaneous_annual_log": -0.18026196278390103
+      "lower_simultaneous_log_daily": -0.0007192347167014028,
+      "lower_simultaneous_annual_log": -0.1812471486087535
+    },
+    {
+      "id": "6b3e9cbce5e60d88b5324f90",
+      "config": "G107-05-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2017,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2016,
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -46.05763586880156,
+      "end_delta_usd": -50552.43717068499,
+      "drawdown": 0.47120342350373057,
+      "turnover": 11646277.945500001,
+      "costs_usd": 18610.59254931509,
+      "robust_worst_pp": -90.5540546112061,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0002591888790713951,
+      "marginal_interval_daily": [
+        -0.0005382288330468727,
+        5.772276984929955e-06
+      ],
+      "lower_simultaneous_log_daily": -0.0007035932385896343,
+      "lower_simultaneous_annual_log": -0.17730549612458785
+    },
+    {
+      "id": "a6465e840a1b29abfbfb7b10",
+      "config": "G103-01-LF",
+      "family": "C",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -46.332376179305456,
+      "end_delta_usd": -54662.89323589053,
+      "drawdown": 0.30798712040034515,
+      "turnover": 13310019.632000003,
+      "costs_usd": 8624.379114520556,
+      "robust_worst_pp": -90.0897621991349,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00032566586565441273,
+      "marginal_interval_daily": [
+        -0.0006645506832348837,
+        1.5351669584205795e-06
+      ],
+      "lower_simultaneous_log_daily": -0.0007700702251726519,
+      "lower_simultaneous_annual_log": -0.19405769674350828
     },
     {
       "id": "efad1ba5a9bba9a814d964bf",
@@ -3855,8 +7638,8 @@
         -0.0007246409350456326,
         -9.452627148816093e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008463681810185659,
-      "lower_simultaneous_annual_log": -0.2132847816166786
+      "lower_simultaneous_log_daily": -0.0008502776485775043,
+      "lower_simultaneous_annual_log": -0.21426996744153107
     },
     {
       "id": "741bdc9c623ff2d4ce7710c2",
@@ -3900,8 +7683,8 @@
         -0.0007266403651093273,
         -8.272096986327427e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008392364919399683,
-      "lower_simultaneous_annual_log": -0.211487595968872
+      "lower_simultaneous_log_daily": -0.0008431459594989065,
+      "lower_simultaneous_annual_log": -0.21247278179372445
     },
     {
       "id": "78c8638ff76a5cba4acce66f",
@@ -3945,8 +7728,8 @@
         -0.0005940600303603629,
         -1.3561702041094201e-05
       ],
-      "lower_simultaneous_log_daily": -0.000757341036823826,
-      "lower_simultaneous_annual_log": -0.19084994127960417
+      "lower_simultaneous_log_daily": -0.0007612505043827644,
+      "lower_simultaneous_annual_log": -0.19183512710445663
     },
     {
       "id": "71db9f04924ea60270353fcb",
@@ -3990,8 +7773,8 @@
         -0.0006616103718296507,
         -2.6818975308867806e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007799410952360887,
-      "lower_simultaneous_annual_log": -0.19654515599949435
+      "lower_simultaneous_log_daily": -0.0007838505627950269,
+      "lower_simultaneous_annual_log": -0.19753034182434678
     },
     {
       "id": "0d4a7582491c79557aafe86d",
@@ -4035,8 +7818,8 @@
         -0.0007083825685763094,
         -0.00010318936573388139
       ],
-      "lower_simultaneous_log_daily": -0.0008485627681468781,
-      "lower_simultaneous_annual_log": -0.2138378175730133
+      "lower_simultaneous_log_daily": -0.0008524722357058165,
+      "lower_simultaneous_annual_log": -0.21482300339786575
     },
     {
       "id": "819427abb69b444a4130953a",
@@ -4080,8 +7863,8 @@
         -0.0007190832942568971,
         -7.660986217215523e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008354185877426782,
-      "lower_simultaneous_annual_log": -0.2105254841111549
+      "lower_simultaneous_log_daily": -0.0008393280553016166,
+      "lower_simultaneous_annual_log": -0.21151066993600737
     },
     {
       "id": "ed84bf66962251c151eede03",
@@ -4125,8 +7908,8 @@
         -0.0005685494310340278,
         8.38314416034427e-05
       ],
-      "lower_simultaneous_log_daily": -0.000678943342165713,
-      "lower_simultaneous_annual_log": -0.17109372222575966
+      "lower_simultaneous_log_daily": -0.0006828528097246512,
+      "lower_simultaneous_annual_log": -0.1720789080506121
     },
     {
       "id": "de18f73d4d4a1d93bf90e4be",
@@ -4170,8 +7953,8 @@
         -0.0005742892226191076,
         9.532797413246942e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006866686511055554,
-      "lower_simultaneous_annual_log": -0.17304050007859997
+      "lower_simultaneous_log_daily": -0.0006905781186644938,
+      "lower_simultaneous_annual_log": -0.17402568590345244
     },
     {
       "id": "7ddf2d5f75f50252fabf8dc4",
@@ -4215,8 +7998,8 @@
         -0.0005843150328887117,
         7.109438173369903e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006970318525170473,
-      "lower_simultaneous_annual_log": -0.17565202683429593
+      "lower_simultaneous_log_daily": -0.0007009413200759856,
+      "lower_simultaneous_annual_log": -0.1766372126591484
     },
     {
       "id": "4643469d630800854c1aafcd",
@@ -4260,8 +8043,53 @@
         -0.0007162892123275294,
         -0.00010410929475148527
       ],
-      "lower_simultaneous_log_daily": -0.0008562909960066198,
-      "lower_simultaneous_annual_log": -0.2157853309936682
+      "lower_simultaneous_log_daily": -0.0008602004635655582,
+      "lower_simultaneous_annual_log": -0.21677051681852066
+    },
+    {
+      "id": "0edf10b44aeb25f33d9fc46e",
+      "config": "G104-02-LF",
+      "family": "D",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -54.884568540748276,
+      "end_delta_usd": -60856.0922334246,
+      "drawdown": 0.0935435965710314,
+      "turnover": 13221589.256000001,
+      "costs_usd": 2302.102112054776,
+      "robust_worst_pp": -97.0610822502392,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003794631583356971,
+      "marginal_interval_daily": [
+        -0.0006889064756703235,
+        -6.331837762763114e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0008238675178539363,
+      "lower_simultaneous_annual_log": -0.20761461449919194
     },
     {
       "id": "3ed4a2218078aabbc2d17588",
@@ -4305,8 +8133,8 @@
         -0.0006748113629536994,
         -4.706341882668934e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008091732477126465,
-      "lower_simultaneous_annual_log": -0.2039116584235869
+      "lower_simultaneous_log_daily": -0.0008130827152715847,
+      "lower_simultaneous_annual_log": -0.20489684424843935
     },
     {
       "id": "093baf40636825f6461a4780",
@@ -4350,8 +8178,8 @@
         -0.0006746035838525534,
         -4.608872934794285e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008086195028335773,
-      "lower_simultaneous_annual_log": -0.20377211471406148
+      "lower_simultaneous_log_daily": -0.0008125289703925157,
+      "lower_simultaneous_annual_log": -0.20475730053891394
     },
     {
       "id": "2c7e31a6d673af3e025fd508",
@@ -4395,8 +8223,8 @@
         -0.0006675312796800625,
         -3.974924216699116e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008024043968699072,
-      "lower_simultaneous_annual_log": -0.20220590801121663
+      "lower_simultaneous_log_daily": -0.0008063138644288455,
+      "lower_simultaneous_annual_log": -0.20319109383606906
     },
     {
       "id": "8bd7569200888223f2b251b5",
@@ -4440,8 +8268,8 @@
         -0.0006705807252469239,
         -3.3891743691649514e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008020052114668648,
-      "lower_simultaneous_annual_log": -0.20210531328964992
+      "lower_simultaneous_log_daily": -0.0008059146790258031,
+      "lower_simultaneous_annual_log": -0.20309049911450236
     },
     {
       "id": "2258c624914c6047e7e7873a",
@@ -4485,8 +8313,53 @@
         -0.0006964852949573508,
         -6.995958930442127e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008276096000498032,
-      "lower_simultaneous_annual_log": -0.20855761921255042
+      "lower_simultaneous_log_daily": -0.0008315190676087415,
+      "lower_simultaneous_annual_log": -0.20954280503740286
+    },
+    {
+      "id": "ac4195f6342427ed996d8d73",
+      "config": "G104-04-LF",
+      "family": "D",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -55.26855687965168,
+      "end_delta_usd": -61566.371233424594,
+      "drawdown": 0.07930426194039475,
+      "turnover": 10069253.968499998,
+      "costs_usd": 1803.6426120547785,
+      "robust_worst_pp": -97.34248154908276,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003863849532974996,
+      "marginal_interval_daily": [
+        -0.0007012358831048793,
+        -6.797956077709565e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0008307893128157388,
+      "lower_simultaneous_annual_log": -0.20935890682956618
     },
     {
       "id": "b1d6f6ae8fa70b9ddb25fb46",
@@ -4530,8 +8403,8 @@
         -0.0006672472409979407,
         -3.598570874474376e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008006197436385237,
-      "lower_simultaneous_annual_log": -0.201756175396908
+      "lower_simultaneous_log_daily": -0.0008045292111974621,
+      "lower_simultaneous_annual_log": -0.20274136122176045
     },
     {
       "id": "3613b0dd52317debec238a45",
@@ -4575,8 +8448,98 @@
         -0.0007015924108537989,
         -5.317905721017051e-05
       ],
-      "lower_simultaneous_log_daily": -0.00081534054812932,
-      "lower_simultaneous_annual_log": -0.20546581812858866
+      "lower_simultaneous_log_daily": -0.0008192500156882583,
+      "lower_simultaneous_annual_log": -0.2064510039534411
+    },
+    {
+      "id": "c964710eea5c6826f02360c6",
+      "config": "G104-03-LF",
+      "family": "D",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -55.66000218728095,
+      "end_delta_usd": -61075.59512136986,
+      "drawdown": 0.05823274045159599,
+      "turnover": 10171587.128499998,
+      "costs_usd": 1823.8275000000053,
+      "robust_worst_pp": -97.6969452364,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003812614428196635,
+      "marginal_interval_daily": [
+        -0.0006935542731546013,
+        -6.34384877518209e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0008256658023379027,
+      "lower_simultaneous_annual_log": -0.20806778218915148
+    },
+    {
+      "id": "18678a5a38716465d46dd6c4",
+      "config": "G104-01-LF",
+      "family": "D",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -55.6748130627853,
+      "end_delta_usd": -60769.4481213698,
+      "drawdown": 0.062090474909044624,
+      "turnover": 13385000.816,
+      "costs_usd": 2372.4469999999806,
+      "robust_worst_pp": -97.71906987181069,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00037874858568981445,
+      "marginal_interval_daily": [
+        -0.0006921736364487561,
+        -6.0955898184252487e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0008231529452080537,
+      "lower_simultaneous_annual_log": -0.20743454219242954
     },
     {
       "id": "3176b499df9a6beb84ad3daf",
@@ -4620,8 +8583,53 @@
         -0.0006707891286564596,
         -3.732316268316228e-05
       ],
-      "lower_simultaneous_log_daily": -0.000800830092730557,
-      "lower_simultaneous_annual_log": -0.2018091833681004
+      "lower_simultaneous_log_daily": -0.0008047395602894954,
+      "lower_simultaneous_annual_log": -0.20279436919295285
+    },
+    {
+      "id": "af6c9dcfaf5cee499178b908",
+      "config": "G103-04-LF",
+      "family": "C",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -55.896666536582806,
+      "end_delta_usd": -33718.06470739728,
+      "drawdown": 0.06054584103554739,
+      "turnover": 3783922.38,
+      "costs_usd": 2728.4275860273806,
+      "robust_worst_pp": -97.92738718781354,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00030406258184781235,
+      "marginal_interval_daily": [
+        -0.0006263375587588003,
+        3.2923503105758954e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007484669413660516,
+      "lower_simultaneous_annual_log": -0.188613669224245
     },
     {
       "id": "49ada474e68d2b380bbea58e",
@@ -4665,8 +8673,8 @@
         -0.0006803760371982494,
         -2.085397229694233e-05
       ],
-      "lower_simultaneous_log_daily": -0.0007863080215326545,
-      "lower_simultaneous_annual_log": -0.1981496214262289
+      "lower_simultaneous_log_daily": -0.0007902174890915927,
+      "lower_simultaneous_annual_log": -0.19913480725108137
     },
     {
       "id": "b6322ae998fcc6adc7a04954",
@@ -4710,8 +8718,8 @@
         -0.0006768843156283136,
         -4.094784754457566e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008065820191308689,
-      "lower_simultaneous_annual_log": -0.20325866882097895
+      "lower_simultaneous_log_daily": -0.0008104914866898073,
+      "lower_simultaneous_annual_log": -0.20424385464583142
     },
     {
       "id": "59c922219cda2db36dce1142",
@@ -4755,8 +8763,188 @@
         -0.000677338656974479,
         -4.095490034280093e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008068211461551666,
-      "lower_simultaneous_annual_log": -0.203318928831102
+      "lower_simultaneous_log_daily": -0.0008107306137141049,
+      "lower_simultaneous_annual_log": -0.20430411465595444
+    },
+    {
+      "id": "f89d56042146b1f4453b7426",
+      "config": "G103-CTRL-STD-02-LF",
+      "family": "C",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -55.896666536582906,
+      "end_delta_usd": -72024.44065684936,
+      "drawdown": 0.30517898333291316,
+      "turnover": 4392946.169,
+      "costs_usd": 2922.604535479464,
+      "robust_worst_pp": -97.92738718781354,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003780478657109228,
+      "marginal_interval_daily": [
+        -0.0006935230272825179,
+        -4.7022490150329177e-05
+      ],
+      "lower_simultaneous_log_daily": -0.000822452225229162,
+      "lower_simultaneous_annual_log": -0.20725796075774883
+    },
+    {
+      "id": "3d74f39fbd64452c3b15a91e",
+      "config": "G103-02-LF",
+      "family": "C",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -55.89666653658292,
+      "end_delta_usd": -55870.4847446576,
+      "drawdown": 0.1537508392884952,
+      "turnover": 7660827.993,
+      "costs_usd": 5071.056623287668,
+      "robust_worst_pp": -97.92738718781354,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003589453343955862,
+      "marginal_interval_daily": [
+        -0.0006719820425007072,
+        -2.012062597246731e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0008033496939138253,
+      "lower_simultaneous_annual_log": -0.202444122866284
+    },
+    {
+      "id": "9400831a7b1f0d2b5912ab73",
+      "config": "G103-CTRL-STD-03-LF",
+      "family": "C",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -55.89666653658292,
+      "end_delta_usd": -57346.324569589066,
+      "drawdown": 0.1964385214339588,
+      "turnover": 7318053.438999999,
+      "costs_usd": 5129.439448219187,
+      "robust_worst_pp": -97.92738718781354,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003344641340081824,
+      "marginal_interval_daily": [
+        -0.0006472226947014681,
+        3.1976803453668666e-06
+      ],
+      "lower_simultaneous_log_daily": -0.0007788684935264216,
+      "lower_simultaneous_annual_log": -0.19627486036865824
+    },
+    {
+      "id": "17bba4f13097a141c3481ce7",
+      "config": "G103-CTRL-STD-04-LF",
+      "family": "C",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 6,
+      "worst_excess_pp": -55.89666653658294,
+      "end_delta_usd": -55236.31801308217,
+      "drawdown": 0.09594138799749408,
+      "turnover": 1114310.706,
+      "costs_usd": 792.6518917123176,
+      "robust_worst_pp": -97.92738718781354,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003645468744297778,
+      "marginal_interval_daily": [
+        -0.0006777706673029735,
+        -3.8146172440820273e-05
+      ],
+      "lower_simultaneous_log_daily": -0.000808951233948017,
+      "lower_simultaneous_annual_log": -0.2038557109549003
     },
     {
       "id": "3df39a1b2938d82a51ab139a",
@@ -4800,8 +8988,8 @@
         -0.0006719268750940091,
         -3.81834242443068e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008034965465552146,
-      "lower_simultaneous_annual_log": -0.2024811297319141
+      "lower_simultaneous_log_daily": -0.000807406014114153,
+      "lower_simultaneous_annual_log": -0.20346631555676656
     },
     {
       "id": "27dd7f206eb35d0f8a8cb22d",
@@ -4845,8 +9033,8 @@
         -0.0007244187749270577,
         -9.282675007087085e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008590341120974415,
-      "lower_simultaneous_annual_log": -0.21647659624855525
+      "lower_simultaneous_log_daily": -0.0008629435796563799,
+      "lower_simultaneous_annual_log": -0.21746178207340772
     },
     {
       "id": "93e5d29be65a4a046119df6f",
@@ -4890,8 +9078,53 @@
         -0.0008237424758800553,
         -0.00018751751984603444
       ],
-      "lower_simultaneous_log_daily": -0.0009470363348397233,
-      "lower_simultaneous_annual_log": -0.23865315637961027
+      "lower_simultaneous_log_daily": -0.0009509458023986615,
+      "lower_simultaneous_annual_log": -0.2396383422044627
+    },
+    {
+      "id": "c8bba3bb8cc6682a143c876f",
+      "config": "G106-03-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2015,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -3.117493209194855,
+      "end_delta_usd": 7769.005924657482,
+      "drawdown": 0.5135539779645257,
+      "turnover": 721076.9700000001,
+      "costs_usd": 47849.506953972625,
+      "robust_worst_pp": -42.78213321453814,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -1.4427840503890309e-05,
+      "marginal_interval_daily": [
+        -6.0788798226146526e-05,
+        3.073437351378524e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0004588322000221295,
+      "lower_simultaneous_annual_log": -0.11562571440557663
     },
     {
       "id": "a4bbd1e0a9b4277e20125321",
@@ -4935,8 +9168,53 @@
         -6.028995916045341e-05,
         2.86313762671957e-05
       ],
-      "lower_simultaneous_log_daily": -0.000455181729679637,
-      "lower_simultaneous_annual_log": -0.11470579587926852
+      "lower_simultaneous_log_daily": -0.0004590911972385753,
+      "lower_simultaneous_annual_log": -0.11569098170412098
+    },
+    {
+      "id": "0f1403c025fc86e03d17672a",
+      "config": "G106-04-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2015,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -3.231375582191265,
+      "end_delta_usd": 6926.170521438355,
+      "drawdown": 0.5100991704356923,
+      "turnover": 700364.2870000001,
+      "costs_usd": 47548.301357191776,
+      "robust_worst_pp": -49.192923881243274,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -1.6155658302414872e-05,
+      "marginal_interval_daily": [
+        -6.418252447275424e-05,
+        2.9091125522653862e-05
+      ],
+      "lower_simultaneous_log_daily": -0.00046056001782065407,
+      "lower_simultaneous_annual_log": -0.11606112449080483
     },
     {
       "id": "05c2b33c831d5863fc75473e",
@@ -4980,8 +9258,143 @@
         -0.00012042143945248416,
         5.74727836314078e-05
       ],
-      "lower_simultaneous_log_daily": -0.000469590980649726,
-      "lower_simultaneous_annual_log": -0.11833692712373095
+      "lower_simultaneous_log_daily": -0.0004735004482086643,
+      "lower_simultaneous_annual_log": -0.11932211294858341
+    },
+    {
+      "id": "163ab9918c53d95f22409b00",
+      "config": "G106-02-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2015,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -6.073288978687241,
+      "end_delta_usd": 12341.900854315201,
+      "drawdown": 0.4804164257447927,
+      "turnover": 1358770.6460000002,
+      "costs_usd": 43411.103024315045,
+      "robust_worst_pp": -45.665471429932246,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -3.090337529257937e-05,
+      "marginal_interval_daily": [
+        -0.00012177137044832844,
+        5.513339846978668e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0004753077348108186,
+      "lower_simultaneous_annual_log": -0.11977754917232629
+    },
+    {
+      "id": "1e8c3c90aa4aed72dbcd09e2",
+      "config": "G099-01-LF",
+      "family": "H",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -9.80381332666569,
+      "end_delta_usd": 19739.706599794474,
+      "drawdown": 0.36751660807105746,
+      "turnover": 3216813.2224999997,
+      "costs_usd": 35491.48177883561,
+      "robust_worst_pp": -48.31545860685995,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -8.621269686967618e-05,
+      "marginal_interval_daily": [
+        -0.00025757338985567247,
+        7.393106722502165e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005306170563879153,
+      "lower_simultaneous_annual_log": -0.13371549820975467
+    },
+    {
+      "id": "9714b1050583428db1086453",
+      "config": "G100-01-LF",
+      "family": "I",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2016,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2015,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -11.63571350948267,
+      "end_delta_usd": -2273.2595902738103,
+      "drawdown": 0.41309509994979265,
+      "turnover": 7360650.110000006,
+      "costs_usd": 36787.21746890418,
+      "robust_worst_pp": -59.74533321808697,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -6.718745238846498e-05,
+      "marginal_interval_daily": [
+        -0.00017711840311398006,
+        3.636881448544034e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005115918119067042,
+      "lower_simultaneous_annual_log": -0.12892113660048946
     },
     {
       "id": "36b1d6193a54d29f75e109c2",
@@ -5025,8 +9438,53 @@
         -0.00025647510277092034,
         7.330622589702073e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005288694066202735,
-      "lower_simultaneous_annual_log": -0.13327509046830893
+      "lower_simultaneous_log_daily": -0.0005327788741792119,
+      "lower_simultaneous_annual_log": -0.1342602762931614
+    },
+    {
+      "id": "1e397da38ae2a8c01ea40f96",
+      "config": "G101-01-LF",
+      "family": "A",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2015,
+        2018
+      ],
+      "years_lost": [
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -12.689996810612026,
+      "end_delta_usd": -25447.318433082197,
+      "drawdown": 0.4898650178302736,
+      "turnover": 4308205.4,
+      "costs_usd": 34215.968311712335,
+      "robust_worst_pp": -50.8593679583573,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0001460209761066002,
+      "marginal_interval_daily": [
+        -0.0003063114232365383,
+        1.928021693235257e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005904253356248394,
+      "lower_simultaneous_annual_log": -0.14878718457745954
     },
     {
       "id": "174fde561aeb52e325eb0136",
@@ -5070,8 +9528,8 @@
         -0.0002934260250488466,
         6.274151392545107e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005597210354097614,
-      "lower_simultaneous_annual_log": -0.14104970092325986
+      "lower_simultaneous_log_daily": -0.0005636305029686998,
+      "lower_simultaneous_annual_log": -0.14203488674811235
     },
     {
       "id": "75a3566990f058fd6eb346a4",
@@ -5115,8 +9573,53 @@
         -0.0002678389334232525,
         7.275438268522135e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005379042771029662,
-      "lower_simultaneous_annual_log": -0.1355518778299475
+      "lower_simultaneous_log_daily": -0.0005418137446619044,
+      "lower_simultaneous_annual_log": -0.13653706365479992
+    },
+    {
+      "id": "398a6b30d2cdcda3517c6eae",
+      "config": "G109-CONF-04-2-2-LF",
+      "family": "F",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -16.334515113905024,
+      "end_delta_usd": -18830.899592739705,
+      "drawdown": 0.4605677119862195,
+      "turnover": 4269569.271000001,
+      "costs_usd": 23605.199471369844,
+      "robust_worst_pp": -68.88698934771793,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00016618908514928375,
+      "marginal_interval_daily": [
+        -0.0003801137327665917,
+        5.2917354779567976e-05
+      ],
+      "lower_simultaneous_log_daily": -0.000610593444667523,
+      "lower_simultaneous_annual_log": -0.15386954805621578
     },
     {
       "id": "f3a4fb6f697cbac89924dfe2",
@@ -5160,8 +9663,53 @@
         -0.0002738053208525978,
         -7.426546756743945e-06
       ],
-      "lower_simultaneous_log_daily": -0.0005770794852496964,
-      "lower_simultaneous_annual_log": -0.1454240302829235
+      "lower_simultaneous_log_daily": -0.0005809889528086348,
+      "lower_simultaneous_annual_log": -0.14640921610777596
+    },
+    {
+      "id": "b6f313b30e5b10a631eb237d",
+      "config": "G108-01-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2015,
+        2018,
+        2021
+      ],
+      "years_lost": [
+        2012,
+        2014,
+        2016,
+        2017,
+        2019,
+        2020,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -20.87596707510908,
+      "end_delta_usd": -48970.702651644155,
+      "drawdown": 0.5235784629400347,
+      "turnover": 30847510.597999994,
+      "costs_usd": 31098.73053027401,
+      "robust_worst_pp": -71.17776552343096,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00024455641763920457,
+      "marginal_interval_daily": [
+        -0.0004285041910610496,
+        -4.2936778773338735e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006889607771574438,
+      "lower_simultaneous_annual_log": -0.17361811584367584
     },
     {
       "id": "c5c3f99eeb28aae3368c8f25",
@@ -5205,8 +9753,8 @@
         -0.0002896546813012892,
         -1.174696370465792e-05
       ],
-      "lower_simultaneous_log_daily": -0.000590220712762582,
-      "lower_simultaneous_annual_log": -0.14873561961617068
+      "lower_simultaneous_log_daily": -0.0005941301803215204,
+      "lower_simultaneous_annual_log": -0.14972080544102315
     },
     {
       "id": "e7fcf50cf7d10062b2a3e2cd",
@@ -5250,8 +9798,278 @@
         -0.0005812119294293978,
         0.0001109241295208738
       ],
-      "lower_simultaneous_log_daily": -0.0006648299476044511,
-      "lower_simultaneous_annual_log": -0.16753714679632167
+      "lower_simultaneous_log_daily": -0.0006687394151633894,
+      "lower_simultaneous_annual_log": -0.1685223326211741
+    },
+    {
+      "id": "96ffa620e16a08cc70dff616",
+      "config": "G109-08-LF",
+      "family": "F",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2021
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2017,
+        2018,
+        2019,
+        2020,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -25.049882186994644,
+      "end_delta_usd": -49761.72869417808,
+      "drawdown": 0.4641763717088463,
+      "turnover": 5178261.127500001,
+      "costs_usd": 19081.444072808223,
+      "robust_worst_pp": -70.87098025919414,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00027786601948401367,
+      "marginal_interval_daily": [
+        -0.0005257296595228017,
+        -3.6629294542305305e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007222703790022529,
+      "lower_simultaneous_annual_log": -0.18201213550856774
+    },
+    {
+      "id": "f450046978c383896f1e41ec",
+      "config": "G108-08-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2015,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2014,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -26.517572231128696,
+      "end_delta_usd": -11625.562494794547,
+      "drawdown": 0.2745571382507751,
+      "turnover": 4257557.874500001,
+      "costs_usd": 12086.767873424642,
+      "robust_worst_pp": -75.01040491319347,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0002548758607303833,
+      "marginal_interval_daily": [
+        -0.0005201702944301045,
+        2.9288695045827226e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006992802202486225,
+      "lower_simultaneous_annual_log": -0.1762186155026529
+    },
+    {
+      "id": "2a7e2f9b5e779f856f8a68ee",
+      "config": "G109-02-LF",
+      "family": "F",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -27.52056263421907,
+      "end_delta_usd": -54718.68623821916,
+      "drawdown": 0.5328908518598937,
+      "turnover": 6856369.129500003,
+      "costs_usd": 24197.68461684936,
+      "robust_worst_pp": -73.75717464834008,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00023601311082258264,
+      "marginal_interval_daily": [
+        -0.0004618239168813584,
+        1.3621900459580427e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006804174703408218,
+      "lower_simultaneous_annual_log": -0.1714652025258871
+    },
+    {
+      "id": "ee817b1ba713b650a70f0a13",
+      "config": "G110-CONF-02-2-2-LF",
+      "family": "E",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2018,
+        2021,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2015,
+        2016,
+        2017,
+        2019,
+        2020,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -28.518173110184065,
+      "end_delta_usd": -30993.63671212332,
+      "drawdown": 0.4579341871597886,
+      "turnover": 6168810.302500001,
+      "costs_usd": 27654.34509075341,
+      "robust_worst_pp": -62.14434955661585,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.000197414696502991,
+      "marginal_interval_daily": [
+        -0.0004021308644617051,
+        9.243395916870954e-06
+      ],
+      "lower_simultaneous_log_daily": -0.0006418190560212303,
+      "lower_simultaneous_annual_log": -0.16173840211735002
+    },
+    {
+      "id": "d8dc45bf4169e7973ae78da0",
+      "config": "G109-CONF-04-3-1-LF",
+      "family": "F",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -28.909910874309762,
+      "end_delta_usd": -57478.86570863014,
+      "drawdown": 0.4097814393133644,
+      "turnover": 3995074.3835,
+      "costs_usd": 15167.6970872603,
+      "robust_worst_pp": -76.19436798072937,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0002877269446198889,
+      "marginal_interval_daily": [
+        -0.0005443812412032585,
+        -2.4410913742975688e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0007321313041381281,
+      "lower_simultaneous_annual_log": -0.18449708864280828
+    },
+    {
+      "id": "ad5102683a9bda4f7d683afa",
+      "config": "G109-03-LF",
+      "family": "F",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "years_lost": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 5,
+      "worst_excess_pp": -30.029503427237326,
+      "end_delta_usd": -97646.55164013659,
+      "drawdown": 0.6954651300486265,
+      "turnover": 93371724.26099995,
+      "costs_usd": 35340.499518767116,
+      "robust_worst_pp": -81.0712287867631,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0004611667667529848,
+      "marginal_interval_daily": [
+        -0.0006839589772198772,
+        -0.00022282808867780246
+      ],
+      "lower_simultaneous_log_daily": -0.0009055711262712239,
+      "lower_simultaneous_annual_log": -0.22820392382034843
     },
     {
       "id": "891e487b4de283ae0de3ff81",
@@ -5295,8 +10113,8 @@
         -0.0007019218653684333,
         -6.582733697526543e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008408833685290234,
-      "lower_simultaneous_annual_log": -0.21190260886931392
+      "lower_simultaneous_log_daily": -0.0008447928360879617,
+      "lower_simultaneous_annual_log": -0.21288779469416635
     },
     {
       "id": "408f3c4e1aa1af308419600d",
@@ -5340,8 +10158,8 @@
         -0.0006809044758029358,
         -0.00011869786096617392
       ],
-      "lower_simultaneous_log_daily": -0.0008471860827309068,
-      "lower_simultaneous_annual_log": -0.2134908928481885
+      "lower_simultaneous_log_daily": -0.000851095550289845,
+      "lower_simultaneous_annual_log": -0.21447607867304094
     },
     {
       "id": "fcdbe4cd0bc2cd9b78f16f0a",
@@ -5385,8 +10203,8 @@
         -0.0008166004637557226,
         -4.055054949660674e-06
       ],
-      "lower_simultaneous_log_daily": -0.0008582878623127732,
-      "lower_simultaneous_annual_log": -0.21628854130281883
+      "lower_simultaneous_log_daily": -0.0008621973298717114,
+      "lower_simultaneous_annual_log": -0.2172737271276713
     },
     {
       "id": "3d5521482aff6f2df9407888",
@@ -5430,8 +10248,8 @@
         -0.000754252092101459,
         -0.00012566192851584012
       ],
-      "lower_simultaneous_log_daily": -0.0008889394066620654,
-      "lower_simultaneous_annual_log": -0.2240127304788405
+      "lower_simultaneous_log_daily": -0.0008928488742210038,
+      "lower_simultaneous_annual_log": -0.22499791630369295
     },
     {
       "id": "f68e3b3d91b4ac2246ce0283",
@@ -5475,8 +10293,8 @@
         -0.000778065031937402,
         -0.00016083867809425686
       ],
-      "lower_simultaneous_log_daily": -0.0009258257201942363,
-      "lower_simultaneous_annual_log": -0.23330808148894755
+      "lower_simultaneous_log_daily": -0.0009297351877531747,
+      "lower_simultaneous_annual_log": -0.2342932673138
     },
     {
       "id": "6de0a04ff778dac8cd3ad038",
@@ -5520,8 +10338,8 @@
         -0.0008395413413345283,
         -7.838798222738494e-05
       ],
-      "lower_simultaneous_log_daily": -0.0009132259644295797,
-      "lower_simultaneous_annual_log": -0.2301329430362541
+      "lower_simultaneous_log_daily": -0.000917135431988518,
+      "lower_simultaneous_annual_log": -0.23111812886110653
     },
     {
       "id": "d2590286a8318caf3f609e14",
@@ -5565,8 +10383,8 @@
         -0.0009187644970006486,
         -0.00022279273859700954
       ],
-      "lower_simultaneous_log_daily": -0.0010160539185010715,
-      "lower_simultaneous_annual_log": -0.25604558746227
+      "lower_simultaneous_log_daily": -0.00101996338606001,
+      "lower_simultaneous_annual_log": -0.2570307732871225
     },
     {
       "id": "283cd521f1a7b5548f97cffc",
@@ -5610,8 +10428,8 @@
         -0.0009461443467479416,
         -9.42336963750296e-05
       ],
-      "lower_simultaneous_log_daily": -0.0009693176560635331,
-      "lower_simultaneous_annual_log": -0.24426804932801033
+      "lower_simultaneous_log_daily": -0.0009732271236224714,
+      "lower_simultaneous_annual_log": -0.2452532351528628
     },
     {
       "id": "384c475290934bf1b91eecd7",
@@ -5655,8 +10473,8 @@
         -0.0007646442735043489,
         -0.00014095757506037528
       ],
-      "lower_simultaneous_log_daily": -0.0008996438595081473,
-      "lower_simultaneous_annual_log": -0.2267102525960531
+      "lower_simultaneous_log_daily": -0.0009035533270670855,
+      "lower_simultaneous_annual_log": -0.22769543842090556
     },
     {
       "id": "a7fe06049b5c5d2ab1a59c80",
@@ -5700,8 +10518,8 @@
         -0.0008836046842602758,
         -0.00025498856963931396
       ],
-      "lower_simultaneous_log_daily": -0.0010162194716974726,
-      "lower_simultaneous_annual_log": -0.2560873068677631
+      "lower_simultaneous_log_daily": -0.0010201289392564108,
+      "lower_simultaneous_annual_log": -0.25707249269261556
     },
     {
       "id": "3095ccbfd6ccee46af735e2c",
@@ -5745,8 +10563,8 @@
         -0.0008850491019493419,
         -0.0002888644647280298
       ],
-      "lower_simultaneous_log_daily": -0.001034761641575902,
-      "lower_simultaneous_annual_log": -0.2607599336771273
+      "lower_simultaneous_log_daily": -0.0010386711091348402,
+      "lower_simultaneous_annual_log": -0.2617451195019797
     },
     {
       "id": "6bca64b466f0d2f86fa1ef7f",
@@ -5790,8 +10608,8 @@
         -7.67444422243308e-05,
         2.429331140739223e-05
       ],
-      "lower_simultaneous_log_daily": -0.0004592287135951035,
-      "lower_simultaneous_annual_log": -0.11572563582596608
+      "lower_simultaneous_log_daily": -0.0004631381811540418,
+      "lower_simultaneous_annual_log": -0.11671082165081853
     },
     {
       "id": "4a2478d849dec0bd4f995a54",
@@ -5835,8 +10653,53 @@
         -0.00016490866850816578,
         2.4413831453861847e-05
       ],
-      "lower_simultaneous_log_daily": -0.0005076725944612662,
-      "lower_simultaneous_annual_log": -0.12793349380423907
+      "lower_simultaneous_log_daily": -0.0005115820620202044,
+      "lower_simultaneous_annual_log": -0.1289186796290915
+    },
+    {
+      "id": "c99f4ba3a9ea7ee3e9ae2019",
+      "config": "G108-02-LF",
+      "family": "B",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2014,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 4,
+      "worst_excess_pp": -19.346234583746668,
+      "end_delta_usd": -23157.310718219203,
+      "drawdown": 0.5277812945194669,
+      "turnover": 13508529.852999996,
+      "costs_usd": 29894.544596849297,
+      "robust_worst_pp": -65.88287960484736,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00014152380332097211,
+      "marginal_interval_daily": [
+        -0.0003480375921100851,
+        6.485211276321799e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0005859281628392113,
+      "lower_simultaneous_annual_log": -0.14765389703548124
     },
     {
       "id": "c6dae16129e92f4ad682b7a9",
@@ -5880,8 +10743,188 @@
         -0.00037391617829196557,
         -2.812242887681737e-05
       ],
-      "lower_simultaneous_log_daily": -0.000648344798903255,
-      "lower_simultaneous_annual_log": -0.16338288932362025
+      "lower_simultaneous_log_daily": -0.0006522542664621932,
+      "lower_simultaneous_annual_log": -0.1643680751484727
+    },
+    {
+      "id": "edc5c768de3fa8ac0f9bc49d",
+      "config": "G109-CONF-04-3-2-LF",
+      "family": "F",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2018
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 4,
+      "worst_excess_pp": -20.58116783727426,
+      "end_delta_usd": -28570.262776780786,
+      "drawdown": 0.3605728423943194,
+      "turnover": 3601955.632,
+      "costs_usd": 20722.65765541093,
+      "robust_worst_pp": -67.24179259246922,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0002350149413229418,
+      "marginal_interval_daily": [
+        -0.0004824043850658974,
+        9.369154608976573e-06
+      ],
+      "lower_simultaneous_log_daily": -0.000679419300841181,
+      "lower_simultaneous_annual_log": -0.1712136638119776
+    },
+    {
+      "id": "9de4f701b8cba2bb812fca4b",
+      "config": "G109-CONF-04-2-1-LF",
+      "family": "F",
+      "release": "42860446e3bb2d171efe",
+      "years_won": [
+        2013,
+        2015,
+        2018,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2014,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 4,
+      "worst_excess_pp": -23.938308612099114,
+      "end_delta_usd": -47932.868652808145,
+      "drawdown": 0.46377408535405384,
+      "turnover": 5408137.539,
+      "costs_usd": 18289.44753143837,
+      "robust_worst_pp": -71.3274733618398,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00021843287192402166,
+      "marginal_interval_daily": [
+        -0.0004669503406552975,
+        4.635020952276515e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006628372314422609,
+      "lower_simultaneous_annual_log": -0.16703498232344974
+    },
+    {
+      "id": "d4be1bc4e1f95a4db5b79fb6",
+      "config": "G109-07-LF",
+      "family": "F",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2013,
+        2014,
+        2018
+      ],
+      "years_lost": [
+        2012,
+        2015,
+        2016,
+        2017,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 4,
+      "worst_excess_pp": -24.691173254790797,
+      "end_delta_usd": -64925.14804376692,
+      "drawdown": 0.6606674846947151,
+      "turnover": 100899460.64799996,
+      "costs_usd": 38470.61992239737,
+      "robust_worst_pp": -75.81500949163448,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0003424711221914303,
+      "marginal_interval_daily": [
+        -0.0005607191677551109,
+        -0.00010524685715907366
+      ],
+      "lower_simultaneous_log_daily": -0.0007868754817096696,
+      "lower_simultaneous_annual_log": -0.19829262139083673
+    },
+    {
+      "id": "fbd8cc25f8a2e26d774cbd5d",
+      "config": "G109-04-LF",
+      "family": "F",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2013,
+        2014,
+        2015,
+        2022
+      ],
+      "years_lost": [
+        2011,
+        2012,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 4,
+      "worst_excess_pp": -28.888652770872604,
+      "end_delta_usd": -48315.53434253423,
+      "drawdown": 0.506681310444611,
+      "turnover": 7388182.047000004,
+      "costs_usd": 22431.376221164403,
+      "robust_worst_pp": -76.78305829397193,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.0002329974480719724,
+      "marginal_interval_daily": [
+        -0.00048514669218538696,
+        2.8140535230352726e-05
+      ],
+      "lower_simultaneous_log_daily": -0.0006774018075902116,
+      "lower_simultaneous_annual_log": -0.17070525551273333
     },
     {
       "id": "c29421b1eac3305a6a1afe8b",
@@ -5925,8 +10968,8 @@
         -0.0004052851573342009,
         7.253657173941678e-05
       ],
-      "lower_simultaneous_log_daily": -0.0006088178264107752,
-      "lower_simultaneous_annual_log": -0.15342209225551534
+      "lower_simultaneous_log_daily": -0.0006127272939697136,
+      "lower_simultaneous_annual_log": -0.1544072780803678
     },
     {
       "id": "fa50b6045b49f76573b1e9b3",
@@ -5970,8 +11013,8 @@
         -0.0006585396638850811,
         -5.9435176973667115e-05
       ],
-      "lower_simultaneous_log_daily": -0.0008054112402844562,
-      "lower_simultaneous_annual_log": -0.20296363255168295
+      "lower_simultaneous_log_daily": -0.0008093207078433946,
+      "lower_simultaneous_annual_log": -0.20394881837653542
     },
     {
       "id": "33ffc17f4f8d476ba9f51f06",
@@ -6015,8 +11058,8 @@
         -0.0007710453293313624,
         -0.00014875373840748653
       ],
-      "lower_simultaneous_log_daily": -0.0008995432978669191,
-      "lower_simultaneous_annual_log": -0.2266849110624636
+      "lower_simultaneous_log_daily": -0.0009034527654258575,
+      "lower_simultaneous_annual_log": -0.22767009688731607
     },
     {
       "id": "04c14eb1666f408a724adb31",
@@ -6060,8 +11103,8 @@
         -0.0007636951424642347,
         -0.00015114320490032778
       ],
-      "lower_simultaneous_log_daily": -0.0009092452423420242,
-      "lower_simultaneous_annual_log": -0.2291298010701901
+      "lower_simultaneous_log_daily": -0.0009131547099009625,
+      "lower_simultaneous_annual_log": -0.23011498689504253
     },
     {
       "id": "86fa55db44771b9cac587dc3",
@@ -6105,8 +11148,8 @@
         -0.0009019118547747017,
         -0.00024132927966971835
       ],
-      "lower_simultaneous_log_daily": -0.0010220266757001465,
-      "lower_simultaneous_annual_log": -0.25755072227643694
+      "lower_simultaneous_log_daily": -0.0010259361432590848,
+      "lower_simultaneous_annual_log": -0.25853590810128935
     },
     {
       "id": "37a4186f03f29072cfb97c74",
@@ -6150,8 +11193,8 @@
         -0.0008414201922919376,
         -0.00023483490714619812
       ],
-      "lower_simultaneous_log_daily": -0.000988139181635401,
-      "lower_simultaneous_annual_log": -0.24901107377212106
+      "lower_simultaneous_log_daily": -0.0009920486491943395,
+      "lower_simultaneous_annual_log": -0.24999625959697355
     },
     {
       "id": "f52420d851c20c6347465752",
@@ -6195,8 +11238,8 @@
         -0.0010632760328045437,
         -0.00033128223492562937
       ],
-      "lower_simultaneous_log_daily": -0.0011513585081543102,
-      "lower_simultaneous_annual_log": -0.29014234405488615
+      "lower_simultaneous_log_daily": -0.0011552679757132484,
+      "lower_simultaneous_annual_log": -0.2911275298797386
     },
     {
       "id": "93fafac5f847722a27fde1cd",
@@ -6240,8 +11283,53 @@
         -0.0010236158743956373,
         -0.00039233438677591196
       ],
-      "lower_simultaneous_log_daily": -0.0011515932621600073,
-      "lower_simultaneous_annual_log": -0.2902015020643218
+      "lower_simultaneous_log_daily": -0.0011555027297189455,
+      "lower_simultaneous_annual_log": -0.2911866878891743
+    },
+    {
+      "id": "9ae4e169d600f6210b942df4",
+      "config": "G109-05-LF",
+      "family": "F",
+      "release": "def0b166d7692e733601",
+      "years_won": [
+        2011,
+        2014
+      ],
+      "years_lost": [
+        2012,
+        2013,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "years_missing": [],
+      "n_wins": 2,
+      "worst_excess_pp": -18.002980055193916,
+      "end_delta_usd": -76650.80601869893,
+      "drawdown": 0.6730073721505465,
+      "turnover": 97394438.0675001,
+      "costs_usd": 40840.02139732887,
+      "robust_worst_pp": -71.63693774046014,
+      "base_pass": false,
+      "scenarios_pass": false,
+      "starts": "2017-01-02",
+      "ends": "2025-12-31",
+      "weekday_sessions": 2348,
+      "mean_log_daily": -0.00028678632445113173,
+      "marginal_interval_daily": [
+        -0.0004820068013455114,
+        -7.5761357020326e-05
+      ],
+      "lower_simultaneous_log_daily": -0.000731190683969371,
+      "lower_simultaneous_annual_log": -0.18426005236028148
     },
     {
       "id": "d9a4ce59d61123594a4d8c5e",
@@ -6285,8 +11373,8 @@
         -0.0009142908217581791,
         -0.00022040388645203467
       ],
-      "lower_simultaneous_log_daily": -0.0010136504508909438,
-      "lower_simultaneous_annual_log": -0.25543991362451784
+      "lower_simultaneous_log_daily": -0.001017559918449882,
+      "lower_simultaneous_annual_log": -0.25642509944937025
     },
     {
       "id": "ea72594cc0bcfcf5c36b7e84",
@@ -6330,8 +11418,8 @@
         -0.0007616966810020918,
         -0.00014059353167815945
       ],
-      "lower_simultaneous_log_daily": -0.0009032343217399491,
-      "lower_simultaneous_annual_log": -0.22761504907846716
+      "lower_simultaneous_log_daily": -0.0009071437892988874,
+      "lower_simultaneous_annual_log": -0.22860023490331963
     },
     {
       "id": "ea44314a1471b4a7009c1973",
@@ -6374,8 +11462,8 @@
         -0.002137638285124606,
         -0.0015476601196620394
       ],
-      "lower_simultaneous_log_daily": -0.0022897985681361267,
-      "lower_simultaneous_annual_log": -0.5770292391703039
+      "lower_simultaneous_log_daily": -0.002293708035695065,
+      "lower_simultaneous_annual_log": -0.5780144249951564
     }
   ]
 }

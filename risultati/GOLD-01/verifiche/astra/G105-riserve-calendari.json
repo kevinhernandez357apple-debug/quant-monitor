@@ -1,0 +1,73 @@
+{
+  "G105-01-LF": {
+    "sha": "f07f69acf85626fa9f364c6af8165e4529c967ac4c8c0d4df283d2eb99c8b7b8",
+    "orders": 4236,
+    "requests_total": 4485,
+    "accepted_targets_half": 3573,
+    "params": {
+      "window": 63,
+      "duration": 20
+    }
+  },
+  "G105-02-LF": {
+    "sha": "a95b6c29fc58705b64df8a8db87e80794ce0d42e9e10635bb4b572c2265872b6",
+    "orders": 4236,
+    "requests_total": 4485,
+    "accepted_targets_half": 3334,
+    "params": {
+      "window": 63,
+      "duration": 40
+    }
+  },
+  "G105-03-LF": {
+    "sha": "f07f69acf85626fa9f364c6af8165e4529c967ac4c8c0d4df283d2eb99c8b7b8",
+    "orders": 4236,
+    "requests_total": 4485,
+    "accepted_targets_half": 3573,
+    "params": {
+      "window": 126,
+      "duration": 20
+    }
+  },
+  "G105-04-LF": {
+    "sha": "a95b6c29fc58705b64df8a8db87e80794ce0d42e9e10635bb4b572c2265872b6",
+    "orders": 4236,
+    "requests_total": 4485,
+    "accepted_targets_half": 3334,
+    "params": {
+      "window": 126,
+      "duration": 40
+    }
+  },
+  "G105-RES-01-LF": {
+    "sha": "0a0e7f350b9924611097bdc6e3367be276da69f04477ec58d89b6ddcf57c6083",
+    "orders": 4236,
+    "requests_total": 4485,
+    "accepted_targets_half": 3453,
+    "params": {
+      "window": 63,
+      "duration": 30
+    }
+  },
+  "G105-RES-02-LF": {
+    "sha": "d51ed814623110c43528884bcc8c4c507dacb69977d7604a88f19673ae34e493",
+    "orders": 4236,
+    "requests_total": 4485,
+    "accepted_targets_half": 3753,
+    "params": {
+      "window": 63,
+      "duration": 10
+    }
+  },
+  "G105-RES-03-LF": {
+    "sha": "f07f69acf85626fa9f364c6af8165e4529c967ac4c8c0d4df283d2eb99c8b7b8",
+    "orders": 4236,
+    "requests_total": 4485,
+    "accepted_targets_half": 3573,
+    "params": {
+      "window": 126,
+      "duration": 20,
+      "anchor_at_start": true
+    }
+  }
+}

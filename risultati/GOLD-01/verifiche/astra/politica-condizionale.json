@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-28T13:03:52.556435+00:00",
+  "parent_results_available_at_record": [
+    "G107-01-LF",
+    "G107-02-LF",
+    "G108-01-LF",
+    "G109-01-LF",
+    "G110-01-LF"
+  ],
+  "candidate_results_available": 0,
+  "program_sha256": "187a4cfb0dbad3f53583f3774c7378741d25c6f5f13f852b70785e671ea21599",
+  "program_file_utc": "2026-11-28T13:02:21.847360+00:00",
+  "tranches": [
+    13,
+    14,
+    15,
+    16
+  ],
+  "basis": "Per famiglia scegliere fra 01 e 03 per anni neutral-500, peggior eccesso, minor turnover e alias; confermare su 2/3 revisioni per entrare e 1/2 per uscire su ciascun calendario. Scelta esplorativa, nessuna osservazione del P&L delle conferme."
+}

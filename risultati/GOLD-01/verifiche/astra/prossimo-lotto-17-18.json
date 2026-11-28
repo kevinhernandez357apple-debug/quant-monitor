@@ -1,0 +1,776 @@
+{
+  "utc": "2026-11-28T13:11:48+00:00",
+  "gate": "Dopo il ciclo 13–16, sotto le 16 configurazioni disponibili",
+  "configs": [
+    {
+      "card": "G111",
+      "id": "G111-01-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G111",
+      "research_batch": 17,
+      "research_kind": "new_hypothesis",
+      "hypothesis": "Se l'eccesso G088 è concentrato in pochi anni, conoscere lo stato attuale potrebbe selezionare analoghi più informativi della media non condizionata.",
+      "title": "Rendimento di analoghi di mercato con embargo",
+      "difference": "G088 usa una media o una ridge. Qui le 48 etichette disgiunte hanno distanza fra stati misurata prima dei loro rendimenti e vengono selezionati k vicini mediante una metrica fissa.",
+      "entry": "Alle revisioni i=265,270,... misurare su 20 log-rendimenti quota positiva, somma con segno divisa per somma assoluta e quota assoluta del movimento maggiore. Denominatore nullo assegna zero ai due rapporti. Distanza euclidea senza adattamento. Scegliere i k vicini fra 48 origini di etichette tutte disgiunte a cinque sedute; ultima etichetta termina i-5. Sulle distanze pari privilegiare l'origine più antica. Target 100% se la media log dei k esiti supera la soglia.",
+      "exit": "Alla revisione successiva target zero se la media è pari o inferiore alla soglia.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle revisioni i=265,270,... misurare su 20 log-rendimenti quota positiva, somma con segno divisa per somma assoluta e quota assoluta del movimento maggiore. Denominatore nullo assegna zero ai due rapporti. Distanza euclidea senza adattamento. Scegliere i k vicini fra 48 origini di etichette tutte disgiunte a cinque sedute; ultima etichetta termina i-5. Sulle distanze pari privilegiare l'origine più antica. Target 100% se la media log dei k esiti supera la soglia. Alla revisione successiva target zero se la media è pari o inferiore alla soglia. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G088-01-LF"
+      ],
+      "paired_control": "G088-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "neighbors": 5,
+        "threshold": 0.0
+      },
+      "priority": 8136,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni migliorati e concentrazione dell'eccesso con la media G088; perturbare k nella sola griglia registrata."
+    },
+    {
+      "card": "G111",
+      "id": "G111-02-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G111",
+      "research_batch": 17,
+      "research_kind": "variant",
+      "hypothesis": "Se l'eccesso G088 è concentrato in pochi anni, conoscere lo stato attuale potrebbe selezionare analoghi più informativi della media non condizionata.",
+      "title": "Rendimento di analoghi di mercato con embargo",
+      "difference": "G088 usa una media o una ridge. Qui le 48 etichette disgiunte hanno distanza fra stati misurata prima dei loro rendimenti e vengono selezionati k vicini mediante una metrica fissa.",
+      "entry": "Alle revisioni i=265,270,... misurare su 20 log-rendimenti quota positiva, somma con segno divisa per somma assoluta e quota assoluta del movimento maggiore. Denominatore nullo assegna zero ai due rapporti. Distanza euclidea senza adattamento. Scegliere i k vicini fra 48 origini di etichette tutte disgiunte a cinque sedute; ultima etichetta termina i-5. Sulle distanze pari privilegiare l'origine più antica. Target 100% se la media log dei k esiti supera la soglia.",
+      "exit": "Alla revisione successiva target zero se la media è pari o inferiore alla soglia.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle revisioni i=265,270,... misurare su 20 log-rendimenti quota positiva, somma con segno divisa per somma assoluta e quota assoluta del movimento maggiore. Denominatore nullo assegna zero ai due rapporti. Distanza euclidea senza adattamento. Scegliere i k vicini fra 48 origini di etichette tutte disgiunte a cinque sedute; ultima etichetta termina i-5. Sulle distanze pari privilegiare l'origine più antica. Target 100% se la media log dei k esiti supera la soglia. Alla revisione successiva target zero se la media è pari o inferiore alla soglia. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G088-01-LF"
+      ],
+      "paired_control": "G088-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "neighbors": 5,
+        "threshold": 0.001
+      },
+      "priority": 8137,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni migliorati e concentrazione dell'eccesso con la media G088; perturbare k nella sola griglia registrata."
+    },
+    {
+      "card": "G111",
+      "id": "G111-03-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G111",
+      "research_batch": 18,
+      "research_kind": "variant",
+      "hypothesis": "Se l'eccesso G088 è concentrato in pochi anni, conoscere lo stato attuale potrebbe selezionare analoghi più informativi della media non condizionata.",
+      "title": "Rendimento di analoghi di mercato con embargo",
+      "difference": "G088 usa una media o una ridge. Qui le 48 etichette disgiunte hanno distanza fra stati misurata prima dei loro rendimenti e vengono selezionati k vicini mediante una metrica fissa.",
+      "entry": "Alle revisioni i=265,270,... misurare su 20 log-rendimenti quota positiva, somma con segno divisa per somma assoluta e quota assoluta del movimento maggiore. Denominatore nullo assegna zero ai due rapporti. Distanza euclidea senza adattamento. Scegliere i k vicini fra 48 origini di etichette tutte disgiunte a cinque sedute; ultima etichetta termina i-5. Sulle distanze pari privilegiare l'origine più antica. Target 100% se la media log dei k esiti supera la soglia.",
+      "exit": "Alla revisione successiva target zero se la media è pari o inferiore alla soglia.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle revisioni i=265,270,... misurare su 20 log-rendimenti quota positiva, somma con segno divisa per somma assoluta e quota assoluta del movimento maggiore. Denominatore nullo assegna zero ai due rapporti. Distanza euclidea senza adattamento. Scegliere i k vicini fra 48 origini di etichette tutte disgiunte a cinque sedute; ultima etichetta termina i-5. Sulle distanze pari privilegiare l'origine più antica. Target 100% se la media log dei k esiti supera la soglia. Alla revisione successiva target zero se la media è pari o inferiore alla soglia. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G088-01-LF"
+      ],
+      "paired_control": "G088-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "neighbors": 11,
+        "threshold": 0.0
+      },
+      "priority": 8144,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni migliorati e concentrazione dell'eccesso con la media G088; perturbare k nella sola griglia registrata."
+    },
+    {
+      "card": "G111",
+      "id": "G111-04-LF",
+      "family": "H",
+      "family_title": "Modelli predittivi",
+      "research_group": "G111",
+      "research_batch": 18,
+      "research_kind": "variant",
+      "hypothesis": "Se l'eccesso G088 è concentrato in pochi anni, conoscere lo stato attuale potrebbe selezionare analoghi più informativi della media non condizionata.",
+      "title": "Rendimento di analoghi di mercato con embargo",
+      "difference": "G088 usa una media o una ridge. Qui le 48 etichette disgiunte hanno distanza fra stati misurata prima dei loro rendimenti e vengono selezionati k vicini mediante una metrica fissa.",
+      "entry": "Alle revisioni i=265,270,... misurare su 20 log-rendimenti quota positiva, somma con segno divisa per somma assoluta e quota assoluta del movimento maggiore. Denominatore nullo assegna zero ai due rapporti. Distanza euclidea senza adattamento. Scegliere i k vicini fra 48 origini di etichette tutte disgiunte a cinque sedute; ultima etichetta termina i-5. Sulle distanze pari privilegiare l'origine più antica. Target 100% se la media log dei k esiti supera la soglia.",
+      "exit": "Alla revisione successiva target zero se la media è pari o inferiore alla soglia.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Alle revisioni i=265,270,... misurare su 20 log-rendimenti quota positiva, somma con segno divisa per somma assoluta e quota assoluta del movimento maggiore. Denominatore nullo assegna zero ai due rapporti. Distanza euclidea senza adattamento. Scegliere i k vicini fra 48 origini di etichette tutte disgiunte a cinque sedute; ultima etichetta termina i-5. Sulle distanze pari privilegiare l'origine più antica. Target 100% se la media log dei k esiti supera la soglia. Alla revisione successiva target zero se la media è pari o inferiore alla soglia. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G088-01-LF"
+      ],
+      "paired_control": "G088-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "neighbors": 11,
+        "threshold": 0.001
+      },
+      "priority": 8145,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare anni migliorati e concentrazione dell'eccesso con la media G088; perturbare k nella sola griglia registrata."
+    },
+    {
+      "card": "G112",
+      "id": "G112-01-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G112",
+      "research_batch": 17,
+      "research_kind": "new_hypothesis",
+      "hypothesis": "La domanda ricorrente in due porzioni del mese potrebbe distinguere esposizioni utili dagli ingressi intraday di G104, che hanno lasciato gran parte del premio dell'oro al PAC.",
+      "title": "Persistenza stagionale nella prima o seconda metà del mese",
+      "difference": "G043 considera il passaggio di mese e G109 il weekday; qui il segnale usa le sole ultime n occorrenze concluse della stessa metà di mese.",
+      "entry": "Dividere il mese UTC in giorni 1–15 e 16–fine. Rendimento di una metà = log(ultima chiusura D1 / ultima chiusura della metà immediatamente precedente); occorrono almeno sei D1 valide in ciascuna delle due metà. Alla frontiera calcolare la frazione strettamente positiva nelle ultime n occorrenze della medesima metà già conclusa. Comprare il 100% se la frazione supera la soglia.",
+      "exit": "Alla frontiera successiva passare flat se la frazione è pari o inferiore alla soglia, o se una delle n osservazioni è mancante. Nessun ordine prima delle n occorrenze di calendario.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Dividere il mese UTC in giorni 1–15 e 16–fine. Rendimento di una metà = log(ultima chiusura D1 / ultima chiusura della metà immediatamente precedente); occorrono almeno sei D1 valide in ciascuna delle due metà. Alla frontiera calcolare la frazione strettamente positiva nelle ultime n occorrenze della medesima metà già conclusa. Comprare il 100% se la frazione supera la soglia. Alla frontiera successiva passare flat se la frazione è pari o inferiore alla soglia, o se una delle n osservazioni è mancante. Nessun ordine prima delle n occorrenze di calendario. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G043-01-LF"
+      ],
+      "paired_control": "G043-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "months": 12,
+        "fraction": 0.5
+      },
+      "priority": 8138,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Verificare per ogni metà quante osservazioni di training erano valide e se il vantaggio si conserva nelle due finestre."
+    },
+    {
+      "card": "G112",
+      "id": "G112-02-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G112",
+      "research_batch": 17,
+      "research_kind": "variant",
+      "hypothesis": "La domanda ricorrente in due porzioni del mese potrebbe distinguere esposizioni utili dagli ingressi intraday di G104, che hanno lasciato gran parte del premio dell'oro al PAC.",
+      "title": "Persistenza stagionale nella prima o seconda metà del mese",
+      "difference": "G043 considera il passaggio di mese e G109 il weekday; qui il segnale usa le sole ultime n occorrenze concluse della stessa metà di mese.",
+      "entry": "Dividere il mese UTC in giorni 1–15 e 16–fine. Rendimento di una metà = log(ultima chiusura D1 / ultima chiusura della metà immediatamente precedente); occorrono almeno sei D1 valide in ciascuna delle due metà. Alla frontiera calcolare la frazione strettamente positiva nelle ultime n occorrenze della medesima metà già conclusa. Comprare il 100% se la frazione supera la soglia.",
+      "exit": "Alla frontiera successiva passare flat se la frazione è pari o inferiore alla soglia, o se una delle n osservazioni è mancante. Nessun ordine prima delle n occorrenze di calendario.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Dividere il mese UTC in giorni 1–15 e 16–fine. Rendimento di una metà = log(ultima chiusura D1 / ultima chiusura della metà immediatamente precedente); occorrono almeno sei D1 valide in ciascuna delle due metà. Alla frontiera calcolare la frazione strettamente positiva nelle ultime n occorrenze della medesima metà già conclusa. Comprare il 100% se la frazione supera la soglia. Alla frontiera successiva passare flat se la frazione è pari o inferiore alla soglia, o se una delle n osservazioni è mancante. Nessun ordine prima delle n occorrenze di calendario. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G043-01-LF"
+      ],
+      "paired_control": "G043-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "months": 12,
+        "fraction": 0.6
+      },
+      "priority": 8139,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Verificare per ogni metà quante osservazioni di training erano valide e se il vantaggio si conserva nelle due finestre."
+    },
+    {
+      "card": "G112",
+      "id": "G112-03-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G112",
+      "research_batch": 18,
+      "research_kind": "variant",
+      "hypothesis": "La domanda ricorrente in due porzioni del mese potrebbe distinguere esposizioni utili dagli ingressi intraday di G104, che hanno lasciato gran parte del premio dell'oro al PAC.",
+      "title": "Persistenza stagionale nella prima o seconda metà del mese",
+      "difference": "G043 considera il passaggio di mese e G109 il weekday; qui il segnale usa le sole ultime n occorrenze concluse della stessa metà di mese.",
+      "entry": "Dividere il mese UTC in giorni 1–15 e 16–fine. Rendimento di una metà = log(ultima chiusura D1 / ultima chiusura della metà immediatamente precedente); occorrono almeno sei D1 valide in ciascuna delle due metà. Alla frontiera calcolare la frazione strettamente positiva nelle ultime n occorrenze della medesima metà già conclusa. Comprare il 100% se la frazione supera la soglia.",
+      "exit": "Alla frontiera successiva passare flat se la frazione è pari o inferiore alla soglia, o se una delle n osservazioni è mancante. Nessun ordine prima delle n occorrenze di calendario.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Dividere il mese UTC in giorni 1–15 e 16–fine. Rendimento di una metà = log(ultima chiusura D1 / ultima chiusura della metà immediatamente precedente); occorrono almeno sei D1 valide in ciascuna delle due metà. Alla frontiera calcolare la frazione strettamente positiva nelle ultime n occorrenze della medesima metà già conclusa. Comprare il 100% se la frazione supera la soglia. Alla frontiera successiva passare flat se la frazione è pari o inferiore alla soglia, o se una delle n osservazioni è mancante. Nessun ordine prima delle n occorrenze di calendario. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G043-01-LF"
+      ],
+      "paired_control": "G043-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "months": 24,
+        "fraction": 0.5
+      },
+      "priority": 8146,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Verificare per ogni metà quante osservazioni di training erano valide e se il vantaggio si conserva nelle due finestre."
+    },
+    {
+      "card": "G112",
+      "id": "G112-04-LF",
+      "family": "F",
+      "family_title": "Calendario",
+      "research_group": "G112",
+      "research_batch": 18,
+      "research_kind": "variant",
+      "hypothesis": "La domanda ricorrente in due porzioni del mese potrebbe distinguere esposizioni utili dagli ingressi intraday di G104, che hanno lasciato gran parte del premio dell'oro al PAC.",
+      "title": "Persistenza stagionale nella prima o seconda metà del mese",
+      "difference": "G043 considera il passaggio di mese e G109 il weekday; qui il segnale usa le sole ultime n occorrenze concluse della stessa metà di mese.",
+      "entry": "Dividere il mese UTC in giorni 1–15 e 16–fine. Rendimento di una metà = log(ultima chiusura D1 / ultima chiusura della metà immediatamente precedente); occorrono almeno sei D1 valide in ciascuna delle due metà. Alla frontiera calcolare la frazione strettamente positiva nelle ultime n occorrenze della medesima metà già conclusa. Comprare il 100% se la frazione supera la soglia.",
+      "exit": "Alla frontiera successiva passare flat se la frazione è pari o inferiore alla soglia, o se una delle n osservazioni è mancante. Nessun ordine prima delle n occorrenze di calendario.",
+      "calendar": "00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "rule": "Dividere il mese UTC in giorni 1–15 e 16–fine. Rendimento di una metà = log(ultima chiusura D1 / ultima chiusura della metà immediatamente precedente); occorrono almeno sei D1 valide in ciascuna delle due metà. Alla frontiera calcolare la frazione strettamente positiva nelle ultime n occorrenze della medesima metà già conclusa. Comprare il 100% se la frazione supera la soglia. Alla frontiera successiva passare flat se la frazione è pari o inferiore alla soglia, o se una delle n osservazioni è mancante. Nessun ordine prima delle n occorrenze di calendario. 00:00 UTC del giorno 1 e 16, primo bordo H1 feriale disponibile strettamente prima della prossima frontiera. Prima esecuzione osservata successiva alla decisione. Scadenza alla prossima frontiera sia per long che per flat. Si ripetono anche i target invariati.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G043-01-LF"
+      ],
+      "paired_control": "G043-01-LF",
+      "timeframe": "D1",
+      "direction": "LF",
+      "params": {
+        "months": 24,
+        "fraction": 0.6
+      },
+      "priority": 8147,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Verificare per ogni metà quante osservazioni di training erano valide e se il vantaggio si conserva nelle due finestre."
+    },
+    {
+      "card": "G113",
+      "id": "G113-01-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G113",
+      "research_batch": 17,
+      "research_kind": "new_hypothesis",
+      "hypothesis": "G102 ha superato il saldo del PAC in diversi casi, ma ha perso molti anni. L'attività di quotazione nelle ore rialziste potrebbe distinguere una rottura partecipata.",
+      "title": "Conferma del canale dalla direzione delle H1 pesata per tick",
+      "difference": "Stesso canale 90° percentile e uscita della relativa G102. G097 conta le chiusure oltre un livello. Qui contano le variazioni del midpoint fra apertura e chiusura H1 ponderate per numero di quotazioni, un proxy di attività e non volume scambiato.",
+      "entry": "Target 100% se close > quantile lineare 90% delle precedenti n chiusure e la quota dei tick assegnata a ore crescenti supera la soglia. Conteggiare 1, 1/2 o 0 del numero di tick di ogni H1 secondo corpo del midpoint positivo, pari o negativo. Richiedere almeno 12 H1 con primo e ultimo tick distanti al massimo 120 secondi dai bordi e somma tick positiva.",
+      "exit": "Mantenere la posizione finché la chiusura non scende strettamente sotto la mediana delle n chiusure precedenti. L'assenza della conferma attività impedisce solo un nuovo ingresso. Ripetere il target ogni D1 dopo warm-up.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Target 100% se close > quantile lineare 90% delle precedenti n chiusure e la quota dei tick assegnata a ore crescenti supera la soglia. Conteggiare 1, 1/2 o 0 del numero di tick di ogni H1 secondo corpo del midpoint positivo, pari o negativo. Richiedere almeno 12 H1 con primo e ultimo tick distanti al massimo 120 secondi dai bordi e somma tick positiva. Mantenere la posizione finché la chiusura non scende strettamente sotto la mediana delle n chiusure precedenti. L'assenza della conferma attività impedisce solo un nuovo ingresso. Ripetere il target ogni D1 dopo warm-up. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G102-01-LF"
+      ],
+      "paired_control": "G102-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "window": 60,
+        "tick_fraction": 0.55
+      },
+      "priority": 8140,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare numero di ingressi eliminati, spread di esecuzione e anni persi della G102 appaiata."
+    },
+    {
+      "card": "G113",
+      "id": "G113-02-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G113",
+      "research_batch": 17,
+      "research_kind": "variant",
+      "hypothesis": "G102 ha superato il saldo del PAC in diversi casi, ma ha perso molti anni. L'attività di quotazione nelle ore rialziste potrebbe distinguere una rottura partecipata.",
+      "title": "Conferma del canale dalla direzione delle H1 pesata per tick",
+      "difference": "Stesso canale 90° percentile e uscita della relativa G102. G097 conta le chiusure oltre un livello. Qui contano le variazioni del midpoint fra apertura e chiusura H1 ponderate per numero di quotazioni, un proxy di attività e non volume scambiato.",
+      "entry": "Target 100% se close > quantile lineare 90% delle precedenti n chiusure e la quota dei tick assegnata a ore crescenti supera la soglia. Conteggiare 1, 1/2 o 0 del numero di tick di ogni H1 secondo corpo del midpoint positivo, pari o negativo. Richiedere almeno 12 H1 con primo e ultimo tick distanti al massimo 120 secondi dai bordi e somma tick positiva.",
+      "exit": "Mantenere la posizione finché la chiusura non scende strettamente sotto la mediana delle n chiusure precedenti. L'assenza della conferma attività impedisce solo un nuovo ingresso. Ripetere il target ogni D1 dopo warm-up.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Target 100% se close > quantile lineare 90% delle precedenti n chiusure e la quota dei tick assegnata a ore crescenti supera la soglia. Conteggiare 1, 1/2 o 0 del numero di tick di ogni H1 secondo corpo del midpoint positivo, pari o negativo. Richiedere almeno 12 H1 con primo e ultimo tick distanti al massimo 120 secondi dai bordi e somma tick positiva. Mantenere la posizione finché la chiusura non scende strettamente sotto la mediana delle n chiusure precedenti. L'assenza della conferma attività impedisce solo un nuovo ingresso. Ripetere il target ogni D1 dopo warm-up. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G102-01-LF"
+      ],
+      "paired_control": "G102-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "window": 60,
+        "tick_fraction": 0.65
+      },
+      "priority": 8141,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare numero di ingressi eliminati, spread di esecuzione e anni persi della G102 appaiata."
+    },
+    {
+      "card": "G113",
+      "id": "G113-03-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G113",
+      "research_batch": 18,
+      "research_kind": "variant",
+      "hypothesis": "G102 ha superato il saldo del PAC in diversi casi, ma ha perso molti anni. L'attività di quotazione nelle ore rialziste potrebbe distinguere una rottura partecipata.",
+      "title": "Conferma del canale dalla direzione delle H1 pesata per tick",
+      "difference": "Stesso canale 90° percentile e uscita della relativa G102. G097 conta le chiusure oltre un livello. Qui contano le variazioni del midpoint fra apertura e chiusura H1 ponderate per numero di quotazioni, un proxy di attività e non volume scambiato.",
+      "entry": "Target 100% se close > quantile lineare 90% delle precedenti n chiusure e la quota dei tick assegnata a ore crescenti supera la soglia. Conteggiare 1, 1/2 o 0 del numero di tick di ogni H1 secondo corpo del midpoint positivo, pari o negativo. Richiedere almeno 12 H1 con primo e ultimo tick distanti al massimo 120 secondi dai bordi e somma tick positiva.",
+      "exit": "Mantenere la posizione finché la chiusura non scende strettamente sotto la mediana delle n chiusure precedenti. L'assenza della conferma attività impedisce solo un nuovo ingresso. Ripetere il target ogni D1 dopo warm-up.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Target 100% se close > quantile lineare 90% delle precedenti n chiusure e la quota dei tick assegnata a ore crescenti supera la soglia. Conteggiare 1, 1/2 o 0 del numero di tick di ogni H1 secondo corpo del midpoint positivo, pari o negativo. Richiedere almeno 12 H1 con primo e ultimo tick distanti al massimo 120 secondi dai bordi e somma tick positiva. Mantenere la posizione finché la chiusura non scende strettamente sotto la mediana delle n chiusure precedenti. L'assenza della conferma attività impedisce solo un nuovo ingresso. Ripetere il target ogni D1 dopo warm-up. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G102-03-LF"
+      ],
+      "paired_control": "G102-03-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "window": 120,
+        "tick_fraction": 0.55
+      },
+      "priority": 8148,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare numero di ingressi eliminati, spread di esecuzione e anni persi della G102 appaiata."
+    },
+    {
+      "card": "G113",
+      "id": "G113-04-LF",
+      "family": "B",
+      "family_title": "Breakout e continuazione",
+      "research_group": "G113",
+      "research_batch": 18,
+      "research_kind": "variant",
+      "hypothesis": "G102 ha superato il saldo del PAC in diversi casi, ma ha perso molti anni. L'attività di quotazione nelle ore rialziste potrebbe distinguere una rottura partecipata.",
+      "title": "Conferma del canale dalla direzione delle H1 pesata per tick",
+      "difference": "Stesso canale 90° percentile e uscita della relativa G102. G097 conta le chiusure oltre un livello. Qui contano le variazioni del midpoint fra apertura e chiusura H1 ponderate per numero di quotazioni, un proxy di attività e non volume scambiato.",
+      "entry": "Target 100% se close > quantile lineare 90% delle precedenti n chiusure e la quota dei tick assegnata a ore crescenti supera la soglia. Conteggiare 1, 1/2 o 0 del numero di tick di ogni H1 secondo corpo del midpoint positivo, pari o negativo. Richiedere almeno 12 H1 con primo e ultimo tick distanti al massimo 120 secondi dai bordi e somma tick positiva.",
+      "exit": "Mantenere la posizione finché la chiusura non scende strettamente sotto la mediana delle n chiusure precedenti. L'assenza della conferma attività impedisce solo un nuovo ingresso. Ripetere il target ogni D1 dopo warm-up.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Target 100% se close > quantile lineare 90% delle precedenti n chiusure e la quota dei tick assegnata a ore crescenti supera la soglia. Conteggiare 1, 1/2 o 0 del numero di tick di ogni H1 secondo corpo del midpoint positivo, pari o negativo. Richiedere almeno 12 H1 con primo e ultimo tick distanti al massimo 120 secondi dai bordi e somma tick positiva. Mantenere la posizione finché la chiusura non scende strettamente sotto la mediana delle n chiusure precedenti. L'assenza della conferma attività impedisce solo un nuovo ingresso. Ripetere il target ogni D1 dopo warm-up. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G102-03-LF"
+      ],
+      "paired_control": "G102-03-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "window": 120,
+        "tick_fraction": 0.65
+      },
+      "priority": 8149,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare numero di ingressi eliminati, spread di esecuzione e anni persi della G102 appaiata."
+    },
+    {
+      "card": "G114",
+      "id": "G114-01-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G114",
+      "research_batch": 17,
+      "research_kind": "new_hypothesis",
+      "hypothesis": "Le bande di allocazione G106 conservano drawdown elevati. Le variazioni irregolari nelle sedute negative potrebbero giustificare una temporanea riduzione prima di un drawdown prolungato.",
+      "title": "Riduzione con variazione discontinua durante sedute negative",
+      "difference": "G091 pesa le code storiche dei rendimenti; questa regola confronta varianza realizzata e variazione bipower nei corpi H1, con sessioni mancanti esplicite.",
+      "entry": "Per ogni D1 usare log(close/open) delle H1 con entrambi i bordi entro 120 s. Richiedere N>=12 H1 e M>=10 coppie adiacenti separate da un'ora. RV=sum(r²); BV=(π/2)(N/M)sum(|r(t)r(t-1)|) su coppie adiacenti valide. Su giorni con somma r<0 attribuire J=max(0,RV-BV), altrimenti zero. Sulle ultime n D1 tutte valide dividere somma J per somma RV (zero se RV nulla). Target 50% se la quota supera la soglia, 100% altrimenti.",
+      "exit": "Ricalcolare il target ogni D1 idonea. Ripristinare il 100% se quota <= soglia. Quando la finestra contiene una D1 non idonea, mantenere le once senza nuovo ribilanciamento. La misura è un indicatore di discontinuità sensibile al campionamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Per ogni D1 usare log(close/open) delle H1 con entrambi i bordi entro 120 s. Richiedere N>=12 H1 e M>=10 coppie adiacenti separate da un'ora. RV=sum(r²); BV=(π/2)(N/M)sum(|r(t)r(t-1)|) su coppie adiacenti valide. Su giorni con somma r<0 attribuire J=max(0,RV-BV), altrimenti zero. Sulle ultime n D1 tutte valide dividere somma J per somma RV (zero se RV nulla). Target 50% se la quota supera la soglia, 100% altrimenti. Ricalcolare il target ogni D1 idonea. Ripristinare il 100% se quota <= soglia. Quando la finestra contiene una D1 non idonea, mantenere le once senza nuovo ribilanciamento. La misura è un indicatore di discontinuità sensibile al campionamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G091-01-LF"
+      ],
+      "paired_control": "G091-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "window": 5,
+        "jump_fraction": 0.1
+      },
+      "priority": 8142,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare il rischio EOD con G091 e con la riduzione G105; misurare quante sedute attivano realmente il taglio."
+    },
+    {
+      "card": "G114",
+      "id": "G114-02-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G114",
+      "research_batch": 17,
+      "research_kind": "variant",
+      "hypothesis": "Le bande di allocazione G106 conservano drawdown elevati. Le variazioni irregolari nelle sedute negative potrebbero giustificare una temporanea riduzione prima di un drawdown prolungato.",
+      "title": "Riduzione con variazione discontinua durante sedute negative",
+      "difference": "G091 pesa le code storiche dei rendimenti; questa regola confronta varianza realizzata e variazione bipower nei corpi H1, con sessioni mancanti esplicite.",
+      "entry": "Per ogni D1 usare log(close/open) delle H1 con entrambi i bordi entro 120 s. Richiedere N>=12 H1 e M>=10 coppie adiacenti separate da un'ora. RV=sum(r²); BV=(π/2)(N/M)sum(|r(t)r(t-1)|) su coppie adiacenti valide. Su giorni con somma r<0 attribuire J=max(0,RV-BV), altrimenti zero. Sulle ultime n D1 tutte valide dividere somma J per somma RV (zero se RV nulla). Target 50% se la quota supera la soglia, 100% altrimenti.",
+      "exit": "Ricalcolare il target ogni D1 idonea. Ripristinare il 100% se quota <= soglia. Quando la finestra contiene una D1 non idonea, mantenere le once senza nuovo ribilanciamento. La misura è un indicatore di discontinuità sensibile al campionamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Per ogni D1 usare log(close/open) delle H1 con entrambi i bordi entro 120 s. Richiedere N>=12 H1 e M>=10 coppie adiacenti separate da un'ora. RV=sum(r²); BV=(π/2)(N/M)sum(|r(t)r(t-1)|) su coppie adiacenti valide. Su giorni con somma r<0 attribuire J=max(0,RV-BV), altrimenti zero. Sulle ultime n D1 tutte valide dividere somma J per somma RV (zero se RV nulla). Target 50% se la quota supera la soglia, 100% altrimenti. Ricalcolare il target ogni D1 idonea. Ripristinare il 100% se quota <= soglia. Quando la finestra contiene una D1 non idonea, mantenere le once senza nuovo ribilanciamento. La misura è un indicatore di discontinuità sensibile al campionamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G091-01-LF"
+      ],
+      "paired_control": "G091-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "window": 5,
+        "jump_fraction": 0.2
+      },
+      "priority": 8143,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare il rischio EOD con G091 e con la riduzione G105; misurare quante sedute attivano realmente il taglio."
+    },
+    {
+      "card": "G114",
+      "id": "G114-03-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G114",
+      "research_batch": 18,
+      "research_kind": "variant",
+      "hypothesis": "Le bande di allocazione G106 conservano drawdown elevati. Le variazioni irregolari nelle sedute negative potrebbero giustificare una temporanea riduzione prima di un drawdown prolungato.",
+      "title": "Riduzione con variazione discontinua durante sedute negative",
+      "difference": "G091 pesa le code storiche dei rendimenti; questa regola confronta varianza realizzata e variazione bipower nei corpi H1, con sessioni mancanti esplicite.",
+      "entry": "Per ogni D1 usare log(close/open) delle H1 con entrambi i bordi entro 120 s. Richiedere N>=12 H1 e M>=10 coppie adiacenti separate da un'ora. RV=sum(r²); BV=(π/2)(N/M)sum(|r(t)r(t-1)|) su coppie adiacenti valide. Su giorni con somma r<0 attribuire J=max(0,RV-BV), altrimenti zero. Sulle ultime n D1 tutte valide dividere somma J per somma RV (zero se RV nulla). Target 50% se la quota supera la soglia, 100% altrimenti.",
+      "exit": "Ricalcolare il target ogni D1 idonea. Ripristinare il 100% se quota <= soglia. Quando la finestra contiene una D1 non idonea, mantenere le once senza nuovo ribilanciamento. La misura è un indicatore di discontinuità sensibile al campionamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Per ogni D1 usare log(close/open) delle H1 con entrambi i bordi entro 120 s. Richiedere N>=12 H1 e M>=10 coppie adiacenti separate da un'ora. RV=sum(r²); BV=(π/2)(N/M)sum(|r(t)r(t-1)|) su coppie adiacenti valide. Su giorni con somma r<0 attribuire J=max(0,RV-BV), altrimenti zero. Sulle ultime n D1 tutte valide dividere somma J per somma RV (zero se RV nulla). Target 50% se la quota supera la soglia, 100% altrimenti. Ricalcolare il target ogni D1 idonea. Ripristinare il 100% se quota <= soglia. Quando la finestra contiene una D1 non idonea, mantenere le once senza nuovo ribilanciamento. La misura è un indicatore di discontinuità sensibile al campionamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G091-01-LF"
+      ],
+      "paired_control": "G091-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "window": 10,
+        "jump_fraction": 0.1
+      },
+      "priority": 8150,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare il rischio EOD con G091 e con la riduzione G105; misurare quante sedute attivano realmente il taglio."
+    },
+    {
+      "card": "G114",
+      "id": "G114-04-LF",
+      "family": "E",
+      "family_title": "Regimi",
+      "research_group": "G114",
+      "research_batch": 18,
+      "research_kind": "variant",
+      "hypothesis": "Le bande di allocazione G106 conservano drawdown elevati. Le variazioni irregolari nelle sedute negative potrebbero giustificare una temporanea riduzione prima di un drawdown prolungato.",
+      "title": "Riduzione con variazione discontinua durante sedute negative",
+      "difference": "G091 pesa le code storiche dei rendimenti; questa regola confronta varianza realizzata e variazione bipower nei corpi H1, con sessioni mancanti esplicite.",
+      "entry": "Per ogni D1 usare log(close/open) delle H1 con entrambi i bordi entro 120 s. Richiedere N>=12 H1 e M>=10 coppie adiacenti separate da un'ora. RV=sum(r²); BV=(π/2)(N/M)sum(|r(t)r(t-1)|) su coppie adiacenti valide. Su giorni con somma r<0 attribuire J=max(0,RV-BV), altrimenti zero. Sulle ultime n D1 tutte valide dividere somma J per somma RV (zero se RV nulla). Target 50% se la quota supera la soglia, 100% altrimenti.",
+      "exit": "Ricalcolare il target ogni D1 idonea. Ripristinare il 100% se quota <= soglia. Quando la finestra contiene una D1 non idonea, mantenere le once senza nuovo ribilanciamento. La misura è un indicatore di discontinuità sensibile al campionamento.",
+      "calendar": "D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "rule": "Per ogni D1 usare log(close/open) delle H1 con entrambi i bordi entro 120 s. Richiedere N>=12 H1 e M>=10 coppie adiacenti separate da un'ora. RV=sum(r²); BV=(π/2)(N/M)sum(|r(t)r(t-1)|) su coppie adiacenti valide. Su giorni con somma r<0 attribuire J=max(0,RV-BV), altrimenti zero. Sulle ultime n D1 tutte valide dividere somma J per somma RV (zero se RV nulla). Target 50% se la quota supera la soglia, 100% altrimenti. Ricalcolare il target ogni D1 idonea. Ripristinare il 100% se quota <= soglia. Quando la finestra contiene una D1 non idonea, mantenere le once senza nuovo ribilanciamento. La misura è un indicatore di discontinuità sensibile al campionamento. D1 UTC feriale con almeno 12 H1 osservate. Decisione alla mezzanotte successiva, esecuzione GOLD sulla prima apertura feriale ammissibile. Target positivi validi 72 ore dalla prima data feriale; flat in attesa della prima opportunità. Si ripetono anche i target uguali a ogni revisione.",
+      "sizing": "Conto unico USD, once intere, target sul NAV liquidabile e limite di ingresso 1×.",
+      "criterion": "TWR in ciascun anno completo 2011–2025, saldo con versamenti, DD giornaliero massimo 35%, copertura e rischio come da protocollo.",
+      "dependencies": [
+        "H1 bid/ask XAUUSD e timestamp e tick_count HistData congelati"
+      ],
+      "data": "Griglia H1 XAU/USD HistData congelata; midpoint per i segnali, bid/ask osservati per gli eseguiti.",
+      "controls": [
+        "G091-01-LF"
+      ],
+      "paired_control": "G091-01-LF",
+      "timeframe": "D1/H1",
+      "direction": "LF",
+      "params": {
+        "window": 10,
+        "jump_fraction": 0.2
+      },
+      "priority": 8151,
+      "extension": true,
+      "status": "pending",
+      "reason": "",
+      "next_step": "Confrontare il rischio EOD con G091 e con la riduzione G105; misurare quante sedute attivano realmente il taglio."
+    }
+  ],
+  "screen": {
+    "G111-01-LF": {
+      "requests": "3f78736c306dfeabe43d2d4d2071e966575e7af0330451df5a091176294ec538",
+      "calendar": "879ff4ab633a4415ec4b6d60a8a7ee7dda1f2fef82d2c3f71a45e9cf543e8a8b",
+      "assigned": 847,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G111-02-LF": {
+      "requests": "f49da98be5f34342d94eb92050d4eb93898fd743220d5eaaea98e8062890e0cf",
+      "calendar": "60e059b47d149850d1684856011915e83d6f809e28ca946c3b603fb9aca479ba",
+      "assigned": 847,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G111-03-LF": {
+      "requests": "848e546ebf6f864dfd851e6a668f75589d45d498617fb7dd4b6f4945f04341d7",
+      "calendar": "94e05a80f9ff93c818a1d8013d5be2e08c23180d276f6276f113f55a040a411e",
+      "assigned": 847,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G111-04-LF": {
+      "requests": "3ec8eac3075e38940cb5bc4a9f2b9c259f59714a3d2dd1dbcbe738b25c65e90e",
+      "calendar": "d5d6d0e0cb78eb4e3bfa9e9b84c27aa1e12ab8ff0238e4e7810db08ca95cf9d9",
+      "assigned": 848,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G112-01-LF": {
+      "requests": "f2c11190e69c724ed850d390f9ab1abad62d587d6ee7c1d26dea83a93ccec8b5",
+      "calendar": "ee7f23cf5d337f886cbbc356ad6ed09f795777efbfd5fdb8cd1b2addaefbb86f",
+      "assigned": 395,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G112-02-LF": {
+      "requests": "c936b0308bc18dd61cc16e2de91bdb201395dc8e44d441f8e65ed6a9bea6fb0b",
+      "calendar": "cdd5706cd885e4dcd385f8087b78026b969c18ab9e3e7b1bbefb754d9bfaee6d",
+      "assigned": 395,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G112-03-LF": {
+      "requests": "b3d82167dc611cf5cb2f24a05e8e6e84287f0398e2fad8f313815e5f22327536",
+      "calendar": "ec30a37f76f3b22fa6ffa05368d44b340c205e794e2d3f8d8878e05d3d20463f",
+      "assigned": 371,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G112-04-LF": {
+      "requests": "d85d5a8b50d66efb700183af9ecd735c32ebc9230621c649068deea240a7c1c2",
+      "calendar": "0b612ab438fc44f65211362562ff2b37f46c8a5857fb8e478a7b19a7773cbc1f",
+      "assigned": 371,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G113-01-LF": {
+      "requests": "5029a13c8e90c7520f0114b1683590a597480ea3c294afeeb0cad988a9cb4867",
+      "calendar": "7ba6df2342c503faa7e5b4b19efc8a4cc886fa4bc5e4434834e486ed129b454e",
+      "assigned": 4246,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G113-02-LF": {
+      "requests": "f470fe5aed31e875c1851934be407e80d8329648cd5c418b5f4594a40eca68ab",
+      "calendar": "1ba39bb5e930d57ebc2679f3a37351a58bb7c0f2a14251dce8738826dd281660",
+      "assigned": 4246,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G113-03-LF": {
+      "requests": "a3aa77e33915e619acea540f6013f477f98f8ec3894ab2b42534563ec7056966",
+      "calendar": "de2ca4e5108245848d4a79204dbc782db74878cedb37f825114e0c497131e7f0",
+      "assigned": 4244,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G113-04-LF": {
+      "requests": "0d6186e1b595f53134aacba34e0abb0431541e1d80aba6c76a8ccb2dbe58bb6d",
+      "calendar": "f09d8e90ec5669b693c864d3257d736ea3835363ac3cf5535dd63fa4899dfbc1",
+      "assigned": 4244,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G114-01-LF": {
+      "requests": "7303bec6228c45ee6e43e754fa07548a173944be32773aeac786b55c546f6eac",
+      "calendar": "79a894fe0fe60059944fe911ba8909cf8aa1c34337aaee60ee69832eb7413996",
+      "assigned": 4158,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G114-02-LF": {
+      "requests": "65949a24129be61f5e1c6538252c7630cd30ce01a35b3d65f8111ed421a32392",
+      "calendar": "238122f2e59cc33443b2b8f29bb6c43609c870e1dc3336dfd37393c1cc1776e7",
+      "assigned": 4158,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G114-03-LF": {
+      "requests": "ec765f06760c87f5245e76f30a23f4fe3a8bd1cda39df2fd8069b4e3dd8e18f7",
+      "calendar": "e207b8cfcc3644aec94adea1e9a97f0fd242bb5e78586d00097d3f9c29fb5f84",
+      "assigned": 4111,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    },
+    "G114-04-LF": {
+      "requests": "5e39727a97a3003a1d909ee2d34fbbbbfbf437ceb3e0d280a580d389fc7dc634",
+      "calendar": "d85c1e6e6851adced7b2b55bc32884348a31e8105ac4a53deebee6b891fbb58f",
+      "assigned": 4111,
+      "rejected": 0,
+      "matching_calendars": [],
+      "prefixes": [
+        1372636800,
+        1483228800
+      ]
+    }
+  }
+}

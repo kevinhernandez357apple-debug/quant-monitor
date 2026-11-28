@@ -1,0 +1,101 @@
+{
+  "id": "5a2328cc5b063372c75910d2",
+  "config": {
+    "calendar": "Revisione giornaliera o venerdì come da parametro, D1 UTC feriale con almeno 12 H1. Decisione a mezzanotte UTC; scadenza fine del prossimo feriale.",
+    "card": "G110",
+    "controls": [
+      "G074-01-LF"
+    ],
+    "criterion": "Protocollo GOLD-01, 15 annualità e sei scenari.",
+    "data": "H1 bid/ask HistData GOLD-01 congelato.",
+    "dependencies": [
+      "H1 XAUUSD"
+    ],
+    "difference": "Controllo appaiato G074-01-LF; isola Mediana su N sedute di log(high/open) meno log(open/low).",
+    "direction": "LF",
+    "entry": "Dopo la chiusura D1 UTC, target 1 se lo score supera la soglia.",
+    "exit": "Target zero alla revisione contraria.",
+    "extension": true,
+    "family": "E",
+    "family_title": "Regimi",
+    "hypothesis": "La prevalenza delle escursioni rialziste sul rischio intraday può sopravvivere alla chiusura.",
+    "id": "G110-05-LF",
+    "next_step": "Isolare effetto di finestra, soglia e calendario prima di una nuova famiglia.",
+    "paired_control": "G074-01-LF",
+    "params": {
+      "frequency": "daily",
+      "threshold": 0.0,
+      "window": 60
+    },
+    "priority": 4094,
+    "reason": "",
+    "research_batch": 11,
+    "research_group": "G110",
+    "research_kind": "followup_variant",
+    "rule": "Mediana su N sedute di log(high/open) meno log(open/low). Long se lo score supera la soglia, altrimenti flat.",
+    "sizing": "Long/flat, peso 0 o 100% del NAV, once intere; rischio e capitale GOLD-01.",
+    "status": "pending",
+    "timeframe": "D1",
+    "title": "Asimmetria delle escursioni intorno all’apertura"
+  },
+  "freeze": {
+    "grid": "stato-locale/gold/data/XAUUSD.npz",
+    "inputs": {
+      "stato-locale/gold/data/XAUUSD.npz": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+      "stato-locale/gold/data/manifest.json": "15f4d19934a27b188691eb5daab592c250e935806a5f1f9b0042ef1f6c77ad59",
+      "stato-locale/forex/fx-h1/EURUSD.csv.gz": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0",
+      "stato-locale/forex/fx-h1/GBPUSD.csv.gz": "f45c5cd9af07e792881e9b91ddec0631e93e1e2d7730b50bd1d8401ed656569f",
+      "stato-locale/forex/fx-h1/USDJPY.csv.gz": "cad62012d0f672a40419afe903ed9b12cef5e9ed840912cfc8e3c23fcb62c994",
+      "stato-locale/forex/data/vt.csv": "f248ffbb8200cf5c94b31eceec11fe5f01c1626fa3594b088a0ddca8122f5124",
+      "stato-locale/gold/data-m15/XAUUSD.npz": "5f6bba46749ec0796393e33b35e2dcbbeb1b677645d4a6a97e1627065bbc2b45",
+      "stato-locale/gold/data-m15/manifest.json": "ae9c8a0bd0a13cc63fcad2316403f40cf7a3a2572bfd99e3a038043016ef9ec6",
+      "stato-locale/gold/external/xagusd/XAGUSD.csv.gz": "904cf0bdd1c7cd1c8c9168e83868ad087859af77dc3916fb4818c21d4333dac4",
+      "stato-locale/gold/external/xagusd/manifest.json": "2cb2b74840078ff358cb182388fc98abc83beec638fec4a9f8b48c08ceb42bb0",
+      "stato-locale/gold/independent-silver-check.json": "d43e6c689f013d18b4479d4387163cb4d9dae7e19d0f0521455b6e29e36f7c0a"
+    },
+    "warmup_epoch": 1243814400,
+    "start": "2010-05-21",
+    "end": "2026-11-13",
+    "full_years": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "coverage_missing_years": [],
+    "prefix_cutoff_epoch": 1372636800,
+    "development_until": "2016-12-31",
+    "selection_from": "2017-01-01",
+    "independent_historical_test": null,
+    "forward": "Primo intero anno solare successivo a un congelamento prospettico",
+    "version": "def0b166d7692e733601",
+    "source_sha256": {
+      "engine.py": "8f3d7e29067e9962c890cbe40d7afb3d6bb0ec77669665c1df32f8fed8fc7886",
+      "signals.py": "c1099fbd2f244d2cb1c48b703a60c2e1291a4605a909b00cd115387cbbcb6785",
+      "catalog.py": "1227b38861f60c58df62a1a8776eb9e7c05bf0bf05bb9c920fd442249d335794",
+      "next_batch.py": "1ecd1716dcb517a17dc71069a068b21635890bd0d2dcc56ca2f7e302590b466f",
+      "variants.py": "0b17ba6f3ddb6d06e140d8c0a0a3e430cda4f635ea7aa12c753922bb6e449df8",
+      "wave_trend.py": "c7e2d0ea3aac006f0bdac9cba9d8b3e3840ae2d835420f9445e02e97872d198a",
+      "wave_alloc.py": "57dcc61d0d7de740aa63f5c59bf229d75aefd1612210fbe6d17e8a0a52a0faac",
+      "after_wave.py": "87674cb9d5554945664d65ff207f6ca5ef9e928f687c0175ad0171641b7068fc",
+      "wave_controls.py": "4c7dfd29e20eed2d9551f3f5ff3a24e075ed341777c47ea56b73b99eae8cc34c",
+      "astra_wave.py": "86166cd1a08e933d146b7e2aea8e84be1d6441416c165e35dd6c1f756e532912",
+      "astra_followup.py": "7f172d719dc3621e4b13e5a4de151811baef1003824ade18f5e5d2072dcdd9f0",
+      "run_job.py": "ed24cfd744f21f7f0148359b95aaa5b4c89bac600d8e5d9d75a914442300d25a",
+      "protocollo.json": "0a9bfd4cc9acaa255266cdd0c5c20f93cc01ebb8c0fcb7f15a2a54bf5d190512"
+    },
+    "numpy": "2.2.4",
+    "python": "3.13.5"
+  }
+}

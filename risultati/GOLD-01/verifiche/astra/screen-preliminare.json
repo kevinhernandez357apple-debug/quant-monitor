@@ -1,0 +1,974 @@
+{
+  "G099-01-LF": {
+    "requests": "3df81846dab43e79e400c793e2f9437dcc0f59cc7913898fbb6c455b554cf490",
+    "calendar": "f9134a0306f38bc4fa4a71dafd0dbb1821701c831b3eedf8b81d0df23aca6f8f",
+    "assigned": 847,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G099-02-LF": {
+    "requests": "3c26ae499f0a01f5832e24bdf9889f723dce7d5c860e0fdf45a7ac63702030bb",
+    "calendar": "6d9093ef9af54ec2dde8f1d224984d0c6fe75e6f8c3c30739992420474a08046",
+    "assigned": 846,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G100-01-LF": {
+    "requests": "11be484ba5494fd640e32526d492a1da73b209994547e65e44e8c7681f7d9bc0",
+    "calendar": "4af11db8d7b5c0456a5f3ebe587da4ebd677ab34eccbe6b4fdcb169ddd91d95b",
+    "assigned": 4237,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G101-01-LF": {
+    "requests": "2cc7b131b46afd1cabe8c6ca13fa6c6bc3d5374dada4e5ecdb16656f6ca7fe4d",
+    "calendar": "0996dd11ba4b4ef458b6f7630e96cee6826e784c0288a2ae5bac8774b8227a1b",
+    "assigned": 860,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G102-01-LF": {
+    "requests": "1b9d50477eee4a9b72bca06b11ab9ccd4e6e5fa3428a64ef48489c29492c92bb",
+    "calendar": "d4b5955a704131335c0371a4bcc9d3088139aa40becd61d6304c00879c0c69d5",
+    "assigned": 4246,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G103-01-LF": {
+    "requests": "c3a25a660201691a5a178936c1a4a1adc95c9b2edff46cc72d19b1d65933c19a",
+    "calendar": "782f756e29a4ee507856a1ddb4233923cef11e1a6a11ae49e18f8bab097efe2c",
+    "assigned": 4252,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G104-01-LF": {
+    "requests": "d2cc5944c85a4a0c81047954cd6c4d70adfd3b59707f1621df4d45005de55094",
+    "calendar": "bf36bf1797e3dc38b5721dc9f543b154f6a82f17ec82e0393b351f3bc7fef217",
+    "assigned": 234,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G105-01-LF": {
+    "requests": "d50f4df6ff59685c126df7d67d887ca11d9920448c3e60f733329e47dc9bcbd4",
+    "calendar": "1c9c85bef5988a04033cf0f9b9ecdd614094dbe624e6b84582ef0903cf55fa39",
+    "assigned": 4236,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G099-03-LF": {
+    "requests": "6ce532d686b39fa71609c03e8cbe693c43a73ddb4c56e3e17b76f57b19dfc837",
+    "calendar": "df6ea9003016c38edd7ba5bf134d1c71694b4c26b0c8f136f85cebddb4cb634b",
+    "assigned": 847,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G100-02-LF": {
+    "requests": "6786dd8fa1186a0c9a4df88fec23c56d96ed740f8b90c7bf94509df885c2fba7",
+    "calendar": "7f8356cd4e292572b14a4ffe9fcd10063d058eb7398ac0934e7997d9496ffa7c",
+    "assigned": 198,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G100-03-LF": {
+    "requests": "4b629f8236ad31f4cdbd63ff33b638f835ca2dff4ca6a2a80544ae6159c29f5e",
+    "calendar": "29b89574f03ab5b3009e8e22702a9337d34edf1deecb58c9470e51f6f61ac67f",
+    "assigned": 4237,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G101-02-LF": {
+    "requests": "53a4fc87a4b44c1558ddffc3d3044f7127f800ca5673a71085ebe1ec59efd299",
+    "calendar": "4dc95a83a28d9e90925c852013838b313a5c9426ca269cc6a3edf8d98b4b767f",
+    "assigned": 198,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G102-02-LF": {
+    "requests": "718a33f24f9f20968d2daecce2646da8a4506dabae0d890e224ccca7c3e56a70",
+    "calendar": "a8f70b27b475c36ac2741b032bb1da4ba6138d28b5e322860bb8c95cfdc97ef0",
+    "assigned": 4246,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G103-02-LF": {
+    "requests": "c1fd7b877aa2908184534ab17be7f565ea7594b880bed4e4c89c473e68d1890e",
+    "calendar": "29acab792ea8cc82827a53a249a7b214eb2cf550938870d292b88091355f2272",
+    "assigned": 4253,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G104-02-LF": {
+    "requests": "bbf527d070c39b408fdb8e81e8fc84508a0c73ae83eeef34ee8c77ac1ac3a31f",
+    "calendar": "8cfb13b90513ee37b7648d8349dc22e01ee568afb15a00672a4281c789e2d30e",
+    "assigned": 234,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G106-01-LF": {
+    "requests": "62a1e461f1d8b0f3e38c99b35d68eba51b343ae2779c4726e207b4338bb79be7",
+    "calendar": "dd194f83ad0c72da79082b1e30076e9a995973f312f5058dae708276469ed1d0",
+    "assigned": 4237,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G099-04-LF": {
+    "requests": "79fc23f66dabfc3d1f1f0d1fb3d0300b4a73a179686a025e3dc4dcb457fbf248",
+    "calendar": "21b42e4f1298ceb0aec8089874b75733641cd7683083fb817718eaf3fe32ad23",
+    "assigned": 847,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G099-05-LF": {
+    "requests": "05d4fd7b98aab9fb12a85187335cc91824d5d64696019306e0d6baee1bd9b78e",
+    "calendar": "1bb4f0a8e70cb735d08d626195c34719762834c643ff5b18b52823d3db639947",
+    "assigned": 848,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G100-04-LF": {
+    "requests": "0b63468a6a0662b2da4bf29cf9387fe0f0f4f743b5576762e8b63e8ecdaf5671",
+    "calendar": "64871d05883077c37ae3ebbd2e8ccebd2aa6c9a2b921818e5033e8f04abd6dd6",
+    "assigned": 198,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G101-03-LF": {
+    "requests": "11beea01a4193ddae81b496c46b747fce281370a84cef34ed253913e9ea19d41",
+    "calendar": "03f08a93742b19452a74e6c3d19c10ab2bdfe8359af3635639847fa83d2be2fb",
+    "assigned": 860,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G102-03-LF": {
+    "requests": "ca41d81c8acad83e3f2487c5ece4d64922eb38f79e6ac673b9e2e28a10adae15",
+    "calendar": "0a1a66f7d37a3fa887bd7a054020e273972ce9dfbd70f62e7b04b123cfcdeb8b",
+    "assigned": 4244,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G103-03-LF": {
+    "requests": "1ec018d68a608a1af34410e84cdea648e205b3cbc6ee7e9e611cb050fdfa5a64",
+    "calendar": "99245287364e86a447d823e5e8b55000ae22d0fe22e0fe411638477e33843d32",
+    "assigned": 4253,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G105-02-LF": {
+    "requests": "a3da0a487d327b348fac386ce85b71ce544737c041656758f4c9a25e41cc1637",
+    "calendar": "ba56329553a608f9f2756689de02aefaa989cbc6e2c7e78fec9a3490dc08c8df",
+    "assigned": 4236,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G106-02-LF": {
+    "requests": "62a1e461f1d8b0f3e38c99b35d68eba51b343ae2779c4726e207b4338bb79be7",
+    "calendar": "d2c42c019dc0082b05eb129318efe90b7ca89e4fa096dd5dbfae23f481f47c8a",
+    "assigned": 4237,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G099-06-LF": {
+    "requests": "96f767bfcfaa7dda0492eeff843947c650f34925a02ef147bbaf521fe65e307c",
+    "calendar": "c510711f23c3e6a94cb5ba35a8ff2281461196bedde50cfc846af31d7cecd685",
+    "assigned": 849,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G100-05-LF": {
+    "requests": "cff23ab93399d66680e01cea8968da65416d6d6403642e54f910cd3ae2831120",
+    "calendar": "90d70a50025d10f1cc159736aac37a7efbd1ba3ae1b2935f72a948ff0fba926f",
+    "assigned": 4237,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G100-06-LF": {
+    "requests": "6fa91670761d895c12bf09abddd5d8ff002e491b773367a2e77e11a1cf29bfca",
+    "calendar": "3889cd5238352d70d9dc76ca6966c60d62dc6ce3ad4ce376ae992541f03e52d0",
+    "assigned": 198,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G101-04-LF": {
+    "requests": "d2484a651d03bcf37f725e6bf7f24c1b42a3dce7c5c855de86a50077a51346f9",
+    "calendar": "a07282b61ea82c7bed34fb2c05eaa4877d6608729466858e24f97b0fcb9e5d9b",
+    "assigned": 198,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G102-04-LF": {
+    "requests": "3b5785c0d9ff2e9e91efbce325daac1f6f5928d637fa75d11222546508f752c5",
+    "calendar": "929794fd914e7ce146391fa17a3277d1a54bd1c75c829f61529aa429dea1e1ef",
+    "assigned": 4244,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G104-03-LF": {
+    "requests": "d2e3e3adfc4b96c9632690d9f6831e4d0dc1a893bfff19f4b23dc1297ba99bf1",
+    "calendar": "c32063367977885a6e8858dfb0bf969c9628e7cbc725bd306f23744277f755c3",
+    "assigned": 182,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G105-03-LF": {
+    "requests": "d50f4df6ff59685c126df7d67d887ca11d9920448c3e60f733329e47dc9bcbd4",
+    "calendar": "1c9c85bef5988a04033cf0f9b9ecdd614094dbe624e6b84582ef0903cf55fa39",
+    "assigned": 4236,
+    "rejected": 0,
+    "matching_calendars": [
+      "G105-01-LF"
+    ],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G106-03-LF": {
+    "requests": "1445a92e61c566dba6c7b49d3d87e15d008f6e0e58155a477551e2c6d4d5c6eb",
+    "calendar": "4f4124c8415e604ef43c500a419e3a6631904e29460a447db8c9ba6a8e1a6bd0",
+    "assigned": 4237,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G099-07-LF": {
+    "requests": "82a6b26054739196fa2ba5344c7dbd1ddb7bc69c4a3fddbf03310ef2b579f059",
+    "calendar": "9d7a7f5580ec65b43d7031fae9d91320a32ac7754d8f5c1918be0c2ae8f0fdf5",
+    "assigned": 849,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G099-08-LF": {
+    "requests": "1a065a05943ebb5374445b073985f40bbba77f60105da8122941c44286dfcb6b",
+    "calendar": "64d6265020f4e01af2b893fca109250b2a92c898b35751dfe01cfcfc9352e46e",
+    "assigned": 849,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G100-07-LF": {
+    "requests": "c79ec98530315189789fa9b5ba07220b12d699cff2398465fca94172c55da39f",
+    "calendar": "45eb1a237d03e46cad252637371e947148aed194cb2a618bfe6b507d79caf68d",
+    "assigned": 4237,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G100-08-LF": {
+    "requests": "228109cad3743316aff080ab1496a9a5817d6696aa0758e787e0856942079e6e",
+    "calendar": "d373bd22262746fd2ff0dd1324353157fbaa45cdb41184811f506a9ef5e30977",
+    "assigned": 198,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G103-04-LF": {
+    "requests": "45234b2c36f144c0473d57c562b42153b1b376b815927a19e948686ea6ad0526",
+    "calendar": "4436c10ba0846536fd243ba06be62a0cd1856129b38a3b19f40d4edfa9c54cd9",
+    "assigned": 4253,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G104-04-LF": {
+    "requests": "6b3fbd1fb8715dee8f0c4d31a0c6fe80c5ed168f77e5b73dd119ed8888354cc3",
+    "calendar": "fc1f118431004d713c5ab5bbc4e27301d444311b866f8fd2a95e4634657e915f",
+    "assigned": 182,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G105-04-LF": {
+    "requests": "a3da0a487d327b348fac386ce85b71ce544737c041656758f4c9a25e41cc1637",
+    "calendar": "ba56329553a608f9f2756689de02aefaa989cbc6e2c7e78fec9a3490dc08c8df",
+    "assigned": 4236,
+    "rejected": 0,
+    "matching_calendars": [
+      "G105-02-LF"
+    ],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G106-04-LF": {
+    "requests": "1445a92e61c566dba6c7b49d3d87e15d008f6e0e58155a477551e2c6d4d5c6eb",
+    "calendar": "ab3c745403325caf777547e6ef0a3192aea526de63504f367653b9f09bf5c185",
+    "assigned": 4237,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G107-01-LF": {
+    "requests": "2193257e2c9217c6cd6a880de7761a481cb0e7b06190c1a5c1aea25d7a49e4fc",
+    "calendar": "fdc524dca1b34192caa5718f425650bf0be3885b4ea125d7867d6ebbe2688460",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G107-02-LF": {
+    "requests": "73ed9836cb99664e972b7c0334b6cbf80be36e3fbc240bc7f709ad175ff10b71",
+    "calendar": "a8e846048711e81325759dc421458b8e19d91f402d8e9778027e1eb684edd745",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G107-03-LF": {
+    "requests": "57a3577b184f62a14f8acf0c9c560b97985f6b0c0e986636bbc47b907eddc9b6",
+    "calendar": "05d5d070afb8f0fd16c17c0167775a8a606e0b16ee7b4a49799bbffa0b218be8",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G107-04-LF": {
+    "requests": "7d16ebda14f31d28d7f9a2817b377e3a3ffb40feceeb11cb86cb77d69f1f9188",
+    "calendar": "3afe679c793f60c3939bfcd5c381b031e8d6d830c10dcb5ba5207174946d3f01",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G107-05-LF": {
+    "requests": "c9761b452f8927d12a8284ed4b5d3cf07aabf65fa2e1f7d21532b002079ad23e",
+    "calendar": "f874d910e3107c6721ffa1939302947c21da17da6c35acf06e0013736e1f16e9",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G107-06-LF": {
+    "requests": "a8172cfd544d4aade2b22f28ddff7a5d1d6ac65282ec7a936cee3d5f6363c8b1",
+    "calendar": "238bb21fd1d8ab37829af0f43f6a70657d1ef8511133c18b64c203bde24126d9",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G107-07-LF": {
+    "requests": "a2110363841839377b8fa44608aaee9f159fa46aa6bde07b93394a237995099e",
+    "calendar": "4790f511badaddd48b60f4947a259ab5d44d3272c3cf063b8f3a6f0d29d42d0e",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G107-08-LF": {
+    "requests": "59f8ebe1907a6d647ea9ccddf685363f478bee99764578cc24b955de13e6c366",
+    "calendar": "38583a5e1248449db5b21c3f88d43a7c306087ba62fb1d5c13fd378bda586728",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G108-01-LF": {
+    "requests": "e777c7eff7f52c50f5721249486d2674d98af299cac184fb77b17b2cab476ea4",
+    "calendar": "04731f17d527fde4b1ddfd111941532afe21db98f6fcc4df8f67a393cdcb94b6",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G108-02-LF": {
+    "requests": "5f4d738af2bc7d2d747100d7e123896515874a586c8b610f8c018e0f7652fe5c",
+    "calendar": "38773fe75fc6875f4ebdbe416da3388607798f16d68264f26788514bbfba545b",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G108-03-LF": {
+    "requests": "d4cf13ba86625d94e9eed329c21b38a61fe29390f98e94c836b2ac47027ec6e5",
+    "calendar": "f18f4fca381df2dae7a440b3f241e99982c30f6375a659ea654f2a6a6c9babbf",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G108-04-LF": {
+    "requests": "160c7b01bf1460457c4e4df026880761d08827dcb57b6785709aa8e1d39602d7",
+    "calendar": "d4770adce45038b3c82944c1ddf6f9e1f94e2a03d089de31c557473187c661df",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G108-05-LF": {
+    "requests": "ad862eebcd61718120ab0509bbd1ecd843542fe0e45b9afc57327240a22bb843",
+    "calendar": "4325e971e9a54d3b54c0f7f06358a447d820d4624a3f88340dfbcf540511046d",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G108-06-LF": {
+    "requests": "286052f79480f8910a06fb6a44743ccdf2eba0afbe5436070dc2e24eac366e92",
+    "calendar": "b47ed49172e6eebc703f02539bba79d3ee0152ee53d0e17553b0b7b362187f0e",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G108-07-LF": {
+    "requests": "e7d4adaa8135703176a5a82cd4a9c485dc7ad1cc4c5c1c33893fc4a99eddb118",
+    "calendar": "46c0d4f7d51f03bd1ecd0ee764f3295c3591527aa2fbb5d7daab990ec322200f",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G108-08-LF": {
+    "requests": "c86ae11ac6be657eac2c103ce0ba9049c0df89df6ff56c431a67ae43cc19b777",
+    "calendar": "ebbcd08194062058f9d2fbe356dd6fefd5bf209f742dbd376ce5224389679ea9",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G109-01-LF": {
+    "requests": "8674a0b49852448df033f4a1351f61bf2be7d90b055c5fd78c8628ac71ac0d84",
+    "calendar": "e63314b7199fcee3b2576a2b5548ba146a05e32b7f7c999bb5524f164a93859e",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G109-02-LF": {
+    "requests": "dd414655fcbe6540a17f71579b4fdc35be5d01336edc9be23a1d58614c6a1382",
+    "calendar": "a8d4a62fc9fe6b86dce9e3e481073c844d908a89b6beefccec8517bb951a5e92",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G109-03-LF": {
+    "requests": "a42aaf51c400ed4e2c655135aa1ebbb446b56f78c426a43183d848705b6fa0bd",
+    "calendar": "27e276e045e2190445cc8000710185896d36720a3b26754beef7e451843402ab",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G109-04-LF": {
+    "requests": "cc6da976335041512368cb14c1912197f842b02e3b85561e274c5da3fc929ab8",
+    "calendar": "9eb9ca3e2d31380bd152682015f236f401b0882663ae490d4c6eaf94a9010a48",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G109-05-LF": {
+    "requests": "d3960071394e1c6046ae1e307efd0b7c73f7c1ad01eacab9bd792c76308977b5",
+    "calendar": "50024c40539b5518ab722ba6de66ab1a97e9a13022e13d033e5f92688346dc81",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G109-06-LF": {
+    "requests": "471e5388efda76f18d1a5c6affb823c1e6d4c9117ea9f6903e9669d5afd7b9ad",
+    "calendar": "f0521a8f3fce0e10c7e8e10dede8bd470e000270f120c58543d0e49de4f797da",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G109-07-LF": {
+    "requests": "435df1fb07084247a081a5e7d4473e4365415030940604aaf804bec1c0b4b69e",
+    "calendar": "50ebb186d8775ea7cb9d15cf56d078bbaf3dccd62e09c7f8c0529b89299d1a6b",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G109-08-LF": {
+    "requests": "f61eda7686ec7a3744fd6bd36eca1ff88d12be9e5367864640ab1a4c165c70de",
+    "calendar": "8fbb523b43489171ba990a29a764cdef2c514a4756981838cb06dc8e1c184491",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G110-01-LF": {
+    "requests": "8a1c1838736278a3049c629bdeb910c2b398621a241642ed4b694d2481bbe320",
+    "calendar": "bd20e445da4aa574bb460c1d9f7824a3961c79cc065c9543a589eee13a721009",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G110-02-LF": {
+    "requests": "5d827ec56e5c72e3bd56b0d72acb48739733cc9eadad7db290128b4520556985",
+    "calendar": "4885061009dca59169a641137b31aae573266e7b3215d30afe910920a275fa62",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G110-03-LF": {
+    "requests": "cd5a170a0c328c92eb19e5fa0f52780cc0d3193f0f6f641759ecd3531d15215b",
+    "calendar": "baa750d851d94fbf76bfa8011884604f1280abf8b1c953f2acae9007df580d8c",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G110-04-LF": {
+    "requests": "7610f4a5e8e7269159eab7c7d9847aedede54441328a0858f4f448d2fecebcb1",
+    "calendar": "2de38d05f937d24894fd3a7f90336558fb9d484f2312d235b1a60870ea9d91c8",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G110-05-LF": {
+    "requests": "1dd8c5de7abca1f6c249ea92e013d7c597368f53ac53b404579f14a0b1d7c229",
+    "calendar": "a4813c3cbe67a8f322f1039d252564e8c702d200c47b326492f717ac23c864e3",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G110-06-LF": {
+    "requests": "91cc047b0c9f1191a2ec8e9b497bada257ccd25132a07fd730bd50087aeafc3d",
+    "calendar": "636c81e8008475af58ea8b6a9df6a8b7907d5a032d6282f2fcd31d81f5d62967",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G110-07-LF": {
+    "requests": "40dc14573d0c65a3284de536ae36c205ac2918f6a55f5eea48220be593f3d2f0",
+    "calendar": "34da5e553d20d18aaf05820e011729cbf786d96e15badf2f9c5afed1335314a9",
+    "assigned": 4234,
+    "rejected": 19,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G110-08-LF": {
+    "requests": "83b4099bdf5b52fbe622ce1bb440ee4467e016e4e106c0286139f99840c68683",
+    "calendar": "ce57d1c46f0bf0e85577e70b6c092fc96ef5e7622448dec9140bdd06e4eee183",
+    "assigned": 840,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G101-CTRL-MEAN-01-LF": {
+    "requests": "6610c8e0a7ce6279db7e559e294ad3ed73194786668af0757049cba10218a9a8",
+    "calendar": "57f6a2ca4f24cfaaeadbc382b695f9f9b8f55486825a4e2262f5a92b90a7c9dd",
+    "assigned": 860,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G103-CTRL-STD-01-LF": {
+    "requests": "5f80960efe462414901598eadde3027eec4bd3109bab66c3905f05e3195fda77",
+    "calendar": "c4fd5057825fa3c61cf41a397afb37f76b5cfa9b55fcf6639f974ce17c506f0c",
+    "assigned": 4251,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G101-CTRL-MEAN-02-LF": {
+    "requests": "aeda4af7b4d123231955c31ccbd9aa56b0ab5bc34cc88157a49ed59edf452fa9",
+    "calendar": "61a102788949f2b3f48f95a6302c93dd24f65c20f7dfaf636a875a0583409625",
+    "assigned": 198,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G103-CTRL-STD-02-LF": {
+    "requests": "2430f8afdcd2da755d2daba928ca98de8e1b82bb84a257c2e65783dcb21f00b2",
+    "calendar": "a5da1cc6a5629ecce5092d1bac8d1f9ef233df22673800f01000a0428f463af9",
+    "assigned": 4253,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G101-CTRL-MEAN-03-LF": {
+    "requests": "da3b28a3944d3c0c2bcf3db393124e64f168f4938b6e06b8d0eba4016873df83",
+    "calendar": "b213d30ad9a1c65d88f8f1f00830c8216bce8b64de90cc1dbc62c7bbd3690e37",
+    "assigned": 860,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G103-CTRL-STD-03-LF": {
+    "requests": "6985129c02b92cf0ac75364401f29dd822db541bb50610dd2f092a161068ed78",
+    "calendar": "573aed700abb38512b6d1492eabd7c521e903a4b45e17bb2eed69228cc31af67",
+    "assigned": 4252,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G101-CTRL-MEAN-04-LF": {
+    "requests": "58ebf499f1ddcb480e8aeddd0bd5f2cfe44e0f2849dda8e64c00ba5ab4b7cc52",
+    "calendar": "f8d93e83981cc66356e32a0c1756786813e7868eaea71aa86d146a10758834ce",
+    "assigned": 198,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G103-CTRL-STD-04-LF": {
+    "requests": "ba074b603cdd1aade776a72a19f55285bccf7969a545e1270ccac6b8c75ee99a",
+    "calendar": "e7f878d2b77b580e7318b736e277d115d52c12cdc0a71f3cf01c8d6286857858",
+    "assigned": 4253,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G099-RES-01-LF": {
+    "requests": "763fa00cdfa72a38667db6f7f58c1a6dfe455f4083f3ee35971d63cc500f45b1",
+    "calendar": "448cea36064486b44cfa4f4fdf3c1cbeb325363d02dfbe1ef141c38036e62d3d",
+    "assigned": 848,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G100-RES-01-LF": {
+    "requests": "b2e5a36045f063a2e67baf54e01891f06e4efa4ddb4251e2dbe94e36cda8130d",
+    "calendar": "9b1c5c45298d1ca0a697ebe9b264f22bc40bedcb9143d90881ff6bf7c7305226",
+    "assigned": 4237,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G101-RES-01-LF": {
+    "requests": "12726dbbc2eb04bff053a90bae919fcfcec8aeb36bfdc3e9f3fc1de591992c65",
+    "calendar": "208e9e9f35812032b7378ae4716b94031da423e762011a3da47702bc0b1e682d",
+    "assigned": 860,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G102-RES-01-LF": {
+    "requests": "5d9640ca8c6888ad1f70e25200bb44f9c77f1c88adacede5536c94b9063fbd90",
+    "calendar": "05e24e0f9c1d79e48aa6c7fe01635f96f06a4c99e6311c14ac9c0d932190c960",
+    "assigned": 4246,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G103-RES-01-LF": {
+    "requests": "3474afd81ffbb65a7018f177eb7751839b955cba9883eb63a67ea72a0f8e8db4",
+    "calendar": "893b27ee50cb9f9fc77fa1ccfdbaea921b0e01002448b9dd01e80a5b651c26ba",
+    "assigned": 4253,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G104-RES-01-LF": {
+    "requests": "6a270ba875149b4f3f46cb1bf5fa555cb3471d451d1400fafc1f08a29734eb15",
+    "calendar": "f2ca9ee594a2a42ab47eb07e59d0a43e2693781e87160c218c27aed4cf280ce6",
+    "assigned": 202,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G105-RES-01-LF": {
+    "requests": "9c891f960884e57bc9eaae02441d95a144fc08185468eb5b7ced0813d8d800ca",
+    "calendar": "64b99d0f79165910543a6163d2b9c67cc8b3e3f22e02ecbeab6bc34fd9c315e6",
+    "assigned": 4236,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  },
+  "G106-RES-01-LF": {
+    "requests": "62a1e461f1d8b0f3e38c99b35d68eba51b343ae2779c4726e207b4338bb79be7",
+    "calendar": "7db743b88c9d474718d64e4fb753bd68270f968bca086be29f7c4b934b14116e",
+    "assigned": 4237,
+    "rejected": 0,
+    "matching_calendars": [],
+    "prefixes": [
+      1372636800,
+      1483228800
+    ]
+  }
+}

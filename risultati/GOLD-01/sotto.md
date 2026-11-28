@@ -1,126 +1,208 @@
-# Sotto il PAC · 118 configurazioni
+# Sotto il PAC · 200 configurazioni
 
-[Indice GOLD-01](README.md) · [Sopra il PAC](sopra.md) · [Sotto il PAC](sotto.md) · [Saldo pari](pari.md)
+[Indice GOLD-01](README.md) · [Matrice di copertura](verifiche/astra/matrice-copertura.json)
 
-Scenario base con versamenti. La classifica ordina per differenza di saldo finale rispetto al PAC. I 15 anni civili richiesti vanno dal 2011 al 2025. Il saldo comprende anche i tratti iniziale e finale parziali.
+Saldo finale base con 500 USD mensili sullo stesso CFD oro, dal 21 maggio 2010 al 13 novembre 2026. Gli anni completi usano il TWR 2011–2025.
 
-| Configurazione | Regola | Tipo | Saldo USD | Δ PAC USD | Anni vinti / 15 | Anni persi o pari | Peggior Δ pp | Drawdown |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [G096-01-LF](strategie/G096-01-LF.md) | Riduzione prima della chiusura settimanale secondo il rischio del gap | Configurazione | 167.365,51 | −134,73 | 12 | 2012, 2015, 2020 | −4,98 | 55,97% |
-| [G041-01-LF](strategie/G041-01-LF.md) | Inizio mese | Configurazione | 167.263,04 | −237,20 | 8 | 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −41,37 | 12,07% |
-| [G001-02-LF](strategie/G001-02-LF.md) | Prezzo e media | Configurazione | 166.958,73 | −541,52 | 5 | 2011, 2012, 2014, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −12,20 | 45,30% |
-| [G001-01-LF](strategie/G001-01-LF.md) | Prezzo e media | Configurazione | 165.676,83 | −1.823,42 | 7 | 2011, 2012, 2017, 2019, 2020, 2021, 2024, 2025 | −14,05 | 44,52% |
-| [G049-01-LF](strategie/G049-01-LF.md) | Indice dollaro | Configurazione | 164.664,73 | −2.835,51 | 6 | 2012, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −28,71 | 25,96% |
-| [G061-01-LF](strategie/G061-01-LF.md) | Ensemble di alberi | Configurazione | 164.018,88 | −3.481,36 | 6 | 2011, 2012, 2016, 2017, 2018, 2019, 2021, 2024, 2025 | −16,58 | 51,87% |
-| [G092-02-LF](strategie/G092-02-LF.md) | Nucleo oro e tattica di rientro nelle bande | Configurazione | 162.023,87 | −5.476,38 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −14,60 | 46,06% |
-| [G068-01-LF](strategie/G068-01-LF.md) | Obiettivo di volatilità | Configurazione | 161.871,48 | −5.628,76 | 4 | 2012, 2014, 2015, 2016, 2017, 2019, 2020, 2022, 2023, 2024, 2025 | −12,94 | 47,79% |
-| [G002-03-LF](strategie/G002-03-LF.md) | Incrocio delle medie | Configurazione | 160.947,95 | −6.552,29 | 5 | 2012, 2014, 2016, 2017, 2019, 2021, 2022, 2023, 2024, 2025 | −14,82 | 44,91% |
-| [G071-01-LF](strategie/G071-01-LF.md) | Pesi fissi | Configurazione | 160.472,45 | −7.027,79 | 5 | 2012, 2014, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −20,59 | 38,77% |
-| [G009-H4-LF](strategie/G009-H4-LF.md) | Canale Donchian | Configurazione | 157.038,71 | −10.461,53 | 7 | 2012, 2014, 2018, 2019, 2020, 2022, 2024, 2025 | −30,82 | 25,10% |
-| [G002-04-LS](strategie/G002-04-LS.md) | Incrocio delle medie | Configurazione | 156.680,28 | −10.819,96 | 5 | 2011, 2012, 2014, 2015, 2017, 2019, 2020, 2021, 2023, 2024 | −24,44 | 57,87% |
-| [G060-01-LF](strategie/G060-01-LF.md) | Albero poco profondo | Configurazione | 156.445,53 | −11.054,71 | 8 | 2011, 2012, 2014, 2016, 2017, 2024, 2025 | −13,82 | 42,83% |
-| [G009-03-LF](strategie/G009-03-LF.md) | Canale Donchian | Configurazione | 156.304,82 | −11.195,42 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −21,88 | 33,54% |
-| [G011-01-LF](strategie/G011-01-LF.md) | Compressione e rottura | Configurazione | 156.040,84 | −11.459,40 | 8 | 2016, 2017, 2020, 2021, 2023, 2024, 2025 | −38,94 | 23,80% |
-| [G009-02-LF](strategie/G009-02-LF.md) | Canale Donchian | Configurazione | 155.960,90 | −11.539,34 | 7 | 2011, 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −17,90 | 35,94% |
-| [G046-01-LF](strategie/G046-01-LF.md) | Mese dell’anno appreso | Configurazione | 155.390,43 | −12.109,81 | 8 | 2011, 2012, 2016, 2020, 2022, 2024, 2025 | −24,31 | 31,66% |
-| [G072-01-LF](strategie/G072-01-LF.md) | Pesi causali | Configurazione | 154.653,62 | −12.846,63 | 5 | 2012, 2014, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −22,47 | 39,03% |
-| [G013-01-LF](strategie/G013-01-LF.md) | Range stretto | Configurazione | 153.207,52 | −14.292,72 | 9 | 2012, 2017, 2019, 2020, 2024, 2025 | −43,89 | 18,71% |
-| [G067-03-LF](strategie/G067-03-LF.md) | Target oro/cash | Configurazione | 152.689,06 | −14.811,19 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −16,23 | 45,12% |
-| [G092-01-LF](strategie/G092-01-LF.md) | Nucleo oro e tattica di rientro nelle bande | Configurazione | 152.603,79 | −14.896,45 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −27,72 | 35,11% |
-| [G033-01-LF](strategie/G033-01-LF.md) | Trend a volatilità contenuta | Configurazione | 152.502,16 | −14.998,09 | 8 | 2012, 2017, 2019, 2020, 2021, 2024, 2025 | −17,72 | 31,49% |
-| [G058-01-LF](strategie/G058-01-LF.md) | Regressione regolarizzata | Configurazione | 152.288,41 | −15.211,84 | 7 | 2011, 2016, 2018, 2019, 2020, 2022, 2024, 2025 | −13,46 | 37,80% |
-| [G083-01-LF](strategie/G083-01-LF.md) | Momentum graduato per rumore storico | Configurazione | 147.449,17 | −20.051,07 | 7 | 2011, 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −19,82 | 35,24% |
-| [G005-01-LF](strategie/G005-01-LF.md) | Media adattiva | Configurazione | 147.363,64 | −20.136,60 | 7 | 2012, 2014, 2016, 2018, 2019, 2020, 2024, 2025 | −24,85 | 45,89% |
-| [G091-02-LF](strategie/G091-02-LF.md) | Rischio di coda con velocità di rientro | Configurazione | 145.862,38 | −21.637,86 | 8 | 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −34,56 | 32,25% |
-| [G091-01-LF](strategie/G091-01-LF.md) | Rischio di coda con velocità di rientro | Configurazione | 145.753,08 | −21.747,17 | 8 | 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −34,11 | 32,80% |
-| [G063-01-LF](strategie/G063-01-LF.md) | Direzione e volatilità | Configurazione | 140.772,87 | −26.727,37 | 7 | 2012, 2016, 2018, 2019, 2020, 2022, 2024, 2025 | −20,01 | 33,01% |
-| [G003-02-LF](strategie/G003-02-LF.md) | Momentum temporale | Configurazione | 140.371,23 | −27.129,02 | 6 | 2012, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −28,10 | 39,15% |
-| [G006-01-LF](strategie/G006-01-LF.md) | Persistenza dei segni | Configurazione | 138.972,76 | −28.527,48 | 8 | 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −43,11 | 18,40% |
-| [G067-02-LF](strategie/G067-02-LF.md) | Target oro/cash | Configurazione | 138.296,52 | −29.203,72 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −30,98 | 31,62% |
-| [G010-01-LF](strategie/G010-01-LF.md) | Canale ATR | Configurazione | 138.007,22 | −29.493,03 | 8 | 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −36,89 | 20,08% |
-| [G040-01-LF](strategie/G040-01-LF.md) | Regime probabilistico | Configurazione | 137.359,63 | −30.140,61 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −33,76 | 26,05% |
-| [G059-01-LF](strategie/G059-01-LF.md) | Classificazione logistica | Configurazione | 135.272,69 | −32.227,55 | 8 | 2016, 2019, 2020, 2022, 2023, 2024, 2025 | −22,70 | 25,33% |
-| [G044-01-LF](strategie/G044-01-LF.md) | Weekday appreso | Configurazione | 134.964,13 | −32.536,11 | 6 | 2014, 2016, 2017, 2018, 2019, 2020, 2023, 2024, 2025 | −23,06 | 50,87% |
-| [G076-01-LF](strategie/G076-01-LF.md) | Asimmetria dei breakout | Configurazione | 133.714,02 | −33.786,22 | 9 | 2016, 2017, 2020, 2023, 2024, 2025 | −44,69 | 26,71% |
-| [G093-02-LF](strategie/G093-02-LF.md) | Combinazione di rottura e rientro | Configurazione | 132.984,86 | −34.515,38 | 7 | 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −46,93 | 19,41% |
-| [G068-02-LF](strategie/G068-02-LF.md) | Obiettivo di volatilità | Configurazione | 132.921,18 | −34.579,06 | 7 | 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −36,89 | 29,83% |
-| [G093-01-LF](strategie/G093-01-LF.md) | Combinazione di rottura e rientro | Configurazione | 132.756,08 | −34.744,17 | 7 | 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −45,16 | 23,81% |
-| [G073-01-LF](strategie/G073-01-LF.md) | Conflitto fra orizzonti | Configurazione | 132.132,69 | −35.367,55 | 7 | 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −36,12 | 18,44% |
-| [G021-01-LF](strategie/G021-01-LF.md) | Falsa rottura | Configurazione | 131.954,49 | −35.545,75 | 7 | 2011, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −51,67 | 9,13% |
-| [G009-01-LF](strategie/G009-01-LF.md) | Canale Donchian | Configurazione | 131.181,86 | −36.318,38 | 8 | 2016, 2017, 2020, 2021, 2023, 2024, 2025 | −43,24 | 30,59% |
-| [G018-01-LF](strategie/G018-01-LF.md) | Rientro nelle bande | Configurazione | 130.966,19 | −36.534,06 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −51,20 | 15,40% |
-| [G083-02-LF](strategie/G083-02-LF.md) | Momentum graduato per rumore storico | Configurazione | 130.658,48 | −36.841,76 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −29,85 | 28,94% |
-| [G097-01-LF](strategie/G097-01-LF.md) | Partecipazione oraria alla rottura giornaliera | Configurazione | 130.354,74 | −37.145,51 | 8 | 2016, 2017, 2020, 2021, 2023, 2024, 2025 | −43,14 | 30,16% |
-| [G086-02-LF](strategie/G086-02-LF.md) | Rientro nelle bande dopo oscillazioni laterali | Configurazione | 128.218,14 | −39.282,10 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −51,27 | 22,29% |
-| [G013-02-LF](strategie/G013-02-LF.md) | Range stretto | Configurazione | 127.037,10 | −40.463,15 | 7 | 2011, 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −49,14 | 23,60% |
-| [G039-01-LF](strategie/G039-01-LF.md) | Autocorrelazione | Configurazione | 126.200,06 | −41.300,19 | 8 | 2014, 2016, 2019, 2020, 2023, 2024, 2025 | −41,78 | 24,24% |
-| [G053-01-LF](strategie/G053-01-LF.md) | Rischio azionario | Configurazione | 125.867,30 | −41.632,95 | 8 | 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −47,07 | 28,18% |
-| [G048-01-LF](strategie/G048-01-LF.md) | Filtro di calendario | Configurazione | 125.293,86 | −42.206,39 | 8 | 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −43,97 | 23,34% |
-| [G088-02-LF](strategie/G088-02-LF.md) | Previsione a cinque sedute con etichette disgiunte | Configurazione | 125.063,99 | −42.436,25 | 4 | 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025 | −38,37 | 44,72% |
-| [G064-01-LF](strategie/G064-01-LF.md) | Filtro di ingresso | Configurazione | 124.790,05 | −42.710,20 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −22,77 | 28,42% |
-| [G014-01-LF](strategie/G014-01-LF.md) | Livello precedente | Configurazione | 124.327,33 | −43.172,91 | 7 | 2012, 2014, 2016, 2018, 2019, 2020, 2024, 2025 | −29,12 | 40,14% |
-| [G027-02-LS](strategie/G027-02-LS.md) | Breakout range asiatico | Configurazione | 124.095,13 | −43.405,11 | 5 | 2011, 2012, 2014, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −51,81 | 48,09% |
-| [G037-01-LF](strategie/G037-01-LF.md) | Compressione percentile | Configurazione | 123.874,95 | −43.625,29 | 8 | 2011, 2017, 2020, 2021, 2023, 2024, 2025 | −43,80 | 30,92% |
-| [G067-01-LF](strategie/G067-01-LF.md) | Target oro/cash | Configurazione | 123.538,30 | −43.961,95 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −44,42 | 15,18% |
-| [G003-04-LS](strategie/G003-04-LS.md) | Momentum temporale | Configurazione | 122.759,51 | −44.740,73 | 6 | 2012, 2014, 2015, 2017, 2019, 2020, 2023, 2024, 2025 | −27,03 | 51,53% |
-| [G043-01-LF](strategie/G043-01-LF.md) | Passaggio di mese | Configurazione | 122.038,77 | −45.461,48 | 9 | 2017, 2019, 2020, 2023, 2024, 2025 | −41,51 | 27,97% |
-| [G008-01-LF](strategie/G008-01-LF.md) | Pullback in trend | Configurazione | 121.747,37 | −45.752,87 | 8 | 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −46,67 | 22,85% |
-| [G019-01-LF](strategie/G019-01-LF.md) | RSI con conferma | Configurazione | 121.648,80 | −45.851,44 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −45,02 | 33,22% |
-| [G020-01-LF](strategie/G020-01-LF.md) | Rendimento anomalo | Configurazione | 120.910,58 | −46.589,66 | 7 | 2011, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −56,10 | 30,30% |
-| [G095-01-LF](strategie/G095-01-LF.md) | Rendimento notturno per ora contro seduta londinese | Configurazione | 120.909,61 | −46.590,64 | 4 | 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2023, 2024, 2025 | −43,13 | 44,89% |
-| [G019-02-LF](strategie/G019-02-LF.md) | RSI con conferma | Configurazione | 120.770,34 | −46.729,90 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −45,05 | 22,74% |
-| [G086-01-LF](strategie/G086-01-LF.md) | Rientro nelle bande dopo oscillazioni laterali | Configurazione | 118.155,73 | −49.344,51 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −51,28 | 23,12% |
-| [G016-01-LF](strategie/G016-01-LF.md) | Pivot confermati | Configurazione | 117.277,39 | −50.222,86 | 6 | 2012, 2014, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −33,04 | 45,16% |
-| [G034-01-LF](strategie/G034-01-LF.md) | Trend a volatilità crescente | Configurazione | 115.443,09 | −52.057,15 | 7 | 2011, 2012, 2017, 2018, 2020, 2023, 2024, 2025 | −47,97 | 35,21% |
-| [G078-01-LF](strategie/G078-01-LF.md) | Rottura persistente su un livello fissato | Configurazione | 113.735,49 | −53.764,75 | 8 | 2012, 2017, 2019, 2020, 2023, 2024, 2025 | −47,92 | 22,84% |
-| [G085-02-LF](strategie/G085-02-LF.md) | Rottura dopo contrazione geometrica del canale | Configurazione | 112.794,04 | −54.706,21 | 9 | 2017, 2020, 2021, 2023, 2024, 2025 | −50,94 | 32,07% |
-| [G032-01-LF](strategie/G032-01-LF.md) | Gap di riapertura | Configurazione | 110.677,45 | −56.822,80 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,05 | 0,77% |
-| [G087-01-LF](strategie/G087-01-LF.md) | Persistenza misurata su due scale temporali | Configurazione | 110.165,84 | −57.334,40 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,90 | 10,36% |
-| [G087-02-LF](strategie/G087-02-LF.md) | Persistenza misurata su due scale temporali | Configurazione | 110.087,81 | −57.412,43 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −49,66 | 20,02% |
-| [G090-01-LF](strategie/G090-01-LF.md) | Rientro dopo normalizzazione dello spread a New York | Configurazione | 110.037,42 | −57.462,82 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,85 | 0,71% |
-| [G090-02-LF](strategie/G090-02-LF.md) | Rientro dopo normalizzazione dello spread a New York | Configurazione | 109.876,97 | −57.623,28 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,90 | 0,18% |
-| [G015-01-LF](strategie/G015-01-LF.md) | Rottura e retest | Configurazione | 109.135,04 | −58.365,21 | 7 | 2012, 2014, 2017, 2019, 2020, 2023, 2024, 2025 | −45,28 | 24,73% |
-| [G017-02-LF](strategie/G017-02-LF.md) | Z-score con scadenza | Configurazione | 109.103,46 | −58.396,79 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,51 | 5,54% |
-| [G035-01-LF](strategie/G035-01-LF.md) | Reversion a volatilità bassa | Configurazione | 109.087,36 | −58.412,88 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,03 | 6,10% |
-| [G062-01-LF](strategie/G062-01-LF.md) | Quantile condizionale | Configurazione | 109.068,67 | −58.431,57 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,90 | 1,06% |
-| [G079-01-LF](strategie/G079-01-LF.md) | Riassorbimento del gap di manutenzione feriale | Configurazione | 109.048,30 | −58.451,94 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,90 | 0,00% |
-| [G052-ratio60-lag2-LF](strategie/G052-ratio60-lag2-LF.md) | Oro e argento | Configurazione | 108.820,38 | −58.679,86 | 7 | 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −51,65 | 13,92% |
-| [G017-01-LF](strategie/G017-01-LF.md) | Z-score con scadenza | Configurazione | 108.283,85 | −59.216,39 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −54,89 | 7,37% |
-| [G017-20Z2-TR-LF](strategie/G017-20Z2-TR-LF.md) | Z-score con scadenza | Configurazione | 108.268,95 | −59.231,29 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −54,89 | 7,41% |
-| [G038-01-LF](strategie/G038-01-LF.md) | Efficienza del percorso | Configurazione | 107.535,13 | −59.965,11 | 7 | 2011, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −40,09 | 46,05% |
-| [G057-01-LF](strategie/G057-01-LF.md) | Autoregressione | Configurazione | 105.303,00 | −62.197,24 | 4 | 2011, 2012, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025 | −19,95 | 62,72% |
-| [G012-01-LF](strategie/G012-01-LF.md) | Inside bar | Configurazione | 105.027,07 | −62.473,17 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −49,63 | 32,01% |
-| [G027-01-LF](strategie/G027-01-LF.md) | Breakout range asiatico | Configurazione | 104.068,02 | −63.432,23 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −49,73 | 45,13% |
-| [G094-02-LF](strategie/G094-02-LF.md) | Finestra londinese di fine mese | Configurazione | 102.318,79 | −65.181,45 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,15 | 12,88% |
-| [G089-01-LF](strategie/G089-01-LF.md) | Conferma a New York dei livelli londinesi | Configurazione | 101.666,96 | −65.833,28 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −50,88 | 22,14% |
-| [G089-02-LF](strategie/G089-02-LF.md) | Conferma a New York dei livelli londinesi | Configurazione | 100.931,88 | −66.568,37 | 7 | 2011, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −56,88 | 12,44% |
-| [G085-01-LF](strategie/G085-01-LF.md) | Rottura dopo contrazione geometrica del canale | Configurazione | 100.701,94 | −66.798,31 | 9 | 2016, 2017, 2020, 2023, 2024, 2025 | −57,42 | 30,98% |
-| [G047-01-LF](strategie/G047-01-LF.md) | Fine trimestre | Configurazione | 100.512,80 | −66.987,45 | 8 | 2011, 2017, 2019, 2020, 2023, 2024, 2025 | −55,54 | 18,78% |
-| [G089-CTRL-FIRST-LF](strategie/G089-CTRL-FIRST-LF.md) | Conferma a New York dei livelli londinesi | Controllo diagnostico | 99.258,42 | −68.241,82 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −49,02 | 31,06% |
-| [G080-01-LF](strategie/G080-01-LF.md) | Accordo fra le aperture di Londra e New York | Configurazione | 98.546,71 | −68.953,53 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −46,96 | 32,10% |
-| [G082-01-LF](strategie/G082-01-LF.md) | Esposizione pianificata da venerdì a lunedì | Configurazione | 98.038,14 | −69.462,11 | 6 | 2012, 2016, 2017, 2019, 2020, 2022, 2023, 2024, 2025 | −41,77 | 39,41% |
-| [G036-01-LF](strategie/G036-01-LF.md) | Rientro dopo shock | Configurazione | 97.867,64 | −69.632,60 | 7 | 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −66,78 | 36,66% |
-| [G023-01-LF](strategie/G023-01-LF.md) | Ritorno alla chiusura | Configurazione | 97.455,83 | −70.044,41 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,53 | 36,26% |
-| [G025-60M-SO](strategie/G025-60M-SO.md) | Opening range Londra | Configurazione | 95.159,84 | −72.340,40 | 5 | 2011, 2012, 2014, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −53,72 | 38,07% |
-| [G038-H4-LF](strategie/G038-H4-LF.md) | Efficienza del percorso | Configurazione | 94.241,96 | −73.258,28 | 5 | 2011, 2012, 2014, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −51,19 | 49,09% |
-| [G094-01-LF](strategie/G094-01-LF.md) | Finestra londinese di fine mese | Configurazione | 92.215,22 | −75.285,02 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −56,31 | 27,08% |
-| [G002-20x100-SO](strategie/G002-20x100-SO.md) | Incrocio delle medie | Configurazione | 90.979,08 | −76.521,16 | 5 | 2011, 2012, 2014, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −55,90 | 46,98% |
-| [G024-01-LF](strategie/G024-01-LF.md) | Equilibrio dinamico | Configurazione | 89.934,55 | −77.565,69 | 5 | 2011, 2012, 2016, 2017, 2019, 2020, 2022, 2023, 2024, 2025 | −53,60 | 44,90% |
-| [G042-01-LF](strategie/G042-01-LF.md) | Fine mese | Configurazione | 87.084,78 | −80.415,46 | 6 | 2011, 2012, 2014, 2017, 2019, 2020, 2023, 2024, 2025 | −53,81 | 41,33% |
-| [G009-04-LS](strategie/G009-04-LS.md) | Canale Donchian | Configurazione | 84.488,22 | −83.012,02 | 5 | 2012, 2014, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −54,85 | 64,30% |
-| [G026-02-LF](strategie/G026-02-LF.md) | Opening range New York | Configurazione | 83.437,13 | −84.063,11 | 5 | 2011, 2012, 2016, 2017, 2018, 2019, 2020, 2023, 2024, 2025 | −57,21 | 41,49% |
-| [G098-01-LF](strategie/G098-01-LF.md) | Riassorbimento di tre corpi giornalieri negativi contenuti | Configurazione | 83.168,15 | −84.332,09 | 5 | 2011, 2012, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −50,69 | 47,58% |
-| [G030-01-LF](strategie/G030-01-LF.md) | Inversione fra sessioni | Configurazione | 79.623,43 | −87.876,82 | 2 | 2011, 2012, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025 | −56,82 | 67,71% |
-| [G031-01-LF](strategie/G031-01-LF.md) | Prima e ultima sessione | Configurazione | 79.026,79 | −88.473,45 | 7 | 2011, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −56,98 | 51,37% |
-| [G090-CTRL-NOSPREAD-LF](strategie/G090-CTRL-NOSPREAD-LF.md) | Rientro dopo normalizzazione dello spread a New York | Controllo diagnostico | 77.666,55 | −89.833,70 | 4 | 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2023, 2024, 2025 | −54,08 | 56,21% |
-| [G029-01-LF](strategie/G029-01-LF.md) | Persistenza fra sessioni | Configurazione | 77.315,98 | −90.184,26 | 5 | 2011, 2012, 2015, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −53,66 | 67,87% |
-| [G028-01-LF](strategie/G028-01-LF.md) | Falso breakout asiatico | Configurazione | 77.163,63 | −90.336,61 | 6 | 2011, 2012, 2016, 2017, 2019, 2020, 2023, 2024, 2025 | −59,15 | 48,75% |
-| [G026-01-LF](strategie/G026-01-LF.md) | Opening range New York | Configurazione | 74.477,32 | −93.022,92 | 4 | 2011, 2012, 2014, 2016, 2017, 2019, 2020, 2022, 2023, 2024, 2025 | −50,81 | 55,50% |
-| [G025-30M-H1-LF](strategie/G025-30M-H1-LF.md) | Opening range Londra | Configurazione | 72.184,26 | −95.315,98 | 5 | 2011, 2012, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −60,27 | 72,50% |
-| [G025-01-LF](strategie/G025-01-LF.md) | Opening range Londra | Configurazione | 70.682,93 | −96.817,32 | 5 | 2011, 2012, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −60,03 | 64,31% |
-| [G025-02-LF](strategie/G025-02-LF.md) | Opening range Londra | Configurazione | 68.810,86 | −98.689,38 | 4 | 2011, 2012, 2014, 2016, 2017, 2019, 2020, 2021, 2023, 2024, 2025 | −61,77 | 63,30% |
-| [G025-03-LS](strategie/G025-03-LS.md) | Opening range Londra | Configurazione | 62.140,64 | −105.359,60 | 3 | 2011, 2012, 2014, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025 | −58,84 | 75,59% |
-| [G022-01-LF](strategie/G022-01-LF.md) | Ritorno all’apertura | Configurazione | 59.638,40 | −107.861,85 | 3 | 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025 | −56,45 | 68,63% |
-| [G026-03-LS](strategie/G026-03-LS.md) | Opening range New York | Configurazione | 56.499,97 | −111.000,28 | 2 | 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 | −50,02 | 75,99% |
-| [G094-CTRL-WEEKDAY14-LF](strategie/G094-CTRL-WEEKDAY14-LF.md) | Finestra londinese di fine mese | Controllo diagnostico | 48.918,81 | −118.581,43 | 3 | 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025 | −66,52 | 86,50% |
-| [G045-01-LF](strategie/G045-01-LF.md) | Ora appresa | Configurazione | 16.822,91 | −150.677,33 | 0 | 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 | −75,23 | 99,95% |
+| Configurazione | Tipo | Anni vinti | Saldo strategia USD | Δ sul PAC USD | Peggior Δ annuo pp | Drawdown |
+|---|---|---:|---:|---:|---:|---:|
+| [G096-01-LF](strategie/G096-01-LF.md) | storica | 12 | 167.365,51 | -134,73 | -4,98 | 55,97% |
+| [G041-01-LF](strategie/G041-01-LF.md) | storica | 8 | 167.263,04 | -237,20 | -41,37 | 12,07% |
+| [G001-02-LF](strategie/G001-02-LF.md) | storica | 5 | 166.958,73 | -541,52 | -12,20 | 45,30% |
+| [G001-01-LF](strategie/G001-01-LF.md) | storica | 7 | 165.676,83 | -1.823,42 | -14,05 | 44,52% |
+| [G100-01-LF](strategie/G100-01-LF.md) | variant | 5 | 165.226,98 | -2.273,26 | -11,64 | 41,31% |
+| [G099-03-LF](strategie/G099-03-LF.md) | variant | 9 | 164.956,93 | -2.543,31 | -12,55 | 38,69% |
+| [G101-04-LF](strategie/G101-04-LF.md) | variant | 7 | 164.839,99 | -2.660,25 | -16,34 | 37,49% |
+| [G108-07-LF](strategie/G108-07-LF.md) | followup_variant | 6 | 164.801,87 | -2.698,37 | -25,65 | 30,60% |
+| [G049-01-LF](strategie/G049-01-LF.md) | storica | 6 | 164.664,73 | -2.835,51 | -28,71 | 25,96% |
+| [G061-01-LF](strategie/G061-01-LF.md) | storica | 6 | 164.018,88 | -3.481,36 | -16,58 | 51,87% |
+| [G101-03-LF](strategie/G101-03-LF.md) | variant | 8 | 163.002,34 | -4.497,91 | -25,99 | 46,60% |
+| [G092-02-LF](strategie/G092-02-LF.md) | storica | 6 | 162.023,87 | -5.476,38 | -14,60 | 46,06% |
+| [G068-01-LF](strategie/G068-01-LF.md) | storica | 4 | 161.871,48 | -5.628,76 | -12,94 | 47,79% |
+| [G002-03-LF](strategie/G002-03-LF.md) | storica | 5 | 160.947,95 | -6.552,29 | -14,82 | 44,91% |
+| [G071-01-LF](strategie/G071-01-LF.md) | storica | 5 | 160.472,45 | -7.027,79 | -20,59 | 38,77% |
+| [G105-RES-02-LF](strategie/G105-RES-02-LF.md) | reserve_variant | 7 | 160.056,42 | -7.443,82 | -20,03 | 30,94% |
+| [G100-06-LF](strategie/G100-06-LF.md) | variant | 7 | 159.648,68 | -7.851,56 | -20,10 | 24,97% |
+| [G100-02-LF](strategie/G100-02-LF.md) | variant | 7 | 157.600,30 | -9.899,94 | -15,39 | 28,08% |
+| [G108-05-LF](strategie/G108-05-LF.md) | followup_variant | 6 | 157.507,44 | -9.992,80 | -14,36 | 42,19% |
+| [G009-H4-LF](strategie/G009-H4-LF.md) | storica | 7 | 157.038,71 | -10.461,53 | -30,82 | 25,10% |
+| [G002-04-LS](strategie/G002-04-LS.md) | storica | 5 | 156.680,28 | -10.819,96 | -24,44 | 57,87% |
+| [G060-01-LF](strategie/G060-01-LF.md) | storica | 8 | 156.445,53 | -11.054,71 | -13,82 | 42,83% |
+| [G009-03-LF](strategie/G009-03-LF.md) | storica | 6 | 156.304,82 | -11.195,42 | -21,88 | 33,54% |
+| [G099-02-LF](strategie/G099-02-LF.md) | variant | 6 | 156.244,30 | -11.255,94 | -20,60 | 39,04% |
+| [G011-01-LF](strategie/G011-01-LF.md) | storica | 8 | 156.040,84 | -11.459,40 | -38,94 | 23,80% |
+| [G009-02-LF](strategie/G009-02-LF.md) | storica | 7 | 155.960,90 | -11.539,34 | -17,90 | 35,94% |
+| [G108-08-LF](strategie/G108-08-LF.md) | followup_variant | 5 | 155.874,68 | -11.625,56 | -26,52 | 27,46% |
+| [G110-07-LF](strategie/G110-07-LF.md) | followup_variant | 7 | 155.862,33 | -11.637,91 | -26,97 | 35,00% |
+| [G046-01-LF](strategie/G046-01-LF.md) | storica | 8 | 155.390,43 | -12.109,81 | -24,31 | 31,66% |
+| [G072-01-LF](strategie/G072-01-LF.md) | storica | 5 | 154.653,62 | -12.846,63 | -22,47 | 39,03% |
+| [G013-01-LF](strategie/G013-01-LF.md) | storica | 9 | 153.207,52 | -14.292,72 | -43,89 | 18,71% |
+| [G067-03-LF](strategie/G067-03-LF.md) | storica | 6 | 152.689,06 | -14.811,19 | -16,23 | 45,12% |
+| [G092-01-LF](strategie/G092-01-LF.md) | storica | 6 | 152.603,79 | -14.896,45 | -27,72 | 35,11% |
+| [G033-01-LF](strategie/G033-01-LF.md) | storica | 8 | 152.502,16 | -14.998,09 | -17,72 | 31,49% |
+| [G058-01-LF](strategie/G058-01-LF.md) | storica | 7 | 152.288,41 | -15.211,84 | -13,46 | 37,80% |
+| [G108-CONF-04-2-1-LF](strategie/G108-CONF-04-2-1-LF.md) | adaptive_variant | 8 | 152.067,41 | -15.432,83 | -35,25 | 15,89% |
+| [G110-08-LF](strategie/G110-08-LF.md) | followup_variant | 6 | 150.985,78 | -16.514,47 | -24,01 | 39,38% |
+| [G109-CONF-04-2-2-LF](strategie/G109-CONF-04-2-2-LF.md) | adaptive_variant | 5 | 148.669,34 | -18.830,90 | -16,33 | 46,06% |
+| [G083-01-LF](strategie/G083-01-LF.md) | storica | 7 | 147.449,17 | -20.051,07 | -19,82 | 35,24% |
+| [G110-CONF-02-3-2-LF](strategie/G110-CONF-02-3-2-LF.md) | adaptive_variant | 7 | 147.379,28 | -20.120,97 | -28,54 | 35,19% |
+| [G005-01-LF](strategie/G005-01-LF.md) | storica | 7 | 147.363,64 | -20.136,60 | -24,85 | 45,89% |
+| [G108-CONF-04-2-2-LF](strategie/G108-CONF-04-2-2-LF.md) | adaptive_variant | 7 | 146.936,25 | -20.564,00 | -23,62 | 24,58% |
+| [G091-02-LF](strategie/G091-02-LF.md) | storica | 8 | 145.862,38 | -21.637,86 | -34,56 | 32,25% |
+| [G091-01-LF](strategie/G091-01-LF.md) | storica | 8 | 145.753,08 | -21.747,17 | -34,11 | 32,80% |
+| [G108-02-LF](strategie/G108-02-LF.md) | followup_variant | 4 | 144.342,93 | -23.157,31 | -19,35 | 52,78% |
+| [G101-01-LF](strategie/G101-01-LF.md) | variant | 5 | 142.052,92 | -25.447,32 | -12,69 | 48,99% |
+| [G063-01-LF](strategie/G063-01-LF.md) | storica | 7 | 140.772,87 | -26.727,37 | -20,01 | 33,01% |
+| [G003-02-LF](strategie/G003-02-LF.md) | storica | 6 | 140.371,23 | -27.129,02 | -28,10 | 39,15% |
+| [G006-01-LF](strategie/G006-01-LF.md) | storica | 8 | 138.972,76 | -28.527,48 | -43,11 | 18,40% |
+| [G109-CONF-04-3-2-LF](strategie/G109-CONF-04-3-2-LF.md) | adaptive_variant | 4 | 138.929,98 | -28.570,26 | -20,58 | 36,06% |
+| [G108-CONF-04-3-1-LF](strategie/G108-CONF-04-3-1-LF.md) | adaptive_variant | 6 | 138.857,64 | -28.642,61 | -38,47 | 14,77% |
+| [G108-04-LF](strategie/G108-04-LF.md) | followup_variant | 6 | 138.425,51 | -29.074,73 | -29,46 | 29,30% |
+| [G067-02-LF](strategie/G067-02-LF.md) | storica | 6 | 138.296,52 | -29.203,72 | -30,98 | 31,62% |
+| [G010-01-LF](strategie/G010-01-LF.md) | storica | 8 | 138.007,22 | -29.493,03 | -36,89 | 20,08% |
+| [G040-01-LF](strategie/G040-01-LF.md) | storica | 6 | 137.359,63 | -30.140,61 | -33,76 | 26,05% |
+| [G108-CONF-04-3-2-LF](strategie/G108-CONF-04-3-2-LF.md) | adaptive_variant | 6 | 136.944,46 | -30.555,78 | -25,80 | 19,15% |
+| [G110-CONF-02-2-2-LF](strategie/G110-CONF-02-2-2-LF.md) | adaptive_variant | 5 | 136.506,61 | -30.993,64 | -28,52 | 45,79% |
+| [G059-01-LF](strategie/G059-01-LF.md) | storica | 8 | 135.272,69 | -32.227,55 | -22,70 | 25,33% |
+| [G044-01-LF](strategie/G044-01-LF.md) | storica | 6 | 134.964,13 | -32.536,11 | -23,06 | 50,87% |
+| [G110-01-LF](strategie/G110-01-LF.md) | followup_variant | 8 | 133.825,35 | -33.674,90 | -29,92 | 39,35% |
+| [G103-04-LF](strategie/G103-04-LF.md) | variant | 6 | 133.782,18 | -33.718,06 | -55,90 | 6,05% |
+| [G076-01-LF](strategie/G076-01-LF.md) | storica | 9 | 133.714,02 | -33.786,22 | -44,69 | 26,71% |
+| [G093-02-LF](strategie/G093-02-LF.md) | storica | 7 | 132.984,86 | -34.515,38 | -46,93 | 19,41% |
+| [G068-02-LF](strategie/G068-02-LF.md) | storica | 7 | 132.921,18 | -34.579,06 | -36,89 | 29,83% |
+| [G093-01-LF](strategie/G093-01-LF.md) | storica | 7 | 132.756,08 | -34.744,17 | -45,16 | 23,81% |
+| [G073-01-LF](strategie/G073-01-LF.md) | storica | 7 | 132.132,69 | -35.367,55 | -36,12 | 18,44% |
+| [G021-01-LF](strategie/G021-01-LF.md) | storica | 7 | 131.954,49 | -35.545,75 | -51,67 | 9,13% |
+| [G009-01-LF](strategie/G009-01-LF.md) | storica | 8 | 131.181,86 | -36.318,38 | -43,24 | 30,59% |
+| [G018-01-LF](strategie/G018-01-LF.md) | storica | 6 | 130.966,19 | -36.534,06 | -51,20 | 15,40% |
+| [G083-02-LF](strategie/G083-02-LF.md) | storica | 6 | 130.658,48 | -36.841,76 | -29,85 | 28,94% |
+| [G110-03-LF](strategie/G110-03-LF.md) | followup_variant | 7 | 130.449,96 | -37.050,29 | -32,59 | 36,20% |
+| [G097-01-LF](strategie/G097-01-LF.md) | storica | 8 | 130.354,74 | -37.145,51 | -43,14 | 30,16% |
+| [G086-02-LF](strategie/G086-02-LF.md) | storica | 6 | 128.218,14 | -39.282,10 | -51,27 | 22,29% |
+| [G110-CONF-01-3-1-LF](strategie/G110-CONF-01-3-1-LF.md) | adaptive_variant | 8 | 127.218,27 | -40.281,97 | -27,91 | 44,40% |
+| [G013-02-LF](strategie/G013-02-LF.md) | storica | 7 | 127.037,10 | -40.463,15 | -49,14 | 23,60% |
+| [G039-01-LF](strategie/G039-01-LF.md) | storica | 8 | 126.200,06 | -41.300,19 | -41,78 | 24,24% |
+| [G107-02-LF](strategie/G107-02-LF.md) | followup_variant | 8 | 126.196,10 | -41.304,14 | -45,27 | 32,91% |
+| [G053-01-LF](strategie/G053-01-LF.md) | storica | 8 | 125.867,30 | -41.632,95 | -47,07 | 28,18% |
+| [G108-CONF-03-3-2-LF](strategie/G108-CONF-03-3-2-LF.md) | adaptive_variant | 7 | 125.808,63 | -41.691,62 | -22,76 | 24,02% |
+| [G048-01-LF](strategie/G048-01-LF.md) | storica | 8 | 125.293,86 | -42.206,39 | -43,97 | 23,34% |
+| [G088-02-LF](strategie/G088-02-LF.md) | storica | 4 | 125.063,99 | -42.436,25 | -38,37 | 44,72% |
+| [G064-01-LF](strategie/G064-01-LF.md) | storica | 6 | 124.790,05 | -42.710,20 | -22,77 | 28,42% |
+| [G107-08-LF](strategie/G107-08-LF.md) | followup_variant | 7 | 124.672,63 | -42.827,61 | -52,51 | 44,24% |
+| [G014-01-LF](strategie/G014-01-LF.md) | storica | 7 | 124.327,33 | -43.172,91 | -29,12 | 40,14% |
+| [G027-02-LS](strategie/G027-02-LS.md) | storica | 5 | 124.095,13 | -43.405,11 | -51,81 | 48,09% |
+| [G037-01-LF](strategie/G037-01-LF.md) | storica | 8 | 123.874,95 | -43.625,29 | -43,80 | 30,92% |
+| [G067-01-LF](strategie/G067-01-LF.md) | storica | 6 | 123.538,30 | -43.961,95 | -44,42 | 15,18% |
+| [G109-06-LF](strategie/G109-06-LF.md) | followup_variant | 7 | 123.278,84 | -44.221,41 | -21,70 | 45,97% |
+| [G003-04-LS](strategie/G003-04-LS.md) | storica | 6 | 122.759,51 | -44.740,73 | -27,03 | 51,53% |
+| [G107-CONF-03-3-2-LF](strategie/G107-CONF-03-3-2-LF.md) | adaptive_variant | 9 | 122.490,55 | -45.009,69 | -50,53 | 33,09% |
+| [G109-CONF-03-2-2-LF](strategie/G109-CONF-03-2-2-LF.md) | adaptive_variant | 6 | 122.309,50 | -45.190,74 | -27,25 | 50,98% |
+| [G107-06-LF](strategie/G107-06-LF.md) | followup_variant | 7 | 122.125,69 | -45.374,55 | -49,03 | 41,32% |
+| [G043-01-LF](strategie/G043-01-LF.md) | storica | 9 | 122.038,77 | -45.461,48 | -41,51 | 27,97% |
+| [G108-03-LF](strategie/G108-03-LF.md) | followup_variant | 6 | 121.810,37 | -45.689,88 | -34,55 | 31,34% |
+| [G008-01-LF](strategie/G008-01-LF.md) | storica | 8 | 121.747,37 | -45.752,87 | -46,67 | 22,85% |
+| [G019-01-LF](strategie/G019-01-LF.md) | storica | 6 | 121.648,80 | -45.851,44 | -45,02 | 33,22% |
+| [G107-CONF-03-3-1-LF](strategie/G107-CONF-03-3-1-LF.md) | adaptive_variant | 10 | 121.285,94 | -46.214,30 | -50,56 | 27,75% |
+| [G020-01-LF](strategie/G020-01-LF.md) | storica | 7 | 120.910,58 | -46.589,66 | -56,10 | 30,30% |
+| [G095-01-LF](strategie/G095-01-LF.md) | storica | 4 | 120.909,61 | -46.590,64 | -43,13 | 44,89% |
+| [G019-02-LF](strategie/G019-02-LF.md) | storica | 6 | 120.770,34 | -46.729,90 | -45,05 | 22,74% |
+| [G107-07-LF](strategie/G107-07-LF.md) | followup_variant | 8 | 120.459,64 | -47.040,60 | -48,86 | 44,20% |
+| [G109-CONF-03-3-2-LF](strategie/G109-CONF-03-3-2-LF.md) | adaptive_variant | 6 | 119.623,29 | -47.876,95 | -37,10 | 45,43% |
+| [G109-CONF-04-2-1-LF](strategie/G109-CONF-04-2-1-LF.md) | adaptive_variant | 4 | 119.567,37 | -47.932,87 | -23,94 | 46,38% |
+| [G109-04-LF](strategie/G109-04-LF.md) | followup_variant | 4 | 119.184,71 | -48.315,53 | -28,89 | 50,67% |
+| [G107-04-LF](strategie/G107-04-LF.md) | followup_variant | 8 | 119.144,43 | -48.355,82 | -49,28 | 32,64% |
+| [G108-01-LF](strategie/G108-01-LF.md) | followup_variant | 5 | 118.529,54 | -48.970,70 | -20,88 | 52,36% |
+| [G086-01-LF](strategie/G086-01-LF.md) | storica | 6 | 118.155,73 | -49.344,51 | -51,28 | 23,12% |
+| [G109-08-LF](strategie/G109-08-LF.md) | followup_variant | 5 | 117.738,51 | -49.761,73 | -25,05 | 46,42% |
+| [G107-03-LF](strategie/G107-03-LF.md) | followup_variant | 7 | 117.577,87 | -49.922,37 | -43,26 | 28,60% |
+| [G016-01-LF](strategie/G016-01-LF.md) | storica | 6 | 117.277,39 | -50.222,86 | -33,04 | 45,16% |
+| [G110-02-LF](strategie/G110-02-LF.md) | followup_variant | 7 | 117.045,77 | -50.454,47 | -25,63 | 53,99% |
+| [G107-05-LF](strategie/G107-05-LF.md) | followup_variant | 6 | 116.947,81 | -50.552,44 | -46,06 | 47,12% |
+| [G107-CONF-03-2-2-LF](strategie/G107-CONF-03-2-2-LF.md) | adaptive_variant | 9 | 116.130,37 | -51.369,88 | -40,90 | 36,10% |
+| [G034-01-LF](strategie/G034-01-LF.md) | storica | 7 | 115.443,09 | -52.057,15 | -47,97 | 35,21% |
+| [G103-03-LF](strategie/G103-03-LF.md) | variant | 7 | 115.362,79 | -52.137,46 | -55,90 | 24,06% |
+| [G110-CONF-01-3-2-LF](strategie/G110-CONF-01-3-2-LF.md) | adaptive_variant | 8 | 115.198,50 | -52.301,75 | -30,07 | 50,89% |
+| [G107-CONF-03-2-1-LF](strategie/G107-CONF-03-2-1-LF.md) | adaptive_variant | 10 | 114.872,51 | -52.627,73 | -44,14 | 32,63% |
+| [G110-CONF-01-2-1-LF](strategie/G110-CONF-01-2-1-LF.md) | adaptive_variant | 7 | 114.630,11 | -52.870,13 | -29,46 | 44,11% |
+| [G108-CONF-03-2-2-LF](strategie/G108-CONF-03-2-2-LF.md) | adaptive_variant | 6 | 113.919,85 | -53.580,39 | -20,37 | 37,70% |
+| [G078-01-LF](strategie/G078-01-LF.md) | storica | 8 | 113.735,49 | -53.764,75 | -47,92 | 22,84% |
+| [G108-CONF-03-3-1-LF](strategie/G108-CONF-03-3-1-LF.md) | adaptive_variant | 8 | 113.019,93 | -54.480,32 | -43,18 | 23,61% |
+| [G103-CTRL-STD-01-LF](strategie/G103-CTRL-STD-01-LF.md) | paired_control | 7 | 112.946,55 | -54.553,69 | -47,06 | 37,73% |
+| [G103-01-LF](strategie/G103-01-LF.md) | variant | 6 | 112.837,35 | -54.662,89 | -46,33 | 30,80% |
+| [G085-02-LF](strategie/G085-02-LF.md) | storica | 9 | 112.794,04 | -54.706,21 | -50,94 | 32,07% |
+| [G109-02-LF](strategie/G109-02-LF.md) | followup_variant | 5 | 112.781,56 | -54.718,69 | -27,52 | 53,29% |
+| [G110-CONF-02-3-1-LF](strategie/G110-CONF-02-3-1-LF.md) | adaptive_variant | 6 | 112.715,79 | -54.784,45 | -30,00 | 48,00% |
+| [G103-CTRL-STD-04-LF](strategie/G103-CTRL-STD-04-LF.md) | paired_control | 6 | 112.263,93 | -55.236,32 | -55,90 | 9,59% |
+| [G110-04-LF](strategie/G110-04-LF.md) | followup_variant | 7 | 111.828,62 | -55.671,62 | -25,90 | 55,27% |
+| [G103-02-LF](strategie/G103-02-LF.md) | variant | 6 | 111.629,76 | -55.870,48 | -55,90 | 15,38% |
+| [G032-01-LF](strategie/G032-01-LF.md) | storica | 6 | 110.677,45 | -56.822,80 | -55,05 | 0,77% |
+| [G107-01-LF](strategie/G107-01-LF.md) | followup_variant | 7 | 110.325,54 | -57.174,70 | -44,15 | 30,63% |
+| [G087-01-LF](strategie/G087-01-LF.md) | storica | 6 | 110.165,84 | -57.334,40 | -55,90 | 10,36% |
+| [G103-CTRL-STD-03-LF](strategie/G103-CTRL-STD-03-LF.md) | paired_control | 6 | 110.153,92 | -57.346,32 | -55,90 | 19,64% |
+| [G087-02-LF](strategie/G087-02-LF.md) | storica | 6 | 110.087,81 | -57.412,43 | -49,66 | 20,02% |
+| [G090-01-LF](strategie/G090-01-LF.md) | storica | 6 | 110.037,42 | -57.462,82 | -55,85 | 0,71% |
+| [G109-CONF-04-3-1-LF](strategie/G109-CONF-04-3-1-LF.md) | adaptive_variant | 5 | 110.021,38 | -57.478,87 | -28,91 | 40,98% |
+| [G090-02-LF](strategie/G090-02-LF.md) | storica | 6 | 109.876,97 | -57.623,28 | -55,90 | 0,18% |
+| [G108-CONF-03-2-1-LF](strategie/G108-CONF-03-2-1-LF.md) | adaptive_variant | 7 | 109.440,67 | -58.059,57 | -39,55 | 37,72% |
+| [G015-01-LF](strategie/G015-01-LF.md) | storica | 7 | 109.135,04 | -58.365,21 | -45,28 | 24,73% |
+| [G017-02-LF](strategie/G017-02-LF.md) | storica | 6 | 109.103,46 | -58.396,79 | -55,51 | 5,54% |
+| [G035-01-LF](strategie/G035-01-LF.md) | storica | 6 | 109.087,36 | -58.412,88 | -55,03 | 6,10% |
+| [G062-01-LF](strategie/G062-01-LF.md) | storica | 6 | 109.068,67 | -58.431,57 | -55,90 | 1,06% |
+| [G079-01-LF](strategie/G079-01-LF.md) | storica | 6 | 109.048,30 | -58.451,94 | -55,90 | 0,00% |
+| [G052-ratio60-lag2-LF](strategie/G052-ratio60-lag2-LF.md) | storica | 7 | 108.820,38 | -58.679,86 | -51,65 | 13,92% |
+| [G017-01-LF](strategie/G017-01-LF.md) | storica | 6 | 108.283,85 | -59.216,39 | -54,89 | 7,37% |
+| [G017-20Z2-TR-LF](strategie/G017-20Z2-TR-LF.md) | storica | 6 | 108.268,95 | -59.231,29 | -54,89 | 7,41% |
+| [G038-01-LF](strategie/G038-01-LF.md) | storica | 7 | 107.535,13 | -59.965,11 | -40,09 | 46,05% |
+| [G110-CONF-02-2-1-LF](strategie/G110-CONF-02-2-1-LF.md) | adaptive_variant | 6 | 107.147,45 | -60.352,79 | -31,28 | 56,92% |
+| [G104-01-LF](strategie/G104-01-LF.md) | new_hypothesis | 6 | 106.730,80 | -60.769,45 | -55,67 | 6,21% |
+| [G104-02-LF](strategie/G104-02-LF.md) | variant | 6 | 106.644,15 | -60.856,09 | -54,88 | 9,35% |
+| [G104-03-LF](strategie/G104-03-LF.md) | variant | 6 | 106.424,65 | -61.075,60 | -55,66 | 5,82% |
+| [G104-04-LF](strategie/G104-04-LF.md) | variant | 6 | 105.933,87 | -61.566,37 | -55,27 | 7,93% |
+| [G110-CONF-01-2-2-LF](strategie/G110-CONF-01-2-2-LF.md) | adaptive_variant | 8 | 105.318,77 | -62.181,47 | -30,86 | 49,08% |
+| [G057-01-LF](strategie/G057-01-LF.md) | storica | 4 | 105.303,00 | -62.197,24 | -19,95 | 62,72% |
+| [G107-CONF-04-2-2-LF](strategie/G107-CONF-04-2-2-LF.md) | adaptive_variant | 7 | 105.160,40 | -62.339,85 | -50,49 | 49,21% |
+| [G012-01-LF](strategie/G012-01-LF.md) | storica | 6 | 105.027,07 | -62.473,17 | -49,63 | 32,01% |
+| [G027-01-LF](strategie/G027-01-LF.md) | storica | 6 | 104.068,02 | -63.432,23 | -49,73 | 45,13% |
+| [G109-CONF-03-3-1-LF](strategie/G109-CONF-03-3-1-LF.md) | adaptive_variant | 7 | 103.659,78 | -63.840,46 | -52,69 | 33,73% |
+| [G109-07-LF](strategie/G109-07-LF.md) | followup_variant | 4 | 102.575,10 | -64.925,15 | -24,69 | 66,07% |
+| [G094-02-LF](strategie/G094-02-LF.md) | storica | 6 | 102.318,79 | -65.181,45 | -55,15 | 12,88% |
+| [G089-01-LF](strategie/G089-01-LF.md) | storica | 6 | 101.666,96 | -65.833,28 | -50,88 | 22,14% |
+| [G089-02-LF](strategie/G089-02-LF.md) | storica | 7 | 100.931,88 | -66.568,37 | -56,88 | 12,44% |
+| [G085-01-LF](strategie/G085-01-LF.md) | storica | 9 | 100.701,94 | -66.798,31 | -57,42 | 30,98% |
+| [G047-01-LF](strategie/G047-01-LF.md) | storica | 8 | 100.512,80 | -66.987,45 | -55,54 | 18,78% |
+| [G089-CTRL-FIRST-LF](strategie/G089-CTRL-FIRST-LF.md) | controllo storico | 6 | 99.258,42 | -68.241,82 | -49,02 | 31,06% |
+| [G080-01-LF](strategie/G080-01-LF.md) | storica | 6 | 98.546,71 | -68.953,53 | -46,96 | 32,10% |
+| [G082-01-LF](strategie/G082-01-LF.md) | storica | 6 | 98.038,14 | -69.462,11 | -41,77 | 39,41% |
+| [G036-01-LF](strategie/G036-01-LF.md) | storica | 7 | 97.867,64 | -69.632,60 | -66,78 | 36,66% |
+| [G107-CONF-04-2-1-LF](strategie/G107-CONF-04-2-1-LF.md) | adaptive_variant | 8 | 97.814,39 | -69.685,86 | -53,89 | 22,62% |
+| [G023-01-LF](strategie/G023-01-LF.md) | storica | 6 | 97.455,83 | -70.044,41 | -55,53 | 36,26% |
+| [G109-CONF-03-2-1-LF](strategie/G109-CONF-03-2-1-LF.md) | adaptive_variant | 6 | 96.236,83 | -71.263,41 | -36,32 | 45,80% |
+| [G103-CTRL-STD-02-LF](strategie/G103-CTRL-STD-02-LF.md) | paired_control | 6 | 95.475,80 | -72.024,44 | -55,90 | 30,52% |
+| [G025-60M-SO](strategie/G025-60M-SO.md) | storica | 5 | 95.159,84 | -72.340,40 | -53,72 | 38,07% |
+| [G038-H4-LF](strategie/G038-H4-LF.md) | storica | 5 | 94.241,96 | -73.258,28 | -51,19 | 49,09% |
+| [G107-CONF-04-3-1-LF](strategie/G107-CONF-04-3-1-LF.md) | adaptive_variant | 7 | 92.485,32 | -75.014,92 | -55,45 | 24,79% |
+| [G094-01-LF](strategie/G094-01-LF.md) | storica | 6 | 92.215,22 | -75.285,02 | -56,31 | 27,08% |
+| [G002-20x100-SO](strategie/G002-20x100-SO.md) | storica | 5 | 90.979,08 | -76.521,16 | -55,90 | 46,98% |
+| [G109-05-LF](strategie/G109-05-LF.md) | followup_variant | 2 | 90.849,44 | -76.650,81 | -18,00 | 67,30% |
+| [G107-CONF-04-3-2-LF](strategie/G107-CONF-04-3-2-LF.md) | adaptive_variant | 7 | 89.943,37 | -77.556,87 | -51,58 | 56,25% |
+| [G024-01-LF](strategie/G024-01-LF.md) | storica | 5 | 89.934,55 | -77.565,69 | -53,60 | 44,90% |
+| [G042-01-LF](strategie/G042-01-LF.md) | storica | 6 | 87.084,78 | -80.415,46 | -53,81 | 41,33% |
+| [G009-04-LS](strategie/G009-04-LS.md) | storica | 5 | 84.488,22 | -83.012,02 | -54,85 | 64,30% |
+| [G026-02-LF](strategie/G026-02-LF.md) | storica | 5 | 83.437,13 | -84.063,11 | -57,21 | 41,49% |
+| [G098-01-LF](strategie/G098-01-LF.md) | storica | 5 | 83.168,15 | -84.332,09 | -50,69 | 47,58% |
+| [G030-01-LF](strategie/G030-01-LF.md) | storica | 2 | 79.623,43 | -87.876,82 | -56,82 | 67,71% |
+| [G031-01-LF](strategie/G031-01-LF.md) | storica | 7 | 79.026,79 | -88.473,45 | -56,98 | 51,37% |
+| [G090-CTRL-NOSPREAD-LF](strategie/G090-CTRL-NOSPREAD-LF.md) | controllo storico | 4 | 77.666,55 | -89.833,70 | -54,08 | 56,21% |
+| [G029-01-LF](strategie/G029-01-LF.md) | storica | 5 | 77.315,98 | -90.184,26 | -53,66 | 67,87% |
+| [G028-01-LF](strategie/G028-01-LF.md) | storica | 6 | 77.163,63 | -90.336,61 | -59,15 | 48,75% |
+| [G109-01-LF](strategie/G109-01-LF.md) | followup_variant | 6 | 76.196,59 | -91.303,66 | -28,52 | 64,45% |
+| [G026-01-LF](strategie/G026-01-LF.md) | storica | 4 | 74.477,32 | -93.022,92 | -50,81 | 55,50% |
+| [G025-30M-H1-LF](strategie/G025-30M-H1-LF.md) | storica | 5 | 72.184,26 | -95.315,98 | -60,27 | 72,50% |
+| [G025-01-LF](strategie/G025-01-LF.md) | storica | 5 | 70.682,93 | -96.817,32 | -60,03 | 64,31% |
+| [G109-03-LF](strategie/G109-03-LF.md) | followup_variant | 5 | 69.853,69 | -97.646,55 | -30,03 | 69,55% |
+| [G025-02-LF](strategie/G025-02-LF.md) | storica | 4 | 68.810,86 | -98.689,38 | -61,77 | 63,30% |
+| [G025-03-LS](strategie/G025-03-LS.md) | storica | 3 | 62.140,64 | -105.359,60 | -58,84 | 75,59% |
+| [G022-01-LF](strategie/G022-01-LF.md) | storica | 3 | 59.638,40 | -107.861,85 | -56,45 | 68,63% |
+| [G026-03-LS](strategie/G026-03-LS.md) | storica | 2 | 56.499,97 | -111.000,28 | -50,02 | 75,99% |
+| [G094-CTRL-WEEKDAY14-LF](strategie/G094-CTRL-WEEKDAY14-LF.md) | controllo storico | 3 | 48.918,81 | -118.581,43 | -66,52 | 86,50% |
+| [G045-01-LF](strategie/G045-01-LF.md) | storica | 0 | 16.822,91 | -150.677,33 | -75,23 | 99,95% |

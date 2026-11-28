@@ -384,8 +384,10 @@ def _assign_orders(plan,orders):
     return result,rejected
 
 
-def _account(plan,orders,monthly,costs,is_pac):
-    acc=Account(costs)
+def _account(plan,orders,monthly,costs,is_pac,*,rebalance_band=0.0,account_factory=Account):
+    if not 0 <= rebalance_band < 1:
+        raise ValueError("Banda di ribilanciamento fuori intervallo")
+    acc=account_factory(costs)
     acc.elapsed=acc.gross_seconds=acc.signed_seconds=0.0
     acc.last_clock=None
     arr=plan.bars
@@ -436,6 +438,10 @@ def _account(plan,orders,monthly,costs,is_pac):
                     acc.stop_block=0
                     if not acc.invalid_nav:
                         target=acc.desired(weight,style,distance)
+                        if rebalance_band and acc.nav()>0 and style=="target" and distance is None and acc.stop is None:
+                            actual=acc.qty*acc.last_mid/acc.nav()
+                            if abs(actual)<=1 and abs(actual-weight)<=rebalance_band:
+                                target=acc.qty
                         acc.execute(target,t,when,style,distance)
             acc.accrue(float(ticks[i]))
             acc.mark(float(bc[i]),float(ac[i]))
@@ -570,7 +576,7 @@ def audit_account(account,plan,scenario):
                 checked_fills=len(ledger),ending_oz=qty)
 
 
-def evaluate(bars,orders,start_day,end_day,full_years,monthly=500,scenario="base",max_drawdown=.35,plan=None):
+def evaluate(bars,orders,start_day,end_day,full_years,monthly=500,scenario="base",max_drawdown=.35,plan=None,rebalance_band=0.0):
     """Una simulazione paired (strategia + PAC). Identica griglia, costi, flussi e NAV."""
     if monthly<0 or not math.isfinite(monthly):
         raise ValueError("Versamento mensile non valido")
@@ -586,7 +592,7 @@ def evaluate(bars,orders,start_day,end_day,full_years,monthly=500,scenario="base
         plan.pac_cache[key]=_account(plan,{},monthly,costs,True)
         plan.pac_cache[key]["audit"]=audit_account(plan.pac_cache[key],plan,scenario)
     pac=plan.pac_cache[key]
-    active=_account(plan,orders,monthly,costs,False)
+    active=_account(plan,orders,monthly,costs,False,rebalance_band=rebalance_band)
     active["audit"]=audit_account(active,plan,scenario)
     if [(r[0],r[1]) for r in active["flows"]]!=[(r[0],r[1]) for r in pac["flows"]]:
         raise ArithmeticError("Flussi asincroni")

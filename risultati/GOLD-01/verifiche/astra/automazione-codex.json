@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-28T13:05:59.474894+00:00",
+  "id": "ricerca-continua-gold-quant-monitor",
+  "status": "ACTIVE",
+  "schedule": "FREQ=HOURLY;INTERVAL=4",
+  "last_trigger_utc": "2026-11-28T12:04:23.610000+00:00",
+  "next_scheduled_utc": "2026-11-28T16:12:49+00:00",
+  "standalone_runs": 0,
+  "heartbeat_delivery_utc": "2026-11-28T12:04:23.969Z",
+  "new_jobs_between_heartbeat_and_manual_mandate": 0,
+  "evidence": "Scheduler locale e record consegna nel thread; i nuovi job del ciclo Astra sono stati preparati durante il mandato interattivo, rilasciati ed eseguiti dal servizio. Il prossimo heartbeat è programmato."
+}

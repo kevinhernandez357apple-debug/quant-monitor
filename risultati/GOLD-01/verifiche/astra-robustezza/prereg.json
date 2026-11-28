@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-28T12:56:43.701891+00:00",
+  "post_selection_study": true,
+  "multiple_testing": "Execution sensitivities, not new hypotheses or independent confirmatory data.",
+  "original": "G088-01-LF",
+  "selection": "After 40 registered A-H main cases and their declared paired controls finish: compare complete-year (2011-2025) strategy TWR excess over PAC in base-500 and neutral-500 with the same scenario of each primary paired_control. Rank by descending number of years jointly improved over paired control (>1e-9 percentage points in both cases), then worst-case median paired improvement across the two scenarios (pp, descending), then base-500 annual wins versus PAC (descending), then alias ascending. Distributed improvement if >=8 joint years. If none qualifies, publish top row as diagnostic. Include every ranked row. No baseline selection from recomputed sensitivities.",
+  "scenarios": [
+    "base-500",
+    "base-0",
+    "adverse-500",
+    "adverse-0",
+    "neutral-500",
+    "neutral-0"
+  ],
+  "variants": [
+    "H1 original archived",
+    "H1 delayed by one clock hour from the original eligible search-start; decision time is held fixed and the original expiry retained, collisions resolved chronologically",
+    "M15 first admissible observed quarter open, H1 signals unchanged",
+    "M15 with same elapsed-hour delay and original expiry"
+  ],
+  "pac": "Same funding assumptions and contribution clock, no intentional extra delay on PAC since the stress is strategy signal latency. Compare PAC curves between resolutions.",
+  "coverage": "HistData paired quotes same archive, M15 first/last ticks; freeze and rebuild all H1 bars from M15. No tick-level simulation or second feed. Portfolio risk threshold remains original EOD.",
+  "concentration": "Share of three largest positive excess log TWR years in sum of positive excess log TWR across 2011-2025. Also report exact archived top five winning closed episode share, annual results, count of positive years, sum of all other annual excess logs.",
+  "independent": "Verify for both books all actual observed opening fills, fees, signed inventory, rollover, daily cash and marked NAV; independent target-sizing check on actual simple target fills, plus archived H1 curves to separate implementation from changed opportunity set.",
+  "perturbation": "Treat G099 A and other preregistered adjacent variants of the selected group as nearby parameters. List all group cases, with group-native params and fixed base-500 and neutral-500 outcomes; never optimize on financing.",
+  "band": "For H retain original rebalance_band and priority risk paths in all replays. Reject application of a diagnostic to discretionary stop strategies absent a predeclared fine-resolution protective execution model."
+}

@@ -1,14 +1,26 @@
 # Quant Monitor
 
+<!-- gold-astra:inizio -->
+**[Consegne tecniche a ChatGPT / Astra Pro](CONSEGNE-ASTRA.md)**
+
+Snapshot UTC **2026-11-28T13:08:01+00:00**. **251 configurazioni concluse**, 1506 scenari. Nello scenario base con versamenti, **51** saldi finali sopra il PAC, **200** sotto e **0** pari. Il criterio economico annuale e di rischio nello scenario base è superato da **0** configurazioni.
+
+[Stato della coda e reintegri](risultati/GOLD-01/verifiche/astra/stato-export.json) · [Matrice di copertura](risultati/GOLD-01/verifiche/astra/matrice-copertura.json) · [Inferenza cumulativa](risultati/GOLD-01/inferenza.json) · [Sopra il PAC](risultati/GOLD-01/sopra.md) · [Sotto il PAC](risultati/GOLD-01/sotto.md) · [Pari](risultati/GOLD-01/pari.md) · [Cinque lotti misti e tranche successive](risultati/GOLD-01/verifiche/astra/lotti/) · [Confronto con i controlli](risultati/GOLD-01/verifiche/astra/confronti-appaiati.md) · [Controlli G088 e G097](risultati/GOLD-01/verifiche/astra-controlli/README.md) · [Stress M15 e ritardo](risultati/GOLD-01/verifiche/astra-robustezza/README.md).
+
+[Guida ad Astra Pro](GUIDA-ANALISI.md) · [Campagna storica di finanziamento](risultati/GOLD-FUNDING-01/README.md) · [Report interattivo scaricabile](risultati/GOLD-01/report.html).
+<!-- gold-astra:fine -->
+
+## Archivio del checkpoint di 139 configurazioni
+
 Archivio della ricerca sull'oro, dei backtest e del codice di Quant Monitor. Lo snapshot GOLD-01 del 28 novembre 2026 comprende **139 configurazioni** e **834 confronti strategia/PAC**. I risultati sono simulazioni storiche su XAU/USD.
 
 **Per analizzare il progetto, inizia dalla [guida di revisione](GUIDA-ANALISI.md).** Include un esempio che collega regola, esecuzione e saldo, un controllo ripetibile sulle 139 configurazioni e le domande ancora aperte.
 
 | Cosa vuoi vedere | Dove aprire |
 |---|---|
-| Le 21 configurazioni che finiscono sopra il PAC | [Classifica sopra il PAC](risultati/GOLD-01/sopra.md) |
-| Le 118 configurazioni che finiscono sotto il PAC | [Classifica sotto il PAC](risultati/GOLD-01/sotto.md) |
-| Anni vinti e persi, saldo, drawdown e costi di ciascuna | [Indice di tutte le strategie GOLD-01](risultati/GOLD-01/README.md) |
+| Le 21 configurazioni che finiscono sopra il PAC | [Classifica sopra il PAC](risultati/GOLD-01/checkpoint-139/sopra.md) |
+| Le 118 configurazioni che finiscono sotto il PAC | [Classifica sotto il PAC](risultati/GOLD-01/checkpoint-139/sotto.md) |
+| Anni vinti e persi, saldo, drawdown e costi di ciascuna | [Indice di tutte le strategie GOLD-01](risultati/GOLD-01/checkpoint-139/README.md) |
 | I file numerici di ciascuna prova | [Esiti, curve, operazioni e finanziamento](risultati/GOLD-01/jobs/) |
 | Registro dei tentativi e verifiche | [Registro](risultati/GOLD-01/registro-esecuzioni.jsonl) · [Verifiche](risultati/GOLD-01/verifiche/) |
 | Le 260 operazioni simulate dei canali Telegram | [Registro per canale](risultati/ricerche-precedenti/segnali-aggregati/operazioni-simulate.md) · [Grafico dei saldi](risultati/ricerche-precedenti/segnali-aggregati/saldi-per-canale-27-novembre-2026.png) |

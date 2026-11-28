@@ -1,0 +1,26 @@
+# GOLD-FUNDING-01 · Finanziamento al rollover
+
+La campagna riprende cinque regole GOLD già congelate. Per lo stesso segnale confronta l’addebito costante GOLD, il ricalcolo con le tariffe giornaliere mantenendo le quantità originarie e una simulazione completa in cui la cassa dopo ogni rollover determina quantità e margine successivi. Tutti i metodi partono con 10.000 USD e collaterale nello stesso CFD di ricerca; ogni coppia strategia/PAC ha gli stessi versamenti di 500 o 0 USD mensili. I segnali sono rigenerati sulle versioni congelate usando il warm-up originale. Il conto inizia flat e segue la prima istruzione ammissibile nell’intervallo. [Preregistrazione](prereg.json) · [Risultati e controlli](report.json) · [Implementazione](../../lean/gold/astra_funding.py)
+
+## Riscontro economico
+
+Differenziale finale strategia meno PAC in USD. Ciascuna riga riguarda G088-01-LF, con versamenti di 500 USD/mese, e le date inclusive riportate. Il segno positivo indica un saldo finale superiore al PAC della stessa simulazione.
+
+| Entità, passo di quantità e intervallo | Costante | Tariffa storica, quantità costanti rispetto agli eseguiti del primo caso | Tariffa storica, ridimensionamento completo | Eventi di esecuzione cambiati, strategia / PAC |
+|---|---:|---:|---:|---:|
+| BVI, 1 oz, 28/11/2025–13/11/2026 | +912,22 | +927,77 | +927,77 | 0 / 0 |
+| BVI, 0,1 oz, 28/11/2025–13/11/2026 | +932,10 | +950,44 | +932,02 | 0 / 2 |
+| Giappone, 1 oz, 01/08/2022–13/11/2026 | +298,49 | +533,66 | +1.107,83 | 8 / 9 |
+| Giappone, 1 oz con tutti i mark entro 10 minuti, 20/02/2024–26/05/2024 | −28,93 | −27,28 | −27,28 | 0 / 0 |
+
+G077-01-LF sul tratto giapponese completo, con 500 USD/mese, passa da −687,33 USD a −507,86 USD a quantità ferme e a +455,20 USD con ridimensionamento. La simulazione aggiorna il NAV prima dei successivi versamenti e ribilanciamenti su entrambi i conti. Le quantità e i costi possono divergere anche per il PAC. Il file JSON presenta tutte le 40 combinazioni, incluse G074, G002 e G096 e i controlli senza flussi. Queste sono repliche di sensibilità sul finanziamento.
+
+## Copertura e contratto
+
+- **BVI.** Il calendario di OANDA Global Markets Ltd (divisione 13, gruppo 1) espone importi long/short firmati in USD per 10 oz, già comprensivi dei giorni di regolamento e arrotondati dal servizio. Il replay usa gli importi per ciascun cutoff delle 17 di New York. L’intersezione con il feed raggiunge 236 date con regolamento positivo. Il dato pubblicato consente di applicare il finanziamento senza ricostruire il fixing con i prezzi del simulatore. La scheda MT5 corrente riporta 100 oz/lotto e minimo 0,001 lotti, cioè 0,1 oz. Il passo di 1 oz conserva la granularità GOLD. La sensibilità separata da 0,1 oz utilizza lo stesso passo sia per la strategia sia per il PAC. [Finanziamento](https://www.oanda.com/bvi-en/cfds/financing-costs/) · [Specifiche del lotto](https://www.oanda.com/bvi-en/cfds/hours-of-operation/) · [Minimo BVI](https://help.oanda.com/bvi/en/faqs/minimum-trade-size.htm)
+- **Giappone.** OANDA Securities Japan pubblica il tasso annuale con segno e i giorni di regolamento. Per il conto di ricerca prima della conversione in yen, il flusso in USD è il prodotto di once assolute, prezzo in USD/oz al cutoff, tasso long/short diviso 100 e giorni divisi per 360. Le 1.051 date con regolamento positivo usano l’ultima chiusura HistData disponibile prima delle 17 di New York. Il fixing proprietario e la conversione del conto giapponese in yen restano indisponibili. Su 90 date il mark precede il cutoff di oltre dieci minuti. Il tratto continuo più lungo che supera il controllo di freschezza contiene 65 date positive. La granularità è 1 oz, corrispondente a 0,01 lotti da 100 oz. [Metodo e valuta](https://www.oanda.jp/commodity/financing) · [Calendario MT](https://widget.oanda.jp/cfd/financing?type=commodities&platform=mt) · [Quantità](https://www.oanda.jp/commodity/lineup/)
+- **Assunzioni comuni.** Il confronto costante mantiene giorni e tassi sintetici GOLD-01, 5% long e 2% short, ACT/365. Le altre due viste applicano il segno e i giorni della singola fonte. Il simulatore conserva il modello di spread, commissioni, slippage e margine GOLD. Un’entità, un conto reale o una tariffa Bullwaves richiedono una verifica distinta. La copertura dei minimi contrattuali storici e della liquidità al prezzo di esecuzione rimane parziale.
+
+## Riproduzione e audit
+
+I file di tariffe giornaliere, risposte dei provider e ledger dettagliati restano nel deposito locale della campagna. La preregistrazione conserva le impronte SHA-256 dei calendari. Il report riporta identificativi dei job GOLD, release, impronte dei segnali, ledger e sorgenti del replay. Sul Debian, dalla radice operativa, eseguire `/usr/bin/python3 -m lean.gold.astra_funding`. Per le prove sintetiche eseguire `/usr/bin/python3 -m unittest discover -s tests -p 'test_gold_astra_funding.py' -v`. Quattro test verificano segno e unità, corrispondenza temporale del cutoff con l’ora legale, rifiuto di quote mancanti, effetti sui due conti e liquidazione per margine dopo un addebito. Lo scarto assoluto massimo della ricostruzione della cassa è 0,000000000022 USD. I dati coprono soltanto le finestre indicate ed erano già osservati.

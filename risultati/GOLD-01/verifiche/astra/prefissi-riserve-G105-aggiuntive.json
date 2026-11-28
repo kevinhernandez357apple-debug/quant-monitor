@@ -1,0 +1,31 @@
+{
+  "time": "2026-11-28T13:00:45.609413+00:00",
+  "grid_sha256": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+  "G088_original_clock_sha256": "a8b1caa0da1a96fcd1357985db1166dc9af82c07eed290391a1d147ff44ae36f",
+  "checks": {
+    "G105-RES-02-LF": {
+      "n": 4485,
+      "digest": "e91c62f5b8204abd1fbbe5ae348f613a980b547c713079c849e401a1a05e30f8",
+      "cuts": [
+        1372636800,
+        1483228800,
+        1709298000
+      ]
+    },
+    "G105-RES-03-LF": {
+      "n": 4485,
+      "digest": "d50f4df6ff59685c126df7d67d887ca11d9920448c3e60f733329e47dc9bcbd4",
+      "cuts": [
+        1372636800,
+        1483228800,
+        1709298000
+      ]
+    }
+  },
+  "cuts": [
+    1372636800,
+    1483228800,
+    1709298000
+  ],
+  "purpose": "Confronto ordini record per record prima di P&L, due storici troncati e una barra H1 intermedia del 2024. Supplemento per le due riserve G105 successive allo screening dei calendari."
+}
