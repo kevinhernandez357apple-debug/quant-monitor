@@ -43,6 +43,13 @@ class IntakeTests(unittest.TestCase):
                 prepare.reset_mock()
                 intake.plan_if_low(db,root,root/'explicit-grid')
                 prepare.assert_not_called()
+                reviewed(18)
+                intake.plan_if_low(db,root,root/'explicit-grid')
+                self.assertEqual({x['research_batch'] for x in prepare.call_args.args[2]},{21,22})
+                scripted_stage(22)
+                prepare.reset_mock()
+                intake.plan_if_low(db,root,root/'explicit-grid')
+                prepare.assert_not_called()
 
     def test_confirmations_preserve_all_orders_and_do_not_use_future_reviews(self):
         weights=[1,0,1,1,0,0,1]

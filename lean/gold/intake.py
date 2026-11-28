@@ -157,8 +157,15 @@ def plan_if_low(db,root,grid):
             proposed=wave_after_astra.allocation_configs()
             selection=dict(rule='Due nuclei fissi per gli otto genitori del lotto 17, inclusi tutti gli scarti.',review=17)
             record='preparazione-lotti-19-20.json'
+        elif latest<21:
+            from . import wave_execution_delay
+            if not db.execute("SELECT 1 FROM tranche_reviews WHERE tranche=18").fetchone():
+                return
+            proposed=wave_execution_delay.configs()
+            selection=dict(rule="Ritardi appaiati di una e due ore sugli otto genitori del lotto 17. PAC e scadenze invariati.",review=18)
+            record='preparazione-lotti-21-22.json'
         else:
-            with db:set_state(db,preparation="Sotto soglia. Occorre formulare il prossimo spazio finito dopo i lotti 19–20.")
+            with db:set_state(db,preparation="Sotto soglia. Il prossimo ciclo richiede nuove ipotesi dopo i controlli 21–22.")
             return
         if not proposed:
             return

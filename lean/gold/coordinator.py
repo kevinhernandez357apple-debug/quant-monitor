@@ -24,7 +24,7 @@ from . import catalog, intake
 CODE = Path(__file__).resolve().parent
 ROOT = Path.home()/".local/share/quant-monitor/gold/GOLD-01"
 GRID = ROOT.parent/"data/XAUUSD.npz"
-FILES = ("engine.py","signals.py","catalog.py","next_batch.py","variants.py","wave_trend.py","wave_alloc.py","after_wave.py","wave_controls.py","astra_wave.py","astra_followup.py","adaptive_program.py","wave_after_astra.py","run_job.py","protocollo.json")
+FILES = ("engine.py","signals.py","catalog.py","next_batch.py","variants.py","wave_trend.py","wave_alloc.py","after_wave.py","wave_controls.py","astra_wave.py","astra_followup.py","adaptive_program.py","wave_after_astra.py","wave_execution_delay.py","run_job.py","protocollo.json")
 SERVICE = "quant-monitor-gold.service"
 STAMP = lambda: datetime.now(timezone.utc).isoformat(timespec="seconds")
 SCHEMA = """

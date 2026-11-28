@@ -675,6 +675,9 @@ def build_orders(bars,config):
     if 111 <= card <= 118:
         from .wave_after_astra import build_orders as post_astra_orders
         return post_astra_orders(bars,config)
+    if 119 <= card <= 122:
+        from .wave_execution_delay import build_orders as delayed_orders
+        return delayed_orders(bars,config)
     if config.get("variant"):
         from .variants import build_variant
         return build_variant(bars, config)
