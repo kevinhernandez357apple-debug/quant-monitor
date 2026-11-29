@@ -1,0 +1,63 @@
+{
+  "url": "https://www.kraken.com/pro/fees",
+  "archived_html_sha256": "b34cdfeb6db90ff6d1cec8c384a79298c78a365ca4b53964f9a3d4e43efdec66",
+  "school": "Generic 2026 spot taker tiers. Previous spot turnover only; other holdings, derivatives activity, account rebates and pair discounts omitted. Same hypothetical individual orders throughout, no reinvestment of differences. Historical 2017\u20132026 fees not identified.",
+  "gross_turnover": 254543835.52726364,
+  "orders": 534,
+  "static_base_exchange_fee": 1018175.3421090546,
+  "volume_tier_exchange_fee": 465379.6920205468,
+  "effective_basis_points": 18.282889902108867,
+  "combined_friction_at_historical_fixed_10bps": 719923.5275478105,
+  "years": {
+    "2017": {
+      "volume_usd": 1210784.2277803277,
+      "fee_usd": 4904.791190058948,
+      "orders": 24
+    },
+    "2018": {
+      "volume_usd": 1452914.2107789973,
+      "fee_usd": 5333.360415900759,
+      "orders": 8
+    },
+    "2019": {
+      "volume_usd": 1406680.684827796,
+      "fee_usd": 4924.260734791909,
+      "orders": 17
+    },
+    "2020": {
+      "volume_usd": 6332215.956859147,
+      "fee_usd": 16714.665008736447,
+      "orders": 58
+    },
+    "2021": {
+      "volume_usd": 50447741.20821258,
+      "fee_usd": 102200.16161009988,
+      "orders": 47
+    },
+    "2022": {
+      "volume_usd": 29258258.24351506,
+      "fee_usd": 58430.15362146708,
+      "orders": 40
+    },
+    "2023": {
+      "volume_usd": 53569026.72130873,
+      "fee_usd": 82634.5705701201,
+      "orders": 137
+    },
+    "2024": {
+      "volume_usd": 47175248.79759009,
+      "fee_usd": 66282.41479662457,
+      "orders": 99
+    },
+    "2025": {
+      "volume_usd": 36604862.710027486,
+      "fee_usd": 68180.14481077851,
+      "orders": 52
+    },
+    "2026": {
+      "volume_usd": 27086102.76636344,
+      "fee_usd": 55775.16926196881,
+      "orders": 52
+    }
+  }
+}

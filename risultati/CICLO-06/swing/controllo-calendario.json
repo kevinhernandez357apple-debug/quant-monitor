@@ -1,0 +1,42 @@
+{
+  "id": "SWING-06-B",
+  "registered": "2026-11-29T10:37:52.162866+00:00",
+  "parent": "SWING-06.BLEND50",
+  "prereg_sha": "f22ba87a1f8b0e1f24cdce05d68eee63e2ea12dcd37bfc6ca16aeba1ba00ecb9",
+  "predecessor_accounts_sha": "dd602998890dac784d9457b6099c77efaf50e8cd656d57a46fb49cf23ec29879",
+  "question": "Does the half-size combined signal improve over a 50% passive portfolio when all portfolios receive exactly the same opportunities to rebalance and compound? The observed PAC50 could drift between contributions.",
+  "changes": "New synchronized sizing diagnostic. Previous books remain immutable. On every first investable native bar of a calendar month, any change of either delayed EMA16 or breakout, and first bar, all rules attempt revaluation/rebalance. Asset-specific capacity retries as before. ETF cash dividends held to the next joint opportunity. The rule weights are unchanged; scheduling, including cash dividend reinvestment, is uniformly fixed for the entire comparison. No new fit or signal search.",
+  "assets": [
+    "ETH",
+    "BTC",
+    "QQQ"
+  ],
+  "rules": [
+    "PAC",
+    "PAC50",
+    "EMA50",
+    "BREAK50",
+    "BLEND50",
+    "BLEND"
+  ],
+  "dates": [
+    "2017-01-01..2026-09-30",
+    "2020-01-01..2026-09-30"
+  ],
+  "scenarios": {
+    "fee": [
+      "base",
+      "stress"
+    ],
+    "deposit": [
+      0,
+      500
+    ],
+    "crypto_cap": [
+      0.01,
+      0.0001
+    ],
+    "venue": "Kraken, exchange-traded QQQ; shared trading decision dates. QQQ transfers first calendar of month and investments first available opening print, issuer distributions credited; crypto contributes first native day in month. Same 1% or 0.01% prior-bar quantity, participation, minimum and precision as SWING-05."
+  },
+  "validation": "Reproduce unchanged scheduling versions of two crypto portfolios from archived primary 2017 baseline, and QQQ PAC where DRIP is held instead of paid immediately compare with official only when same conventions. Independently reconcile equity via cumulative quantities, notionals, fees, transfers and credited distributions; no derivative or tax. Compare candidate vs parents, PAC and VT; funded and zero accounts retained. Close-to-close DD risk; high/low sequence undetermined. Exploratory follow-up motivated by research already seen."
+}

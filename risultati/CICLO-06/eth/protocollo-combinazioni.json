@@ -1,0 +1,44 @@
+{
+  "id": "ETH06-CAP-M1-B",
+  "previous_head": "d3cae13126918d859d894b14dc41bf3465f6fffb",
+  "time_utc": "2026-11-29T10:37:51.244382+00:00",
+  "type": "Execution-model transfer after observing daily strategy selection",
+  "reason": "The daily SWING06 ETH BLEND reached top three. Check if performance survives native minute-sized volume limits; compare simultaneous alignment for incremental value over equal signal blending.",
+  "hypotheses": {
+    "BLEND": "Same weights as SWING06, arithmetic mean of two binary long-or-cash targets EMA16/64 and breakout 40 prior highs / 20 prior lows, resulting weights 0, .5, 1. Parents both components.",
+    "AGREE": "Same SWING06 targets, intersection of the identical binary signals, 1 only if both are long. Direct parent BLEND, show both components and passive."
+  },
+  "rule_availability": "Daily prices and all parent signal values at confirmed UTC close; target i trades at earliest minute of native day i+2 (including existing M1 volume guard after a gap). Assert equal parent signal arrays, combined arrays, daily clocks across SWING06 and independent audit before scoring. Test frozen periods 2017-01-01 and 2020-01-01, both ending 2026-09-30.",
+  "venue": "Kraken ETH/USD spot USD cash with 10000 initially, 0 or 500 each subsequent month; all prior allocation, paid fees, valuation reserve and min-lot constraints held fixed.",
+  "capacity": [
+    0.001,
+    0.0025,
+    0.01
+  ],
+  "costs": {
+    "base": [
+      0.004,
+      0.001
+    ],
+    "stress": [
+      0.008,
+      0.0025
+    ]
+  },
+  "price": "Close and adverse extreme as separately scored scenarios, same M1 mechanism as ETH06-CAP-M1. Regimes bull/bear/flat are trailing-126 closes (>10%, <-10%, otherwise flat) strictly before each UTC day.",
+  "comparison": "Same-model PAC, EMA16, BREAK40x20, other frozen daily parent and VT. No new tuning. Require improvement vs both components, own PAC and across dates and losing years; DD daily and intraminute compared with 35% ceiling. Retain all negative results. Duplicate parent control replays must equal released books. Output base no-flow unit NAV of 2 new arms \u00d73 caps \u00d7 2 starts for joint inference.",
+  "history": "Retrospective, selected after daily SWING06 and prior minute audit. Not prospective.",
+  "input_hashes": {
+    "swing/protocollo.json": "f22ba87a1f8b0e1f24cdce05d68eee63e2ea12dcd37bfc6ca16aeba1ba00ecb9",
+    "swing/conti.json.gz": "dd602998890dac784d9457b6099c77efaf50e8cd656d57a46fb49cf23ec29879",
+    "eth/protocollo.json": "622ae7029ba82a3f88350749cb413d3df34a0bbeb49fe0a51b8687065fd5806d",
+    "eth/fonti.json": "1c22bec0f6352e75c435fc0baef754b16e8c297892976097c72fd38b605b5579",
+    "eth/esecuzioni-frazionate.json.gz": "efbd8bd2a021b6934d188bc7de45c7f2c781d72dba08f002862798c9e7d6f596"
+  },
+  "unchanged_engine_hashes": {
+    "lean/ciclo06/swing_signals.py": "becc3d72b69480610bfde9703b9706c465c28f63d1dac079682461e5bd50fff9",
+    "lean/ciclo06/eth_audit_wallet.cpp": "5e65862ad255d4e7cf4f227c8a474bea32e56c1649b999a370c07e96b27331d8",
+    "lean/ciclo06/eth_audit_matrix.py": "0374a2e316d59ee2793356fd63ca280e753e24ae648fb22cce24cf25508a2211",
+    "lean/audit05/swing.py": "f674f51f5f5640a7027c7242fe49661a1c4c3cb3e56f07313e8fa572b5a0c103"
+  }
+}

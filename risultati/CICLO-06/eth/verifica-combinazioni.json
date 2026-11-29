@@ -1,0 +1,43 @@
+{
+  "prereg_sha256": "8dcd101df07c70cde34f5fb7846b979256b4cf62db03ef932ec17b05dd2f41e4",
+  "data_rows": 4067,
+  "first_utc_s": 1438905600.0,
+  "last_utc_s": 1790726400.0,
+  "matched_ohlcv_fields": 6,
+  "signal_differences": 0,
+  "signal_sha256_with_utc_seconds": {
+    "PAC": "03cc2608c8341a226e8a2fd58e47fe8bb2b0f649fb8b777d4eed701796bc43ab",
+    "EMA16": "df866e366e4f7a8346d0d44bb0c2489cd622923f8fdb4a929eac44b62068e311",
+    "BREAK40x20": "3c2a010d169d05897bf85f94270222da0a183dda9c760b6e1328da7a1255140c",
+    "BLEND": "d7f7aa262f810b35f64f10b7aa3f1dde6edfa913165d8f6ba6844d934725bb6e",
+    "AGREE": "5e44af11a3ec97c91e56e34fd0cabbdb9cf7d905105a37b5c830994543cafcf8"
+  },
+  "signal_frequencies": {
+    "PAC": {
+      "1.0": 4067
+    },
+    "EMA16": {
+      "0.0": 1869,
+      "1.0": 2198
+    },
+    "BREAK40x20": {
+      "0.0": 2151,
+      "1.0": 1916
+    },
+    "BLEND": {
+      "0.0": 1658,
+      "0.5": 704,
+      "1.0": 1705
+    },
+    "AGREE": {
+      "0.0": 2362,
+      "1.0": 1705
+    }
+  },
+  "parents_replayed": 144,
+  "max_parent_nav_difference_usd": 0.0,
+  "children_cases": 96,
+  "curves": 12,
+  "result_sha256": "6039769dcf3bd291e026a5d85de9711806ea116de885583e45ed23c2453b68a4",
+  "curve_sha256": "ffa21b5898c18502f748eab062bcbaaf1ca727206ef886883a469a3b66aa2c41"
+}

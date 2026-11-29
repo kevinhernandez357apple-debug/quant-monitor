@@ -1,0 +1,30 @@
+{
+  "id": "C06-QQQ-3TR-Q-v1",
+  "registered": "2026-11-29T10:34:06.731909+00:00",
+  "parent": "C05-REL-Q-NASDAQ100",
+  "evidence_sha256": "4786a6befac62bd423d3a85e5d9b3b9850b6b05291e2df26730715c6d0d69999",
+  "observed_phase_range_pp": 7.797038475390616,
+  "source": "Hoffstein, Faber & Braun (2020), Rebalance Timing Luck, overlapping portfolios; https://www.thinknewfound.com/rebalance-timing-luck",
+  "rule": "Three independent long/cash quarterly sleeves with Jan/Apr/Jul/Oct, Feb/May/Aug/Nov, and Mar/Jun/Sep/Dec review; inherit past targets. Split initial money and all flows equally. Capital drifts across sleeves. Charge full fixed fee per actual sleeve order, no cross-netting. No refit or leverage. Controls unchanged monthly, standard quarterly, PAC QQQ, VT.",
+  "periods": [
+    [
+      "2017-01-01",
+      "2026-09-30"
+    ],
+    [
+      "2020-01-01",
+      "2026-09-30"
+    ]
+  ],
+  "tariffs": [
+    "base",
+    "stress"
+  ],
+  "flows": [
+    0,
+    500
+  ],
+  "metric": "Full-period net unit NAV annualized and DD; shortlist only if > own PAC with DD <=35% under BOTH tariffs in BOTH start periods, and report every calendar year. Previously inspected history.",
+  "budget": "One strategy, eight account scenarios; single CPU, 60s, no live orders. No selection of a winning phase.",
+  "followup": "If not shortlisted, retain as evidence and monitor the original matched prospective calendars; if shortlisted submit to independent share/auction verification before prospective admission."
+}

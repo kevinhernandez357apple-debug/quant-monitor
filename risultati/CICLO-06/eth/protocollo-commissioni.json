@@ -1,0 +1,5 @@
+{
+  "time": "2026-11-29T10:31:58.680753+00:00",
+  "hypothesis": "Re-price only the 534 frozen base orders against the spot-taker rows of the 2026 official snapshot, computing tier exclusively from trailing prior 30 days of same-account volume. Exclude own asset qualification and futures. Leave quantities and historical NAV unchanged, do not claim this tariff applied in 2017. Compare with frozen constant 40bp.",
+  "scope": "An attribution sensitivity after observing original gross notional and HTML current table; not a strategy or a new independent sample."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "C06-L2-ETH-1",
+  "registered": "2026-11-29T10:40:17.453784+00:00",
+  "stop_utc": "2026-12-06T11:00:00+00:00",
+  "pair": "ETHUSD",
+  "endpoint": "https://api.kraken.com/0/public/Depth?pair=ETHUSD&count=100",
+  "documentation": "https://docs.kraken.com/api-reference/market-data/get-order-book",
+  "basis": "USD notional divided by midpoint for equal ETH on both sides. Walk publicly displayed bids and asks independently at a single snapshot, limit to 100 price levels. No queue priority, order matching, fee or replenishment assumed. No account access.",
+  "sizes_usd": [
+    10000,
+    100000,
+    1000000,
+    3000000
+  ],
+  "cadence": "Existing 15 minute market timer. First receipt per UTC quarter-hour. Raw replies and failures stored locally. Max roundtrip 5s, best bid and ask updates <=60s, future tolerance 2s. 7 days plus rounding to next hour.",
+  "outcome": "Compare full displayed coverage by size and side and median/p95 slippage from best/halfspread from midpoint, conditional on full size. Quantify missing/stale intervals; at least 50% scheduled observations required to interpret, no imputation. Observational pilot; no P&L, not backdated."
+}

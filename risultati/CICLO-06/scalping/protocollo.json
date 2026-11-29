@@ -1,0 +1,55 @@
+{
+  "id": "C06-SCALP-ATTR-v1",
+  "utc": "2026-11-29T10:27:00.671328+00:00",
+  "head": "d3cae13126918d859d894b14dc41bf3465f6fffb",
+  "inputs": {
+    "risultati/SCALP-05/protocollo.json": "516c497b1f16b6590d5e62c77d550b553f84e227210581623ab89b9cefb94add",
+    "risultati/SCALP-05/protocollo-b.json": "c765649cdd596ead9005708a3ff02f8f6c434c9495f04948aadd5adfbf45f475",
+    "risultati/SCALP-05/input.json": "bbe9010c9ce1b0f3470578cc03b5ec686378d60443d851e0317e82639e78e22a",
+    "risultati/SCALP-05/conti.json.gz": "58540f2995d17cfb91946fcf2e83a2d24b0a6ca2a65c42e5de49136bc59fc1b7",
+    "risultati/AUDIT-05/scalp-conti.json.gz": "fec597dfd3c47316cc68b56da6cc132ba464acd43726278378c15024aaaad5b8",
+    "risultati/AUDIT-05/scalp-b.json.gz": "ae1998f00f664b02234a315027dd0621b70f1ad4d0a799ddf716d72510d69476",
+    "risultati/AUDIT-05/fonti-tick.json": "0f330bbe4e3bb32d412f35951e26887a456b199eba79dfcfd77519544e619404",
+    "lean/scalp05/paths.py": "e346a2d92d355f7a31c22ac30d7c493f20d81f8ff6d34de7e221be5f4dc214bc",
+    "lean/scalp05/next_wave.py": "9725f18547eedadd36f47f45eec7d6f602418ea16aefe45887b0549d46294f86",
+    "lean/scalp05/account.py": "f8c7974d65569acc26b9547fe2995e9a8a70e3aa917bad11f06c233b649b7b8b",
+    "lean/audit05/scalp.py": "aa0a05805565b2c3c1e1fc45a65c9417aca77cce8715a6d90cbb7f82626a9c1b",
+    "lean/audit05/scalp_b.py": "c4b1bf6d72f7e61db97b0ede943f34b1ec490bf2a942119661622aa2617a9fef"
+  },
+  "type": "diagnostic on frozen signals; no new strategies or forward candidates",
+  "assets": [
+    "EURUSD",
+    "XAUUSD"
+  ],
+  "rules": [
+    "BO5",
+    "BO30",
+    "MR5",
+    "MR30",
+    "BO5T",
+    "QI5"
+  ],
+  "periods": {
+    "primary_common": [
+      "2017-01-01",
+      "2026-09-30"
+    ],
+    "primary_native": [
+      "2009-06-01",
+      "2026-11-13"
+    ],
+    "primary_audit_and_Exness": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "primary_2020": [
+      "2020-01-01",
+      "2026-09-30"
+    ]
+  },
+  "qty": "Same .5 NAV risk budget, native step, USD accounts 10000 with 0 and 500 monthly. Resolve against original book/nav; signal frequencies and leverage frozen.",
+  "waterfall": "At exact entry/exit timestamp with determined quantity and side, gross=qty*side*(midExit-midEntry), spread=qty*(entryHalf+exitHalf), slippage=2*qty*sideSlippage, commissions and financing at published tariff. Monthly flows added separately. Verify every trade, terminal and yearly NAV using original ledgers or independent book data. Report gross edge, net, annual signs, per-turnover break-even bps, fixed execution cost multiplier gross/cost, leave-best-year and top-three trade dependence.",
+  "path_effects": "Within common base to stress decompose in fixed order: stress charges on base time and qty; switch to 3-second delays with base bracket anchoring slip holding base trigger slippage but pricing using stress tariff; switch bracket slip to stress at 3 seconds; finally stress admission and endogenous qty. Matched original signal/direction by day, fully report unknown/missing opportunities. Also evaluate zero-friction re-trigger at midpoint with zero delay, same original setup, endogenous sizing. Counterfactual only, since midpoint is not executable.",
+  "robustness": "Replicate all 12 on different OTC provider Exness vs HistData on same 2023/24; base, stress, both contributions. Break-even is diagnostic, not achievable quote. Common base zero contributions decides to archive when net negative, no independent prospective support, min 30 executed trades for descriptive confidence; counts 2026 as partial. Block signs use complete calendar years. Concentration at fixed quantity is not a counterfactual sizing simulation.",
+  "resources": "1 CPU pinned; private immutable local tick cache and ledgers; outputs aggregate and model-derived quantities only"
+}

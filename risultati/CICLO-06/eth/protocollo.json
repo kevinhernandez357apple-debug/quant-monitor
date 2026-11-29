@@ -1,0 +1,71 @@
+{
+  "id": "ETH06-CAP-M1",
+  "time_utc": "2026-11-29T10:27:09.229092+00:00",
+  "head": "d3cae13126918d859d894b14dc41bf3465f6fffb",
+  "parent_sha256": "26b04ae7bb9b24e0a3cc044569173389e79db9763836c36bbaafe20b095b893c",
+  "input_freeze": {
+    "ETHUSD_1440.csv": "63f81fbd846bf54f7a55e4ac98e8da42bd419ebbf70227fbf15272add46cec63",
+    "OHLCVT_Full_PARTS_SHA256SUMS.txt": "2b9be0b727fe0ca453ac0a425700e2e77679a8c6146d3302ced7d0416b1db0d3"
+  },
+  "prior": "Historical results already known; no independent return inference. Exact baseline cost checkpoint 1272719.1776363184 USD.",
+  "original": {
+    "rules": [
+      "PAC",
+      "EMA16",
+      "EMA16C2",
+      "EMA16C2STRENGTH",
+      "BREAK40x20"
+    ],
+    "source": "SWING-05 archived UTC D1 Kraken ETH/USD actual trades, open i+2 on active signals, 1% of prior native bar; reserve one liquidation cost. Use independent published audit engine to rebuild orders, cost of turn and annual roll forward of inventory and money. No changes to originals."
+  },
+  "periods": [
+    [
+      "2017-01-01",
+      "2026-09-30"
+    ],
+    [
+      "2018-01-01",
+      "2026-09-30"
+    ],
+    [
+      "2020-01-01",
+      "2026-09-30"
+    ],
+    [
+      "2024-01-01",
+      "2025-12-31"
+    ]
+  ],
+  "accounts": [
+    0,
+    500
+  ],
+  "capital": 10000,
+  "execution": "A positive-volume M1 uses only the lagged D1 target from the original baseline and price/volume known before the order. Submit in the active direction when the target changes, a contribution arrives, or an earlier attempt remains unfilled. Clip size to the known prior minute volume; expiry after an unobserved minute so the first minute after a gap earns no capacity. Fill only up to a matching fraction of subsequently realized current volume. No sale below zero, no purchase above cash. Price the simulated slices at close of execution-minute (base) or at the most adverse print high/low (execution envelope). Submission never reads return or volume of the future minute. Price/volume do not imply availability or queue position. Round down to 1e-8 ETH and require 0.01 ETH per child execution for this study. Separate observations of real trades from model fills.",
+  "scenarios": {
+    "participation_fraction": [
+      0.001,
+      0.0025,
+      0.01
+    ],
+    "cost": {
+      "base": [
+        0.004,
+        0.001
+      ],
+      "stress": [
+        0.008,
+        0.0025
+      ]
+    },
+    "reference": "Lagged-cap D1 baseline replay versus M1 with deadlines as above. Cash and mark values in USD, amounts in ETH. Same-model PAC and VT per calendar. Additional Bitstamp same-product H4 tape study if feasible; its ETH cross-feed comparison starts in 2018."
+  },
+  "capacity_evidence": "Fetch original Kraken Trades public historical prints on dates identified solely by published original (not revised) ledger: six largest USD orders, six highest current-day participation, largest USD order per calendar year; deduplicate. Measure prints, volume, range, taker-side quantity in earliest 60s and 5min. Order-vs-print is a diagnostic, not depth or a fill.",
+  "report": "Opening and closing cash, ETH, NAV, turnover, paid exchange-fee component, combined friction component, closing liquidation reserve and turnover/mean NAV per year. Attribute sign and avoid double-charging the same reserve. Report annual returns, costs, DD, percentage participation etc. Rank base 2017 without contributions and robustness across other windows. Report all scenarios.",
+  "references": [
+    "https://www.kraken.com/features/fee-schedule",
+    "https://support.kraken.com/articles/360047124832-downloadable-historical-ohlcvt-open-high-low-close-volume-trades-data",
+    "https://support.kraken.com/articles/360047543791-downloadable-historical-market-data-time-and-sales-",
+    "https://docs.kraken.com/api/docs/rest-api/get-recent-trades/"
+  ]
+}

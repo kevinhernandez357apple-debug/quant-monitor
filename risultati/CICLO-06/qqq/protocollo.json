@@ -1,0 +1,16 @@
+{
+  "id": "C06-QQQ-CAL",
+  "registered": "2026-11-29T10:26:22.811899+00:00",
+  "parent": "d3cae13126918d859d894b14dc41bf3465f6fffb",
+  "data": {
+    "relativa/esito.json": "fbd7d59fe18584be45a59f593f65e6dafae78ee8b0baef18f325a77b2b711af0",
+    "trimestrale/esito.json": "185e9dac9fbec123545e56e21510b05f439555a8491c8ed6acb5fd53c12e0dbf",
+    "relativa/curve.json.gz": "7a493b2ea3366ce5f488293f8d10df8c2f4ba8109db95bd4d7d0fd8dbd9ef0f4",
+    "trimestrale/curve.json.gz": "de4fe6e898ac08540654b32fe4f2fdf529f2c252b74d59ca835584823e36f81f",
+    "etf-osservazione/protocollo.json": "4533d734f699ed7dff3d7d8e517cd660d105a2fc59ef30c584d7e6986880d5c7"
+  },
+  "question": "Identify the exact holding intervals responsible for monthly vs quarterly on QQQ; preserve both original selection calendars and cutoff.",
+  "historical": "2017-01-01 through 2026-09-30, base and stress, 0/500 contributions. Independently reconstruct all trades and unit NAV. Repeat at zero friction for each schedule; attribute daily relative log wealth to gross holdings of QQQ vs cash and difference in proportional costs, fixed fees and terminal reserves jointly. Report individual contiguous disagreement spells, annual differences, removing 2022 and 2023, and a matched principal calendar phase test (quarterly first session of Jan/Apr/Jul/Oct vs Feb/May/Aug/Nov and Mar/Jun/Sep/Dec with pre-existing targets known on day one). Primary choice stays monthly; no frequency optimization. Additional Oct–Nov 2026 confirmed already inspected in native results, illustrative only.",
+  "forward": "Lock both calendars today using same QQQ/SPY total-return rule, PAC QQQ and VT. Keep December monthly v1. New paired v2 begins first common US session January 2027, registration on preceding received session before regular market open; initially cash; no fabricated fills or prospective returns before start. For a monthly revision quarterly retains its last registered target unless Jan/Apr/Jul/Oct. Cost base/avverse and 0/500 contributions for all accounts. Monitor through the existing daily timer; paper EOD after receipt and only prices actually received, no real trades. Compare after first full calendar year; avoid selection after observing the results.",
+  "ranking": "Same dates, no-flow base, strategy groups compared with matching own passive and VT. Distinguish 3 ordering criteria and ranks after capacity checks, underlying product, fractional vs executable shares."
+}

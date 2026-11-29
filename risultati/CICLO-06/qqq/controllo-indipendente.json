@@ -1,0 +1,446 @@
+{
+  "protocol_sha": "46852a244757c7e2d07c6fc82c357ff46d3ad05ab4b2079c59165cba5aca09c7",
+  "attribution_sha": "4786a6befac62bd423d3a85e5d9b3b9850b6b05291e2df26730715c6d0d69999",
+  "independent_code_sha": "b95100c5b1783ad4d91fa19d7a29262a87ff10e1ee727d22ed13274704515697",
+  "historical_cutoff": "d3cae13126918d859d894b14dc41bf3465f6fffb",
+  "primary_sources": {
+    "NASDAQ100": "52794bf1dda0723c30ac885f6cb253ba1e8dbd79476fad39bdf900621b8818a8",
+    "SP500": "416d9d957cde691a87de1bdf9320c07fbf71435354bc7548213ec9cb5c9b4c5f",
+    "GLOBAL": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28"
+  },
+  "frozen_curve_checks": [
+    {
+      "schedule": "M",
+      "rule": "REL",
+      "start": "2017-01-01",
+      "end": "2026-09-30",
+      "days": 3560,
+      "max_error_unit_nav": 1.7763568394002505e-15
+    },
+    {
+      "schedule": "M",
+      "rule": "ABS",
+      "start": "2017-01-01",
+      "end": "2026-09-30",
+      "days": 3560,
+      "max_error_unit_nav": 1.7763568394002505e-15
+    },
+    {
+      "schedule": "M",
+      "rule": "PAC",
+      "start": "2017-01-01",
+      "end": "2026-09-30",
+      "days": 3560,
+      "max_error_unit_nav": 0.0
+    },
+    {
+      "schedule": "M",
+      "rule": "REL",
+      "start": "2020-01-01",
+      "end": "2026-09-30",
+      "days": 2465,
+      "max_error_unit_nav": 0.0
+    },
+    {
+      "schedule": "M",
+      "rule": "ABS",
+      "start": "2020-01-01",
+      "end": "2026-09-30",
+      "days": 2465,
+      "max_error_unit_nav": 0.0
+    },
+    {
+      "schedule": "M",
+      "rule": "PAC",
+      "start": "2020-01-01",
+      "end": "2026-09-30",
+      "days": 2465,
+      "max_error_unit_nav": 0.0
+    },
+    {
+      "schedule": "Q",
+      "rule": "REL",
+      "start": "2017-01-01",
+      "end": "2026-09-30",
+      "days": 3560,
+      "max_error_unit_nav": 0.0
+    },
+    {
+      "schedule": "Q",
+      "rule": "ABS",
+      "start": "2017-01-01",
+      "end": "2026-09-30",
+      "days": 3560,
+      "max_error_unit_nav": 0.0
+    },
+    {
+      "schedule": "Q",
+      "rule": "PAC",
+      "start": "2017-01-01",
+      "end": "2026-09-30",
+      "days": 3560,
+      "max_error_unit_nav": 0.0
+    },
+    {
+      "schedule": "Q",
+      "rule": "REL",
+      "start": "2020-01-01",
+      "end": "2026-09-30",
+      "days": 2465,
+      "max_error_unit_nav": 0.0
+    },
+    {
+      "schedule": "Q",
+      "rule": "ABS",
+      "start": "2020-01-01",
+      "end": "2026-09-30",
+      "days": 2465,
+      "max_error_unit_nav": 0.0
+    },
+    {
+      "schedule": "Q",
+      "rule": "PAC",
+      "start": "2020-01-01",
+      "end": "2026-09-30",
+      "days": 2465,
+      "max_error_unit_nav": 0.0
+    }
+  ],
+  "dates_checked_with_overlap": 36150,
+  "summary_wallets": 48,
+  "max_final_usd_difference": 5.820766091346741e-11,
+  "orders_checked": "All inventory transitions and date/notional/fee on common M / Q / PAC, one by one.",
+  "annual": {
+    "2017": {
+      "net_log_ratio": 0.05540838094914566,
+      "gross_log_ratio": 0.0554038314098487,
+      "trading_cost_log_ratio": 4.549539296959913e-06,
+      "M": 0.22486976949044532,
+      "Q": 0.16946138854129966,
+      "PAC": 0.2729703909621082
+    },
+    "2018": {
+      "net_log_ratio": 5.295712229846927e-09,
+      "gross_log_ratio": 0.0,
+      "trading_cost_log_ratio": 5.295712229846927e-09,
+      "M": -0.001163331075973717,
+      "Q": -0.0011633363716859746,
+      "PAC": -0.0011633267107227785
+    },
+    "2019": {
+      "net_log_ratio": 0.05753442297719036,
+      "gross_log_ratio": 0.05826392561024851,
+      "trading_cost_log_ratio": -0.0007295026330581696,
+      "M": 0.25749741391042535,
+      "Q": 0.19996299093323497,
+      "PAC": 0.32903558434830377
+    },
+    "2020": {
+      "net_log_ratio": 0.017296167598489384,
+      "gross_log_ratio": 0.01655938535514439,
+      "trading_cost_log_ratio": 0.0007367822433449953,
+      "M": 0.3962343604816557,
+      "Q": 0.3789381928831663,
+      "PAC": 0.3962320807195814
+    },
+    "2021": {
+      "net_log_ratio": 0.0819253512794712,
+      "gross_log_ratio": 0.0825916741212528,
+      "trading_cost_log_ratio": -0.0006663228417816009,
+      "M": 0.22349164912525465,
+      "Q": 0.14156629784578345,
+      "PAC": 0.24232920339166175
+    },
+    "2022": {
+      "net_log_ratio": 0.009581011735324996,
+      "gross_log_ratio": 0.009580694639586983,
+      "trading_cost_log_ratio": 3.170957380126821e-07,
+      "M": 0.009581011735324996,
+      "Q": 0.0,
+      "PAC": -0.39422114583930423
+    },
+    "2023": {
+      "net_log_ratio": 0.14053697922350283,
+      "gross_log_ratio": 0.14051754017739496,
+      "trading_cost_log_ratio": 1.943904610788227e-05,
+      "M": 0.2445098500349976,
+      "Q": 0.10397287081149476,
+      "PAC": 0.4373190128898009
+    },
+    "2024": {
+      "net_log_ratio": 0.006312604092347351,
+      "gross_log_ratio": 0.006314768508363792,
+      "trading_cost_log_ratio": -2.164416016438341e-06,
+      "M": 0.2340648214241705,
+      "Q": 0.22775221733182316,
+      "PAC": 0.22775031875101925
+    },
+    "2025": {
+      "net_log_ratio": 0.21987578050725487,
+      "gross_log_ratio": 0.22048959328470624,
+      "trading_cost_log_ratio": -0.0006138127774513971,
+      "M": 0.26081432272271754,
+      "Q": 0.04093854221546267,
+      "PAC": 0.1886855229733433
+    },
+    "2026": {
+      "net_log_ratio": -2.171898934033578e-06,
+      "gross_log_ratio": 0.0,
+      "trading_cost_log_ratio": -2.171898934033578e-06,
+      "M": 0.18920271278993384,
+      "Q": 0.18920488468886787,
+      "PAC": 0.1892031545063153
+    }
+  },
+  "mutually_exclusive_exposures": {
+    "M0_Q0": {
+      "calendar_days": 637,
+      "QQQ_sessions": 439,
+      "gross_log_edge": 0.0,
+      "net_log_edge": -0.0035070272421123803,
+      "fees_and_reserves_log_edge": -0.0035070272421123803
+    },
+    "M1_Q1": {
+      "calendar_days": 2497,
+      "QQQ_sessions": 1719,
+      "gross_log_edge": 0.0,
+      "net_log_edge": -1.2811730442457113e-05,
+      "fees_and_reserves_log_edge": -1.2811730442457113e-05
+    },
+    "M1_Q0": {
+      "calendar_days": 280,
+      "QQQ_sessions": 189,
+      "gross_log_edge": 0.4479208165942992,
+      "net_log_edge": 0.45082420019461883,
+      "fees_and_reserves_log_edge": 0.0029033836003195986
+    },
+    "M0_Q1": {
+      "calendar_days": 146,
+      "QQQ_sessions": 102,
+      "gross_log_edge": 0.14180059651224716,
+      "net_log_edge": 0.14116417053744085,
+      "fees_and_reserves_log_edge": -0.0006364259748063205
+    }
+  },
+  "disagreement_spells": [
+    {
+      "start": "2017-02-02",
+      "end": "2017-04-03",
+      "delta": 1,
+      "gross_log_edge": 0.0554038314098487,
+      "qqq_log_return": 0.0554038314098487,
+      "preceding_session": "2017-02-01",
+      "first_eligible_return_session": "2017-02-02",
+      "last_eligible_return_session": "2017-04-03",
+      "calendar_days": 61,
+      "native_sessions": 42,
+      "end_portfolio_changes_on_close": true
+    },
+    {
+      "start": "2019-09-04",
+      "end": "2019-10-01",
+      "delta": -1,
+      "gross_log_edge": -0.01070266707550794,
+      "qqq_log_return": 0.01070266707550794,
+      "preceding_session": "2019-09-03",
+      "first_eligible_return_session": "2019-09-04",
+      "last_eligible_return_session": "2019-10-01",
+      "calendar_days": 28,
+      "native_sessions": 20,
+      "end_portfolio_changes_on_close": true
+    },
+    {
+      "start": "2019-11-02",
+      "end": "2020-01-02",
+      "delta": 1,
+      "gross_log_edge": 0.08552597804090084,
+      "qqq_log_return": 0.08552597804090084,
+      "preceding_session": "2019-11-01",
+      "first_eligible_return_session": "2019-11-04",
+      "last_eligible_return_session": "2020-01-02",
+      "calendar_days": 62,
+      "native_sessions": 41,
+      "end_portfolio_changes_on_close": true
+    },
+    {
+      "start": "2021-09-02",
+      "end": "2021-10-01",
+      "delta": -1,
+      "gross_log_edge": 0.05396133244145704,
+      "qqq_log_return": -0.05396133244145704,
+      "preceding_session": "2021-09-01",
+      "first_eligible_return_session": "2021-09-02",
+      "last_eligible_return_session": "2021-10-01",
+      "calendar_days": 30,
+      "native_sessions": 21,
+      "end_portfolio_changes_on_close": true
+    },
+    {
+      "start": "2021-12-02",
+      "end": "2022-01-03",
+      "delta": 1,
+      "gross_log_edge": 0.038211036319382746,
+      "qqq_log_return": 0.038211036319382746,
+      "preceding_session": "2021-12-01",
+      "first_eligible_return_session": "2021-12-02",
+      "last_eligible_return_session": "2022-01-03",
+      "calendar_days": 33,
+      "native_sessions": 22,
+      "end_portfolio_changes_on_close": true
+    },
+    {
+      "start": "2023-05-02",
+      "end": "2023-07-03",
+      "delta": 1,
+      "gross_log_edge": 0.14051754017739493,
+      "qqq_log_return": 0.14051754017739493,
+      "preceding_session": "2023-05-01",
+      "first_eligible_return_session": "2023-05-02",
+      "last_eligible_return_session": "2023-07-03",
+      "calendar_days": 63,
+      "native_sessions": 43,
+      "end_portfolio_changes_on_close": true
+    },
+    {
+      "start": "2024-12-03",
+      "end": "2025-01-02",
+      "delta": -1,
+      "gross_log_edge": 0.008272954028365077,
+      "qqq_log_return": -0.008272954028365077,
+      "preceding_session": "2024-12-02",
+      "first_eligible_return_session": "2024-12-03",
+      "last_eligible_return_session": "2025-01-02",
+      "calendar_days": 31,
+      "native_sessions": 21,
+      "end_portfolio_changes_on_close": true
+    },
+    {
+      "start": "2025-02-04",
+      "end": "2025-04-01",
+      "delta": -1,
+      "gross_log_edge": 0.09026897711793298,
+      "qqq_log_return": -0.09026897711793298,
+      "preceding_session": "2025-02-03",
+      "first_eligible_return_session": "2025-02-04",
+      "last_eligible_return_session": "2025-04-01",
+      "calendar_days": 57,
+      "native_sessions": 40,
+      "end_portfolio_changes_on_close": true
+    },
+    {
+      "start": "2025-05-02",
+      "end": "2025-07-01",
+      "delta": 1,
+      "gross_log_edge": 0.12826243064677198,
+      "qqq_log_return": 0.12826243064677198,
+      "preceding_session": "2025-05-01",
+      "first_eligible_return_session": "2025-05-02",
+      "last_eligible_return_session": "2025-07-01",
+      "calendar_days": 61,
+      "native_sessions": 41,
+      "end_portfolio_changes_on_close": true
+    }
+  ],
+  "excluded_years_wealth": {
+    "none": 0.8012277788865895,
+    "2022": 0.7840526035611172,
+    "2023": 0.5650715668074913,
+    "2022,2023": 0.5501482023824511
+  },
+  "attribution_fees_pp": [
+    {
+      "cost": "base",
+      "contribution": 0,
+      "gross_gap_pp": 7.240257715605325,
+      "net_gap_pp": 7.222325670691165,
+      "fixed_pp": -0.0009701521068938845,
+      "proportional_pp": -0.016961892807265677
+    },
+    {
+      "cost": "base",
+      "contribution": 500,
+      "gross_gap_pp": 7.230579868560927,
+      "net_gap_pp": 7.210659932468277,
+      "fixed_pp": -0.0024256448714288226,
+      "proportional_pp": -0.017494291221220593
+    },
+    {
+      "cost": "stress",
+      "contribution": 0,
+      "gross_gap_pp": 7.240257715605325,
+      "net_gap_pp": 7.20439927455061,
+      "fixed_pp": -0.0019426838646641187,
+      "proportional_pp": -0.03391575719005058
+    },
+    {
+      "cost": "stress",
+      "contribution": 500,
+      "gross_gap_pp": 7.230579868560927,
+      "net_gap_pp": 7.1907491605298635,
+      "fixed_pp": -0.00485444502302812,
+      "proportional_pp": -0.03497626300803525
+    }
+  ],
+  "qualification": "Signal uses strict prior closes 252 aligned intervals apart; first eligible trading session on phase calendar. The four exposure strata apply to holdings at preceding close. Spell start equals the first calendar day after positions diverge, possibly a weekend. The prior session closes and first actual return-bearing session are distinct. Final spell day earns the preceding position return even when portfolios realign at its close. Zero-return weekends included only in calendar-day counts. Trading-cost/reserve contributions include costs on boundary dates when positions still matched going into the day. Phase-shift variants use earlier historical decisions to initialize their targets.",
+  "retrospective_rank": {
+    "start": "2017-01-01",
+    "end": "2026-09-30",
+    "currency": "USD",
+    "initial": 10000,
+    "monthly_flow": 0,
+    "tariff": "base",
+    "included": 170,
+    "within_drawdown": 89,
+    "distinct_daily_paths": 164,
+    "distinct_within_drawdown": 84,
+    "archive_name_count": 162,
+    "new_quarterly_rows": 8,
+    "top_absolute": [
+      {
+        "id": "Swing/ETH/D1/EMA16C2STRENGTH",
+        "cagr": 1.0927782276360367,
+        "daily_dd": 0.5980603978516774
+      },
+      {
+        "id": "Previous/ETH/EMA16-confirm2",
+        "cagr": 1.0646969961906168,
+        "daily_dd": 0.6458674727781931
+      },
+      {
+        "id": "Swing/ETH/D1/BREAK40x20",
+        "cagr": 1.052785578827542,
+        "daily_dd": 0.7237974717039877
+      }
+    ],
+    "top_within_35": [
+      {
+        "id": "Relative/NASDAQ100/REL",
+        "cagr": 0.23270197541378246,
+        "daily_dd": 0.28560961808462293
+      },
+      {
+        "id": "Relative/NASDAQ100/ABS",
+        "cagr": 0.20153099768365257,
+        "daily_dd": 0.2856089842645553
+      },
+      {
+        "id": "Previous/NASDAQ100/MOM12:gate",
+        "cagr": 0.19366706048276794,
+        "daily_dd": 0.28560980212761
+      }
+    ],
+    "limits": "Counts portfolio IDs, including known daily-curve aliases and own-product passives. Previous funds, spot, cash FX, baskets, OTC CFD paths and spot exchange swing execution use product-specific cost conventions. Close-to-close DD, not peak intraday risk. 2020-only derivatives, alternative venue/quote sensitivities, C06 calendar phases and later research batches excluded; no prospective ranking or statement of tradability."
+  },
+  "calendar_phase_diagnostics_excluded_from_rank": [
+    [
+      "Q-FEB",
+      0.23844910346077697,
+      0.28560852479924426
+    ],
+    [
+      "Q-MAR",
+      0.18123822977276904,
+      0.28561072164258106
+    ]
+  ]
+}

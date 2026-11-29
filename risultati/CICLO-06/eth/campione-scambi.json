@@ -1,0 +1,583 @@
+{
+  "method": "Same daily order at the nominal slot open, before any additional execution delay. Printed quantities represent third-party taker flow; top of book and accessible depth are unknown.",
+  "examples": [
+    {
+      "day": "2017-07-19",
+      "simulated_legacy_qty_eth": -787.68548774,
+      "legacy_open_usd": 228.1351,
+      "legacy_turnover_usd": 179698.70751411366,
+      "daily_volume_fraction": 0.0025336047274654053,
+      "first_actual_trade_delay_s": 8.48384690284729,
+      "first_actual_trade_qty_eth": 0.00024975,
+      "first_actual_trade_price_usd": 228.1351,
+      "s60": {
+        "count": 36,
+        "eth_volume": 66.63986408,
+        "actual_same_taker_side_eth": 15.4572249,
+        "low": 228.0001,
+        "high": 229.0,
+        "simulated_qty_divided_by_actual_total": 11.820034428557616,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 82,
+        "eth_volume": 126.62282453,
+        "actual_same_taker_side_eth": 38.59602183,
+        "low": 228.0,
+        "high": 229.0,
+        "simulated_qty_divided_by_actual_total": 6.220722769877703,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2018-05-09",
+      "simulated_legacy_qty_eth": -338.29152472,
+      "legacy_open_usd": 748.38,
+      "legacy_turnover_usd": 253170.61126995357,
+      "daily_volume_fraction": 0.005088264158257393,
+      "first_actual_trade_delay_s": 2.189229965209961,
+      "first_actual_trade_qty_eth": 0.14262077,
+      "first_actual_trade_price_usd": 748.38,
+      "s60": {
+        "count": 17,
+        "eth_volume": 9.48244254,
+        "actual_same_taker_side_eth": 8.225,
+        "low": 746.54,
+        "high": 748.4,
+        "simulated_qty_divided_by_actual_total": 35.67556811369827,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 76,
+        "eth_volume": 149.01809004999998,
+        "actual_same_taker_side_eth": 16.306929999999998,
+        "low": 746.54,
+        "high": 751.4,
+        "simulated_qty_divided_by_actual_total": 2.2701373008236327,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2019-07-25",
+      "simulated_legacy_qty_eth": -708.95672674,
+      "legacy_open_usd": 216.63,
+      "legacy_turnover_usd": 153581.2957136862,
+      "daily_volume_fraction": 0.014007485290014289,
+      "first_actual_trade_delay_s": 8.17362380027771,
+      "first_actual_trade_qty_eth": 0.25437946,
+      "first_actual_trade_price_usd": 216.63,
+      "s60": {
+        "count": 28,
+        "eth_volume": 168.91260537,
+        "actual_same_taker_side_eth": 156.52537559,
+        "low": 215.6,
+        "high": 216.63,
+        "simulated_qty_divided_by_actual_total": 4.197180697006261,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 71,
+        "eth_volume": 681.28345437,
+        "actual_same_taker_side_eth": 197.10390032,
+        "low": 215.6,
+        "high": 216.63,
+        "simulated_qty_divided_by_actual_total": 1.0406193225338054,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2020-10-08",
+      "simulated_legacy_qty_eth": -1311.52404591,
+      "legacy_open_usd": 341.81,
+      "legacy_turnover_usd": 448292.0341324971,
+      "daily_volume_fraction": 0.026153937422802424,
+      "first_actual_trade_delay_s": 13.10923147201538,
+      "first_actual_trade_qty_eth": 2.70962486,
+      "first_actual_trade_price_usd": 341.81,
+      "s60": {
+        "count": 13,
+        "eth_volume": 103.12023355,
+        "actual_same_taker_side_eth": 0,
+        "low": 341.81,
+        "high": 342.18,
+        "simulated_qty_divided_by_actual_total": 12.71839677587697,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 25,
+        "eth_volume": 114.92727573,
+        "actual_same_taker_side_eth": 10.45026005,
+        "low": 341.4,
+        "high": 342.18,
+        "simulated_qty_divided_by_actual_total": 11.41177355487986,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2021-08-06",
+      "simulated_legacy_qty_eth": 903.13971795,
+      "legacy_open_usd": 2829.42,
+      "legacy_turnover_usd": 2555361.580762089,
+      "daily_volume_fraction": 0.011938829056443404,
+      "first_actual_trade_delay_s": 9.659740924835205,
+      "first_actual_trade_qty_eth": 0.005,
+      "first_actual_trade_price_usd": 2829.42,
+      "s60": {
+        "count": 11,
+        "eth_volume": 10.42,
+        "actual_same_taker_side_eth": 0.41000000000000003,
+        "low": 2827.27,
+        "high": 2829.99,
+        "simulated_qty_divided_by_actual_total": 86.67367734644914,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 203,
+        "eth_volume": 201.32183098,
+        "actual_same_taker_side_eth": 71.2280722,
+        "low": 2822.27,
+        "high": 2844.4,
+        "simulated_qty_divided_by_actual_total": 4.48604959310012,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2021-09-09",
+      "simulated_legacy_qty_eth": -585.04984385,
+      "legacy_open_usd": 3499.98,
+      "legacy_turnover_usd": 2047662.752478123,
+      "daily_volume_fraction": 0.01158243968667668,
+      "first_actual_trade_delay_s": 0.5501728057861328,
+      "first_actual_trade_qty_eth": 0.13442234,
+      "first_actual_trade_price_usd": 3499.98,
+      "s60": {
+        "count": 24,
+        "eth_volume": 34.87083405,
+        "actual_same_taker_side_eth": 29.567523389999998,
+        "low": 3497.4,
+        "high": 3499.98,
+        "simulated_qty_divided_by_actual_total": 16.77762691340043,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 140,
+        "eth_volume": 88.63056745,
+        "actual_same_taker_side_eth": 37.60797702,
+        "low": 3497.4,
+        "high": 3515.98,
+        "simulated_qty_divided_by_actual_total": 6.600993998826079,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2021-10-07",
+      "simulated_legacy_qty_eth": 599.63113472,
+      "legacy_open_usd": 3576.53,
+      "legacy_turnover_usd": 2144598.7422601217,
+      "daily_volume_fraction": 0.025008383156305623,
+      "first_actual_trade_delay_s": 3.1137075424194336,
+      "first_actual_trade_qty_eth": 0.04227531,
+      "first_actual_trade_price_usd": 3576.53,
+      "s60": {
+        "count": 44,
+        "eth_volume": 13.0217052,
+        "actual_same_taker_side_eth": 5.18992628,
+        "low": 3573.06,
+        "high": 3576.91,
+        "simulated_qty_divided_by_actual_total": 46.048587762530516,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 211,
+        "eth_volume": 88.52524677,
+        "actual_same_taker_side_eth": 13.09077588,
+        "low": 3553.13,
+        "high": 3576.91,
+        "simulated_qty_divided_by_actual_total": 6.773560725313977,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2022-11-09",
+      "simulated_legacy_qty_eth": 2167.28994448,
+      "legacy_open_usd": 1334.54,
+      "legacy_turnover_usd": 2892335.122506339,
+      "daily_volume_fraction": 0.00943047113966506,
+      "first_actual_trade_delay_s": 4.252465486526489,
+      "first_actual_trade_qty_eth": 0.01498642,
+      "first_actual_trade_price_usd": 1334.54,
+      "s60": {
+        "count": 136,
+        "eth_volume": 109.91755745,
+        "actual_same_taker_side_eth": 0.95350305,
+        "low": 1331.22,
+        "high": 1335.35,
+        "simulated_qty_divided_by_actual_total": 19.71741362125765,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 533,
+        "eth_volume": 249.94397679,
+        "actual_same_taker_side_eth": 12.94957815,
+        "low": 1322.75,
+        "high": 1335.35,
+        "simulated_qty_divided_by_actual_total": 8.671102909997034,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2022-11-12",
+      "simulated_legacy_qty_eth": -1159.19761737,
+      "legacy_open_usd": 1285.58,
+      "legacy_turnover_usd": 1490241.2729385246,
+      "daily_volume_fraction": 0.05193889172602967,
+      "first_actual_trade_delay_s": 5.6456379890441895,
+      "first_actual_trade_qty_eth": 0.01556008,
+      "first_actual_trade_price_usd": 1285.58,
+      "s60": {
+        "count": 60,
+        "eth_volume": 66.38414294,
+        "actual_same_taker_side_eth": 50.22780287,
+        "low": 1285.07,
+        "high": 1286.25,
+        "simulated_qty_divided_by_actual_total": 17.461965554299887,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 258,
+        "eth_volume": 98.42936523,
+        "actual_same_taker_side_eth": 71.59300821,
+        "low": 1284.08,
+        "high": 1288.76,
+        "simulated_qty_divided_by_actual_total": 11.776949030010522,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2023-07-15",
+      "simulated_legacy_qty_eth": 435.20987797,
+      "legacy_open_usd": 1940.0,
+      "legacy_turnover_usd": 844307.1632618,
+      "daily_volume_fraction": 0.0677165702289217,
+      "first_actual_trade_delay_s": 1.961073637008667,
+      "first_actual_trade_qty_eth": 0.01,
+      "first_actual_trade_price_usd": 1940.0,
+      "s60": {
+        "count": 13,
+        "eth_volume": 15.45912427,
+        "actual_same_taker_side_eth": 0.27443445,
+        "low": 1940.0,
+        "high": 1940.01,
+        "simulated_qty_divided_by_actual_total": 28.152298304152254,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 66,
+        "eth_volume": 130.63732713,
+        "actual_same_taker_side_eth": 19.76884364,
+        "low": 1937.79,
+        "high": 1940.01,
+        "simulated_qty_divided_by_actual_total": 3.3314358731246343,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2023-07-29",
+      "simulated_legacy_qty_eth": -98.05118389,
+      "legacy_open_usd": 1875.32,
+      "legacy_turnover_usd": 183877.34617259481,
+      "daily_volume_fraction": 0.0414796557248781,
+      "first_actual_trade_delay_s": 1.731069803237915,
+      "first_actual_trade_qty_eth": 6.68574578,
+      "first_actual_trade_price_usd": 1875.32,
+      "s60": {
+        "count": 7,
+        "eth_volume": 13.89841601,
+        "actual_same_taker_side_eth": 0.50536647,
+        "low": 1875.01,
+        "high": 1875.32,
+        "simulated_qty_divided_by_actual_total": 7.054845949311889,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 20,
+        "eth_volume": 15.1896521,
+        "actual_same_taker_side_eth": 1.50761651,
+        "low": 1873.52,
+        "high": 1875.32,
+        "simulated_qty_divided_by_actual_total": 6.45513032454509,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2023-08-26",
+      "simulated_legacy_qty_eth": -131.03147801,
+      "legacy_open_usd": 1653.0,
+      "legacy_turnover_usd": 216595.03315053,
+      "daily_volume_fraction": 0.04572131488034332,
+      "first_actual_trade_delay_s": 3.437377452850342,
+      "first_actual_trade_qty_eth": 0.48271348,
+      "first_actual_trade_price_usd": 1653.0,
+      "s60": {
+        "count": 2,
+        "eth_volume": 0.66855294,
+        "actual_same_taker_side_eth": 0,
+        "low": 1653.0,
+        "high": 1653.0,
+        "simulated_qty_divided_by_actual_total": 195.99267338499777,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 12,
+        "eth_volume": 1.20905036,
+        "actual_same_taker_side_eth": 0.18096305,
+        "low": 1652.99,
+        "high": 1653.0,
+        "simulated_qty_divided_by_actual_total": 108.37553367917612,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2023-11-15",
+      "simulated_legacy_qty_eth": -567.91762403,
+      "legacy_open_usd": 1979.61,
+      "legacy_turnover_usd": 1124255.407706028,
+      "daily_volume_fraction": 0.015938258381163892,
+      "first_actual_trade_delay_s": 2.938310146331787,
+      "first_actual_trade_qty_eth": 0.01347538,
+      "first_actual_trade_price_usd": 1979.61,
+      "s60": {
+        "count": 8,
+        "eth_volume": 3.2060665999999998,
+        "actual_same_taker_side_eth": 0,
+        "low": 1979.07,
+        "high": 1980.9,
+        "simulated_qty_divided_by_actual_total": 177.13843624770615,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 37,
+        "eth_volume": 48.5093568,
+        "actual_same_taker_side_eth": 19.16985375,
+        "low": 1979.07,
+        "high": 1983.06,
+        "simulated_qty_divided_by_actual_total": 11.707383100779435,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2024-05-24",
+      "simulated_legacy_qty_eth": 671.76729724,
+      "legacy_open_usd": 3780.87,
+      "legacy_turnover_usd": 2539864.8211157983,
+      "daily_volume_fraction": 0.02751506145298364,
+      "first_actual_trade_delay_s": 0.05272865295410156,
+      "first_actual_trade_qty_eth": 0.00651452,
+      "first_actual_trade_price_usd": 3780.87,
+      "s60": {
+        "count": 20,
+        "eth_volume": 9.69620634,
+        "actual_same_taker_side_eth": 4.40146526,
+        "low": 3777.28,
+        "high": 3782.46,
+        "simulated_qty_divided_by_actual_total": 69.28145644639818,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 60,
+        "eth_volume": 27.37341393,
+        "actual_same_taker_side_eth": 15.36085742,
+        "low": 3770.43,
+        "high": 3782.46,
+        "simulated_qty_divided_by_actual_total": 24.540866512224618,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2024-05-25",
+      "simulated_legacy_qty_eth": 244.14530143,
+      "legacy_open_usd": 3726.37,
+      "legacy_turnover_usd": 909775.726889709,
+      "daily_volume_fraction": 0.04785150098960471,
+      "first_actual_trade_delay_s": 0.05911731719970703,
+      "first_actual_trade_qty_eth": 0.0066098,
+      "first_actual_trade_price_usd": 3726.37,
+      "s60": {
+        "count": 10,
+        "eth_volume": 1.39693282,
+        "actual_same_taker_side_eth": 0.54870007,
+        "low": 3726.36,
+        "high": 3726.37,
+        "simulated_qty_divided_by_actual_total": 174.77239988534308,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 37,
+        "eth_volume": 17.59675703,
+        "actual_same_taker_side_eth": 1.6217302200000001,
+        "low": 3717.68,
+        "high": 3726.37,
+        "simulated_qty_divided_by_actual_total": 13.874448627878794,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2024-07-06",
+      "simulated_legacy_qty_eth": -281.34047597,
+      "legacy_open_usd": 2981.79,
+      "legacy_turnover_usd": 838898.2178425863,
+      "daily_volume_fraction": 0.0547779690097682,
+      "first_actual_trade_delay_s": 0.05632185935974121,
+      "first_actual_trade_qty_eth": 0.00826032,
+      "first_actual_trade_price_usd": 2981.79,
+      "s60": {
+        "count": 5,
+        "eth_volume": 0.06710649,
+        "actual_same_taker_side_eth": 0.04009243,
+        "low": 2981.29,
+        "high": 2981.79,
+        "simulated_qty_divided_by_actual_total": 4192.44809212939,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 36,
+        "eth_volume": 7.58221886,
+        "actual_same_taker_side_eth": 2.34965109,
+        "low": 2978.08,
+        "high": 2986.38,
+        "simulated_qty_divided_by_actual_total": 37.10529610985141,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2025-07-11",
+      "simulated_legacy_qty_eth": 582.01391721,
+      "legacy_open_usd": 2951.72,
+      "legacy_turnover_usd": 1717942.1197071013,
+      "daily_volume_fraction": 0.013761023337902186,
+      "first_actual_trade_delay_s": 0.25812768936157227,
+      "first_actual_trade_qty_eth": 0.00033378,
+      "first_actual_trade_price_usd": 2951.72,
+      "s60": {
+        "count": 29,
+        "eth_volume": 17.21443351,
+        "actual_same_taker_side_eth": 0.30967775999999997,
+        "low": 2949.13,
+        "high": 2951.72,
+        "simulated_qty_divided_by_actual_total": 33.80964682177334,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 103,
+        "eth_volume": 109.82592054,
+        "actual_same_taker_side_eth": 85.33799825999999,
+        "low": 2948.53,
+        "high": 2951.72,
+        "simulated_qty_divided_by_actual_total": 5.299422161437956,
+        "quantity_over_one_pct_realized": true
+      }
+    },
+    {
+      "day": "2026-09-22",
+      "simulated_legacy_qty_eth": 767.1368496,
+      "legacy_open_usd": 2775.49,
+      "legacy_turnover_usd": 2129180.654696304,
+      "daily_volume_fraction": 0.022179060104453023,
+      "first_actual_trade_delay_s": 0.29409193992614746,
+      "first_actual_trade_qty_eth": 0.00126467,
+      "first_actual_trade_price_usd": 2775.49,
+      "s60": {
+        "count": 95,
+        "eth_volume": 15.11629088,
+        "actual_same_taker_side_eth": 0.3477379,
+        "low": 2771.78,
+        "high": 2776.13,
+        "simulated_qty_divided_by_actual_total": 50.74901347757076,
+        "quantity_over_one_pct_realized": true
+      },
+      "s300": {
+        "count": 285,
+        "eth_volume": 67.26668786,
+        "actual_same_taker_side_eth": 12.15993445,
+        "low": 2767.48,
+        "high": 2776.13,
+        "simulated_qty_divided_by_actual_total": 11.404409433635522,
+        "quantity_over_one_pct_realized": true
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1500422399999999999&count=1000",
+      "sha256": "e96d7bfa4e2b4ba8785fd9efde7a5304f5d0a71a57349030a581f92863ed9649"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1525823999999999999&count=1000",
+      "sha256": "f1b0f50e84ae50f18e221ea06f1c737aa1d9654d66f78fd88409b60ba1b70464"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1564012799999999999&count=1000",
+      "sha256": "9ad7c99b60374abc32e6539ac6841567caf4fd5ccb750aa78bbced227909a973"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1602115199999999999&count=1000",
+      "sha256": "582bc6b3b824a3fb8db418f326613607cee45d54e7c0e62fa3faf4e17810a5d7"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1628207999999999999&count=1000",
+      "sha256": "1a0e423a39e0581b180867c14a7161e9b58defaaa5c1dcfc3891e5fe001836f0"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1631145599999999999&count=1000",
+      "sha256": "0e8902e76a057870bb5790e92c6fac1e907c2518168b1f6d7989a9f04a1321d8"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1633564799999999999&count=1000",
+      "sha256": "d5c28c176b988e29a6ae17abfae2e6c6b7c8c2e1fadc71d49d0cbe59e4b997b8"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1667951999999999999&count=1000",
+      "sha256": "c05da75c219af36f6f10608b8df2adb6d84d4d4a609a6b3ed0a3d89890a7035a"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1668211199999999999&count=1000",
+      "sha256": "e5063fb60e6439e77413ffe8441de2246cb3d67464a49add983bfb115ee5c558"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1689379199999999999&count=1000",
+      "sha256": "d70bf1f7f8984e2b2756d7ecc9bca04ba8f29243302e9029f79fa5ad609ddbcd"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1690588799999999999&count=1000",
+      "sha256": "93ae0d2b4c78800ecc954d633504d323ba5d0e0e404fe4a21e35f447683fe0db"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1693007999999999999&count=1000",
+      "sha256": "3253b3717bc575a96d313f80dcd754876ea0779bb88e0244a59dced6fbf5deb4"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1700006399999999999&count=1000",
+      "sha256": "c83ab2a2e2789f8d360f022b46ca7b5ed53a99d630993f7a585a48e165340434"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1716508799999999999&count=1000",
+      "sha256": "a5be034743e9de8497007bcaeed624ade44ff7a74ed8251072de858d36d7f044"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1716595199999999999&count=1000",
+      "sha256": "ff5559ca99db11a729e232270aac1586cd57e7fdba8048e647c96d3508cf7d34"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1720223999999999999&count=1000",
+      "sha256": "9564cdf375ec78f048d4d5feb222352bc7ca05b021336d779b1d9f61bbdcb728"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1752191999999999999&count=1000",
+      "sha256": "ca7935537983e23fa795a278ad3d0a0e132bce9667dc046a961994456d207744"
+    },
+    {
+      "url": "https://api.kraken.com/0/public/Trades?pair=ETHUSD&since=1790035199999999999&count=1000",
+      "sha256": "31662f5da4c852c4a2921c1ab4f066544ac1124bc8fdc69c92b973b41531e653"
+    }
+  ]
+}
