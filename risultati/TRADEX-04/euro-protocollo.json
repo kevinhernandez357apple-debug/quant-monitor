@@ -1,0 +1,13 @@
+{
+  "study": "TRADEX04-EUR",
+  "utc": "2026-11-29T01:03:34.309337+00:00",
+  "parent_commit": "37b6eb65bfad97ff3c4f8b7180c5d86abadb2f30",
+  "design": "Before account outcomes. Local supplied Bullwaves guide p. 2 specifies standard STP, EUR account and 1:500. This documents the suggested onboarding, not actual broker/follower credentials or fills.",
+  "scope": "All non-BTC roots in corrected 707 cohort, same 4h/24h message management. Both USD and EUR exclude BTC on an identical sample; 31/32 potential BTC fills had no executable EURUSD within 60s. None of the 596 potential non-BTC entries or the scheduled holding/funding/closing events lacks fresh FX. All five rooms and shared ledgers included.",
+  "cases": [
+    "USD and EUR with 5% model gross margin",
+    "USD and EUR with 0.2% model gross margin on gold/Forex (advertised maximum)"
+  ],
+  "methods": "Separate books of 1000 and 5000 nominal units (different initial purchasing powers). Convert a positive USD realization at EUR/USD ask, negative at bid; margin and risk are obligations at bid. At every asset mark value each position in EUR separately at the current executable side; entry quantity computed from equity in account currency, per-ticket 1% and total 3%, unchanged integral sizes; pre-existing USDCAD P/L-to-USD convention preserved. Cash settles immediately per realization, simulated 8% annual financing payable at bid. Stale FX at cash event fails study; tick grid includes separate EURUSD quote changes and reports any stale mark. Report percent returns, cash and equity in native denomination.",
+  "checks": "USD control must replicate original engine on the same non-BTC subset per decision, fill, NAV, and drawdown; repeat sizing tests with synthetic exchange, verify EUR cash settlement from full tick prices and funded trade volumes independently. No claim of actual MT5 settlement or all-asset EUR outcomes."
+}

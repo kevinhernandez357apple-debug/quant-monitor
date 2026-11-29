@@ -1,0 +1,237 @@
+{
+  "method": "Diagnostic on the four predesignated accessible dates each symbol, day 01:00 UTC, at actual rebalance clock. Timestamp event_time. First inside quotes and size observed, not personal fills; first print from official hourly candle. Dates with monthly contributions can trigger rebalancing. Positive slippage values are adverse. No full-history substitution.",
+  "observations": [
+    {
+      "first_at_or_after": {
+        "buy_slip_vs_first_print_bp": 0.0,
+        "full_spread_bp": 0.03695525642274774,
+        "offset_ms": 0,
+        "sell_slip_vs_first_print_bp": 0.03695518813850995,
+        "top_ask_capacity_usdt": 13529.9,
+        "top_bid_capacity_usdt": 505339.8975
+      },
+      "first_second_events": 396,
+      "first_second_worst_spread_bp": 0.07391010314181781,
+      "immediately_preceding": {
+        "buy_slip_vs_first_print_bp": 0.0,
+        "full_spread_bp": 0.03695525642274774,
+        "offset_ms": -3,
+        "sell_slip_vs_first_print_bp": 0.03695518813850995,
+        "top_ask_capacity_usdt": 13529.9,
+        "top_bid_capacity_usdt": 492865.3758
+      },
+      "receipt": {
+        "at": "2026-11-29T01:02:12.230645+00:00",
+        "consumed_bytes": 8519680,
+        "day": "2023-06-01",
+        "server_range": "bytes 0-33554431/139629837",
+        "sha256": "5b91019a8364eb243cadcf2120957f2a4314b96192bc3856d1c3e9a506eb9421",
+        "symbol": "BTCUSDT",
+        "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/BTCUSDT/BTCUSDT-bookTicker-2023-06-01.zip"
+      }
+    },
+    {
+      "first_at_or_after": {
+        "buy_slip_vs_first_print_bp": 0.03840570248048181,
+        "full_spread_bp": 0.038405628729784834,
+        "offset_ms": 12,
+        "sell_slip_vs_first_print_bp": 0.0,
+        "top_ask_capacity_usdt": 599444.5338,
+        "top_bid_capacity_usdt": 105661.3924
+      },
+      "first_second_events": 56,
+      "first_second_worst_spread_bp": 0.038405628729784834,
+      "immediately_preceding": {
+        "buy_slip_vs_first_print_bp": 0.03840570248048181,
+        "full_spread_bp": 0.038405628729784834,
+        "offset_ms": -1,
+        "sell_slip_vs_first_print_bp": 0.0,
+        "top_ask_capacity_usdt": 599444.5338,
+        "top_bid_capacity_usdt": 126491.63239999999
+      },
+      "receipt": {
+        "at": "2026-11-29T01:02:11.517129+00:00",
+        "consumed_bytes": 4456448,
+        "day": "2023-09-01",
+        "server_range": "bytes 0-33554431/135078846",
+        "sha256": "9725c39957ced861a51b1f0112724a61ea712c86fea380a20f048d968d71ea11",
+        "symbol": "BTCUSDT",
+        "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/BTCUSDT/BTCUSDT-bookTicker-2023-09-01.zip"
+      }
+    },
+    {
+      "first_at_or_after": {
+        "buy_slip_vs_first_print_bp": 0.02654949489588887,
+        "full_spread_bp": 0.026549459651736083,
+        "offset_ms": 4,
+        "sell_slip_vs_first_print_bp": 0.0,
+        "top_ask_capacity_usdt": 420913.08,
+        "top_bid_capacity_usdt": 58871.1765
+      },
+      "first_second_events": 876,
+      "first_second_worst_spread_bp": 0.05310406538095253,
+      "immediately_preceding": {
+        "buy_slip_vs_first_print_bp": 0.02654949489588887,
+        "full_spread_bp": 0.026549459651736083,
+        "offset_ms": -2,
+        "sell_slip_vs_first_print_bp": 0.0,
+        "top_ask_capacity_usdt": 420687.08640000003,
+        "top_bid_capacity_usdt": 58871.1765
+      },
+      "receipt": {
+        "at": "2026-11-29T01:02:14.636393+00:00",
+        "consumed_bytes": 4194304,
+        "day": "2023-12-01",
+        "server_range": "bytes 0-33554431/182825378",
+        "sha256": "cbc4f3b3e8236ca5bc73c8ac0882722a60c3917b7b1ea0282ca6b18380782204",
+        "symbol": "BTCUSDT",
+        "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/BTCUSDT/BTCUSDT-bookTicker-2023-12-01.zip"
+      }
+    },
+    {
+      "first_at_or_after": {
+        "buy_slip_vs_first_print_bp": 0.0,
+        "full_spread_bp": 0.016240291351772143,
+        "offset_ms": 25,
+        "sell_slip_vs_first_print_bp": 0.01624027816449214,
+        "top_ask_capacity_usdt": 613905.741,
+        "top_bid_capacity_usdt": 985.2031999999999
+      },
+      "first_second_events": 579,
+      "first_second_worst_spread_bp": 0.08120673203808595,
+      "immediately_preceding": {
+        "buy_slip_vs_first_print_bp": 0.0,
+        "full_spread_bp": 0.016240291351772143,
+        "offset_ms": -34,
+        "sell_slip_vs_first_print_bp": 0.01624027816449214,
+        "top_ask_capacity_usdt": 613289.9880000001,
+        "top_bid_capacity_usdt": 985.2031999999999
+      },
+      "receipt": {
+        "at": "2026-11-29T01:02:16.496174+00:00",
+        "consumed_bytes": 13697024,
+        "day": "2024-03-01",
+        "server_range": "bytes 0-33554431/341220692",
+        "sha256": "6f27bbb4620f2c2fb04f4f6e8e48daaa3be70feeb278cf8069a7c387f8127602",
+        "symbol": "BTCUSDT",
+        "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/BTCUSDT/BTCUSDT-bookTicker-2024-03-01.zip"
+      }
+    },
+    {
+      "first_at_or_after": {
+        "buy_slip_vs_first_print_bp": 0.0,
+        "full_spread_bp": 0.053457497280301206,
+        "offset_ms": 0,
+        "sell_slip_vs_first_print_bp": 0.053457354395325396,
+        "top_ask_capacity_usdt": 48288.9591,
+        "top_bid_capacity_usdt": 105648.13528
+      },
+      "first_second_events": 142,
+      "first_second_worst_spread_bp": 0.053457497280301206,
+      "immediately_preceding": {
+        "buy_slip_vs_first_print_bp": 0.0,
+        "full_spread_bp": 0.053457497280301206,
+        "offset_ms": -1,
+        "sell_slip_vs_first_print_bp": 0.053457354395325396,
+        "top_ask_capacity_usdt": 48283.34715,
+        "top_bid_capacity_usdt": 105648.13528
+      },
+      "receipt": {
+        "at": "2026-11-29T01:02:19.170706+00:00",
+        "consumed_bytes": 5636096,
+        "day": "2023-06-01",
+        "server_range": "bytes 0-33554431/85162177",
+        "sha256": "9a5fde72774bc2c551306c97c04314c6cba65d63558b68f1a6cc7063ff827101",
+        "symbol": "ETHUSDT",
+        "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/ETHUSDT/ETHUSDT-bookTicker-2023-06-01.zip"
+      }
+    },
+    {
+      "first_at_or_after": {
+        "buy_slip_vs_first_print_bp": 0.06053708501818633,
+        "full_spread_bp": 0.06053690178184864,
+        "offset_ms": 48,
+        "sell_slip_vs_first_print_bp": 0.0,
+        "top_ask_capacity_usdt": 207594.66819000003,
+        "top_bid_capacity_usdt": 64046.691360000004
+      },
+      "first_second_events": 54,
+      "first_second_worst_spread_bp": 0.06053690178184864,
+      "immediately_preceding": {
+        "buy_slip_vs_first_print_bp": 0.06053708501818633,
+        "full_spread_bp": 0.06053690178184864,
+        "offset_ms": -176,
+        "sell_slip_vs_first_print_bp": 0.0,
+        "top_ask_capacity_usdt": 207594.66819000003,
+        "top_bid_capacity_usdt": 64396.88992000001
+      },
+      "receipt": {
+        "at": "2026-11-29T01:02:21.285847+00:00",
+        "consumed_bytes": 2818048,
+        "day": "2023-09-01",
+        "server_range": "bytes 0-33554431/86027130",
+        "sha256": "df80ac94193090d9c0f923b0e59ad6f12bdff690b8e1b9117885680f6d4d0b6d",
+        "symbol": "ETHUSDT",
+        "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/ETHUSDT/ETHUSDT-bookTicker-2023-09-01.zip"
+      }
+    },
+    {
+      "first_at_or_after": {
+        "buy_slip_vs_first_print_bp": 0.048802865706409904,
+        "full_spread_bp": 0.048802746619644954,
+        "offset_ms": 2,
+        "sell_slip_vs_first_print_bp": 0.0,
+        "top_ask_capacity_usdt": 219947.17380000002,
+        "top_bid_capacity_usdt": 40284.5196
+      },
+      "first_second_events": 577,
+      "first_second_worst_spread_bp": 0.3416342317508203,
+      "immediately_preceding": {
+        "buy_slip_vs_first_print_bp": 0.048802865706409904,
+        "full_spread_bp": 0.048802746619644954,
+        "offset_ms": -27,
+        "sell_slip_vs_first_print_bp": 0.0,
+        "top_ask_capacity_usdt": 219947.17380000002,
+        "top_bid_capacity_usdt": 40077.56454
+      },
+      "receipt": {
+        "at": "2026-11-29T01:02:22.429194+00:00",
+        "consumed_bytes": 4259840,
+        "day": "2023-12-01",
+        "server_range": "bytes 0-33554431/140453204",
+        "sha256": "7fb91ecab2f388f5f7d51628a0ebeefd7a3d154c551be09396e345797ea0512c",
+        "symbol": "ETHUSDT",
+        "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/ETHUSDT/ETHUSDT-bookTicker-2023-12-01.zip"
+      }
+    },
+    {
+      "first_at_or_after": {
+        "buy_slip_vs_first_print_bp": 0.0,
+        "full_spread_bp": 0.029559518830797705,
+        "offset_ms": 6,
+        "sell_slip_vs_first_print_bp": 0.029559475143159375,
+        "top_ask_capacity_usdt": 382073.76639,
+        "top_bid_capacity_usdt": 37842.238
+      },
+      "first_second_events": 881,
+      "first_second_worst_spread_bp": 0.029559518830797705,
+      "immediately_preceding": {
+        "buy_slip_vs_first_print_bp": 0.0,
+        "full_spread_bp": 0.029559518830797705,
+        "offset_ms": -1,
+        "sell_slip_vs_first_print_bp": 0.029559475143159375,
+        "top_ask_capacity_usdt": 387824.88339000003,
+        "top_bid_capacity_usdt": 37842.238
+      },
+      "receipt": {
+        "at": "2026-11-29T01:02:24.732777+00:00",
+        "consumed_bytes": 12976128,
+        "day": "2024-03-01",
+        "server_range": "bytes 0-33554431/321987020",
+        "sha256": "363ce8674204034f419989c07ab71b62ebcf097d1b2d0d8d9e27030b8a2f1bbe",
+        "symbol": "ETHUSDT",
+        "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/ETHUSDT/ETHUSDT-bookTicker-2024-03-01.zip"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2806 @@
+{
+  "conversion_sha": "4e68b7e418d5fb5b2edb8ac4657070b9265616aac424d8c8dbdb0cac9a7f478a",
+  "funding_archive": "https://data.binance.vision/?prefix=data/futures/um/monthly/fundingRate/",
+  "inputs": [
+    {
+      "at": "2026-11-29T00:59:32.110588+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-archive-fundingRate",
+      "length": 776,
+      "sha256": "daf1e4901e3d6436d82ad60f90d007eb5300be8047cfef121007203a7212cde6",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-02.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:29.095915+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-archive-klines",
+      "length": 36374,
+      "sha256": "655ff5ac0fc570956756944c7afef4895c9bd149342f1e437de97292cbd1fe22",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-02.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:30.601528+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-archive-markPriceKlines",
+      "length": 20187,
+      "sha256": "edb8b7e0174e386accbdf09a022192ddadf3cc0cb874fc079ff38bf808b3be88",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-02.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:01.475432+00:00",
+      "content_range": "bytes 0-16383/139629837",
+      "key": "BTCUSDT-book-2023-06-01",
+      "length": 16384,
+      "sha256": "15ea1f67e90d2782b71f88c6836dff706eee819f056860d0eb5e43d177a9c98d",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/BTCUSDT/BTCUSDT-bookTicker-2023-06-01.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:02.314476+00:00",
+      "content_range": "bytes 0-16383/135078846",
+      "key": "BTCUSDT-book-2023-09-01",
+      "length": 16384,
+      "sha256": "fe75cd14277a8b5d269477f33189bfbfc13fadd846f85ad76b5bb4d08298dff5",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/BTCUSDT/BTCUSDT-bookTicker-2023-09-01.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:03.132412+00:00",
+      "content_range": "bytes 0-16383/182825378",
+      "key": "BTCUSDT-book-2023-12-01",
+      "length": 16384,
+      "sha256": "5c870d6a344dbc1967119872c465914b63f5556e372cb0d886f96d407ef3dc6f",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/BTCUSDT/BTCUSDT-bookTicker-2023-12-01.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:03.959766+00:00",
+      "content_range": "bytes 0-16383/341220692",
+      "key": "BTCUSDT-book-2024-03-01",
+      "length": 16384,
+      "sha256": "3eb34cbe020e336a3c4b02e3e72eeb5c0745fdca62d41da26b4e109bb3df3254",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/BTCUSDT/BTCUSDT-bookTicker-2024-03-01.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:32.860747+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-checksum-fundingRate",
+      "length": 98,
+      "sha256": "3c18fb350bebe87ad89962d941dfecaefd156cedb667d8373fa57e064a52f38e",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2024-02.zip.CHECKSUM"
+    },
+    {
+      "at": "2026-11-29T00:59:29.845281+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-checksum-klines",
+      "length": 89,
+      "sha256": "d9201ea4f664efe6ff3999d819589def0b690510d9e6cc1c23c9a2fe4711a16c",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-02.zip.CHECKSUM"
+    },
+    {
+      "at": "2026-11-29T00:59:31.361330+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-checksum-markPriceKlines",
+      "length": 89,
+      "sha256": "aa557a2955d3fdfea52677b65180e010b8d9e905d500397e6127f0908e426bee",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-02.zip.CHECKSUM"
+    },
+    {
+      "at": "2026-11-29T00:59:25.087531+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1577836800000",
+      "length": 80751,
+      "sha256": "d9034a448b8e07df757cd5b417607613edf832103380a311c70cf80a4534b43d",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1577836800000&endTime=1598572799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:25.368129+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1598572800000",
+      "length": 80688,
+      "sha256": "dfc68719c973ccf6154f37eccc102084a5e7cae8ac33bccad5301df69e73cc23",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1598572800000&endTime=1619308799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:25.651643+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1619308800000",
+      "length": 80720,
+      "sha256": "83c53dfad1fd227f0e59c92b7e233ea7122a8075d42361c09c36b40e84bd3b9c",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1619308800000&endTime=1640044799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:25.921852+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1640044800000",
+      "length": 80796,
+      "sha256": "4dee42daee4d53bc8040de369a1e487a0ab29a8b4abf15c2b9ca2457ce51f488",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1640044800000&endTime=1660780799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:26.198704+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1660780800000",
+      "length": 80756,
+      "sha256": "cd1bfe8c9e2318d89277884a7b11ef11113309a981df6dab0a2a360ac73059a5",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1660780800000&endTime=1681516799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:26.482958+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1681516800000",
+      "length": 82433,
+      "sha256": "53f1c7ef4bca3b4418c1de293df48133f1c208a67339ead3c3428ba4899bbaf3",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1681516800000&endTime=1702252799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:26.770690+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1702252800000",
+      "length": 90741,
+      "sha256": "78e0e83b20bac458feb4471d4aebfcfe7e9d05c94b95574e49a6b5318d9321cb",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1702252800000&endTime=1722988799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:27.047455+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1722988800000",
+      "length": 90907,
+      "sha256": "3984cf84aeba2d2f1e211495065f213ca2910d62e0dcaa34687beb2066d4781e",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1722988800000&endTime=1743724799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:27.336351+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1743724800000",
+      "length": 91383,
+      "sha256": "e039440c311766a853ed1fe710048c5d8eaf7922795462d89b8899929f8416c6",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1743724800000&endTime=1764460799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:27.609964+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1764460800000",
+      "length": 90939,
+      "sha256": "83750465e2da56f85390bfb79bef0107742ee52ef2146e1b4387acd56c69851f",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1764460800000&endTime=1785196799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:27.877373+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-fundingRate-1785196800000",
+      "length": 46522,
+      "sha256": "f3fd2a2a28a2dbdb430e2f860de3226889f972483bc258193812941272b2175a",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1785196800000&endTime=1795823999999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:42.991675+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1577836800000",
+      "length": 130284,
+      "sha256": "59559a78831f36df95ee0fc6d6cf54c27244d974e5a69ea52ee5784bfe1cb02b",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1577836800000&endTime=1581292799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:43.282110+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1581292800000",
+      "length": 131421,
+      "sha256": "b1eafaf20a174ef85cc400edd60a978b2923f341d4efb957611878f25b4b06c8",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1581292800000&endTime=1584748799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:44.278455+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1584748800000",
+      "length": 131754,
+      "sha256": "44d064cb83769ee6ea9c13adf9331f0ecd97b10f141aa8cc2cbeeb1659b151aa",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1584748800000&endTime=1588204799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:44.556340+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1588204800000",
+      "length": 132183,
+      "sha256": "8a5cc5e7376809d6af35b0aaabca8dd356e1dc7002e8aa9958736b2f188322c2",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1588204800000&endTime=1591660799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:44.837652+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1591660800000",
+      "length": 130668,
+      "sha256": "3d04b0384b35396fe8e0c0557ee0e8f3bbe9434f74e7b0a368f875cb121c670b",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1591660800000&endTime=1595116799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:45.112668+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1595116800000",
+      "length": 134348,
+      "sha256": "285b7f919691ac2b6e0a290fbb337bb7c95566ab42d9ee1a899546c12f09e928",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1595116800000&endTime=1598572799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:45.398835+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1598572800000",
+      "length": 134915,
+      "sha256": "7d9ced25a341b314881564780662054064a58a3b9595cb2f3af379a80ed02322",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1598572800000&endTime=1602028799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:45.684824+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1602028800000",
+      "length": 135853,
+      "sha256": "c076029af3f1265a1526c15335d3d7479ece1b9b7ff16601022a538896e15185",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1602028800000&endTime=1605484799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:46.421308+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1605484800000",
+      "length": 136753,
+      "sha256": "947bd5dbd736ad19a791abfd3906e625b831d89a209acc6b3b423a912269885b",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1605484800000&endTime=1608940799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:46.910170+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1608940800000",
+      "length": 137778,
+      "sha256": "d49cfcdca94d3b2ec3b44b4a6fa16e27761a8972492635b2cc7aeb67edf72493",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1608940800000&endTime=1612396799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:47.178905+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1612396800000",
+      "length": 137839,
+      "sha256": "0e1964d5657e0629b5cd55e634a576b6e25a632d76b8a76964d3eb8d849c5a08",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1612396800000&endTime=1615852799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:47.683922+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1615852800000",
+      "length": 137438,
+      "sha256": "3743fd3cf87f4c666cf83042a924fabc1633915ac7697590f88c8f153ea6ce18",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1615852800000&endTime=1619308799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:47.971240+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1619308800000",
+      "length": 138568,
+      "sha256": "365ce96d698bf17fd00675d999756295b46b1a7db1a3e2b19b1e5e7e57565839",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1619308800000&endTime=1622764799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:48.284160+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1622764800000",
+      "length": 139312,
+      "sha256": "dcb6ee00ba6f1edad4d6100c6898d72fc61cac671a0241b0bcd7b9fc18627813",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1622764800000&endTime=1626220799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:48.588471+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1626220800000",
+      "length": 138648,
+      "sha256": "86cc035f1e678dae1fb5d53fa4ffd0dc7b3968a0b65d0080f1af99211845c7fe",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1626220800000&endTime=1629676799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:48.864244+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1629676800000",
+      "length": 137843,
+      "sha256": "d14717b28982eadbe2b8822cac7e071e85610e0f970d728d404f830461df2661",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1629676800000&endTime=1633132799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:49.152108+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1633132800000",
+      "length": 137474,
+      "sha256": "0540778b1b528a7908aeaa1552c7182ef3e2a565ad780f5d4a59f1f1792a9bc1",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1633132800000&endTime=1636588799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:49.432257+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1636588800000",
+      "length": 137402,
+      "sha256": "187c589174e8bb3f92372cabb51125b3d72bd028355c6082b07e9f18a5dc3706",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1636588800000&endTime=1640044799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:50.411559+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1640044800000",
+      "length": 137506,
+      "sha256": "c9d0d2284ddf0e7f19fbce82e2648e29b14c69d6571b7866721101b2633db89a",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1640044800000&endTime=1643500799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:50.698280+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1643500800000",
+      "length": 137925,
+      "sha256": "fa8c7be491dd426072d28b1d0494b90d2bf659079292dcd4a8985992b7158672",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1643500800000&endTime=1646956799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:50.993171+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1646956800000",
+      "length": 137203,
+      "sha256": "d2ce1ce2ce5f21fd0ae057bba5b0c0d3f5e9e9b5773019c3a4018abe65784443",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1646956800000&endTime=1650412799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:51.287404+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1650412800000",
+      "length": 137841,
+      "sha256": "811b6a500f85b30be22644d745529c160c5b08d70fce112a0c947de7bb30cbb5",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1650412800000&endTime=1653868799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:51.577835+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1653868800000",
+      "length": 138563,
+      "sha256": "91b83d8b83b28c3fd8192e56d749bb6cea96ecf4d5859cfc98e0dba8b6309f2a",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1653868800000&endTime=1657324799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:51.863745+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1657324800000",
+      "length": 138569,
+      "sha256": "8d1c5a62646aa38297b18840fd1fb04c0c79b14d17744b838bf72a1d7d461178",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1657324800000&endTime=1660780799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:53.179483+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1660780800000",
+      "length": 138336,
+      "sha256": "cf7fea96d6cfb253bfea309b286edc7b1f94045fe8ea64c3d9b66c2a3a68ddef",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1660780800000&endTime=1664236799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:53.897393+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1664236800000",
+      "length": 137727,
+      "sha256": "f12e96454266da9482ff2fdafbcf4dc4fb49d8cc99dd957b32e0790d9dd6863f",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1664236800000&endTime=1667692799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:54.188867+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1667692800000",
+      "length": 137237,
+      "sha256": "fe6ae0bd872bdafa6c9d19bff039a0cbf53501284ace15f454780726268bc8e4",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1667692800000&endTime=1671148799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:55.131469+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1671148800000",
+      "length": 136532,
+      "sha256": "2ea10cea6bb9ea7a0e1e188dc0d27532693f48b576896c297cc8600417c14898",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1671148800000&endTime=1674604799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:55.415639+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1674604800000",
+      "length": 137639,
+      "sha256": "55acbdb5624e579272fa0b471fdfa10dd30273324a228475a793a6f6cdc0b83f",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1674604800000&endTime=1678060799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:55.700502+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1678060800000",
+      "length": 138428,
+      "sha256": "8547799df4104d1a52d4bd1c446ae4e65c6dfaf46039d6ec8d3a6f487740c7e2",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1678060800000&endTime=1681516799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:55.979224+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1681516800000",
+      "length": 137934,
+      "sha256": "6aacd86efe5ce37d1ea515a30d62d211f53d7e86eb1bdd8dc442f190d72170ed",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1681516800000&endTime=1684972799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:56.274634+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1684972800000",
+      "length": 137590,
+      "sha256": "ca380be84646a6c1b262866f08580e35bfd4b114376a265a6ebfab41664a37ea",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1684972800000&endTime=1688428799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:56.554511+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1688428800000",
+      "length": 136622,
+      "sha256": "3d60cb7fafac8029e70be15b66eb10943ab67ce02267cf87cbcf928102ae21ad",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1688428800000&endTime=1691884799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:56.858827+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1691884800000",
+      "length": 136258,
+      "sha256": "e874607706994c8e5d337b3c678c22021a709a2039c81e91b25990093d94a964",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1691884800000&endTime=1695340799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:57.131146+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1695340800000",
+      "length": 134140,
+      "sha256": "957306922f264efc076c577ae31f233fddc4f35e159d628a3c1cce1d8c404716",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1695340800000&endTime=1698796799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:57.408858+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1698796800000",
+      "length": 134022,
+      "sha256": "7110218ab6c785ea1f02133fa316adc15d0ab04fd7b629d039840a224455a13f",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1698796800000&endTime=1702252799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:57.695192+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1702252800000",
+      "length": 136919,
+      "sha256": "5b22f11863e4ba758498e29c4ea90aef295e0f0779b325269777144ba4cd6d48",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1702252800000&endTime=1705708799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:57.973469+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1705708800000",
+      "length": 137212,
+      "sha256": "782fc848d7e476e24eb655f617dab059e5ce3157559f78e84c237a2d32f4a2e0",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1705708800000&endTime=1709164799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:58.249149+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1709164800000",
+      "length": 138153,
+      "sha256": "90a9fb1613a3d83df6f60d80dfabeaf2e3190df08631407dae67284accaaa18e",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1709164800000&endTime=1712620799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:58.528310+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1712620800000",
+      "length": 137695,
+      "sha256": "8b17bf9b25333e6b4f11e9d5f1d48b2015675f2eb10f8d84c2b3a4fd692a3105",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1712620800000&endTime=1716076799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:58.798496+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1716076800000",
+      "length": 136726,
+      "sha256": "fa25d6294e667a8abd96c212c4aa49e257b27197a1856e311ecfe46d1f9bcc9c",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1716076800000&endTime=1719532799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:59.078238+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1719532800000",
+      "length": 137535,
+      "sha256": "b0ccc59b55a242edeb63b4509f005c0d96dc34b6ca88c2cd6657c5e06a282858",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1719532800000&endTime=1722988799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:59.358345+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1722988800000",
+      "length": 137221,
+      "sha256": "6938a4ca8582290b088e2a9647763740bc0033c09dab0abf01cb49f7c6d66127",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1722988800000&endTime=1726444799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:59.637481+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1726444800000",
+      "length": 137127,
+      "sha256": "46911b81ae61cd93401efab6b7b864eaffe36c81df9a8669faa377d35305ae46",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1726444800000&endTime=1729900799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:59.916955+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1729900800000",
+      "length": 137822,
+      "sha256": "0cad6f23ba34b85203e891ce31f905768751e9f7857c22f22c21a76fd4dcea9c",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1729900800000&endTime=1733356799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:00.197626+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1733356800000",
+      "length": 138380,
+      "sha256": "bb3976eb41f11de81bd16b682443b77bd11878771f7f778965e276a017d76336",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1733356800000&endTime=1736812799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:00.479890+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1736812800000",
+      "length": 138791,
+      "sha256": "4ebd48f891fcccbceac42c6e30df96bc282258f585ebf2773b1e04a1f2123b0e",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1736812800000&endTime=1740268799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:00.759538+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1740268800000",
+      "length": 137534,
+      "sha256": "dc0f6b2d1fe50846d65da856438ad276f5bd15e5a529528c7ec9b4d07a69244c",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1740268800000&endTime=1743724799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:01.045542+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1743724800000",
+      "length": 137735,
+      "sha256": "14e50223b82b6379f851a1ca1547c8060307b6a65bc4acb185cb4c9c9366a5bf",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1743724800000&endTime=1747180799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:01.333602+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1747180800000",
+      "length": 140954,
+      "sha256": "a936561b81f988bec084a56bb3dc789c908ff9f882ce7bc4fdd8bc4d94db3a91",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1747180800000&endTime=1750636799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:01.617278+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1750636800000",
+      "length": 140526,
+      "sha256": "44331ce49b4b5262c0d2ededbb9be7bcc4013c3249a14b2adbc5f9869b734e85",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1750636800000&endTime=1754092799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:01.919232+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1754092800000",
+      "length": 140469,
+      "sha256": "8546c63847f17469cd4989aa0c678fcdc851cb964cce542959c5166a22ceb7f7",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1754092800000&endTime=1757548799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:02.204884+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1757548800000",
+      "length": 140623,
+      "sha256": "046fa5dbc0955a2ea76c7367bb3a6854dd2544c7ca21e8d63c27b46e233ddcb3",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1757548800000&endTime=1761004799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:02.489676+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1761004800000",
+      "length": 139485,
+      "sha256": "40b46dd97c5ae5a16dee171d470186dced77fc9536cf4636a92e1dcb91b03f7d",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1761004800000&endTime=1764460799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:02.772217+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1764460800000",
+      "length": 136438,
+      "sha256": "b74172a46362d5eff7e7ac6d88a77857fd480843270784a63afdf9e8f680cf11",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1764460800000&endTime=1767916799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:03.058221+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1767916800000",
+      "length": 136955,
+      "sha256": "4dcf1e71e98599dbd26e07e97194345ed9997ba14761448a595f3b1741e005fb",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1767916800000&endTime=1771372799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:03.350849+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1771372800000",
+      "length": 137348,
+      "sha256": "b36fd5e7c277e0c28205fa6fbd78e5c0991b592939eda67764bf621bc6d47278",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1771372800000&endTime=1774828799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:03.862415+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1774828800000",
+      "length": 136760,
+      "sha256": "30dc61d11bed1b3954ca023149780124d5b9baeb1bb63c3c120bca2325f9de99",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1774828800000&endTime=1778284799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:04.143386+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1778284800000",
+      "length": 136777,
+      "sha256": "1f7704ad7f56e20d863d98310bdb3dca73b48837e47979c4f824571dc5554fcf",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1778284800000&endTime=1781740799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:04.422195+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1781740800000",
+      "length": 136467,
+      "sha256": "52cdf19c6a2a5c3f9a8433c3ac7aef560c397c6ef5dd26e4df328c4601a73957",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1781740800000&endTime=1785196799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:04.697995+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1785196800000",
+      "length": 136276,
+      "sha256": "f109806784135c0d43855f539dab26ec169b1320e72118c20f1786c29a93048c",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1785196800000&endTime=1788652799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:04.970967+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1788652800000",
+      "length": 136475,
+      "sha256": "f0e221a4e7cb000b30fbabf9e0025c297bf467dd79dee9c607b0fae43d49f0a3",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1788652800000&endTime=1792108799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:05.246098+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1792108800000",
+      "length": 136790,
+      "sha256": "16bc23a561ef156cad2028f4ad196655defe361ea888dc6e960a62fb672b0238",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1792108800000&endTime=1795564799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:05.512976+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-klines-1795564800000",
+      "length": 10308,
+      "sha256": "a9be24f8c48eda215ad4313c4357421c75b1dd985bf64b5a3cf18cedb2d0f51b",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1795564800000&endTime=1795823999999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:05.789205+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1577836800000",
+      "length": 114323,
+      "sha256": "1cf947292e20e03660a87bed4808e3f8709a617ef5b1ee5c44f11c3191a8484b",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1577836800000&endTime=1581292799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:06.067330+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1581292800000",
+      "length": 114766,
+      "sha256": "8569c464487e75fa9f61bec54984c1e73dd7cd6475ae68b2725dceb7a661d27b",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1581292800000&endTime=1584748799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:06.352952+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1584748800000",
+      "length": 114241,
+      "sha256": "17ade3319ff474147919793963e998a995cc5e7953f9c2e51eb7b68fd8a6135c",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1584748800000&endTime=1588204799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:06.628373+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1588204800000",
+      "length": 114307,
+      "sha256": "eda13804920c98bc408634f2e8989c4e345e4459813407e2fc4361b1526d02b2",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1588204800000&endTime=1591660799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:06.907210+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1591660800000",
+      "length": 114241,
+      "sha256": "861bd56dd5576b24594e517d1bee52e5861d85050514c41986a90962d12c9a88",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1591660800000&endTime=1595116799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:07.196190+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1595116800000",
+      "length": 115965,
+      "sha256": "36ad5aa3cd918a81c201baf21e5c9c2659e61e76381cf50d3161813a5ae87c64",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1595116800000&endTime=1598572799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:07.483383+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1598572800000",
+      "length": 116500,
+      "sha256": "a6fec6eb9ddf6b061e7ea0c602313ecd5ba2c2d358fdcdbc429a8842bb041a2e",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1598572800000&endTime=1602028799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:07.768615+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1602028800000",
+      "length": 116650,
+      "sha256": "b4d01c08287506b1ca7a149e04487f93d27f715bae97da3dd688741ce986f6ed",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1602028800000&endTime=1605484799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:08.051006+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1605484800000",
+      "length": 116297,
+      "sha256": "cdf0dc00a6d1f6ed10c0a14a326d80f552b2797c23a2ff9c63b859275b2b1896",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1605484800000&endTime=1608940799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:08.322955+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1608940800000",
+      "length": 116425,
+      "sha256": "b84469f92344b97cade3e49429e240dfe2338bbac35838dce2833667374c872f",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1608940800000&endTime=1612396799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:08.668718+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1612396800000",
+      "length": 116485,
+      "sha256": "7905060e0a69f3c503efee2237174c7d47057961eaa22d76c1dda62207033ac9",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1612396800000&endTime=1615852799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:09.415453+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1615852800000",
+      "length": 116497,
+      "sha256": "beee1a8328a528ef30ee0840b5a849ae4c0a5544e2aecdbe444af56e79cf7942",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1615852800000&endTime=1619308799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:09.693009+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1619308800000",
+      "length": 117118,
+      "sha256": "769807c1b6a3ea952d7e7c164f7c136a7e1088f3a8652e3181fd1b614749834e",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1619308800000&endTime=1622764799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:10.434470+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1622764800000",
+      "length": 116515,
+      "sha256": "9bb61756868a3129adc4dfdbee0b62e70425de59a21985b2d61acd494d3e4b7c",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1622764800000&endTime=1626220799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:10.703948+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1626220800000",
+      "length": 116667,
+      "sha256": "80dae4cc3e3ad9217cea08168bd9fbe9f6c2f66cd80e20b513c8131aa3ce0dae",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1626220800000&endTime=1629676799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:10.973067+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1629676800000",
+      "length": 116569,
+      "sha256": "f5335c99a8193bcac58dc9911863caa3fb466901790338ce18e06c08c30ab268",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1629676800000&endTime=1633132799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:11.325859+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1633132800000",
+      "length": 116695,
+      "sha256": "883669b6813a2d5ad15b74fba21c0b0b4d004e9acc5b6dcc3a2984d10ede8c6f",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1633132800000&endTime=1636588799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:11.606321+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1636588800000",
+      "length": 116470,
+      "sha256": "4ccf1fa3916a63fd14235bcefb2f6799bf2639b5be0f21ae8d5a21710fe7776b",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1636588800000&endTime=1640044799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:11.877698+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1640044800000",
+      "length": 116686,
+      "sha256": "602449865b037383da77d157daa27b6f5d589dacd864a5abb2f9818a4f0cf7c7",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1640044800000&endTime=1643500799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:12.196344+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1643500800000",
+      "length": 115552,
+      "sha256": "3f78f591512ee9d563e0d15a1f531fc074452bb4de43096a425c05696fa4481c",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1643500800000&endTime=1646956799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:12.477395+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1646956800000",
+      "length": 114994,
+      "sha256": "1fc514b92f77771f0cb018fbb13602f40f5235f3cab1f0311cecda405b105ca2",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1646956800000&endTime=1650412799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:12.762736+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1650412800000",
+      "length": 115453,
+      "sha256": "e1add4cb976a3a3c26ff63640acb97876feab5640dbb991cf24b2556e43a79ba",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1650412800000&endTime=1653868799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:13.050619+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1653868800000",
+      "length": 115156,
+      "sha256": "80a61329b2626282222516ee47bf93b3ba4612965ce158aace79391de5e42c67",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1653868800000&endTime=1657324799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:13.339294+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1657324800000",
+      "length": 115594,
+      "sha256": "0cdc53d664a5a1fa9a0bc8236d75313f2063dac9bf8963b40e3e60446a0a4ccc",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1657324800000&endTime=1660780799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:13.613019+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1660780800000",
+      "length": 115309,
+      "sha256": "7ca9015401181480f47a717a6f62ceb8979cd6bee472a03889ecf82aab6b8162",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1660780800000&endTime=1664236799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:13.886342+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1664236800000",
+      "length": 115057,
+      "sha256": "9c072f0a97eafddc6ff87f54167c08bb6ba07d224eb12b9410375ba4735dc280",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1664236800000&endTime=1667692799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:14.191803+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1667692800000",
+      "length": 115642,
+      "sha256": "da5d3b6eecfcfe501468f294d5297cffea3242d0822aacfd3141b7b8f09769e3",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1667692800000&endTime=1671148799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:14.468118+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1671148800000",
+      "length": 115777,
+      "sha256": "49903199ec6569e400835bc74fcd1be157ad6f7ce51547516cd90ae704b17eb6",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1671148800000&endTime=1674604799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:14.748018+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1674604800000",
+      "length": 115579,
+      "sha256": "930eba4c91982889a00bc4687c39f70564ca5cf2b44cee2047fc89eed8596236",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1674604800000&endTime=1678060799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:15.019242+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1678060800000",
+      "length": 115354,
+      "sha256": "8313534f3231b8e580e47a423debbb213f15f6e03fd26ab31f077f98bd0e6471",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1678060800000&endTime=1681516799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:15.299860+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1681516800000",
+      "length": 114895,
+      "sha256": "b9efa048c662998bfadb72855aed5c85dc7606d2c1abd69aaf12c04ce94425b1",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1681516800000&endTime=1684972799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:15.594551+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1684972800000",
+      "length": 115021,
+      "sha256": "26d49c47528c9e78e6e1bfc5b6bec0579e8c1e0e66d8ef13b47285652441b18f",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1684972800000&endTime=1688428799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:15.866338+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1688428800000",
+      "length": 114742,
+      "sha256": "cfd5d4499bc43e1c8bf4e5afd4e1f89f726847a45d9de21764f53680f4d80fa8",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1688428800000&endTime=1691884799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:16.152686+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1691884800000",
+      "length": 115048,
+      "sha256": "1a917fd394e521065c7453e6821136abd8ed1db8afc7a8fc23fa6077dd0a4fc0",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1691884800000&endTime=1695340799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:16.437030+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1695340800000",
+      "length": 115201,
+      "sha256": "c41547f86a9f857c7f37c4704c69a936b6575bc700d030a0928df8ada7125897",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1695340800000&endTime=1698796799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:16.717108+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1698796800000",
+      "length": 114850,
+      "sha256": "418377faae97801e39686e3748d5735af260677c93cf57d37a7a6efa3d1cc805",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1698796800000&endTime=1702252799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:17.002379+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1702252800000",
+      "length": 115642,
+      "sha256": "da46c7d59fbccb840fe656820ddf418edbf02a530ffff1b993b77b8a6bfc4ea7",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1702252800000&endTime=1705708799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:17.289163+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1705708800000",
+      "length": 114949,
+      "sha256": "fe03c315fb2d17a23e9525c24fa3406329c00cbad23d85643c6fde556fd67b3b",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1705708800000&endTime=1709164799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:17.563753+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1709164800000",
+      "length": 114814,
+      "sha256": "31825639c763475a2b1f468e1ec1c608f08eb6bd23bff136e9b11f6ca09522b6",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1709164800000&endTime=1712620799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:17.881779+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1712620800000",
+      "length": 114436,
+      "sha256": "bdcaad017bb254a3133bed1c39e03583043720c7237bb495a13e2d57127a6092",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1712620800000&endTime=1716076799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:18.192440+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1716076800000",
+      "length": 114508,
+      "sha256": "0d9715a81fe40077e08306c3dcc9f2960d6fa2baefe0d0ac0195d878d66c31a7",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1716076800000&endTime=1719532799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:18.474991+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1719532800000",
+      "length": 114571,
+      "sha256": "26c869c8b954b7abba236509acc732d5bbc8d85a396ad738865edbe78f265555",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1719532800000&endTime=1722988799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:18.797412+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1722988800000",
+      "length": 114076,
+      "sha256": "3a677dd264a4722cc8d55ad14da90df4decf9c53c7dadbc3581b4030a738541b",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1722988800000&endTime=1726444799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:19.104976+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1726444800000",
+      "length": 114157,
+      "sha256": "c655134667ceafce18f4f72eb00ec198927b425551fb626419be622d5b8e0716",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1726444800000&endTime=1729900799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:19.390987+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1729900800000",
+      "length": 114931,
+      "sha256": "9e4e4b41fd65b1ea7b032292b57c440696af0a6ac7ccbd0402187b4f53daa2bd",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1729900800000&endTime=1733356799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:19.664489+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1733356800000",
+      "length": 115986,
+      "sha256": "20f09f2d36de51fd80df96eca3fcf4088d3d16e71abf812c3b0c5bc4c2f8ef4d",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1733356800000&endTime=1736812799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:19.940306+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1736812800000",
+      "length": 116031,
+      "sha256": "d5ba168fb3ab8137b6184690e900aa414269e8ef5ccd4d26b6a931fedb92b4ee",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1736812800000&endTime=1740268799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:20.209402+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1740268800000",
+      "length": 114301,
+      "sha256": "00b6b15dd10fbb6742cc47b28be647e00a2baebe7c32afa713dfc500b04a5814",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1740268800000&endTime=1743724799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:20.538329+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1743724800000",
+      "length": 114671,
+      "sha256": "69d374531cd5b7f303b3f372a510fdc245cb503882e63dde89116dcba44df067",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1743724800000&endTime=1747180799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:20.848577+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1747180800000",
+      "length": 118668,
+      "sha256": "d9bf2bd399d071009b296f3c16325fd0672b723c18ef28c02203fe58eefbdfc8",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1747180800000&endTime=1750636799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:21.134319+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1750636800000",
+      "length": 118662,
+      "sha256": "4d3f0281b89aae41f5c7efe8035fba0629c4e44e45e40f106f0049fd17a5d7ad",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1750636800000&endTime=1754092799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:21.406138+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1754092800000",
+      "length": 118915,
+      "sha256": "89941febf030d49d869a04ea53c43f16e040fcc3223f0c539482043ffe4a60ea",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1754092800000&endTime=1757548799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:21.684050+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1757548800000",
+      "length": 119005,
+      "sha256": "3b365c1635939e2c2cc9355d87a5b1412efab81e8506f09e63ec7c0ea318c4a8",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1757548800000&endTime=1761004799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:21.954989+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1761004800000",
+      "length": 117327,
+      "sha256": "32e47a046e5dbc8b0e51d185314ada9e46a2b2fd31dd02b2be20cb4334a2de60",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1761004800000&endTime=1764460799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:22.238137+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1764460800000",
+      "length": 115048,
+      "sha256": "fa9d4bf8e443e7e5a0260d2eb8c402d939502d84a0f1f4327d8bb8017bee34b3",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1764460800000&endTime=1767916799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:22.520695+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1767916800000",
+      "length": 115219,
+      "sha256": "25373901b7080dc3ecfc6d21dfa72487a55ba0da189e1656a6c48646225933ba",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1767916800000&endTime=1771372799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:22.801840+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1771372800000",
+      "length": 126928,
+      "sha256": "3353e70d1db211c150c14aadffc30df6ac6460d1c52bb3b7aa8b367e995a31eb",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1771372800000&endTime=1774828799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:23.091223+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1774828800000",
+      "length": 118081,
+      "sha256": "3d31ed30e9cd2313752e54310e490a8fc33dd8fac522acc22f007ea3190d687d",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1774828800000&endTime=1778284799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:23.387926+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1778284800000",
+      "length": 118081,
+      "sha256": "788cbe003c53dd0e10395378d9521541e087a9d09b8a25ab457988100bc2e723",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1778284800000&endTime=1781740799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:23.708230+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1781740800000",
+      "length": 118081,
+      "sha256": "4edf9123119b81e42f0adb27c586f6970cad963e8c47673cb3a6bc84fb1f03ed",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1781740800000&endTime=1785196799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:23.974043+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1785196800000",
+      "length": 118081,
+      "sha256": "c10888f5a19b71c0e794be4236f0341fdffe0ab8053334827654e4f7671f2ca3",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1785196800000&endTime=1788652799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:24.251496+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1788652800000",
+      "length": 118081,
+      "sha256": "3c2d1af5b0f1e594155345067a20427e77e9b1cbc6163599a0ebf1a97bf10305",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1788652800000&endTime=1792108799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:24.530915+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1792108800000",
+      "length": 118081,
+      "sha256": "d383488ed42c8ceac17aec8e723f7edeac2972196b7ec0fc158c88247d09317d",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1792108800000&endTime=1795564799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:24.801953+00:00",
+      "content_range": null,
+      "key": "BTCUSDT-markPriceKlines-1795564800000",
+      "length": 8857,
+      "sha256": "7cca8b90e9ed183c51cf2ff15640e00f1b5e8fe4a454cab261da55811c400603",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1795564800000&endTime=1795823999999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:32.903030+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-archive-fundingRate",
+      "length": 770,
+      "sha256": "915fad950c48935f3875d88992b8d78290bc8a6fada44408e3ed14aef9a56670",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-02.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:30.373636+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-archive-klines",
+      "length": 36577,
+      "sha256": "bde9a1b0824b212ef6cea97065543fda0fc57c33479709d34e5db995fc79af01",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2024-02.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:31.870882+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-archive-markPriceKlines",
+      "length": 19174,
+      "sha256": "365bf9687593496872696454674a4a73183112bddcd1c894b000f6a66943a9db",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2024-02.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:40.956665+00:00",
+      "content_range": "bytes 0-16383/85162177",
+      "key": "ETHUSDT-book-2023-06-01",
+      "length": 16384,
+      "sha256": "e746a8ae5f20bfcaa458d3de7c898260da42d0f317a7cbfbef0739b0dae5d2f1",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/ETHUSDT/ETHUSDT-bookTicker-2023-06-01.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:41.779480+00:00",
+      "content_range": "bytes 0-16383/86027130",
+      "key": "ETHUSDT-book-2023-09-01",
+      "length": 16384,
+      "sha256": "054612d182804bca9e9b8431b3dc258e39d91f55841932294cfcedadae2e494e",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/ETHUSDT/ETHUSDT-bookTicker-2023-09-01.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:42.569709+00:00",
+      "content_range": "bytes 0-16383/140453204",
+      "key": "ETHUSDT-book-2023-12-01",
+      "length": 16384,
+      "sha256": "43a692022a109cd7fa73ee39526e2ed77421ac829fc7584ab6b204b933ad664a",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/ETHUSDT/ETHUSDT-bookTicker-2023-12-01.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:43.397918+00:00",
+      "content_range": "bytes 0-16383/321987020",
+      "key": "ETHUSDT-book-2024-03-01",
+      "length": 16384,
+      "sha256": "ae43511d6cc1cdb3910636c95670212f2c3c3cf3c09ee13e20e0e8f9f9e2a09a",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/ETHUSDT/ETHUSDT-bookTicker-2024-03-01.zip"
+    },
+    {
+      "at": "2026-11-29T00:59:33.630071+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-checksum-fundingRate",
+      "length": 98,
+      "sha256": "f1ffc8ff1589639c0b3f46abe5c0dbd36c02376e2d525d9aea50deb35c49f60a",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2024-02.zip.CHECKSUM"
+    },
+    {
+      "at": "2026-11-29T00:59:31.111195+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-checksum-klines",
+      "length": 89,
+      "sha256": "ea04db4f96b37f6dcbaa5f83d3f153096fd75ddfe8f881b20dd2eabaec411ef1",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2024-02.zip.CHECKSUM"
+    },
+    {
+      "at": "2026-11-29T00:59:32.611888+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-checksum-markPriceKlines",
+      "length": 89,
+      "sha256": "bb87e8959b1cdd3cbbf81a90a363d3419afec2b2b33cd87f7ab359863fb5b39c",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2024-02.zip.CHECKSUM"
+    },
+    {
+      "at": "2026-11-29T00:59:26.210388+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1577836800000",
+      "length": 80656,
+      "sha256": "ab9768ea74e385acba41882dc70882854699d1d0b645f8d18f23423ee5967f45",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1577836800000&endTime=1598572799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:26.495025+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1598572800000",
+      "length": 80655,
+      "sha256": "dd5abf104452ec3f952002037eaca4c3b5b990e864530042cc347e93efbdbdcc",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1598572800000&endTime=1619308799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:26.775076+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1619308800000",
+      "length": 80685,
+      "sha256": "e35f464e9a9939b154ec5187444168db09318b4c852d7edcf68c07684b828106",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1619308800000&endTime=1640044799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:27.055759+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1640044800000",
+      "length": 80849,
+      "sha256": "3d40bea79006e07cf811c60a3234cc37ad93297cb1b1dda5d09a2ba8a9a7b242",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1640044800000&endTime=1660780799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:27.334266+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1660780800000",
+      "length": 80826,
+      "sha256": "80bbd1a6bcf18a7c349bc35444986bcd0c6b0d5dd439dae6ec18ea29413c2aab",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1660780800000&endTime=1681516799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:27.613259+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1681516800000",
+      "length": 82309,
+      "sha256": "7062b0aeccfbd7b9bf5dba7ca2cfaf1621ce439db407c12b154a992d9f758221",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1681516800000&endTime=1702252799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:27.987771+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1702252800000",
+      "length": 90010,
+      "sha256": "915eefc53ce0eafaedff7c60f7483952cd6607299135ae578ad28d20f1f34ec6",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1702252800000&endTime=1722988799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:28.346237+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1722988800000",
+      "length": 90088,
+      "sha256": "3cb97ba4db8718200b560841f1dd3161974206dc4283c922378a2655e06ae3fd",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1722988800000&endTime=1743724799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:28.624255+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1743724800000",
+      "length": 90115,
+      "sha256": "eab3dff4461e56986308b6715b7c00646fc7bac9981af7f83785464e414ca40a",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1743724800000&endTime=1764460799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:29.369622+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1764460800000",
+      "length": 90246,
+      "sha256": "d271023bc5d6932a0445d858fb19fc4bfa1a1be3c8d58001a94857d05d5c0181",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1764460800000&endTime=1785196799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:29.646164+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-fundingRate-1785196800000",
+      "length": 46183,
+      "sha256": "78d5807e791c48b2d80bcdcb7fa1a2d80a6d9c26c8f642c7ac49209d4f9da983",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1785196800000&endTime=1795823999999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:43.202438+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1577836800000",
+      "length": 125307,
+      "sha256": "6a07f9cb1d3d046eb036c7111fe2aa57dca810609ec05be925bb8a8ab2f4e18f",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1577836800000&endTime=1581292799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:43.522353+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1581292800000",
+      "length": 127523,
+      "sha256": "51bdfc18967f39ffd8d0fa74fe92f2b3c00b4f146accb888cd8fb25ff3a29e47",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1581292800000&endTime=1584748799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:43.805137+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1584748800000",
+      "length": 127265,
+      "sha256": "725b8ba11909f424c536d6c6ad2a2bbee87106d91f35ec1b9ef64e600ab9d6e2",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1584748800000&endTime=1588204799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:44.739370+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1588204800000",
+      "length": 127521,
+      "sha256": "e89a919435a09a02541988eb91cbf6ed07bec30edff059a71882bb227ec4154c",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1588204800000&endTime=1591660799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:45.021944+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1591660800000",
+      "length": 126431,
+      "sha256": "1c1fe2f353e9017fae590c70fbb6d81fa7b3b4ba6d399b9e06955de9186b99b8",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1591660800000&endTime=1595116799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:45.529088+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1595116800000",
+      "length": 128431,
+      "sha256": "96b8b0819414e368c7e83358a32dbfd4c1759bf182394c902ea1c99fa75f203f",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1595116800000&endTime=1598572799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:46.283684+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1598572800000",
+      "length": 128614,
+      "sha256": "7bc66322403c0c064ac0930536957cde2c2e5ecee1783e5f4d126efa3642098e",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1598572800000&endTime=1602028799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:46.554406+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1602028800000",
+      "length": 128656,
+      "sha256": "d8227b54ff93e1e284414a5583d934c225d4743cc7e0ea95735fa0876ab108f8",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1602028800000&endTime=1605484799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:46.832321+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1605484800000",
+      "length": 129773,
+      "sha256": "8c54a146ee85efed94989bac288c57ddd314fa5a49f0299c3fd04f6c0ce303cd",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1605484800000&endTime=1608940799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:47.325518+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1608940800000",
+      "length": 134443,
+      "sha256": "a3a2d76b1a78b2184a45a5262ff4019cd9e081ccefc547fbfca9a19946b699bd",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1608940800000&endTime=1612396799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:47.618972+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1612396800000",
+      "length": 134790,
+      "sha256": "3538896c1df4c86329d6455310ad2b5e8e7f4fad519d205184c45037df7d0892",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1612396800000&endTime=1615852799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:47.902433+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1615852800000",
+      "length": 134242,
+      "sha256": "035ad679d83eccb9c494cd905bf6a5b352eeafed0ce2a0f65cf2ab51ce667a83",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1615852800000&endTime=1619308799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:48.285944+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1619308800000",
+      "length": 136226,
+      "sha256": "8e7584589d1f071e627305456245e807b6ef5f60de167f6642b03c30fa23e199",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1619308800000&endTime=1622764799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:48.629812+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1622764800000",
+      "length": 136007,
+      "sha256": "eaadf5e5cc3206f71e80ffa7e07dc7f876ebf86153a8d2ff282a016dbed26ed2",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1622764800000&endTime=1626220799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:48.917000+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1626220800000",
+      "length": 135883,
+      "sha256": "ec87308e1dffff494fe3da867b50063c2b707cfc492b3960f58ea3455b77c530",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1626220800000&endTime=1629676799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:49.196296+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1629676800000",
+      "length": 134943,
+      "sha256": "0ff347262c44418192cca78a30380804eeab1300555953a4b6163e0fb28f487d",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1629676800000&endTime=1633132799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:49.476115+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1633132800000",
+      "length": 134369,
+      "sha256": "b5123d919240fa2eb10178427fb1467a11c521d5e4cc98c16613d161e0373f74",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1633132800000&endTime=1636588799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:49.755474+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1636588800000",
+      "length": 134578,
+      "sha256": "5b8c2f6b53559bc08a12865364033dc5cd9823ad51164943e81d29d4a5cc7d44",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1636588800000&endTime=1640044799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:50.036776+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1640044800000",
+      "length": 134140,
+      "sha256": "be72c06b4882ca0cc496315e7d8eab0d9aa50cd36585acdd6603890c9f5dec5a",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1640044800000&endTime=1643500799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:50.319260+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1643500800000",
+      "length": 134671,
+      "sha256": "fbd95a4145f6f5591f1526c34607c24171fc3de951168c8ee3c2808e04311d80",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1643500800000&endTime=1646956799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:50.600008+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1646956800000",
+      "length": 133968,
+      "sha256": "68116b02c100f472fc96b1034e31c8702d28f0ec5695f5725f8412531d4b8b02",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1646956800000&endTime=1650412799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:51.540627+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1650412800000",
+      "length": 134388,
+      "sha256": "51a4b3b484aa604fdf8d911a1ca5b8c8de22dfa20b569db5f73bffcacd754c16",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1650412800000&endTime=1653868799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:51.823905+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1653868800000",
+      "length": 135818,
+      "sha256": "cd127596a4f2dcc6eea1b1b923a34c371905693b441fb4f67235fdd9ed34b869",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1653868800000&endTime=1657324799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:52.104172+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1657324800000",
+      "length": 136640,
+      "sha256": "57b7095bc62706cf1e0df394788598e8c3050631b530b56765d6b9966332a7b7",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1657324800000&endTime=1660780799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:52.380891+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1660780800000",
+      "length": 136821,
+      "sha256": "c6afbc4026173a1f088e8bd4ce4d1916067ae8c91b7414ea148d314d31765425",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1660780800000&endTime=1664236799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:52.661408+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1664236800000",
+      "length": 135685,
+      "sha256": "bb2e965bb91d52ac1502b21db50ef269e574a910d84fe9223e0b67aef00e0925",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1664236800000&endTime=1667692799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:53.172435+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1667692800000",
+      "length": 135631,
+      "sha256": "447aec9bb875cab4ff42884cfb8310fc66330d1e9665dfbeb1ca6aa80aa45792",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1667692800000&endTime=1671148799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:53.443899+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1671148800000",
+      "length": 134502,
+      "sha256": "dde23d1742287aebd4a3a078835ffad4e46f4dd0bb164f14e104ad635ba53358",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1671148800000&endTime=1674604799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:53.723073+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1674604800000",
+      "length": 135055,
+      "sha256": "24fe19884b74c977d61080cbd14aab747d7dcc3ad86306fd0e44df73558a69d6",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1674604800000&endTime=1678060799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:54.663828+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1678060800000",
+      "length": 135358,
+      "sha256": "59e066cd44b09cc7cd5d088719a50810d333541e8161be72aafad3d1ef075bae",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1678060800000&endTime=1681516799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:54.944968+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1681516800000",
+      "length": 134958,
+      "sha256": "a67f8e15d75746bdcac9e3ccd565afa1cda97aabf52320ba6c1f55880014851b",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1681516800000&endTime=1684972799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:55.221377+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1684972800000",
+      "length": 134327,
+      "sha256": "ced6e440404278b7bc7afed618c68231d44083f80a81c181bee11f87588a76e5",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1684972800000&endTime=1688428799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:55.492698+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1688428800000",
+      "length": 133474,
+      "sha256": "00e554ebe90c2cb04de6d2487c399cb07a233c76177cfcfdebd267b71b5934f3",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1688428800000&endTime=1691884799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:55.981248+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1691884800000",
+      "length": 133168,
+      "sha256": "99c0ee843cab94665c78f1df19ea7b5f5205fd76a9a03d697653d0b0e9004b04",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1691884800000&endTime=1695340799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:56.271644+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1695340800000",
+      "length": 133004,
+      "sha256": "20fd137fa460a0010efca15b9de4e005dec9caaafa278b7d161d814110b3ae5a",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1695340800000&endTime=1698796799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:56.542865+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1698796800000",
+      "length": 133810,
+      "sha256": "92a1eea453bc99afd4f6faa638fee031056e9b2b7fe04953be7c6bb91a21b997",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1698796800000&endTime=1702252799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:56.822740+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1702252800000",
+      "length": 134785,
+      "sha256": "88c486a31f4947a3ad3070ac29c7486d9cb5a340eef43681b2e5e416dd5ecd9e",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1702252800000&endTime=1705708799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:57.102550+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1705708800000",
+      "length": 134663,
+      "sha256": "e5d1dcbe016c9931bcf05d785dc11eea09d6abc76c66e1ec0fe5c60531272290",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1705708800000&endTime=1709164799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:57.380081+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1709164800000",
+      "length": 135533,
+      "sha256": "81abf678cfe01b6a40e37883435d6dc5a24241e7b36d968b7d1f57d75de9f21f",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1709164800000&endTime=1712620799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:57.662865+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1712620800000",
+      "length": 135032,
+      "sha256": "9789b4df85ce488f1f4d074ad2bc374b16bde4902dc3bd02a1c4505443ddb1e0",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1712620800000&endTime=1716076799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:58.691965+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1716076800000",
+      "length": 134857,
+      "sha256": "cfcae7084ab15dff2b940807293a4b611d50af63a8fe35b5f193be66e37b7540",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1716076800000&endTime=1719532799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:58.972114+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1719532800000",
+      "length": 134943,
+      "sha256": "e2e341d91d781d788ff8c8d3d4afd81a029a28a08f85972857146629dbe12d5c",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1719532800000&endTime=1722988799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:59.256699+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1722988800000",
+      "length": 134687,
+      "sha256": "b3dd26f1bc190b68d787a04f83b5f7577491fab392717745f59c525ead268ec3",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1722988800000&endTime=1726444799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:59.526492+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1726444800000",
+      "length": 134690,
+      "sha256": "d47049bd5b6d9cdfe4fab3796357a52ce6aeba0ef1f9d78aeb016b526029f0ae",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1726444800000&endTime=1729900799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:58:59.808709+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1729900800000",
+      "length": 135946,
+      "sha256": "7d5ecdf9662ddd84d439798813d0489e929a472c3d2fd2dcfe1281b083001dd8",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1729900800000&endTime=1733356799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:00.321209+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1733356800000",
+      "length": 135625,
+      "sha256": "c7ece701f7cc1f89fa1caaa49b0cb317be4fc7466687d942a257bcbd9eadb7d8",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1733356800000&endTime=1736812799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:00.834688+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1736812800000",
+      "length": 135793,
+      "sha256": "f29f359cf64ae33847bb1f25735016246a90d3f44e332c335f0cc4afbb70904b",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1736812800000&endTime=1740268799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:01.104453+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1740268800000",
+      "length": 136065,
+      "sha256": "e661669b2080e3f9a04fbab2d5bd6d6e342c08c92941e4c335af4692af62ec62",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1740268800000&endTime=1743724799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:01.385472+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1743724800000",
+      "length": 136328,
+      "sha256": "985294abd72bd7261cfa531592c1d4eae2fee80f16b58a40a2ff8fefd6dbc5f6",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1743724800000&endTime=1747180799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:01.667654+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1747180800000",
+      "length": 136683,
+      "sha256": "3f07a7fff3afa99243eef649f9283843db4d2cb11deaf3e5175b6ab6d4fe9a12",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1747180800000&endTime=1750636799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:01.950185+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1750636800000",
+      "length": 136667,
+      "sha256": "a191d30d8c8df8f95be1063313cfea93be477f77f80203dd17003ebb6e6af9fb",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1750636800000&endTime=1754092799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:02.224716+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1754092800000",
+      "length": 136866,
+      "sha256": "8efb418efee9005bedcb6c224c5f2f689487837bc0b4a845be0d59740744a640",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1754092800000&endTime=1757548799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:02.504309+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1757548800000",
+      "length": 136334,
+      "sha256": "19070308c832ad7642e4f5efcc1f13f50d59a71e2421699df742fa840326df85",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1757548800000&endTime=1761004799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:02.787790+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1761004800000",
+      "length": 136433,
+      "sha256": "3303d528e5c1674324d9e5d827b09558784b88ad543b2ac5d14ce8472dd232f7",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1761004800000&endTime=1764460799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:03.064939+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1764460800000",
+      "length": 135570,
+      "sha256": "b07ad73a20625877692d9dbca793ed0b8b9bc82e8d6b366f3310b2b6d395d214",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1764460800000&endTime=1767916799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:03.348032+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1767916800000",
+      "length": 136071,
+      "sha256": "504a7a3f7a7da380edf419cb1c339fe8eb10ea6298ee83056223b8f8405c3dd0",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1767916800000&endTime=1771372799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:03.618680+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1771372800000",
+      "length": 136121,
+      "sha256": "1aea810c0fb9533845678bf939ddeec96aece972eabde985616a7667fe95e513",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1771372800000&endTime=1774828799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:03.893302+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1774828800000",
+      "length": 135613,
+      "sha256": "912299c344c39fab006e5a9cd15857f46a7739b1aa6b697b96de80f505ca528b",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1774828800000&endTime=1778284799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:04.174219+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1778284800000",
+      "length": 135546,
+      "sha256": "f33b0dad3ffbeb91c56ba4b6d445e27d7e9fc31da8c68c88d95bab23d476c016",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1778284800000&endTime=1781740799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:05.115925+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1781740800000",
+      "length": 135280,
+      "sha256": "eb6a1c9d7b23d4655011aaf3f8e31ebcf2da1880ae5cba11cbcbcd77fdc67ef2",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1781740800000&endTime=1785196799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:05.597271+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1785196800000",
+      "length": 135061,
+      "sha256": "5a61f73f740593f9673a7898ab7f42921b5d5708a7c423bf8fd8c52df55a6508",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1785196800000&endTime=1788652799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:05.872919+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1788652800000",
+      "length": 135256,
+      "sha256": "b41e3b0827390570cafe27bba46a322026964c9ae9f0be89612a7d97eeeaa2ff",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1788652800000&endTime=1792108799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:06.141717+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1792108800000",
+      "length": 135346,
+      "sha256": "e455f3ee23ac086f0bc875fb78c259864c11f8f27f673f615a9b9efdfbd91e43",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1792108800000&endTime=1795564799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:06.405776+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-klines-1795564800000",
+      "length": 10168,
+      "sha256": "86758af40ada5dec5f1226c80e9f46df4e1ef9f25cbb91330a00918f928113fb",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1795564800000&endTime=1795823999999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:06.682253+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1577836800000",
+      "length": 110401,
+      "sha256": "9762d9d166e5fc05b25a7f85b37f7d03a012f07206fe918a3bb5a3d4b2aac5da",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1577836800000&endTime=1581292799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:06.972993+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1581292800000",
+      "length": 110397,
+      "sha256": "084158e79286e70cf60a2c3c27a50e646bb1eb1eeb6c7928b846353917233232",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1581292800000&endTime=1584748799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:07.255273+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1584748800000",
+      "length": 110401,
+      "sha256": "6a33ddd5c6c92b39bbc8c72c074a32627c6e442c2307ff3629bdd43d0c8aab69",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1584748800000&endTime=1588204799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:07.531484+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1588204800000",
+      "length": 110401,
+      "sha256": "ec08de61c53020eca8f4552d81094b481b371012a6bdf0418cf7889a8cde4a76",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1588204800000&endTime=1591660799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:07.811979+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1591660800000",
+      "length": 110401,
+      "sha256": "55df5bd05b46057bb6761c60df9203dd5d074c1ff38f05a98c7dfb5790e2d823",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1591660800000&endTime=1595116799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:08.107277+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1595116800000",
+      "length": 110063,
+      "sha256": "46b74acade8754f744d5d65dbb64a0d06fe3d941d4e8bd73c66af9fdab3d4401",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1595116800000&endTime=1598572799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:08.387383+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1598572800000",
+      "length": 110148,
+      "sha256": "a891409536a27f59a0f8f378b73223389855df8f4c77c0d0c5687ed1567934de",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1598572800000&endTime=1602028799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:08.671850+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1602028800000",
+      "length": 110122,
+      "sha256": "7e03ebfa75e25b31262d5b1b194290faf71cef480423a0a3398ef49837c96b34",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1602028800000&endTime=1605484799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:08.965840+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1605484800000",
+      "length": 110057,
+      "sha256": "c768f71723681eca75d850f1e2d666283685df189bcf611da30c716328046af3",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1605484800000&endTime=1608940799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:09.254313+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1608940800000",
+      "length": 112717,
+      "sha256": "4650f4e0bf6c966fe30005d1e21a82f5ab8d8a3c267590445fbd2526d2e36396",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1608940800000&endTime=1612396799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:09.537717+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1612396800000",
+      "length": 113482,
+      "sha256": "db0fc8c7196b55088f106261dc627c8d22a72c715dc96ba02fe98590e9d97bcc",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1612396800000&endTime=1615852799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:09.812268+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1615852800000",
+      "length": 113602,
+      "sha256": "fb06d7bc351f80ca685e6f27cb9a0c5f0a84e3ba48c4ef66328ae2502089f254",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1615852800000&endTime=1619308799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:10.085826+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1619308800000",
+      "length": 113575,
+      "sha256": "709da1eaf95d5eb90ad488a834c7f49b577d690d571031b91f285cc824304634",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1619308800000&endTime=1622764799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:10.363226+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1622764800000",
+      "length": 113593,
+      "sha256": "1eef47dad70d3fca0fa97a9c32d63ef940d548dfedcee1c96a28d9cf2d170e95",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1622764800000&endTime=1626220799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:10.652624+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1626220800000",
+      "length": 113727,
+      "sha256": "f52a4f967c9a7b12a5470a9e671da297a56efadd9ef1277ea4073f8697ee7000",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1626220800000&endTime=1629676799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:10.938009+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1629676800000",
+      "length": 113692,
+      "sha256": "f1edf2222bb328cca666cca44121fda3da69c949168d9f7fc9542349b847283d",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1629676800000&endTime=1633132799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:11.324102+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1633132800000",
+      "length": 113566,
+      "sha256": "029e248865a45be9d0b160280feaa9fa5ea589491bf512f5acab3793239249a6",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1633132800000&endTime=1636588799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:11.830744+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1636588800000",
+      "length": 113809,
+      "sha256": "c5a939ffe37fb8bbd6b881ee64484268602f001a8b46c668a2efac092bed4d1f",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1636588800000&endTime=1640044799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:12.103046+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1640044800000",
+      "length": 113602,
+      "sha256": "48ac54531aca008d7be7e8719ea109e7049db20383219190066c003c4a2f9fbe",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1640044800000&endTime=1643500799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:12.447814+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1643500800000",
+      "length": 113746,
+      "sha256": "6e934bb7c7221914773d3a33807ca986bc3fe5cc442b94c339f1997335acb7e4",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1643500800000&endTime=1646956799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:12.735853+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1646956800000",
+      "length": 113350,
+      "sha256": "cf4529679fd38c2fbc179f6375a952e0e7237515972619bea27bbc598f1ea171",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1646956800000&endTime=1650412799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:13.022726+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1650412800000",
+      "length": 113611,
+      "sha256": "69c16cc5a206c15b0ac2b5799425078ffc959235cb3b4067e89974c3b769c5c2",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1650412800000&endTime=1653868799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:13.306192+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1653868800000",
+      "length": 113779,
+      "sha256": "8c85d0e384fd1bfeb3e65b42a07979691c4b1af4d64414671048161d3f50d6a2",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1653868800000&endTime=1657324799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:13.589580+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1657324800000",
+      "length": 113761,
+      "sha256": "06cfa07bc98bbfc5765e95b997724485e59f186b0fe0b70da99dc9f9197e1c50",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1657324800000&endTime=1660780799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:13.876334+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1660780800000",
+      "length": 113818,
+      "sha256": "dea3730dff3d42a50173d0b07392ff902fa4c34ac7b6e0b40ffae7823361e05d",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1660780800000&endTime=1664236799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:14.191741+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1664236800000",
+      "length": 113899,
+      "sha256": "c1ac21e74dbd72e729f2ce7b67dbc07e48060694b76e0177b5a42fdffbbf0b34",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1664236800000&endTime=1667692799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:14.476351+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1667692800000",
+      "length": 113962,
+      "sha256": "41c3d06bb18952918b39b7a58d58282d9b9eeaa50d6b8ac6dfa97b96d25c81a1",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1667692800000&endTime=1671148799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:14.761244+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1671148800000",
+      "length": 113809,
+      "sha256": "e85a3e94e9c1a40b448b4842efec2e06747ca67a5a65d002751fdca540566c56",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1671148800000&endTime=1674604799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:15.041280+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1674604800000",
+      "length": 113890,
+      "sha256": "332cd783a62b7c3b2bb2aa4139e2083c6999b6d29834825af991368c8ad3b85b",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1674604800000&endTime=1678060799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:15.327191+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1678060800000",
+      "length": 113809,
+      "sha256": "4b3ead6fc92293161e59da74de02b45fc6714c6da8302547509326c6daae19e9",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1678060800000&endTime=1681516799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:15.605104+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1681516800000",
+      "length": 113593,
+      "sha256": "4e6509be73ce7174a70cf860f20d956375a0ec276971dfba314f74e64364d6dc",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1681516800000&endTime=1684972799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:15.894304+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1684972800000",
+      "length": 113674,
+      "sha256": "67feebad1dde883314c47460e6a7cb267a29486f151fcf62bab8618e5b7eb1da",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1684972800000&endTime=1688428799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:16.178452+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1688428800000",
+      "length": 113548,
+      "sha256": "835b6d4813f17cf65e21b33bacd88a7b76e8698ddff3377d388ce2e16826767e",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1688428800000&endTime=1691884799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:16.458207+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1691884800000",
+      "length": 113863,
+      "sha256": "7fa0fed49609a0dd49c8f20277ddfa6b25e3f7170c5efef0ba5aa305476d4888",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1691884800000&endTime=1695340799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:16.733540+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1695340800000",
+      "length": 113899,
+      "sha256": "440470b0291df66c9d7912e426faf425010acb47efba56d519f2d68db30c921e",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1695340800000&endTime=1698796799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:17.017957+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1698796800000",
+      "length": 113881,
+      "sha256": "4769e28902ff789cfe9cab25f93cdd64d359d112a6642dadb1164c57ab3fe0c4",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1698796800000&endTime=1702252799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:17.304647+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1702252800000",
+      "length": 113737,
+      "sha256": "1a21a883909c28924ad5035b1d41ccdee6f6f616108deef286a5ad0b1e9ffa26",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1702252800000&endTime=1705708799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:17.578036+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1705708800000",
+      "length": 113800,
+      "sha256": "0ba0604e8a459772b267190a46b1132f35112bee8a4052c35a65bc35a04a7c33",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1705708800000&endTime=1709164799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:17.879111+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1709164800000",
+      "length": 113557,
+      "sha256": "17cb84b1d596a21505e44590a615bcea509dc5ed3a548f6c3f28b73d8d403180",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1709164800000&endTime=1712620799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:18.194672+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1712620800000",
+      "length": 113494,
+      "sha256": "dae7f80334d7b1ad5f9ce62e4b5c9799363150aa83db0f7d61f9ef21fdd51065",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1712620800000&endTime=1716076799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:18.472882+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1716076800000",
+      "length": 113188,
+      "sha256": "2cc69574d3b730aebe40bb26c26e49f21339b1dc2561bf71eb76c3baa0ba0d56",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1716076800000&endTime=1719532799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:18.800696+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1719532800000",
+      "length": 113386,
+      "sha256": "0c25f21c047025ed111845004dd01657db3b784b74135466ce61ef566b93901d",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1719532800000&endTime=1722988799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:19.109122+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1722988800000",
+      "length": 113458,
+      "sha256": "b2c15bbf40a43efd20d993580ad08f6634cf515fea40f9ac2dae6c5cc0b7dfe7",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1722988800000&endTime=1726444799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:19.394264+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1726444800000",
+      "length": 113512,
+      "sha256": "012a630403780979e72ab1ac03e8ab6e25260c6b2a071b7753c0713817871150",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1726444800000&endTime=1729900799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:19.837103+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1729900800000",
+      "length": 113467,
+      "sha256": "6be8f33972db4e95342536d71741da6334fcf027d3ad2c500aa9245813d477b2",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1729900800000&endTime=1733356799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:20.836982+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1733356800000",
+      "length": 113386,
+      "sha256": "818b7f968eae26968fbcf27550ff2bafe43801344f1bc09483b1243f4714d4ea",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1733356800000&endTime=1736812799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:21.113828+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1736812800000",
+      "length": 113539,
+      "sha256": "a312d1aaf3052795904c2171f06620edfe7fe411279c597ca6809f7cee5511de",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1736812800000&endTime=1740268799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:21.437907+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1740268800000",
+      "length": 113728,
+      "sha256": "581b692be978022bbdfc55aebaf3c318eec29c590439b13a46e80631d634eb9e",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1740268800000&endTime=1743724799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:21.731573+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1743724800000",
+      "length": 113710,
+      "sha256": "ec1a0423ab9c1bc526a4aa8325665b1000b4a25f9c2990cd9a4db6e35d125702",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1743724800000&endTime=1747180799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:22.015049+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1747180800000",
+      "length": 113449,
+      "sha256": "3064c261c5c9bde38b2745f10006de764ae2d0929a0bb566887d22d383b07423",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1747180800000&endTime=1750636799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:22.291395+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1750636800000",
+      "length": 113719,
+      "sha256": "4ce7df67d0a96f0dfa32003e43e37eb73b445d6656b1475f89f189f7bfc13be3",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1750636800000&endTime=1754092799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:22.559764+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1754092800000",
+      "length": 113287,
+      "sha256": "a3c0595cf779beafb2fbc7ccb8468c67f251f42c1d95a9a4fb0e59115e2bcb1a",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1754092800000&endTime=1757548799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:22.832604+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1757548800000",
+      "length": 113233,
+      "sha256": "c04fc640b0410c32d956770d3cbfedfd1a844333ca873b54bd4428d1eabb0634",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1757548800000&endTime=1761004799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:23.104003+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1761004800000",
+      "length": 113350,
+      "sha256": "3911a741fb5f3e5ff5e4b27c70f9d5d61dc51b4adccd5d2440f7e3326ffb7dd8",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1761004800000&endTime=1764460799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:23.393903+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1764460800000",
+      "length": 113566,
+      "sha256": "5ff0131ec74540ca7df1f970ba5e580abf1abdc6a58784a2b9d3b6382940d203",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1764460800000&endTime=1767916799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:23.720845+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1767916800000",
+      "length": 113611,
+      "sha256": "5d5b3b9732dc0b33a0b3904fb9892ae6f697b3d2cebd3295931b1710b306590d",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1767916800000&endTime=1771372799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:24.005083+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1771372800000",
+      "length": 123637,
+      "sha256": "521f6e6766de46407d4f6d3e2ee73ffae33466d31d33218369c46483fff79431",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1771372800000&endTime=1774828799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:24.274096+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1774828800000",
+      "length": 114241,
+      "sha256": "cce7de5437a38237f622e4c7d6f518a265982c8079af13bfb5c0519b5221362a",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1774828800000&endTime=1778284799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:24.551628+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1778284800000",
+      "length": 114241,
+      "sha256": "15c0485e856b2d1b4edc326e717620eb0b35c06a5ce0eea03387d2f43da6af0b",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1778284800000&endTime=1781740799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:24.828778+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1781740800000",
+      "length": 114241,
+      "sha256": "f4826b3c652c910c3358cd51116d12cdd1c945dac5ee8e4549528f9bf140a725",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1781740800000&endTime=1785196799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:25.099008+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1785196800000",
+      "length": 114241,
+      "sha256": "376066e92f0416a17a049296e879af147924c6d192b04ee91ef90b9f44cb41f2",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1785196800000&endTime=1788652799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:25.379829+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1788652800000",
+      "length": 114241,
+      "sha256": "d9ee02e49c3b5a74c357d39096405da70f7ee7d3f332a2520be11daa7c082016",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1788652800000&endTime=1792108799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:25.660134+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1792108800000",
+      "length": 114241,
+      "sha256": "d1aeb81aca9bdc68ac788b3635b1c9c49444748e6163db0555a203d4571fd02a",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1792108800000&endTime=1795564799999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:25.928045+00:00",
+      "content_range": null,
+      "key": "ETHUSDT-markPriceKlines-1795564800000",
+      "length": 8569,
+      "sha256": "0f4873cbd488936c2dc1d6159c0edb99a79281484e60036be2b10c2b336717f2",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1795564800000&endTime=1795823999999&limit=1000"
+    },
+    {
+      "at": "2026-11-29T00:59:00.629549+00:00",
+      "content_range": null,
+      "key": "brackets",
+      "length": 1712549,
+      "sha256": "5be19356c6b4a5dc081373c358ef82762877c1d12220a7120dd854da8dcecd71",
+      "url": "https://www.binance.com/bapi/futures/v1/friendly/future/common/brackets"
+    },
+    {
+      "at": "2026-11-29T00:59:35.333363+00:00",
+      "content_range": null,
+      "key": "exchangeInfo",
+      "length": 1192108,
+      "sha256": "d6ad441e9f1f6fadbfabd3c297332ce715ecab0de92c79059aa8e50f37ba4628",
+      "url": "https://fapi.binance.com/fapi/v1/exchangeInfo"
+    },
+    {
+      "at": "2026-11-29T00:59:35.747076+00:00",
+      "content_range": null,
+      "key": "usdt-usd",
+      "length": 220404,
+      "sha256": "b1626b3f34d44c2dcbffafb21fc66c6418ac5e59d9d22991a74236baaf8f8d27",
+      "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=usdt&metrics=PriceUSD&start_time=2019-12-30&end_time=2026-11-27&page_size=10000"
+    }
+  ],
+  "products": {
+    "BTCUSDT": {
+      "books": {
+        "max_full_bps": 2.4503637973451124,
+        "median_full_bps": 0.03675734089990969,
+        "method": "First complete snapshots in 16 KiB ZIP prefix UTC midnight of predetermined dates. Serially dependent. No contemporaneous executable spread archive at 01:00 for all orders.",
+        "missing": [
+          "2024-06-01",
+          "2024-09-01",
+          "2024-12-01",
+          "2025-03-01",
+          "2025-06-01",
+          "2026-03-01"
+        ],
+        "samples": 5486,
+        "unique_days": [
+          "2023-06-01",
+          "2023-09-01",
+          "2023-12-01",
+          "2024-03-01"
+        ]
+      },
+      "contract": {
+        "contractType": "PERPETUAL",
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "4529764",
+            "minPrice": "556.80",
+            "tickSize": "0.10"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "maxQty": "1000",
+            "minQty": "0.001",
+            "stepSize": "0.001"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "120",
+            "minQty": "0.001",
+            "stepSize": "0.001"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "50"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300"
+          },
+          {
+            "filterType": "POSITION_RISK_CONTROL",
+            "positionControlSide": "NONE"
+          }
+        ],
+        "liquidationFee": "0.012500",
+        "marginAsset": "USDT",
+        "onboardDate": 1567965300000,
+        "pair": "BTCUSDT",
+        "quoteAsset": "USDT",
+        "symbol": "BTCUSDT"
+      },
+      "event_marks": 3371,
+      "expected_funding_hours": 8,
+      "first_event_mark": 1698739200000,
+      "funding_records": 7569,
+      "missing_hourly_rate_8h_grid": [],
+      "missing_mark_hours": 0,
+      "missing_trade_hours": 0,
+      "off_grid": [],
+      "official_feb_2024_archive_match": true,
+      "rows": 60552,
+      "sha256": "60c181cfb4e75bd44d8de044249d15d5e99e1f6471f75471f6c7011192d40a57",
+      "tiers": {
+        "notionalLimit": 100,
+        "riskBrackets": [
+          {
+            "bracketMaintenanceMarginRate": 0.004,
+            "bracketNotionalCap": 300000,
+            "bracketNotionalFloor": 0,
+            "bracketSeq": 1,
+            "cumFastMaintenanceAmount": 0,
+            "maxOpenPosLeverage": 150,
+            "minOpenPosLeverage": 101
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.005,
+            "bracketNotionalCap": 800000,
+            "bracketNotionalFloor": 300000,
+            "bracketSeq": 2,
+            "cumFastMaintenanceAmount": 300,
+            "maxOpenPosLeverage": 100,
+            "minOpenPosLeverage": 76
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.0065,
+            "bracketNotionalCap": 3000000,
+            "bracketNotionalFloor": 800000,
+            "bracketSeq": 3,
+            "cumFastMaintenanceAmount": 1500,
+            "maxOpenPosLeverage": 75,
+            "minOpenPosLeverage": 51
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.01,
+            "bracketNotionalCap": 12000000,
+            "bracketNotionalFloor": 3000000,
+            "bracketSeq": 4,
+            "cumFastMaintenanceAmount": 12000,
+            "maxOpenPosLeverage": 50,
+            "minOpenPosLeverage": 26
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.02,
+            "bracketNotionalCap": 70000000,
+            "bracketNotionalFloor": 12000000,
+            "bracketSeq": 5,
+            "cumFastMaintenanceAmount": 132000,
+            "maxOpenPosLeverage": 25,
+            "minOpenPosLeverage": 21
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.025,
+            "bracketNotionalCap": 100000000,
+            "bracketNotionalFloor": 70000000,
+            "bracketSeq": 6,
+            "cumFastMaintenanceAmount": 482000,
+            "maxOpenPosLeverage": 20,
+            "minOpenPosLeverage": 11
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.05,
+            "bracketNotionalCap": 230000000,
+            "bracketNotionalFloor": 100000000,
+            "bracketSeq": 7,
+            "cumFastMaintenanceAmount": 2982000,
+            "maxOpenPosLeverage": 10,
+            "minOpenPosLeverage": 6
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.1,
+            "bracketNotionalCap": 480000000,
+            "bracketNotionalFloor": 230000000,
+            "bracketSeq": 8,
+            "cumFastMaintenanceAmount": 14482000,
+            "maxOpenPosLeverage": 5,
+            "minOpenPosLeverage": 5
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.125,
+            "bracketNotionalCap": 600000000,
+            "bracketNotionalFloor": 480000000,
+            "bracketSeq": 9,
+            "cumFastMaintenanceAmount": 26482000,
+            "maxOpenPosLeverage": 4,
+            "minOpenPosLeverage": 4
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.15,
+            "bracketNotionalCap": 800000000,
+            "bracketNotionalFloor": 600000000,
+            "bracketSeq": 10,
+            "cumFastMaintenanceAmount": 41482000,
+            "maxOpenPosLeverage": 3,
+            "minOpenPosLeverage": 3
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.25,
+            "bracketNotionalCap": 1200000000,
+            "bracketNotionalFloor": 800000000,
+            "bracketSeq": 11,
+            "cumFastMaintenanceAmount": 121482000,
+            "maxOpenPosLeverage": 2,
+            "minOpenPosLeverage": 2
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.5,
+            "bracketNotionalCap": 1800000000,
+            "bracketNotionalFloor": 1200000000,
+            "bracketSeq": 12,
+            "cumFastMaintenanceAmount": 421482000,
+            "maxOpenPosLeverage": 1,
+            "minOpenPosLeverage": 1
+          }
+        ],
+        "symbol": "BTCUSDT",
+        "updateTime": 1755585384254
+      }
+    },
+    "ETHUSDT": {
+      "books": {
+        "max_full_bps": 2.9316301957910706,
+        "median_full_bps": 0.05337133372289553,
+        "method": "First complete snapshots in 16 KiB ZIP prefix UTC midnight of predetermined dates. Serially dependent. No contemporaneous executable spread archive at 01:00 for all orders.",
+        "missing": [
+          "2024-06-01",
+          "2024-09-01",
+          "2024-12-01",
+          "2025-03-01",
+          "2025-06-01",
+          "2026-03-01"
+        ],
+        "samples": 5284,
+        "unique_days": [
+          "2023-06-01",
+          "2023-09-01",
+          "2023-12-01",
+          "2024-03-01"
+        ]
+      },
+      "contract": {
+        "contractType": "PERPETUAL",
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "306177",
+            "minPrice": "39.86",
+            "tickSize": "0.01"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "maxQty": "10000",
+            "minQty": "0.001",
+            "stepSize": "0.001"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2000",
+            "minQty": "0.001",
+            "stepSize": "0.001"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "20"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300"
+          },
+          {
+            "filterType": "POSITION_RISK_CONTROL",
+            "positionControlSide": "NONE"
+          }
+        ],
+        "liquidationFee": "0.012500",
+        "marginAsset": "USDT",
+        "onboardDate": 1574840700000,
+        "pair": "ETHUSDT",
+        "quoteAsset": "USDT",
+        "symbol": "ETHUSDT"
+      },
+      "event_marks": 3371,
+      "expected_funding_hours": 8,
+      "first_event_mark": 1698739200000,
+      "funding_records": 7569,
+      "missing_hourly_rate_8h_grid": [],
+      "missing_mark_hours": 0,
+      "missing_trade_hours": 0,
+      "off_grid": [],
+      "official_feb_2024_archive_match": true,
+      "rows": 60552,
+      "sha256": "6ae845d5b14fb885380d816127762f421fd1a0257ce38908131e798874a02449",
+      "tiers": {
+        "notionalLimit": 100,
+        "riskBrackets": [
+          {
+            "bracketMaintenanceMarginRate": 0.004,
+            "bracketNotionalCap": 300000,
+            "bracketNotionalFloor": 0,
+            "bracketSeq": 1,
+            "cumFastMaintenanceAmount": 0,
+            "maxOpenPosLeverage": 150,
+            "minOpenPosLeverage": 101
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.005,
+            "bracketNotionalCap": 800000,
+            "bracketNotionalFloor": 300000,
+            "bracketSeq": 2,
+            "cumFastMaintenanceAmount": 300,
+            "maxOpenPosLeverage": 100,
+            "minOpenPosLeverage": 76
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.0065,
+            "bracketNotionalCap": 3000000,
+            "bracketNotionalFloor": 800000,
+            "bracketSeq": 3,
+            "cumFastMaintenanceAmount": 1500,
+            "maxOpenPosLeverage": 75,
+            "minOpenPosLeverage": 51
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.01,
+            "bracketNotionalCap": 12000000,
+            "bracketNotionalFloor": 3000000,
+            "bracketSeq": 4,
+            "cumFastMaintenanceAmount": 12000,
+            "maxOpenPosLeverage": 50,
+            "minOpenPosLeverage": 26
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.02,
+            "bracketNotionalCap": 50000000,
+            "bracketNotionalFloor": 12000000,
+            "bracketSeq": 5,
+            "cumFastMaintenanceAmount": 132000,
+            "maxOpenPosLeverage": 25,
+            "minOpenPosLeverage": 21
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.025,
+            "bracketNotionalCap": 65000000,
+            "bracketNotionalFloor": 50000000,
+            "bracketSeq": 6,
+            "cumFastMaintenanceAmount": 382000,
+            "maxOpenPosLeverage": 20,
+            "minOpenPosLeverage": 11
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.05,
+            "bracketNotionalCap": 150000000,
+            "bracketNotionalFloor": 65000000,
+            "bracketSeq": 7,
+            "cumFastMaintenanceAmount": 2007000,
+            "maxOpenPosLeverage": 10,
+            "minOpenPosLeverage": 6
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.1,
+            "bracketNotionalCap": 320000000,
+            "bracketNotionalFloor": 150000000,
+            "bracketSeq": 8,
+            "cumFastMaintenanceAmount": 9507000,
+            "maxOpenPosLeverage": 5,
+            "minOpenPosLeverage": 5
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.125,
+            "bracketNotionalCap": 400000000,
+            "bracketNotionalFloor": 320000000,
+            "bracketSeq": 9,
+            "cumFastMaintenanceAmount": 17507000,
+            "maxOpenPosLeverage": 4,
+            "minOpenPosLeverage": 4
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.15,
+            "bracketNotionalCap": 530000000,
+            "bracketNotionalFloor": 400000000,
+            "bracketSeq": 10,
+            "cumFastMaintenanceAmount": 27507000,
+            "maxOpenPosLeverage": 3,
+            "minOpenPosLeverage": 3
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.25,
+            "bracketNotionalCap": 800000000,
+            "bracketNotionalFloor": 530000000,
+            "bracketSeq": 11,
+            "cumFastMaintenanceAmount": 80507000,
+            "maxOpenPosLeverage": 2,
+            "minOpenPosLeverage": 2
+          },
+          {
+            "bracketMaintenanceMarginRate": 0.5,
+            "bracketNotionalCap": 1200000000,
+            "bracketNotionalFloor": 800000000,
+            "bracketSeq": 12,
+            "cumFastMaintenanceAmount": 280507000,
+            "maxOpenPosLeverage": 1,
+            "minOpenPosLeverage": 1
+          }
+        ],
+        "symbol": "ETHUSDT",
+        "updateTime": 1755585987074
+      }
+    }
+  }
+}

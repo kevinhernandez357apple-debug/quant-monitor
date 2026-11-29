@@ -1,0 +1,11 @@
+{
+  "job": "ETH-NEUTRAL75",
+  "prior_protocol_sha256": "82a17749a43d774593bfff778b2d1c65e7ebcaa971504f01cb94320b9c001f42",
+  "sealed_at": "2026-11-29T01:22:50.814235+00:00",
+  "feeds": {
+    "PRIMARY": "89526f3b2f8ecc63dbce1c4ca7efcd12000eba2964d12311605d819b2bfe7952",
+    "KRAKEN": "552a52b8db4b7f32645333e726c1bebb86d91b0baef6762a5e4ef1cabfa78b92",
+    "BITSTAMP": "623748aef07017fd289285f7f6d36d1ce98a99814432f9c699eba40a1c0bdfaa"
+  },
+  "purpose": "Verify the already acquired ETH series before the historical job; stop on source drift."
+}

@@ -1,0 +1,9 @@
+{
+  "study": "TRADEX04-S3-S4",
+  "utc": "2026-11-29T01:07:32.256788+00:00",
+  "parent": "Corrected 707 original, e4h24 managed. Independent single-factor variations on this parent, not on S1.",
+  "S3": "New interpretation. Abbreviated three-digit end of gold BUY/SELL NOW entry range on first input line: inherit nearest thousands prefix of the four-digit left endpoint if exactly one such expansion differs by at most $15 and the SL/TP yield a valid bracket. Exclude unmatched APEX/NINJA or other ambiguous shorthand. Keep separately published IDs as in parent. Recompute management associations.",
+  "D3": "Diagnostic vs S3. On the newly admitted syntax only, censor the second opening if a prior admitted newly decoded opening in the same room had identical symbol, side, zone, stop and targets within 24 hours. Do not assume a repeat was accidental; documents give examples of reentries. Recompute chronology after censorship.",
+  "S4": "Context interpretation. Separately add a previously invalid complete, unedited top-level XAU opening only when the immediately following native, unedited post within 120 seconds explicitly corrects its stop and prior stop is demonstrably on the wrong side of the entry. No other actionable fields changed. Delay entry/sizing until actual correction availability. Recompute context after it becomes actionable; preserve all earlier operations before that instant. One-sided correction messages without clear opening or an initial edited version do not revive a trade.",
+  "evidence": "Calculate 7 primary books and independent account checks; public only aggregates. Reconciliation includes local version hashes and separate reporting. These grammar/association interpretations do not activate any new rule for users."
+}

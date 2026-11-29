@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-29T00:59:05.548510+00:00",
+  "genitori": {
+    "BTC": [
+      "EMA16",
+      "MOM12"
+    ],
+    "ETH": [
+      "EMA16",
+      "EMA16-confirm2"
+    ]
+  },
+  "comune": [
+    "2016-08-09",
+    "2026-11-27"
+  ],
+  "veto": "gate ammette solo transizione genitore da zero a uno e c[i]/c[i-126]>=.90. Altrimenti attende la prossima transizione.",
+  "trail": "long esce se c[i]<=.88*max(c[i-19:i+1]); stessa verifica sulle nuove aperture e successiva attesa di una nuova transizione",
+  "vol40": "peso genitore moltiplicato per min(1,.40/(std campionaria ultimi 30 log-rendimenti * radice 365.25)); arrotonda per difetto al decimo",
+  "strength": "peso genitore moltiplicato per 1, .25 o .5 per rialzo, ribasso e laterale su 126 rendimenti; soglie +/-10%",
+  "QQQ": [
+    "MOM12",
+    "PAC",
+    "PAC75 fisso a versamento o primo ordine",
+    "PACvol12 annuo 12%, 30 rendimenti, radice 252 e arrotondamento a 0.1"
+  ],
+  "preventivo": "Specifiche fissate prima dei risultati MULTI-04. Valori delle tariffe impiegate nelle esecuzioni = scenario precedente; la profondità di book storica è ignota. Un eseguito parzialmente respinto mira al nuovo target dopo inversioni. Verifica BTC Bitstamp prima del 2015 è esplorativa.",
+  "sedi": "Tutte le 16 varianti e i quattro genitori e PAC. Sensibilità di capacità per massimo disponibile e l’intervallo comune identico laddove i dati esistono. Confronto imposto dal warm-up per sede. Per corrispondenza esatta fra sedi, seconda finestra con data iniziale comune distinta per asset/variante, in aggiunta a quella del singolo mercato."
+}

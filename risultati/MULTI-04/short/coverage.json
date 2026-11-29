@@ -1,0 +1,30 @@
+{
+  "extended": {
+    "common_complete_segments": [
+      [
+        "2020-01-01",
+        "2026-11-27"
+      ]
+    ],
+    "excluded_days": [],
+    "selected": [
+      "2020-01-01",
+      "2026-11-27"
+    ],
+    "selection": "Longest contiguous fully covered common window. Later end breaks ties."
+  },
+  "published_settlement_marks": {
+    "common_complete_segments": [
+      [
+        "2024-01-01",
+        "2026-11-27"
+      ]
+    ],
+    "excluded_days": [],
+    "selected": [
+      "2024-01-01",
+      "2026-11-27"
+    ],
+    "selection": "Longest contiguous fully covered common window. Later end breaks ties."
+  }
+}

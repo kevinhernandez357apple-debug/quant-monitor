@@ -1,0 +1,7 @@
+[Unit]
+Description=Quant Monitor MULTI-04 batch
+[Timer]
+OnCalendar=*-*-* *:35:00 UTC
+Persistent=true
+[Install]
+WantedBy=timers.target

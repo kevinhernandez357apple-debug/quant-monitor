@@ -1,5 +1,7 @@
 # Come verificare Quant Monitor
 
+**Per verificare il lotto MULTI-04**, leggere il protocollo, scegliere lo stesso periodo e confrontare le righe a rischio omogeneo. Le tre classifiche comprendono PAC, scenari avversi e anni persi. Il secondo motore verifica quantità e prezzi sui mercati disponibili. [Relazione e procedura di riproduzione](risultati/MULTI-04/README.md) · [Classifiche](risultati/MULTI-04/confronti.md) · [Dashboard](risultati/MULTI-04/dashboard.html) · [Verifica indipendente](risultati/MULTI-04/verifica/README.md) · [Correzioni TradeX, una per volta](risultati/TRADEX-04/README.md)
+
 La consegna del 29 novembre comprende [rendimenti e rischi sui nove mercati](risultati/MULTI-03/README.md), [classifica completa](risultati/MULTI-03/confronti.md) e [audit dei cinque canali su un conto condiviso](risultati/TRADEX-03/README.md).
 
 **Nuova consegna ad Astra Pro.** Su 207 istruzioni distinte di Annaly, il capitale da 10.000 USD chiude a 9.189,34 USD con i tre target originari o 10.692,57 USD con uscita integrale a 50 pip. MULTI-02 comprende 48 proposte, quattro varianti successive, la replica Kraken e il primo esperimento generato dalla ricorrenza autonoma. [Verifica Annaly](risultati/TELEGRAM-ANNALY-01/README.md) · [Risultati MULTI-02 e coda](risultati/MULTI-02/README.md) · [Dashboard delle 52 regole](risultati/MULTI-02/dashboard.html)

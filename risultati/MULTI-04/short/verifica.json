@@ -1,0 +1,28 @@
+{
+  "additional_book_prefixes": 8,
+  "derivative_books": 64,
+  "entry_cost_independent_ledger_checked_hourly_max_gap_usdt": 1.1059455573558807e-09,
+  "max_annual_or_regime_reconciliation_error": 6.927791673660977e-14,
+  "modeled_liquidations": 0,
+  "primary_usd_prices": {
+    "BTC": "e403dfcde821d3e3229872d6b78621b6c112ad29c6fb88d3b53138bbde7e07cb",
+    "ETH": "89526f3b2f8ecc63dbce1c4ca7efcd12000eba2964d12311605d819b2bfe7952",
+    "GLOBAL": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28"
+  },
+  "scenarios": 32,
+  "sha256_of_code": {
+    "short_data.py": "85f777ac0b17b13fc6ae4aa392e1b07cc4cd1ad72357d6a1eda3d92d938f8774",
+    "short_replay.py": "a1e1c2d202c8557dae9161e2bc98dd343b0e515549fd357448da8246d9843ef2",
+    "short_report.py": "0312cf9a6da76d6e5dba8f7afd15d745c83ce1e280e7d8bf55970f61a5c44dfc",
+    "short_spreads.py": "18a5a4d29cb53e018eaff6f6bd9e79a00364f06211b9651acf36d6a8ccd56fa4"
+  },
+  "sha256_of_public_artifacts": {
+    "conti.json.gz": "0b4accdd8c1eb2234cb53ff20b531c190c995ec8857f165b3f3fa31cebf3d0fd",
+    "coverage.json": "bfea4e6d44c03e49ed5d9194f69d9329a64bef5bf5b0364d8ff9ba962e6d0fa1",
+    "protocollo.json": "060b787e3801c141ab88fc8cfd0c593562cec94f68487b7da7f8bd59b6c96ac2",
+    "sources.json": "ce55baea7d9bf26b57fbd9eb05df939146455e70192ae5d522dcf7db795857ae",
+    "spread-verifica.json": "b8730f01db4772db6d69452a33cead029accee2b7b33d09c00026b9100323fbc"
+  },
+  "source_files": 301,
+  "unique_hypotheses": 4
+}

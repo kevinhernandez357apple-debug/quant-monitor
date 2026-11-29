@@ -1,0 +1,10 @@
+[Unit]
+Description=Quant Monitor MULTI-04 queue
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documenti/ChatGPT/quant-monitor-github
+ExecStart=/usr/bin/python3 -m lean.multi04.observation queue
+UMask=0077
+Nice=10
+Environment=OPENBLAS_NUM_THREADS=1
+TimeoutStartSec=10min

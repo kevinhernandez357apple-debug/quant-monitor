@@ -1,0 +1,28 @@
+{
+  "study": "TRADEX-04",
+  "frozen_utc": "2026-11-29T00:57:31.886979+00:00",
+  "revision": "37b6eb65bfad97ff3c4f8b7180c5d86abadb2f30",
+  "parent": "TRADEX-03 corrected 707 roots, e4h24 managed, one zone entry, one TP, current public Exness quote cohort",
+  "parent_sha256": "4bb398e274b44989945c53bf8aa6e76153cbbeaa56eaebe6e6666a1a227145eb",
+  "private_sources": {
+    "APEX": "61f757c67007049325f41f8d1e9ccd1390626d386d997476afed1ddf22b8f782",
+    "AURUM": "0bcf9436dc7b47f7e30b6e04540a9e75df9b49635afb83ac26a429bb6ccf8a5e",
+    "NINJA": "52b8c681f9f7c27c3aef65e9e426d2463040710172b5b3b2b3de97470103dfec",
+    "SNIPER": "21803ab047005aca73a82f676df3866b2a93f267d6a76a8fe0b0faf718c23388",
+    "TITAN": "deb1cac888fd61c0c1359157b78dcf6fa8311f76bc8fb91e3977c6c22c06f890"
+  },
+  "independent_changes": {
+    "S1": "Parsing correction. An explicitly linked, nonforwarded native stop instruction with full numeric price: isolated line ADJUST SL [TO] value, SL CORRETTO or AGGIORNATO [A] value, or ALLARGO LO STOPLOSS A value. Exclude shorthand (two digits for XAU or BTC), outcome narratives, hypothetical text, unrelated quoted content, multiple instructions. Date at known version. Preserve every old operation and attribution.",
+    "S2": "New interpretation relative to S1. Allow precisely the same stop grammar for non-replies only when a single earlier opening in the same room was published within four hours and its actionable terms were known at the time. Min-size, remaining risk and executable prices unchanged. Report attribution uncertainty separately.",
+    "L1": "Follower interpretation vs unchanged parent. On a single-tranche model treat an unconditioned, native-linked imperative CLOSE FIRST ENTRIES (ENTIRES misspelling allowed) as closure of the one modeled opening at the first subsequent executable bid/ask. Applies to a separate line even following a profit headline, requires line starts with imperative, excludes WILL/look to/possible/if, leaves second/subsequent layers unspecified. Replace same-message partials/BE directives on that leg; never duplicate against another root.",
+    "R1": "Attribution sensitivity vs unchanged parent. Accept native reply chains and archived level versions only, omit all actions solely inferred from no-reply four-hour context. Preserve existing STOP/TP, latency and risk.",
+    "E1": "Instruction interpretation vs unchanged parent. Use first tradable quote for NOW, one-sided executable price for named LIMIT/STOP; plain zones unchanged. Complete opening incl stop and target required first. Invalid entry to stop/TP geometry excluded without waiting for better price. A bare NOW cannot determine size from later stop."
+  },
+  "figures": [
+    "per-room five USD1000 and shared USD1000/5000",
+    "all original roots fixed; each scenario recompute from initial NAV, no quantity input; independent account with own quote cache",
+    "path/cash/mark attribution; layer expressions, reentry preannouncement linkage, open positions, minimum-step partials, missing versions",
+    "two Annaly frozen forward models, TradeX deliveries and service polls as observed; privately supplied statement only"
+  ],
+  "limitations": "These are one-factor changes, except S2 deliberately builds on S1. No optimized selection, no live orders, cumulative assumptions kept separate. Historical prices and population already examined."
+}

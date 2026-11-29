@@ -1,0 +1,27 @@
+{
+  "id": "MULTI-04-MARGIN-01",
+  "parent_commit": "37b6eb65bfad97ff3c4f8b7180c5d86abadb2f30",
+  "registered_utc": "2026-11-29T01:08:55.457811+00:00",
+  "classification": "trasferimento di nuova strategia",
+  "parents": [
+    "XAU/USD CFD MOM12",
+    "EUR/USD rolling margin MOM12"
+  ],
+  "change": "Apply existing MULTI-04 gate on original 0-to-1 transition only: native close/current minus 126 observations must be at least 0.90. If failed, stay flat until next genuinely new parent transition, no delayed entry. Exact equality separately counted. No new source parameters.",
+  "signals": "Native mid of observed Mon-Fri H1 at 15:00 UTC, final tick no more than 300 s before 16:00 UTC, zero crossed invalid minutes, at least two ticks and last native close on or before same date a calendar year prior for momentum. 126 prior observed closes for all tested rules. Earliest actual H1 opening at or strictly after scheduled 16:00 and strictly after information. In each restarted account first eligible signal uses state warmed on earlier native prices. State changes and first native session of each month trigger only, invest residual cash rather than selling on unchanged long. PAC initially and after new cash follows same eligible 16:00 clock.",
+  "accounts": "Separate USD denominated collateralized margin contracts with one instrument, 1.0x max new position, cash USD no interest, at most 1oz for XAU sizing increment; EURUSD 1,000 eur per research lot. GOLD-01 initial margin 5%, maintenance 2.5%, adverse run holds these assumptions fixed. Capital 10,000 and two deposit variants 0 and 500 monthly. Use observed paired OTC quotes for all executions and mark-hours without purporting to be account fills. Distinct from exchange-traded Xetra-Gold and cash held in EUR vs USD.",
+  "windows": "2011-01-03 through 2026-11-13 inclusive (both instruments extended, simulated constant financing), XAU 2022-08-01 to 2026-11-13 Japanese published-rate proxy and BVI overlap in 2025-26 for both assets: start first date on/after 2025-12-01 with complete published weekday funding, to 2026-11-13. Include a separate normalized same-period comparison with VT, sourcing ETFIQ and matching actual USD flow dates. All periods previously studied. Funding rates used only for accounting after cutoff, never to make signal.",
+  "cost": "XAU GOLD-01 base 0.05 USD commission + 0.05 slip each oz/side, adverse 0.10+0.20 and extra 50% observed half spread. EUR/USD reuse FX-01 base 30 USD/million per side + 0.15 pip, adverse 60 + 0.50 pip (no extra spread). Base/stress full history long financing 5%/8% XAU, 4%/10% EUR in ACT/365, Wed x3; sensitivities only. Published OANDA calendars: use exact signed BVI USD per unit or verified JP ACT360/settlement days and pre-cutoff observed mark; rates identical between execution tariffs. Historical broker-specific margin schedules, commission and long-term spreads not implied.",
+  "output": "Full years, partial years, total and annualized flow-adjusted TWR, XIRR, flow dates and matching VT, costs, directional regime at prior session close, max daily DD, intra-hour loss excursion with bid-low bounds if available; account funding separately; document cases with identical or zero decisions, no independent validation.",
+  "hashes": {
+    "XAUUSD_H1_npz": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+    "EURUSD_H1_csv_gz": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0",
+    "VT_csv": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28",
+    "GOLD_calendars": {
+      "oanda-jp-xauusd.csv": "31caa1bdc8f55eb6efba7837ca7339fc865147e06c0f3c659e05e8ecffb9e439",
+      "oanda-jp-calendar.json": "b56751586a85768254c76581ba321fc13e3bd13e5ef289b8b6bae1816e239c05",
+      "oanda-bvi-manifest.json": "1f67b582c84a8527e6a927c12eca97ec3d809a5f38bde2c28c3e9b1f2b69c089",
+      "oanda-bvi-xauusd.csv": "d15d5b5078aac4d4c1e30fa66498d0e8742b1974db9272f0b9dc024739f2032b"
+    }
+  }
+}

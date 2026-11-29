@@ -1,0 +1,5 @@
+{
+  "utc": "2026-11-29T01:09:06.344823+00:00",
+  "study": "TRADEX04-MARK",
+  "source": "Same Exness public raw archive for BTCUSD 28 and 29 November 2026. Preserve existing archive, acquire only new local files. Check hash and same prefix at tick level. Report provider availability and market data end. Later quotes may be used only if timestamp observed by check time, gap <=60 seconds to old final mark and managed exits were still admissible; otherwise report as separate after-gap indicative mark and withhold definite exit. No retrospective change to shared frozen accounts."
+}

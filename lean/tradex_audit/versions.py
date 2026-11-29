@@ -8,6 +8,7 @@ import re
 import numpy as np
 from lean.annaly.quotes import DT
 from lean.tradex03.parser_correction import prospective_text
+from lean.tradex04.management import actions
 from lean.astra_revision.design import save
 from lean.astra_revision.prospective import collection
 from .account import run
@@ -36,7 +37,25 @@ def change(a, b):
     return sorted(out) or ["same_economic_fields"]
 
 
-def assemble(revisions, baseline):
+# The historical decoder stays unchanged for instructions rooted before the release.
+STOP_REPLY_V4_MS = ms("2026-11-29T01:05:00+00:00")
+
+
+def native_reply_root(room, row, known_rows, roots):
+    parent = row["reply"]
+    seen = {row["id"]}
+    while parent and parent not in seen:
+        if (room, parent) in roots:
+            return room, parent
+        seen.add(parent)
+        ancestor = known_rows.get((room, parent))
+        if not isinstance(ancestor, int):
+            break
+        parent = ancestor
+    return None
+
+
+def assemble(revisions, baseline, *, apply_stop_v4=False):
     roots = {}
     ops = defaultdict(list)
     counts = Counter()
@@ -71,6 +90,13 @@ def assemble(revisions, baseline):
         prior = previous.get(key)
         previous[key] = material
         parsed = instructions(data["text"])
+        linked = native_reply_root(room, data, known_rows, roots) if data["reply"] else None
+        if apply_stop_v4 and linked and roots[linked]["published"] >= STOP_REPLY_V4_MS:
+            item = actions(data["text"])
+            if item and item[0] == "stop" and item not in parsed and (
+                roots[linked]["symbol"] not in {"BTCUSD", "XAUUSD"} or item[1] >= 100
+            ):
+                parsed.append(item)
         new_ops = [op for op in parsed if op not in seen_ops.get(key, [])]
         seen_ops[key] = parsed
         if prior:
@@ -86,19 +112,9 @@ def assemble(revisions, baseline):
             for op, _ in new_ops:
                 counts["edit_operation_" + op] += 1
         if data["reply"]:
-            chain = data["reply"]
-            visited = {i}
-            while (
-                (room, chain) in known_rows
-                and isinstance(known_rows[room, chain], int)
-                and chain not in visited
-            ):
-                visited.add(chain)
-                chain = known_rows[room, chain]
             known_rows[key] = data["reply"]
-            if (room, chain) in roots:
-                if new_ops:
-                    ops[room, chain].append(dict(id=r["seq"], at=at, ops=new_ops))
+            if linked and new_ops:
+                ops[linked].append(dict(id=r["seq"], at=at, ops=new_ops))
             continue
         known_rows[key] = "seen"
         current = fields(dict(data, text=prospective_text(data)))

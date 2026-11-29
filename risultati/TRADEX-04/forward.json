@@ -1,0 +1,195 @@
+{
+  "observed_utc": "2026-11-29T01:24:32.489698+00:00",
+  "activation_ms": 1795914300000,
+  "retained_rows": 456,
+  "models": {
+    "frozen": {
+      "static": {
+        "shared": {
+          "roots_seen": 0,
+          "contiguous_priced": 0,
+          "pending": 0,
+          "paths_open_at_barrier": 0,
+          "entries_pending_at_barrier": 0
+        },
+        "rooms": {
+          "APEX": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "AURUM": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "NINJA": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "SNIPER": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "TITAN": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          }
+        }
+      },
+      "managed": {
+        "shared": {
+          "roots_seen": 0,
+          "contiguous_priced": 0,
+          "pending": 0,
+          "paths_open_at_barrier": 0,
+          "entries_pending_at_barrier": 0
+        },
+        "rooms": {
+          "APEX": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "AURUM": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "NINJA": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "SNIPER": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "TITAN": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          }
+        }
+      }
+    },
+    "S1": {
+      "static": {
+        "shared": {
+          "roots_seen": 0,
+          "contiguous_priced": 0,
+          "pending": 0,
+          "paths_open_at_barrier": 0,
+          "entries_pending_at_barrier": 0
+        },
+        "rooms": {
+          "APEX": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "AURUM": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "NINJA": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "SNIPER": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "TITAN": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          }
+        }
+      },
+      "managed": {
+        "shared": {
+          "roots_seen": 0,
+          "contiguous_priced": 0,
+          "pending": 0,
+          "paths_open_at_barrier": 0,
+          "entries_pending_at_barrier": 0
+        },
+        "rooms": {
+          "APEX": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "AURUM": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "NINJA": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "SNIPER": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          },
+          "TITAN": {
+            "roots_seen": 0,
+            "contiguous_priced": 0,
+            "pending": 0,
+            "paths_open_at_barrier": 0,
+            "entries_pending_at_barrier": 0
+          }
+        }
+      }
+    }
+  }
+}

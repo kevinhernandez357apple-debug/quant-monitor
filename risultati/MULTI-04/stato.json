@@ -1,0 +1,206 @@
+{
+  "utc": "2026-11-29T01:24:42.882651+00:00",
+  "local_timestamps_timezone": "Europe/Rome (CET)",
+  "services": {
+    "quant-monitor": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 01:05:26 CET",
+      "ExecMainExitTimestamp": "",
+      "ActiveState": "active"
+    },
+    "quant-monitor-db": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Fri 2026-11-27 00:19:56 CET",
+      "ExecMainExitTimestamp": "",
+      "ActiveState": "active"
+    },
+    "quant-monitor-gold": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sat 2026-11-28 14:57:04 CET",
+      "ExecMainExitTimestamp": "",
+      "ActiveState": "active"
+    },
+    "quant-monitor-multi04-batch": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 02:21:46 CET",
+      "ExecMainExitTimestamp": "Sun 2026-11-29 02:21:46 CET",
+      "ActiveState": "inactive"
+    },
+    "quant-monitor-multi04-forward": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 02:21:46 CET",
+      "ExecMainExitTimestamp": "Sun 2026-11-29 02:21:47 CET",
+      "ActiveState": "inactive"
+    },
+    "quant-monitor-tradex04-forward": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 02:24:31 CET",
+      "ExecMainExitTimestamp": "Sun 2026-11-29 02:24:32 CET",
+      "ActiveState": "inactive"
+    },
+    "quant-monitor-tradex-replay": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 02:15:51 CET",
+      "ExecMainExitTimestamp": "Sun 2026-11-29 02:15:52 CET",
+      "ActiveState": "inactive"
+    },
+    "quant-monitor-annaly": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 02:21:30 CET",
+      "ExecMainExitTimestamp": "Sun 2026-11-29 02:21:31 CET",
+      "ActiveState": "inactive"
+    },
+    "quant-monitor-annaly-replay": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 02:12:15 CET",
+      "ExecMainExitTimestamp": "Sun 2026-11-29 02:12:15 CET",
+      "ActiveState": "inactive"
+    },
+    "quant-monitor-multi03-batch": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 02:00:53 CET",
+      "ExecMainExitTimestamp": "Sun 2026-11-29 02:00:54 CET",
+      "ActiveState": "inactive"
+    },
+    "quant-monitor-multi03-forward": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 01:35:15 CET",
+      "ExecMainExitTimestamp": "Sun 2026-11-29 01:35:19 CET",
+      "ActiveState": "inactive"
+    },
+    "quant-monitor-multiasset": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 02:15:57 CET",
+      "ExecMainExitTimestamp": "Sun 2026-11-29 02:15:59 CET",
+      "ActiveState": "inactive"
+    },
+    "quant-monitor-astra-queue": {
+      "Result": "success",
+      "ExecMainStartTimestamp": "Sun 2026-11-29 02:00:53 CET",
+      "ExecMainExitTimestamp": "Sun 2026-11-29 02:00:54 CET",
+      "ActiveState": "inactive"
+    }
+  },
+  "timers": {
+    "quant-monitor-multi04-batch": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 02:35:00 CET",
+      "LastTriggerUSec": "",
+      "ActiveState": "active"
+    },
+    "quant-monitor-multi04-forward": {
+      "NextElapseUSecRealtime": "Mon 2026-11-30 01:45:00 CET",
+      "LastTriggerUSec": "",
+      "ActiveState": "active"
+    },
+    "quant-monitor-tradex04-forward": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 03:10:00 CET",
+      "LastTriggerUSec": "",
+      "ActiveState": "active"
+    },
+    "quant-monitor-tradex-replay": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 03:00:00 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 02:00:53 CET",
+      "ActiveState": "active"
+    },
+    "quant-monitor-annaly": {
+      "NextElapseUSecRealtime": "",
+      "LastTriggerUSec": "Sun 2026-11-29 02:21:30 CET",
+      "ActiveState": "active"
+    },
+    "quant-monitor-annaly-replay": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 02:42:00 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 02:12:15 CET",
+      "ActiveState": "active"
+    },
+    "quant-monitor-multi03-batch": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 03:00:00 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 02:00:53 CET",
+      "ActiveState": "active"
+    },
+    "quant-monitor-multi03-forward": {
+      "NextElapseUSecRealtime": "Mon 2026-11-30 01:35:00 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 01:35:15 CET",
+      "ActiveState": "active"
+    },
+    "quant-monitor-multiasset": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 20:40:00 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 02:15:57 CET",
+      "ActiveState": "active"
+    },
+    "quant-monitor-astra-queue": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 03:00:00 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 02:00:53 CET",
+      "ActiveState": "active"
+    }
+  },
+  "new_forward": {
+    "checked": "2026-11-29T01:21:46.725314+00:00",
+    "protocol": "82a17749a43d774593bfff778b2d1c65e7ebcaa971504f01cb94320b9c001f42",
+    "counts": {
+      "targets": 13,
+      "marks_used": 0
+    },
+    "first_mark_received": {
+      "ETH": "2026-11-29T00:17:03.505482+00:00",
+      "NASDAQ100": "2026-11-29T00:14:05.992226+00:00",
+      "JPYUSD": "2026-11-29T00:14:08.369788+00:00",
+      "GLOBAL": "2026-11-29T00:14:08.480968+00:00"
+    },
+    "errors": {},
+    "accounts": {}
+  },
+  "new_queue": {
+    "checked": "2026-11-29T01:21:46.736323+00:00",
+    "job": "ETH-NEUTRAL75",
+    "not_before": "2026-11-29T02:35:00+00:00",
+    "state": "scheduled",
+    "sha256": null
+  },
+  "previous_observed_queue": {
+    "checked": "2026-11-29T01:00:54.241431+00:00",
+    "jobs": [
+      {
+        "id": "QQQ-M12-REPLICA",
+        "state": "completed",
+        "not_before": "2026-11-29T00:00:00+00:00",
+        "sha256": "3b4bc173c902e654d7823d1ad9a08608934e8ad9f061ec88b3d359dbd5070bc1"
+      },
+      {
+        "id": "QQQ-M12-FRI",
+        "state": "scheduled",
+        "not_before": "2026-11-29T02:00:00+00:00",
+        "sha256": null
+      },
+      {
+        "id": "ETH-EMA16-FRI",
+        "state": "scheduled",
+        "not_before": "2026-11-29T03:00:00+00:00",
+        "sha256": null
+      },
+      {
+        "id": "JPY-EMA16-FRI",
+        "state": "scheduled",
+        "not_before": "2026-11-29T04:00:00+00:00",
+        "sha256": null
+      }
+    ],
+    "errors": []
+  },
+  "gold": {
+    "jobs": {
+      "blocked_data": 5,
+      "paused": 1,
+      "rejected": 379
+    },
+    "most_recent_rejected": [
+      "G143-04-LF",
+      "D",
+      "rejected",
+      "2026-11-28T22:30:41+00:00"
+    ]
+  },
+  "latest_completed_batch": "04B-passive-QQQ and delayed execution; independent CFD, perpetuals, FX and TradeX cutoff published alongside",
+  "post_freeze_return_evidence": "No later eligible valuation at report issue",
+  "trade_capture": "../TRADEX-04/raccolta.json",
+  "forward_tradex": "../TRADEX-04/forward.json"
+}

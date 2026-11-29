@@ -1,0 +1,26 @@
+{
+  "id": "MULTI-04-VERIFICA-1",
+  "parent": "37b6eb65bfad97ff3c4f8b7180c5d86abadb2f30",
+  "utc": "2026-11-29T00:57:00.754171+00:00",
+  "cutoff": "2026-11-27",
+  "stage": "before MULTI-04 candidates or outcomes",
+  "windows": [
+    "comune MULTI-03 2016-08-09, ove disponibile",
+    "dal primo segnale con warm-up di ciascuna borsa",
+    "comune fra borse e orizzonte del genitore",
+    "2012–2016 per BTC Bitstamp se disponibile"
+  ],
+  "assets": [
+    "USD spot BTC USD, ETH USD; Kraken e Bitstamp"
+  ],
+  "rules": [
+    "PAC",
+    "repliche genitori calcolate senza importare segnali, ordini o NAV primari",
+    "varianti congelate in separato protocollo del lotto prima dei risultati"
+  ],
+  "wallet": "10.000 USD, +0 o +500 ogni primo di mese dopo apertura; USD liquidi senza interesse. Decisione su chiusura precedente, negoziazione alla prossima chiusura con volume positivo. Commissione/spread aggregati unidirezionali 85/125 bp. NAV con riserva di uscita, CAGR di TWR netto, DD di TWR e basato su estremi. Lavoro storico già esaminato.",
+  "liquidity": "Simula 0,01 volte il volume base della barra giornaliera nativa precedente (se assente niente esecuzione). Riduci su entrambi i lati, ritenta al giorno nativo successivo mirando al peso aggiornato. Aggiungi controllo senza limite. Quantifica eseguiti, lato, frazioni, ritenti e mancati, partecipazione ex-post al volume realizzato e ricadute. È capacità simulata, la chiusura è un singolo scambio. Nessun book storico o garanzia di liquidità al close.",
+  "dd": "Misura DD alle chiusure e limiti del DD usando minimi/massimi giornalieri e portafoglio in essere prima del fill al close. Limite inferiore: peggio fra DD cronologicamente dimostrabili. Limite superiore: high prima di low nello stesso giorno. Kraken: controlla anche con archivio intraday orario ove disponibile; ultimo frammento parziale e buchi segnalati. Tratta flussi come esterni ante-seduta.",
+  "regimes": "Rendimento del prezzo alla chiusura precedente rispetto a 126 osservazioni native prima: >+10% rialzo, <−10% ribasso, altrimenti laterale; insufficiente storico separato. Attribuzione su giorni, fattori moltiplicativi netti; segmenti non contigui.",
+  "comparison": "Confronto su date identiche in ciascuna coppia di conti e/o date ultime comuni fra borse; i massimi per sede possono partire in momenti diversi. Fonti OHLC di sedi distinte, coincidenza parziale con mercati contributori di indici. Confrontare i precedenti risultati pubblici soltanto dopo la simulazione. Indicare intervalli mancanti o dati non negoziabili."
+}

@@ -1,0 +1,21 @@
+{
+  "annual_regime_and_twr_max_absolute_error": 3.2862601528904634e-14,
+  "artifacts": {
+    "campione.json": "0084303f7676dba87e61cbeca78a82d8f6f5f427c70720b400c1411eccc75edf",
+    "conti.json.gz": "857ce254fffb160abeef0fe627095d0d2dfc0695f258cf9a392e85b79844ea8a",
+    "finanziamento-eurusd.json": "65bd49dcb4f1b5c94533d29ade0505408093192ee3820391cbaa0738538df090",
+    "protocollo.json": "d8bf09d7e107e205ad89ee64115c814c2068035b4dc555af191718d04bd70416"
+  },
+  "cfd_and_fx_books": 60,
+  "checked_bvi_receipts": 250,
+  "code": {
+    "margin_replay.py": "6c96d77c9de32a814f25ada32d686acf18a73532e43ee98ab3bfb3b9ea96e663",
+    "margin_report.py": "a5c816ede5ec1bb4211728307b570d3df5f5cb4fd8372fa209db1ca6dc963d54",
+    "margin_sources.py": "61227b8250e1a9192b2d1f7511d307784df3df0cce0f687ee70216e68f9f0887"
+  },
+  "distinct_transfer_tests": 2,
+  "independent_ticket_ending_cash_max_error_usd": 1.4551915228366852e-10,
+  "rollovers_verified_against_held_qty_max_error_usd": 0.0,
+  "scenarios": 20,
+  "shared_daily_regime_counts_verified": true
+}

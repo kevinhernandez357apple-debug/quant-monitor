@@ -1,0 +1,1261 @@
+{
+  "calendar_source": "https://www.oanda.com/bvi-en/cfds/financing-costs/",
+  "first": "2025-12-01",
+  "last": "2026-11-13",
+  "output_sha256": "f592db009110ad188b5bdad92c846e545a4c03dc9740bd1e3aab70b379357b59",
+  "positive_settlement_days": 237,
+  "receipts": [
+    {
+      "retrieved": "2026-11-29T01:08:55.928051+00:00",
+      "sha256": "dc7b4e64d19464dd331379ac4c74863e84aba3cf44fdc820b79d1f2fc5c4f7cb",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-01T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:55.924434+00:00",
+      "sha256": "a599fa2a5a12e18aaccdca9c1076847740007fa0e58a4ad0ff95e304e35695c4",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-02T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:56.750845+00:00",
+      "sha256": "fb94a1e4d729394600a9afebbeb5352742175902b33bf8a3db8a1e8a56a63534",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-03T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:56.302178+00:00",
+      "sha256": "26d051202aec8d9e38e7f9520bcbc71df1fbfdf229fa723c975a1f7e73979c8e",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-04T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:57.132136+00:00",
+      "sha256": "1a5ae120d127b700e03a0c457ba0d7e13c8851535b19d140c7e1f639610522a6",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-05T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:57.048375+00:00",
+      "sha256": "96f813dbbec9c67a02ed32c88356108f056efac8f21e38c72702a7bfced1d094",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-08T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:57.317172+00:00",
+      "sha256": "5dd318b95a16ec2e47323c37c43657f4e8b97c4ce0a44bdbe84e641ad67724e3",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-09T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:57.496792+00:00",
+      "sha256": "30c44f664638e2c706d82ae5db29d76ec96bfe9d52bd5f108c17e107b1c3e8c1",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-10T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:57.553938+00:00",
+      "sha256": "03061658671d45155847caf7fb175823f105ca681c5fd5137c1b3ebef13ef8bf",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-11T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:57.770805+00:00",
+      "sha256": "e867058dbdc04cf1effcaa602c3a995c21967b0e5ef76ba1b6ac5ed450a10219",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-12T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:57.854612+00:00",
+      "sha256": "849f2c47ae244ea327c6030b79cd071a61f61e035fdd4c84505df2cf75adddbb",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-15T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:58.146111+00:00",
+      "sha256": "d78c22ca4f6c37356e94edb19494a36e30c29559946418e1518bae2817134b0b",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-16T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:58.294324+00:00",
+      "sha256": "299ba5d932d37326463577b59870231e492f8ffc1ac556c7228e944063d75175",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-17T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:58.415920+00:00",
+      "sha256": "759446d337b966af584760e1134df0a8ab6fb98dae81b53945d3458afa8d0264",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-18T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:58.926401+00:00",
+      "sha256": "b355fab9d2b9e6a81e50b5c45929610e5fc4d123945d925cd281d6dc0aecd36a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-19T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:58.647289+00:00",
+      "sha256": "27720141d850377494757ac19d5c55689838ab1ed8995e6dc26e43efdf1a9f4c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-22T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:58.870208+00:00",
+      "sha256": "866dc931721497d3c10f1cd9841a0f330dfd282aae83b93a7c5366b7a46b97a1",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-23T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:59.242723+00:00",
+      "sha256": "683b69ea2aaae451438dae07275b58859f7da1acd33e465b442fcc970691fc6a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-24T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:59.312510+00:00",
+      "sha256": "dcb2b935b1441d85b72baf0d3e8645bdbe51d94a57e3d903af86b67ecd544069",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-25T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:59.500036+00:00",
+      "sha256": "a707805f8b0f42a06c1f950f1ccc975a39fefda8a0f0a4753960d77140cad494",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-26T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:59.656383+00:00",
+      "sha256": "fdf54b2953e80cfd4d58df7fa5a87421ade794d7b00889e1fd72a01bec22ecf8",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-29T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:59.818218+00:00",
+      "sha256": "74a5147fb92421a1beabfaef286efb2bc571a6ad881dd09aea8ab254ae59198a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-30T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:08:59.882697+00:00",
+      "sha256": "c4eddc4f990d9bb17a9931c61e45f606eb7dfdca47fb72e210c3fccf143d0a2c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2025-12-31T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:00.166473+00:00",
+      "sha256": "43f7edeeb16b2cf87768be6e0fa2a976e387b5e647b4cbc669bae1f01984b877",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-01T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:00.196605+00:00",
+      "sha256": "3720016d317e9fea7bde314759ee36c784c5205eba12fe699707b9d71bd977b3",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-02T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:00.482797+00:00",
+      "sha256": "b6ac6eda70efb614c52f23257e10c97202f53f7d84b9af28b791a8344ee895be",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-05T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:00.469497+00:00",
+      "sha256": "bed1a08bd479c60654079dc9a4966f0e694cbd03aabd1b9977adea2b90d174bd",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-06T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:01.108309+00:00",
+      "sha256": "ce683b344eebfba53b032c26c0c6da3b14c08bd59ca7edc258b3be82ff1c061f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-07T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:00.731451+00:00",
+      "sha256": "7cf0ae6b24eef9bdd86e032312356ffc70e006c488a67a9f740bf5344200774a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-08T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:01.363368+00:00",
+      "sha256": "689fab733ab5b5f05717ad6e40d3d7f87e4011f7f57e3056ce4378b282fff14c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-09T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:01.486190+00:00",
+      "sha256": "152707d2c3c084e9d5010de2f71f6fbf3571342b14605554bf8ed9e6505ca78e",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-12T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:01.700264+00:00",
+      "sha256": "78ba7545c52b5fe3b6b331ac1a8d111ad8670e13ce109c98c734caa8d4740c98",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-13T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:01.763673+00:00",
+      "sha256": "e46d8436f1ad043601b52b711fa1808588410307fdf58fa7fb9c1bee028185e1",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-14T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:01.952905+00:00",
+      "sha256": "9c73ea8bd2551f2b3b83010f9dbaa3a81c10d342c98175b5698a8e226bab696f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-15T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:01.984401+00:00",
+      "sha256": "db529ae79f854638cd99b7b36c94e216abe9bb89743a243794eed46ccbd45359",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-16T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:02.180942+00:00",
+      "sha256": "c11212508e20a7594f3801bee8e7d4078346d930108c6e4b2e38c098e604f4aa",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-19T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:02.306354+00:00",
+      "sha256": "fd3851c3e563b612e2258c0e5fe9c00ec00c64bd1efe534c935815605afed6de",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-20T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:02.563053+00:00",
+      "sha256": "05bb612f40252d2c75a861142c686516963537c8846f49dfb375feaafb518c12",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-21T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:02.525852+00:00",
+      "sha256": "863757709313b116c0c55ffce2331111daeb164bd39d6b663326a071883e4fed",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-22T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:02.804846+00:00",
+      "sha256": "ddbcd43224ec7b6c0fd7c7385aeb6927d632be8df6c16e6edfc064065cd731bf",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-23T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:02.810712+00:00",
+      "sha256": "28d03c2b3b6005667c010229a54fbe319abec61c0badcdd4cc3f70e2de4fd98a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-26T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:03.087188+00:00",
+      "sha256": "7c74fadbf1066516fcc20037406586d491e38c5991f8e95dbd20c66968e4c588",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-27T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:03.179739+00:00",
+      "sha256": "4a7b8e2bc0376e11590c1e1cb6236a67891bb797d150c533c10fc6a3b16e8aad",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-28T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:03.306964+00:00",
+      "sha256": "64121090a03dd572e930254e9c1c84c39571a3c758fcffefe7d973a5cabbd565",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-29T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:03.458032+00:00",
+      "sha256": "d79a365d34d2090694b02a3d1aef43cd75f70c0313dfafa0e4a580c836ba1ca5",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-01-30T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:03.726561+00:00",
+      "sha256": "8c29432eb3fadf6261908cf1f866c4f1c1710df192454440a165abbd58d24ede",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-02T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:03.889021+00:00",
+      "sha256": "3769258e6ce1afaf308ba1c6cbc7505e30dbce7117984013acf78e45a41dad36",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-03T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:04.366035+00:00",
+      "sha256": "bc096cb3ee724830433e1c883dcbda143ca50247a725e5533e4cf25d42587e33",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-04T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:04.260197+00:00",
+      "sha256": "722343a2cb057ae0602e3c2f0a07c1fab734d4d4c5b943c9ea2acf78b7b85b7c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-05T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:05.021705+00:00",
+      "sha256": "f03d043bd818b5c45d14413be4a50102e87787cde76b6d6ed9cc60c8a3cbb57b",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-06T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:04.579309+00:00",
+      "sha256": "e0f4aa3a002f6cd8d7efa0dfb09f3a3aea6a6bd59758ac9e435c09300cdeadf3",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-09T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:04.873600+00:00",
+      "sha256": "9e696f2568aaa58df395b3f19534c59dad26c11c0098d3aa0ec9deb941600e51",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-10T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:05.127418+00:00",
+      "sha256": "dbd07f804a0c7919cbb329540de745e003359e0b070816d645518417413de0c5",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-11T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:05.317583+00:00",
+      "sha256": "18d7da03f6a578d2e43d7228da6ec831b3ca6d94c9d866ab709f0e0528158cc4",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-12T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:05.494170+00:00",
+      "sha256": "fab7cb1937f361a5037c393d4c2e5bdf4eea7567f9e759b1d5715760910d7649",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-13T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:05.541373+00:00",
+      "sha256": "c52a06c892ad20852513dcc29f4acae8d4c2cbacb0f54305adba63fa595bdc49",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-16T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:05.791921+00:00",
+      "sha256": "4d3732c0cdee4e73ebb4900eb718193c27a31c3b47d302e4f5a964719ff52c06",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-17T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:05.775695+00:00",
+      "sha256": "797273da86baa26c12bfa127633082b26eff7767cab4e81b5d276c69baa9b365",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-18T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:06.177509+00:00",
+      "sha256": "ea7e26c6aeb72cc4487a533f3ccff6c5f64c5eafccebbd7f4f6fc234251c972a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-19T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:06.038856+00:00",
+      "sha256": "3e51803376a6567134015e4a1d74c15c95cd2b2d0eddcfbe7285ca15c81775ec",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-20T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:06.321471+00:00",
+      "sha256": "d786b8ff981bbbe261f54a45a80552a46e500bb578e28e3faffc818d907e7806",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-23T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:06.809338+00:00",
+      "sha256": "9b986395e85b2b06be49f2b205e375c4c683303eedcbaebe389c8889fb1a026a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-24T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:06.700929+00:00",
+      "sha256": "016d40eabe2ebf7d2ee154faf283fce63331fbad59c29381de3a4b04eb0f28d4",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-25T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:07.096278+00:00",
+      "sha256": "fb6e2e99fcc809a47409e5c2a8723f840676a9797f64eefbb3e5b283147849dd",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-26T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:07.146457+00:00",
+      "sha256": "c2e42d241e471bb484b2e0c1f867184dc8ab7dfbfd6a9b5a126974e1cb24d275",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-02-27T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:07.739650+00:00",
+      "sha256": "43c4bf46cccaaa080d49b610a78ed99f1a273b1014d17f7949859cbdac2bee21",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-02T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:07.500728+00:00",
+      "sha256": "d80636e7b36813852bb8c5001d1f98d2b0a7c9ecef35482ae39c636172a3af75",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-03T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:07.886880+00:00",
+      "sha256": "535185b99229bee6db8ca31d21e81effb166b048a683a78724e6c351b181689a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-04T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:08.107878+00:00",
+      "sha256": "19efd4f281e00ac0c84a96f2e6769d0579cfcfbb6a40a235fbcd6484ad2f6d16",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-05T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:08.134303+00:00",
+      "sha256": "9823a95d73b309c9c5350c71b26ac58d0f8e35a4d5db5d89d5a82249fd96de56",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-06T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:08.334497+00:00",
+      "sha256": "92a6ae385c0f904f2acbd7a9bd6776fdb11585eff724fc4978306926bc32adc9",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-09T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:08.470263+00:00",
+      "sha256": "1c94e9c161c0fb938fe97df8a611167e4db3c81d0c695a09c6a2e25dddbe771e",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-10T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:08.559175+00:00",
+      "sha256": "e19cdbc2633c559dd464e249877d2747233836e0d74437ffb1d6100af7950a2d",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-11T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:08.805981+00:00",
+      "sha256": "673d9dff8fc428fdafeb4648cd617f8dfd80c6919a5380438ba640825282678c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-12T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:08.759820+00:00",
+      "sha256": "02a30bee362e854b4432a9b2edbc6d5dd44fbddd1a64685eee671bcb8148dfb9",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-13T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:09.037021+00:00",
+      "sha256": "c8d72bf3fea4e048da79f24af044531a147cfa2313337a205839ac781c29f577",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-16T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:09.047063+00:00",
+      "sha256": "0c486f83a850d3fb53b3b1959fab00144c961665a581a0e33de8dc3c696f7ce8",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-17T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:09.422779+00:00",
+      "sha256": "72a19b52ab5de5fdc610b42782ada2832d107fd820c939aaa0de044f08ca25b4",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-18T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:09.740208+00:00",
+      "sha256": "fee370c266d104d13515fa076d6ca6ca484fe4b4e8432677430f1a8ed1a0a9c8",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-19T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:09.681042+00:00",
+      "sha256": "0d2ab3457974714b01416c87fc69e8f6f811cdc0388fda7989a2d35bf17b0283",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-20T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:09.957504+00:00",
+      "sha256": "0ea655931e01023a45be8af55e64929ea0ba1dff2b3be386f7710a898f9efd2b",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-23T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:10.107596+00:00",
+      "sha256": "78dc6a2604a877781cdd6f005fc6ffafa8e42f29f3517086e061ce61a8e66833",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-24T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:10.242215+00:00",
+      "sha256": "d72e5f41733a9c8b66e85fbdb05e9e7399afaf1556938feeedc1ea10ae192303",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-25T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:10.471327+00:00",
+      "sha256": "97f85c868f7ea3f20d785a72454674d733806ec4591d49001ccde2802b2fa6fd",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-26T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:10.613437+00:00",
+      "sha256": "e2e4a0f029d51282a366eea7ac0a056cb5619380829ca5578e3e77c54b2c771c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-27T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:10.709875+00:00",
+      "sha256": "27ed3588b8a9f8949e120387f4b6f957300f5854dfc350cf6556f90a55595671",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-30T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:10.983350+00:00",
+      "sha256": "08734651626575f8bcf948c786a2f1a079345270e02c5e70f177d50ec1e888ec",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-03-31T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:10.929064+00:00",
+      "sha256": "b2878c5da3a9cb84bdf284e387817632b980033ca3c5efef47095428f0d3a048",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-01T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:11.244089+00:00",
+      "sha256": "2ed5fd914af4e42022f62c38f0efa69d11d16865c85690afff6022e6f0a55ca5",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-02T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:11.300004+00:00",
+      "sha256": "2eac2c6cc1688adb0823b054e12425c10cece4e3f4834851e6790cf38ce0282b",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-03T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:11.525731+00:00",
+      "sha256": "912eceed85db5d521d2951ccbc4617000077734403eb7ea01048f0accadca8e6",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-06T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:11.668957+00:00",
+      "sha256": "8c0ff583558dbbe3ae3d7afe1a24917e2c9a41b58e13271de2148cda3dabe6d5",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-07T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:11.883872+00:00",
+      "sha256": "af87b6e214279f60050ca3af79b297f018f34eb02681519a4f544349573d209e",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-08T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:11.936866+00:00",
+      "sha256": "4a95bc6ba5aa51e10ce98214f2106ec423bbcb476fb6805e40c47ed0d45392be",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-09T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:12.098695+00:00",
+      "sha256": "2b80c8c8a754c1891a4a5be617cfc94ab3f3baa23f291890cd04dd5aed49f858",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-10T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:12.217952+00:00",
+      "sha256": "229aac9ac7d53804fa2eda7abf8d95585bb4994c7e421fe5d8dc6eb406ce97c4",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-13T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:12.296688+00:00",
+      "sha256": "3fcd01fa291749ab9373bc5349a0c7b1b41e663ae34d0f18dc61890469aeb30a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-14T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:12.591638+00:00",
+      "sha256": "f37bc6edd32cf4264a854d8c0a593efa82644a9da2265355f91c932bc4dd7e25",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-15T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:12.615543+00:00",
+      "sha256": "c9e54048e7bc2f4b42b195fb6ed801ed1b9f20b3cd10e749a13464af3175da1a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-16T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:12.958126+00:00",
+      "sha256": "ca5a96b971db78a9f1ac040697609d6dd93433edbafab2f7abcb624e6640a603",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-17T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:12.918708+00:00",
+      "sha256": "eb4c46185fe20f5918bb6c8b19affe4c4730742c314a03a151be6aeb29cfded8",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-20T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:13.163410+00:00",
+      "sha256": "8f2d04d0e569993e38870b0b7d27ec7a9abc0f6a1220e7ac285d4e1e1a3330bd",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-21T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:13.266263+00:00",
+      "sha256": "d974efa024fbccc98905032794fee7f0e0e6b122faceaa41a01ad2c5d3974d2a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-22T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:13.474824+00:00",
+      "sha256": "51d864da1f0bed307d58975cd81a2684e283fd576267d38afc7b0f56a3cf2619",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-23T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:13.496500+00:00",
+      "sha256": "96ddc83d459de50c9fecb528db7199647ca651619394dd81e7a065411c8661ce",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-24T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:13.758888+00:00",
+      "sha256": "287d57e7a2bfe6c1428fec09d7a3872244b69508a9fa46e65d1078b8e91d55f7",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-27T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:14.128226+00:00",
+      "sha256": "9a828bbcd532ac076c8959a8b7614b6c8c66e37db618857235e98614d148d12c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-28T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:14.000795+00:00",
+      "sha256": "af6227af04d565e6cad124899f0fd63d4990319912a31df36a6829bd41e07cf9",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-29T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:14.319929+00:00",
+      "sha256": "40d2faf29d836eb938d519333177fd0321a0b3aab1d2fc68aec91e3127f87dc8",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-04-30T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:14.471968+00:00",
+      "sha256": "dc9c59a35025e4d879ba01a8ec02632c973ca2c3ce6f50b1f22e7a316477d862",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-01T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:14.589892+00:00",
+      "sha256": "d11bc8bfbcfa1633e33122d13a28cd6f67d54066e106ddc737d2951049f20f51",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-04T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:14.847418+00:00",
+      "sha256": "315ee34e909cdec0cd602b8fce8f1ca0362be72fab2901e22a8ce66545133f00",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-05T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:14.966510+00:00",
+      "sha256": "1ef786be4dcdf8d943f2c09b2df7387c679473d1dff06d4516d6f2989f0e8e26",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-06T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:15.060928+00:00",
+      "sha256": "66fa11418150bdedf54c07de3be0c49838779715065753a8af7c54c5962ab35e",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-07T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:15.425192+00:00",
+      "sha256": "81c584176e3ea95370a599284458eb4b91aa8a03a26c20b444a02035d25d0e85",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-08T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:15.380089+00:00",
+      "sha256": "60cc4e7a58a85ccfdb327b6c1baadc7d108c549b9c2bb4de020aeed1d7121867",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-11T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:15.707761+00:00",
+      "sha256": "86ea2b51cf90f97e225cb6993affa95651f9a1c27dcee3deafebded75bfb91d7",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-12T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:15.664535+00:00",
+      "sha256": "bb8fffd08dd3ccb992d8c904169433e91fe23620d7edf6cd186fb9f8f49b2b22",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-13T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:15.947210+00:00",
+      "sha256": "c59f6660c2604cf3a659ca3af42e2d8f422c89c5ffe15e61a387bde0580eec84",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-14T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:15.984739+00:00",
+      "sha256": "5b00aaffd03e44c836ea9a68ff8e1b0434e44a2fb1803f6bc5ae881b7915bd89",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-15T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:16.160709+00:00",
+      "sha256": "cc860200c22ce192fe1787d269d93294fe878916b9589b7ab1a80db45b6334ee",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-18T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:16.292390+00:00",
+      "sha256": "012b89406bd7946c65a060e9a92e6aa717f6cd8c9bc3ec5ecd2fd1bdb1054c86",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-19T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:16.529727+00:00",
+      "sha256": "9c70b0dff2230bb1e633ccc69f0d9eeb1f382ac602b4db733fdb38c82c3d7b2f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-20T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:16.647635+00:00",
+      "sha256": "20ce8f74b9fcec055fa41e835f4027f4af36163750efe3140412cdda7232d691",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-21T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:16.831130+00:00",
+      "sha256": "820369388eac3b9173b118867420911ae5d8e026a11623c11e49d464c8aae56c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-22T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:17.264839+00:00",
+      "sha256": "1ba0934ca0ee62bf8bdb6f424fe4a9ad16dd3ed3a37ab0466f98b7c334e9f0f0",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-25T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:17.142702+00:00",
+      "sha256": "ade80808222509f33bfe7530e3eaa191008b9a3f5b13d04d9fa7322729725cd6",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-26T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:17.469321+00:00",
+      "sha256": "be551beddda8b843661d70a898848dce9fc3c098894696ed709a4e259f99755e",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-27T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:17.526296+00:00",
+      "sha256": "037067b8e9bb0dd6a931498c86e304f5d1c8b253e20e095281422d6a0d6893a6",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-28T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:17.706235+00:00",
+      "sha256": "6d2a40046094b9409569eb5c1b93d11bbc547170e491f18c38cd420f56228280",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-05-29T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:17.786774+00:00",
+      "sha256": "131f4112e5679d1920f1926cea029b39f92127694f54572adec9d7cd66d7b91b",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-01T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:17.976939+00:00",
+      "sha256": "a282c190c9acee22c40e9d03a0adf497f5ba762306ede1d506ca17e3db785f7c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-02T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:18.155205+00:00",
+      "sha256": "8e20a25c14be0db7a5a6acf10dd7f6e8dc264630c2da02f14b7731c06c5c4dd8",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-03T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:18.301297+00:00",
+      "sha256": "5a0acbb8d88816c7550f62eedfb42f3fb77fac1ed70a0ac1cc3ca4647b3d16d9",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-04T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:18.432067+00:00",
+      "sha256": "c82fecf7036e8c4bad6f34cf2f750e75631d3c074932ad08fdb0cc3d54575da8",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-05T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:18.619178+00:00",
+      "sha256": "93562cee43b51ced05202292bbeaf7c1183d9a2e65ff45163273dfa63cc18371",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-08T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:18.746551+00:00",
+      "sha256": "f0aa7a4a8296ab526dd4aa76ca947781e5931bd7ab29a635d18250da20b60975",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-09T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:18.996799+00:00",
+      "sha256": "74414db75f1627489cc4ab766fb8fbc1f387fb9e33b67811bb7051bfecf132ce",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-10T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:19.017914+00:00",
+      "sha256": "96b4a5cf1a982bf1a70bbdaba22724848f2e4f8d4d0779a44b782ebb13d06d5f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-11T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:19.275417+00:00",
+      "sha256": "74e4b794f7728f7e83cc9c7620c2276536240c39d1ea63519e2332fe2f12698a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-12T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:19.238401+00:00",
+      "sha256": "bd4e58828e0408e431cc538c426cabd0be20c33f28ef9fa5d2a0e09d71ef0567",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-15T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:19.621585+00:00",
+      "sha256": "7b3a583252a0e2875bb54acbba71790e511d4fd0133540ebc655c73f21f5ba8a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-16T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:19.655795+00:00",
+      "sha256": "5d727c11060171d2b3a560571c0f673e81c541d7288606f43c3b0a5f98a2b36c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-17T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:19.869746+00:00",
+      "sha256": "92ffbd4eb2b13296f097edb2b2ef7f64d8885ada12c1c95ccdbe4a984a3f3266",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-18T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:20.032386+00:00",
+      "sha256": "c55e4b4193e9c8d702689bd06dfbaa18a51caaa8275c2e8b098ba13ce876d233",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-19T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:20.135941+00:00",
+      "sha256": "3fd98395e72f19d79d2c8d308ab8905fccc4acece88b8570495e278755ecf7e2",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-22T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:20.446512+00:00",
+      "sha256": "eb0758391b286a312f0cb987f5f261f3979f8b2c6d9b44f40c8e86b878d15517",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-23T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:20.459350+00:00",
+      "sha256": "eacf1a1e6db94cdbace1cb1d959356236f35b7a6e28ba93b0e64ef1b6e1f4dfc",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-24T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:20.829409+00:00",
+      "sha256": "4d4470601986fe3d5805b289d1d75f5701b7127ebae235f10258cfed1eda0f88",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-25T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:20.718764+00:00",
+      "sha256": "a1b98dd77d432b944d3f88766acb24a5b38566c34396ded68b3886c78ae7bf9c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-26T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:20.964594+00:00",
+      "sha256": "b51a7f0890ca2f290020103991a598d86db9ec7b3bf1d70ef13ff8355f119778",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-29T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:21.112483+00:00",
+      "sha256": "57c17970aa63edef87e10cf33ce8c3ccb49d26c35ca63a9a4598795a69951662",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-06-30T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:21.307954+00:00",
+      "sha256": "9777c1f2d2e31bfeb319221354c5ed712675223ae91c51975e47f429cd56c4ba",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-01T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:21.353811+00:00",
+      "sha256": "915de31b943daeb80b66ab41e7dd2ea27b304dcc2cf01f4d3055eaca48d0761c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-02T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:21.638698+00:00",
+      "sha256": "ffe79bc9e338390f7a33a0348b68ff9aae06689869b593976d417765778e8454",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-03T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:21.604860+00:00",
+      "sha256": "966ece7a4f2b3b934025b55f59a44bc6130ee44cc960bb1efc3f1f160e58680b",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-06T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:21.978086+00:00",
+      "sha256": "7276d2d4780cf294702fdb8cd38a17d6f6e1fce3e770cfb6c09ea40cee58f4b2",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-07T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:21.871744+00:00",
+      "sha256": "717f7b353165de60c707273d8ab24c79a321ac1cef57001d61da5a389d8f8ef7",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-08T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:22.503168+00:00",
+      "sha256": "4e1a94e08defb1eb4a65bd7de8128db28129931b0006859bf6478b481678bd45",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-09T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:22.221245+00:00",
+      "sha256": "52ae31b1c84b8ec13827ee05cfe41df3ac2d44d3a00bc18bd9eb6d747706df34",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-10T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:22.444091+00:00",
+      "sha256": "83b5dc3578c27d6df1c96d0ed762480a744caa07e75fb326c9ea0c2385b02c1c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-13T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:22.768867+00:00",
+      "sha256": "a381ce38d0be80c29c5549d2ab6cc07224dd9c30829c783ddbc190b924841935",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-14T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:22.811990+00:00",
+      "sha256": "aee5e12d24b9125037c41c7a67d41256728d94dcd9f4ee4c4ea79fdb007a8712",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-15T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:23.143135+00:00",
+      "sha256": "ce185a3448018a04930bfdc7e883f7d9fae98e7c2fea57f2f69c8b5781943e13",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-16T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:23.175885+00:00",
+      "sha256": "4767a1a79af9665e6b82f3abfecfbc87ed5b026022fc60c24574b91c8d3f95fd",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-17T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:23.422657+00:00",
+      "sha256": "d1c612e8aef5f39e64616319aa6722e23c2e6d6032cb59b1c53eebb0ce244078",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-20T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:23.453958+00:00",
+      "sha256": "4cd002bba3c918f075f661e42f80644e39dcb8c4ac715ebd25cd5f48dec67ec2",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-21T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:23.698152+00:00",
+      "sha256": "a58c9964103030b16046c6529e9b7ae43b1fd2566bbb8ac413f1ae38ca3f987f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-22T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:23.881364+00:00",
+      "sha256": "d4238e844a8288a14f52f0e17c3399ef944b90224cea1bb034e8339d7e06882f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-23T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:24.080361+00:00",
+      "sha256": "519a5d7196a25e965913d9d25a3da1ce5b3fd34a5969e6f31c7ba3887b6e51ea",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-24T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:24.134242+00:00",
+      "sha256": "16f4e3f92bfab3b3a785ca0ad75ba5119f254951b507835d637d3b9194f43613",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-27T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:24.389203+00:00",
+      "sha256": "ba5bb1a9ce4c691a29c7ce87e4fa56f940bfc27597bbb2d3d2613828198a6290",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-28T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:24.413103+00:00",
+      "sha256": "87c2f6069263483406011303b5d83a32055d3f00b8d7db42fc3034bc7363f138",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-29T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:24.767406+00:00",
+      "sha256": "e7f23e82161cc8814ee2fdd3f03700f9b1a1d7a70ba1524024b5e6dbaf1da69f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-30T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:24.637291+00:00",
+      "sha256": "2e8485f366051d08ff5429a3e5f0430171ffaafb8f1dd4b8742c91d20c3359c3",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-07-31T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:25.008767+00:00",
+      "sha256": "8e00c7b6e2df9e57688d0323efada913c120d756a2d329b59fee0ec62aae9200",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-03T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:25.151113+00:00",
+      "sha256": "b63276423d8cb6319a2d8daf07ec65e75a44614ce1c602b2b7f8c25e767e58a0",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-04T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:25.312650+00:00",
+      "sha256": "bd1d45995ec07795777d52d2c391b54ff439022acaeae5671d0e259876e4b6ad",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-05T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:25.523971+00:00",
+      "sha256": "9cde4ecea2ec73f62e6ebb145aa436cc0b8825b0bd2871dfbaa48631b9ab78da",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-06T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:25.593729+00:00",
+      "sha256": "9a1d322939a58b1c71bf6a6481f52b4e4ddd6da3b6eafbee3155bb99a2c64f9c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-07T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:26.164098+00:00",
+      "sha256": "f525e2847d3db5247d84d53c15e7bbe9772776ea7b222cfc26adca508913b41a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-10T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:26.417160+00:00",
+      "sha256": "d1c72a436bdad0dc85f0cf4f64f6420fcfb011fcb126e02c4caf346e383191e0",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-11T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:26.485646+00:00",
+      "sha256": "aa79aff10b080b0c6553ba3a6c13a70ee3e407e86f1b54ac1455915ff7cf8817",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-12T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:26.674439+00:00",
+      "sha256": "4fe9c50ce97c5ef6721eb87ea09f873243fa5b09386c1f18a3885f6c5e923dbc",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-13T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:26.850145+00:00",
+      "sha256": "23895806da21464f87ea25d793a61acc942b0cfda4a6116a771a3ea685cae806",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-14T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:26.902612+00:00",
+      "sha256": "5949f8ab8af184acb4159737350952343b687843b287f6b5c1e730f4f19cdaa5",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-17T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:27.183562+00:00",
+      "sha256": "2569ecdc029f69dfb0edbb4320b91d800cd2d45a2306a67294beb09c4bd03d02",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-18T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:27.131188+00:00",
+      "sha256": "699dc99f270d7352f10db8550f45f36ba3290748a5d6f34b9323d672805c74aa",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-19T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:27.340364+00:00",
+      "sha256": "6470bbb8333a6a2948ffed47778e1f320393614f960b4fd3cb858e503c43aea0",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-20T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:27.418406+00:00",
+      "sha256": "a2b958fcb7ba85f4a44b5ac8bbcab9d9c1c48fc906e89ca986f54aad7ee397cb",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-21T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:27.639939+00:00",
+      "sha256": "68f1e0af3cee45912f39fb369a43b3b13b9d87cb533602334af1875c3ac65289",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-24T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:27.676511+00:00",
+      "sha256": "f20b5546d579504e21c2fce6a5d785f517e8ea60d2cf927f98fdec01e5934330",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-25T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:27.883888+00:00",
+      "sha256": "1831dbe3242824cf26a8901937def3bf0eaf04d5bcf46b5423003b7e2ea0467e",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-26T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:28.047713+00:00",
+      "sha256": "066398851bbf2ed02af6a99053aa6a15dcad3f6acc67d0303d2c22074ab3ddc8",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-27T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:28.516909+00:00",
+      "sha256": "74f8ca7688ee3d6fa6fffccc20f4fa8f57acbe77067599030321db0c9cfd0837",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-28T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:28.379693+00:00",
+      "sha256": "2099a587b52c78e4fcf5ad107d1d4f9e686a22a0c34e03b563251228c21db8fd",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-08-31T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:28.997107+00:00",
+      "sha256": "e8750f2a9bcb8015e81a7c12be9a63d4313b6ac4e6ae6c4eab9b327a19e6f6f4",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-01T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:28.800820+00:00",
+      "sha256": "8b9c8254c238ba72e72ba8116707afa52ed903996a346c70af71516feda7925a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-02T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:29.045622+00:00",
+      "sha256": "219a1b2955f94dffc54eef88091c8962ce7533fa1110c71c2e615d72c7aacd6c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-03T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:29.373103+00:00",
+      "sha256": "33b5d9f542dcbee29916c1665eee80c4c48bfcfe342a9fe93d8f8ea50b79356f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-04T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:29.457328+00:00",
+      "sha256": "53aed7a40dc76da871a83ee071b7af788faf0a5b1f2cc1b62607281f1c90ce20",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-07T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:29.714399+00:00",
+      "sha256": "b0e5fd2720080e59ef1398b700bee43ebe2706977049e285c44b824caa62736c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-08T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:29.762781+00:00",
+      "sha256": "64f245ab6bbe5d8996372d88f6939c8ecbff08b94c6fc28445b89bc296e56a62",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-09T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:29.973012+00:00",
+      "sha256": "71ab641fb225f9768cdf0f9946a6a8f9c78814dec32c21d16159569c0f2a4fea",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-10T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:30.135291+00:00",
+      "sha256": "d87dfb59e56a3276dbb22d289f716ddca0af70605d783cefe25b27b97796d623",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-11T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:30.170126+00:00",
+      "sha256": "b71e3d59d7ab83ede9647f4aff123fdc7c88e737bbba64052cecc9751e91f717",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-14T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:30.513388+00:00",
+      "sha256": "aa75feaebb677671828f5c670d5d30e066ce0197e7c3d9abc861b9b44e13e2f6",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-15T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:30.498539+00:00",
+      "sha256": "7e229a2f65b92038784cd9706e45a941c3e5cda20ecbf24b56899d5d3e04c56f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-16T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:30.859792+00:00",
+      "sha256": "573e5425a3f4e92e8671edf1b31782fcfa4bb764232d374ec143e65dd01b8dcc",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-17T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:30.761311+00:00",
+      "sha256": "fe25a3f266ba71791baff756460c82dfbf411af7cb751f1965b57353579422c4",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-18T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:31.040108+00:00",
+      "sha256": "8233d47233cc8beeebebce194676df1873549460b8c77812a9781c66cf08482b",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-21T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:31.233627+00:00",
+      "sha256": "b6beec57e37cc7d517aa62fbf8a2e8ac7cbc76d0397a9a7aa860bbb8680a8315",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-22T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:31.326283+00:00",
+      "sha256": "5477ce7064d114ec06d563df0f6cedbf4c746ef397738a8f081fbbf7b1c40de7",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-23T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:31.597005+00:00",
+      "sha256": "04ad7f46b951e0001931314accf6b7480802e314e67243cca9e8768790ef72d4",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-24T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:31.694697+00:00",
+      "sha256": "adbb8b0356578050a50f91947ec722dbe33483bed411848024998ba0135f6d8c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-25T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:32.223954+00:00",
+      "sha256": "69564d47eb531cbd59d060483b6b81854a78f26ab53489358aac108d206d8a9f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-28T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:32.017927+00:00",
+      "sha256": "ed278d0155456bfb11fa44e0ae62980a5468fe557ba1d282f44cf95f116f860c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-29T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:32.342213+00:00",
+      "sha256": "9a69b83942e34d2188275b4a70b0930c0fc13dfbf7e19225a13bc7dd34690b79",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-09-30T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:32.438530+00:00",
+      "sha256": "be55c86b38731b9c1f9397193c21114c5bad2a386bb04815c66c3200a3b54cd9",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-01T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:32.710824+00:00",
+      "sha256": "b76c358c878854a9a62d636dd9cabbdba28fe056af1c31d06c631a424df0caf0",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-02T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:32.807423+00:00",
+      "sha256": "3cf6062bf9a159649f8f24bb07ae7afe7e8ef987b1d59e4add34cce005a7d78c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-05T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:32.998569+00:00",
+      "sha256": "352ce5e1c19878928181c241a5cbe923f37cb43b9470182ef5ffae333465f07c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-06T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:33.044629+00:00",
+      "sha256": "e19d55429d03c08a2f50f76c3fe1d08424ccd0b0a250d573e76a055865ca77a9",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-07T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:33.283891+00:00",
+      "sha256": "42975aa26f4759e8516c52acef15940aa632c69c92fc3d6b04d1dbee55e579c1",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-08T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:33.331670+00:00",
+      "sha256": "bd698016641d557ef9136348234ba105cefb85f1491476fc08877b63235ed9cd",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-09T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:33.612177+00:00",
+      "sha256": "e56fe1bdfe2c6337a3708c0f21df61e08bf4d355beaefd18ed78c817d8fa6310",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-12T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:33.525800+00:00",
+      "sha256": "96c6f6eae2e08589e841ad2b8e362b5e9e4f4c8c3e7a650bead2b4aa7b07ce71",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-13T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:33.909682+00:00",
+      "sha256": "2690f709f0719458bf979770cfbcfa879c2c8cc53498e02bd843eb2bd2708030",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-14T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:34.022821+00:00",
+      "sha256": "1d8e087f39c6ff680d9246702337029dc57c0a66960d62d0ed9b15515c2f5504",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-15T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:34.214258+00:00",
+      "sha256": "c239816f81ef51011a0912d4c31e35296d877d6d422547acbd2431673a9af2d6",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-16T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:34.357259+00:00",
+      "sha256": "39560b745c48e49224481b15aa1d4ac004f1b12779f7b458c736e67481f306ad",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-19T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:34.848166+00:00",
+      "sha256": "ffc93daf8fad8a3d514cc25b687cce24596e3ab4ae290b4ddff548361ec2f6b8",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-20T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:34.729215+00:00",
+      "sha256": "9486ef141a3dde791dbfe9a5d4dee056e3344648463ff64f97975f71e7b7a94e",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-21T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:34.969351+00:00",
+      "sha256": "7b180ed7d55c141ae34bbdac3dede252fe21669e85c5c60169ad6d69553d1b3c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-22T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:35.150009+00:00",
+      "sha256": "0db165231e2ea3741d5a25fb020a38ffc462a0a865d5711f0330c0907f0e1a8c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-23T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:35.335056+00:00",
+      "sha256": "d8b963b97955eae38da1b8e669ebce9841b520ba8fa8959abdb1bb1548b5de48",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-26T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:35.573039+00:00",
+      "sha256": "2ba46238c7d97693237c4e1d67c4d643dfce2d63ba1f2224a2eabf9ac77aa766",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-27T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:35.702846+00:00",
+      "sha256": "333613a9f377be25b5d560d39b37c9bad059bed29b0d8312d992b7574a299867",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-28T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:35.943157+00:00",
+      "sha256": "c2549b732d2e683458495b832c1f8f9d763d86236927aa933aba1b9200d73b92",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-29T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:35.957654+00:00",
+      "sha256": "1201f9afb5d720373ee257a764e61f826f030a392ff98eab4dabec402ce9fbc8",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-10-30T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:36.228667+00:00",
+      "sha256": "ab0a2546c9c15f5eefa210acb0a195d17aec676f6d27e54f81308f3f1275467e",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-11-02T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:36.206560+00:00",
+      "sha256": "fa2ca2061aac404e7f59bf4db5a76dfe6ef68b37dfbf4b615396cc93f46271d7",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-11-03T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:36.511748+00:00",
+      "sha256": "7edf104f96796f3acacb956b2b0f136d75561bfc6e07e3f8f8678fabbf754a6a",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-11-04T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:36.530143+00:00",
+      "sha256": "fd9f540e2887d20d704665beb33e051d6893ea917dcded78ed37c92edf5ce672",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-11-05T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:36.892378+00:00",
+      "sha256": "c846992baf9c79ed21ecfda44787549c0d7604992590c221beca0c6fd5d42bce",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-11-06T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:36.847543+00:00",
+      "sha256": "0db2fdd90c13d435e1968ee9ba903ce26558418af606f08fb421e45745e490f9",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-11-09T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:37.089794+00:00",
+      "sha256": "b0f0155d3e96155a1df3f10d37b584d715de52df56b36ea73bb6d97616908099",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-11-10T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:37.509519+00:00",
+      "sha256": "82caee4aa0be7cd1b7db3e0b8ebec1a05786ecfc349a1d737de9d2496b11da22",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-11-11T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:37.359622+00:00",
+      "sha256": "6c5b9f42eb6cf309eca9bfa79a318fff654a7856f99d160330c3129b32aa646f",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-11-12T12%3A00%3A00.000Z"
+    },
+    {
+      "retrieved": "2026-11-29T01:09:38.007047+00:00",
+      "sha256": "7e8f87969b4bc8b691539239cacc97b8b34a9539b5e6f5784ae977772076f04c",
+      "url": "https://labs-api.oanda.com/v1/financing-rates?divisionId=13&tradingGroupId=1&time=2026-11-13T12%3A00%3A00.000Z"
+    }
+  ],
+  "source": "OANDA Global Markets Ltd, USD per 100,000 EUR, signed cash amount including settlement days at New York 17:00",
+  "weekdays": 250
+}

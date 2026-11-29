@@ -1,0 +1,10 @@
+{
+  "study": "TRADEX-04-L2",
+  "utc": "2026-11-29T01:00:56.345262+00:00",
+  "parent_commit": "37b6eb65bfad97ff3c4f8b7180c5d86abadb2f30",
+  "parent": "707 corrected roots, four hour pending and 24 after first fill per leg, managed TP1. All five rooms in common books, others left on original paths. Motivated by direct native messages referring to the first or top entries; individual quantities unspecified.",
+  "L2A": "New interpretation. For every nondegenerate zone in APEX/NINJA turn the full-size original order into one limit at its near endpoint (high on a buy and low on a sell), executable at an improved bid/ask if bracket valid. Other roots unchanged, including explicit single-price orders.",
+  "L2B": "Same inputs as L2A. One half of the risk allowance for each of two simultaneous limits at the published zone endpoints, both independently rounded at fill and subject to shared capital, margin and aggregate risk. No extra risk on the second entry. Retain default directly linked or original context management. Distinct legs at the same timestamp allowed and counted.",
+  "L2C": "Same as L2B with leg-scoped closure. A native linked imperative from predeclared L1 closes only the NEAR planned order (cancels it if pending); suppress same-post inherited partial/BE for the other leg. Conditional actions, undocumented quantities and priority when both fills are economically identical remain uncertain. Interpret near as first submitted, not necessarily first actually filled.",
+  "accounting": "Publish separate original roots, net/root over closed legs, zero/one/two filled split roots, realized profits weighted by actual quantity, open NAV and primary vs independent checks. Scenario timing, formula and quantities never change the real watcher."
+}

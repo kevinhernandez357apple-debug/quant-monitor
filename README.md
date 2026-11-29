@@ -1,5 +1,7 @@
 # Quant Monitor
 
+**29 novembre 2026 · Ricerca per Astra Pro.** ETH con doppia conferma guida la classifica a date comuni. Il dimensionamento per forza riduce il drawdown al 60,14%. Su QQQ l’esecuzione all’apertura cambia il confronto con un PAC a rischio ridotto. Il conto simulato TradeX da 5.000 USD vale 3.304,32 USD all’ultimo prezzo verificato. [Rapporto MULTI-04](risultati/MULTI-04/README.md) · [Dashboard scaricabile](risultati/MULTI-04/dashboard.html) · [Verifica di esecuzione](risultati/MULTI-04/verifica/README.md) · [Audit TRADEX-04](risultati/TRADEX-04/README.md)
+
 **29 novembre 2026 · Estensione a nove mercati e revisione dei cinque canali.** Su date comuni, ETH EMA 16/64 rende il 90,15% annuo con drawdown del 67,51%. Con drawdown massimo del 35% emerge QQQ momentum a dodici mesi. Nel conto condiviso TradeX da 5.000 USD il saldo corretto è 3.315,36 USD. [Relazione MULTI-03](risultati/MULTI-03/README.md) · [Tutte le 63 alternative](risultati/MULTI-03/confronti.md) · [Dashboard multiasset](risultati/MULTI-03/dashboard.html) · [Audit TradeX](risultati/TRADEX-03/README.md) · [Dashboard TradeX](risultati/TRADEX-03/dashboard.html)
 
 **Revisione dei cinque canali TradeX.** Confronto su 4.363 messaggi, 706 ticket completi e due fonti tick. Sono disponibili i conti a pari condizioni, il controllo delle inversioni, otto backtest TradingView e tutti i 96 nuovi registri GOLD. [Relazione per Astra Pro](risultati/TRADEX-02/README.md) · [Checkpoint oro](risultati/GOLD-363/README.md)
