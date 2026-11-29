@@ -1,0 +1,42 @@
+{
+  "verified_at": "2026-11-29T11:55:48.927772+00:00",
+  "timer": "quant-monitor-multi04-forward.timer",
+  "unit": "quant-monitor-multi04-forward.service",
+  "dropin": "z-ciclo07-crypto.conf",
+  "installed_equals_versioned": true,
+  "mode": "Manual first genuine HTTP acquisition followed by full service invocation. A repeat same day acquired fresh prices but did not duplicate either daily anchor.",
+  "schedule_utc": "00:45 daily Persistent=true; systemd-default scheduling tolerance plus previous post-steps",
+  "next_scheduled_utc": "2026-11-30T00:45:00Z",
+  "bootstrap_only": true,
+  "model_returns": 0,
+  "model_valuations": 0,
+  "observed": {
+    "BTC": 1,
+    "ETH": 1
+  },
+  "attempts": [
+    {
+      "asset": "BTC",
+      "utc": "2026-11-29T11:53:13.628107+00:00",
+      "state": "bootstrap_no_performance"
+    },
+    {
+      "asset": "ETH",
+      "utc": "2026-11-29T11:53:14.245714+00:00",
+      "state": "bootstrap_no_performance"
+    },
+    {
+      "asset": "BTC",
+      "utc": "2026-11-29T11:54:08.159885+00:00",
+      "state": "already_sampled"
+    },
+    {
+      "asset": "ETH",
+      "utc": "2026-11-29T11:54:08.478492+00:00",
+      "state": "already_sampled"
+    }
+  ],
+  "timer_active": "active",
+  "service_result": "success",
+  "post_status": "exited ; status=0"
+}

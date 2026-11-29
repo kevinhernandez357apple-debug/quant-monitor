@@ -1,0 +1,30 @@
+{
+  "id": "C07-KRAKEN-FORWARD-01",
+  "frozen_at": "2026-11-29T11:51:49.521066+00:00",
+  "base": "d54378f212315b6c50ee4b02ddfd456e47d4417d",
+  "rules": {
+    "BTC": "MOM12",
+    "ETH": "BLEND"
+  },
+  "timeframe": "D1 UTC",
+  "rules_sha256": "c17a742d1eb21048a56511fb76d352dd0b3eb2518b6ebb51eb346641d6b683e9",
+  "dependencies": {
+    "lean/swing05/engine.py": "f56a4612923c8a2fd7a1735953a8f0f55e51dda01fde1cb15bdd49d29941e316",
+    "lean/multiasset/engine.py": "1423927ec47a3d34934aca86d7c0b06140ed8409aadda27f436660e9c71a6f63",
+    "lean/ciclo06/swing_signals.py": "becc3d72b69480610bfde9703b9706c465c28f63d1dac079682461e5bd50fff9",
+    "lean/ciclo07/swing_data.py": "c13b11f7c983eba3256bd6b9c0d38ced344e9bc779dbe2f39f1ff562bf15f9d4"
+  },
+  "warm_seed": {
+    "ETHUSD_1.csv": "32c972ca99523a18cccbe55b55b6d9e41097eba13e05b12dfe406c6c5b7b9ae2",
+    "XBTUSD_1.csv": "4e4f3fea9de2655e8da4751efbbf72c4c319447c337adf079c1bcd70a0c91e17"
+  },
+  "method": "Seed with the exact native Kraken minute archive from SWING-01, aggregate UTC D1; lock locally. Append Kraken REST OHLC interval 1440 closed traded days, strict no gaps after seed; always discard final provider row. Store first accepted revisions immutably, fingerprint and report OHLC corrections and archive/REST overlap differences. Call frozen swing_rules.signals on the full resulting prefix.",
+  "observation": "Daily timer scheduled 00:45 UTC. First receipt is a bootstrap, always no book or return. Only a D1 close strictly after the freeze can start an account. Register actual reception times after close and bid/ask observation strictly after local computation. Ignore orders on late (>02:00 UTC) or failed observations, missing days never get synthetic fills. Store raw public responses privately and one immutable first accepted daily observation; retry failures, keep evidence. Unobserved calendar days explicitly counted.",
+  "market": "Kraken spot public OHLC (interval=1440) and L2 Depth(25), fetched only after the signal calculation; reject crossed books, stale top (>120 s relative to local clock) and HTTP requests >15s. Top level timestamps describe level changes, not guaranteed trade times.",
+  "execution": "Separate $10,000 virtual accounts for frozen signal and own PAC per asset. First eligible post-freeze observe/act at received book; subsequently rebalance only on changed target or outstanding partial. Conservative marketable approximation using up to 25% of each displayed level, 40bp fee and 10bp adverse impact per side; 8 decimals floored, study minimum .001 BTC / .01 ETH. Reserve liquidation at best bid with fee/impact. No leverage, deposits, external account, orders or keys. Quotes are sampled around 00:45; timing, depth and slippage differ from the historical M1 tape. Report no return at bootstrap. Quote-based model NAV, not a brokerage fill; daily passive opportunity cost observed on the same snapshots. No backfills. No fills on an unobserved day.",
+  "limits": "Current D1 never enters a signal. First close previous to registration can only produce a bootstrap diagnostic. Book snapshots cannot certify that displayed quantities would remain available to us. Multiple days seen in historical warm-up are not prospective. For an interrupted series, newly received closed daily bars repair indicators only.",
+  "endpoints": [
+    "https://docs.kraken.com/api-reference/market-data/get-ohlc-data",
+    "https://docs.kraken.com/api-reference/market-data/get-order-book"
+  ]
+}

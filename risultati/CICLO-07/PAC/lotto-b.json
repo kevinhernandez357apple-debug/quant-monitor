@@ -1,0 +1,31 @@
+{
+  "id": "C07-QQQ-BILLS-B",
+  "registered": "2026-11-29T11:41:03.365949+00:00",
+  "parent": "QQQ/REL C07 physical",
+  "observed_sha": "11e549024b7e7160ac8b4752717b0cd22164cf2f4ac6847916e3897afe55adad",
+  "motivation": "474 zero-P&L sessions for physical QQQ REL in 2020-25 prompted an investable opportunity-cost test while flat. SGOV is a USD-listed 0\u20133m US Treasury ETF, started 2020; use 2021-01-01..2025-12-31 for all strategies. No new quote is independent merely because date is changed.",
+  "source": "iShares 0-3 Month Treasury Bond ETF, investment objective and historical distributions. The signal is the unchanged QQQ/SPY 252 common-close monthly rule, not attributed to BlackRock. Our adaptation puts the defensive sleeve in actual whole SGOV ETF shares rather than zero-yield USD; test if distributions after share spreads, commissions and temporary stranded cash compensate.",
+  "products": [
+    "QQQ/SGOV conditional",
+    "QQQ/USD conditional unchanged",
+    "QQQ PAC",
+    "VT PAC"
+  ],
+  "rules": "On first common session after signal when sleeve changes: sell all of previous holding then buy as many shares of selected ETF as cash permits at each own opening print, plus/minus slippage and fixed fee. Simultaneous opening prints are only a simplified fast execution (no guarantee sale proceeds could fund same auction); add adverse delay test: enter new sleeve next common session open after selling, initially may invest immediately. Keep claims of each ETF through payment, reinvest only cash actually received. Whole units, no loan. Unpaid receivables in equity. US cash account same-settlement credit conditional. Parent uses same sale & pricing conventions; no fund fees separately as in ETF price. No tax, bonus, leverage or other yield.",
+  "accounts": [
+    1000,
+    5000,
+    10000,
+    25000
+  ],
+  "flows": [
+    0,
+    500
+  ],
+  "costs": [
+    "base .0003 + 1 USD/side",
+    "stress .0006 + 2 USD/side"
+  ],
+  "retention": "Only shortlist if beats same physical PAC and parent across all four sizes and both costs without materially higher daily DD than cash parent. Full empirical paths, no external trades. Do not reselect signal/frequency.",
+  "budget": "1 new portfolio; CPU 1, memory <=500 MB. One public SGOV price file and dated dividend history, independently crosscheck issuer distributions. Stop before performance if corporate action or vintage invalid."
+}

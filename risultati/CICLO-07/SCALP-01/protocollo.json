@@ -1,0 +1,50 @@
+{
+  "head": "d54378f212315b6c50ee4b02ddfd456e47d4417d",
+  "registered_utc": "2026-11-29T11:34:53.464613+00:00",
+  "period": [
+    "2020-01-01",
+    "2025-12-31"
+  ],
+  "currency": "USD",
+  "initial": [
+    1000,
+    5000,
+    10000,
+    25000
+  ],
+  "monthly": [
+    0,
+    500
+  ],
+  "tariff": [
+    "base",
+    "stress"
+  ],
+  "venues": {
+    "primary_fx": "HistData indicative bid and ask, fixed UTC-5 -> UTC",
+    "secondary_fx": "Exness separate OTC quote provider 2023/24, same modeled tariffs; quotes do not establish actual fills or sizes",
+    "crypto": "Kraken native USD spot trades, no shorts or leverage; BTC and ETH volume caps .1%, .25%, 1%; matched previous and current minute capacity, base .4% exchange fee and .1% combined spread/slippage impact, stress .8% and .25%. M1 last print fill proxy not NBBO."
+  },
+  "source_sha": "cb20a38aadc178bbd14e51e8f3eb9b3395862b1c6fd40176bdf238bc1299f75a",
+  "books": "Ernest Chan, Algorithmic Trading (Wiley 2013), ch. 7 pp. 155–157 opening gap/early momentum in Eurex stock index future; ch.4 pp. 93–95 stock buy-on-gap reversal in a slow trend; ch.7 pp.164–166 trade imbalance/queue. Sections read in locally provided copy. The following UTC OTC/crypto session rules, thresholds, long/cash spot restriction, volume limits, 50% capital and exits are our adaptations.",
+  "common_account": "Flow on first calendar day of each month after inception; 10k book and alternatives paired with passive same product, identical deposits. FX/CFD use previously frozen SCALP-05 quantities, commissions/impact, half-notional active entry budget 50%, 5% margin, 2.5% maintenance floor, no OTC depth. Tax, credit interest excluded. Report all attempts incl negative, exploratory known data. Maximum 3 cores total.",
+  "calendar": "14 UTC fixed every day for spot and open business days OTC. Native M1 dates with trades and dated H1 quote sessions form calendars. Incorporate prior sessions for warm-up without preperiod trades; no orders based on future bars.",
+  "id": "C07-SCALP-01-CONTROL",
+  "active_rules": [
+    "BO5",
+    "BO30",
+    "MR5",
+    "MR30",
+    "BO5T",
+    "QI5"
+  ],
+  "underlying_assets": [
+    "EURUSD",
+    "XAUUSD"
+  ],
+  "rule_sha": [
+    "516c497b1f16b6590d5e62c77d550b553f84e227210581623ab89b9cefb94add",
+    "c765649cdd596ead9005708a3ff02f8f6c434c9495f04948aadd5adfbf45f475"
+  ],
+  "scope": "Carry 12 original controls to all four initial capital sizes and fees on identically matched 2020–25 and secondary 2023/24. BO30/MR30 intraday controls only; the 5-minute variants are scalps. Break-even diagnostics exact original qty and priced quote sequence, genuine fees and spread scenarios; no new signal. Terminal decision archive unless positive after costs with positive ex-feed counterpart and substantial sample of 30 completed trades, relative to same-product PAC. Compare zero commissions+slippage with spread left at observed quotes, a strictly accounting sensitivity: does reported edge even cover spread?"
+}

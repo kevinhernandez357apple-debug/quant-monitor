@@ -1,0 +1,37 @@
+{
+  "BTC": {
+    "source": "https://assets.kraken.com/marketing/institutions/OHLCVT_Full_PARTS_SHA256SUMS.txt",
+    "manifest_sha256": "2b9be0b727fe0ca453ac0a425700e2e77679a8c6146d3302ced7d0416b1db0d3",
+    "zip_member": "XBTUSD_1.csv",
+    "bytes": 298604224,
+    "zip_crc32": "4a51e406",
+    "sha256": "4e4f3fea9de2655e8da4751efbbf72c4c319447c337adf079c1bcd70a0c91e17"
+  },
+  "ETH": {
+    "member": "ETHUSD_1.csv",
+    "sha256": "32c972ca99523a18cccbe55b55b6d9e41097eba13e05b12dfe406c6c5b7b9ae2",
+    "zip_crc32": "613734d3",
+    "bytes": 257445376,
+    "manifest_url": "https://assets.kraken.com/marketing/institutions/OHLCVT_Full_PARTS_SHA256SUMS.txt",
+    "manifest_sha256": "2b9be0b727fe0ca453ac0a425700e2e77679a8c6146d3302ced7d0416b1db0d3",
+    "daily_sha256": "63f81fbd846bf54f7a55e4ac98e8da42bd419ebbf70227fbf15272add46cec63",
+    "hourly_sha256": "2d01e67714b628bde75a15eef88013e9f360671d65e01c82f7205c32673d06eb",
+    "redistribution": "Only study summaries, source URLs and hashes are public."
+  },
+  "XAUUSD": {
+    "quote_sessions_sha256": "ba449b603c349ffb81f280f5f6deb24e0b8969cf235c83dcf0de46f0771da6be",
+    "source": "HistData bid/ask millisecond quotes at 14 UTC",
+    "qa_span": [
+      "2020-01-01",
+      "2025-12-31"
+    ]
+  },
+  "EURUSD": {
+    "quote_sessions_sha256": "abd06f929fb21c6469d71c68038f16a7e4eb05cc3ed7174898a0c0dab0515706",
+    "source": "HistData bid/ask millisecond quotes at 14 UTC",
+    "qa_span": [
+      "2020-01-01",
+      "2025-12-31"
+    ]
+  }
+}

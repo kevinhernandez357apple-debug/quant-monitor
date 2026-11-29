@@ -1,0 +1,10 @@
+{
+  "recorded": "2026-11-29T11:43:01.583809+00:00",
+  "prior": "7d88b85e0c7caf8b48aff40b69286b625c5ea1d137ec28362af5246620b45d4a",
+  "input": {
+    "sgov-issuer": "86e8a77ade6ae9bd68b3d5733770173d7465974af8e3a33390299c7701c2368b",
+    "sgov-yahoo": "560be6208efc1ab4b23eaaadb8131175e9197c65d991aaa8d424115eccbce062",
+    "sgov-history": "1f090707a011af272dd8a640b082b0b6a0b3b9e613235085b2705069df39cb69"
+  },
+  "control": "Add before performance a second passive, a 50/50 split of initial and all new money equally between QQQ and SGOV. Each sleeve holds whole shares, bears its own fees and reinvests dividends. Report alongside QQQ/VT and cash REL. No rebalance between passive sleeves. Indicators and periods unchanged."
+}

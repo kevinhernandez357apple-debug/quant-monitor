@@ -1,0 +1,52 @@
+{
+  "id": "C07-ETF-VAR-M1",
+  "registered": "2026-11-29T11:36:17.048981+00:00",
+  "parent": "d54378f",
+  "files": {
+    "vt-hist": "ed2833f4029e11f644efd84cefc652b6b7517f650141db5b73bb7263dcf4c7c4",
+    "vt-vanguard": "0abe165c70f3c71220fc6f9af3a0d00ae1996e490cd398da8076c5140e2098bd",
+    "qqq-invesco-distributions.raw": "8cac48440d684d73a51016d1b98323b2ffd85a378bd82f987c43c807f0ae1aa2",
+    "w22208.pdf": "be1ea92102e1394e9ddec9545489902f45e5a07b42bd4c42faf8ee372e99fa7a",
+    "etf-QQQ-yahoo.raw": "fa1896ad88def09be1f6e04a202ec323cb688f5ac6dfee4bd285269dee6a1f0d",
+    "etf-VT-yahoo.raw": "bf4dda0dd8e4170970c97b433d8bdc8840562e9cfe49fafdcf6794b1a6fc9124"
+  },
+  "rules": {
+    "PAC": "Full physical shares at first eligible open. Reinvest when sufficient settled cash; issuer-provided or independently documented pay dates, no borrowing against receivables.",
+    "PAC75": "75% invested, rebalance first native open monthly/with new cash, same round lot and tariff. Coordinator adaptation measuring exposure effect.",
+    "VAR": "Sole change from PAC75 is weight = min(1,0.15^2/(252*mean(prior month daily squared log total returns))), min 15 native returns else cash. Full calendar month strictly before decision, no in-sample normalization; long/cash capped at 1, no short or leverage. Monthly review, unchanged within month.",
+    "REL": "Only QQQ, inherited monthly all-in if last 252 common QQQ total-return intervals outperform SPY, based strictly on common close preceding first native session. Otherwise USD. Physical v07 inherits signal; implementation and amounts documented separately.",
+    "REL-VAR": "With identical timing, replace weight of 1 by the already fixed VAR weight. Parent original REL and comparison VAR."
+  },
+  "sources": {
+    "VAR": "Moreira & Muir, Volatility Managed Portfolios, NBER w22208, §2 portfolio construction. Original monthly factor exposure proportional to inverse past-month daily realized variance. Our cap, coefficient and ETF product are adaptations. Benefit if high variance persists without matching positive return; underparticipates early bull rebounds.",
+    "REL": "CICLO-05 frozen relative rule (asset vs peer), reviewed by C06; rolling performance rationale Moskowitz, Ooi & Pedersen, Time Series Momentum, JFE 2012 §§2–4, originally futures/forwards, cross-asset peer ranking is a project adaptation."
+  },
+  "data": "ETFIQ total return signals, Yahoo sponsor-adjusted-for-splits OHLC actual shares on sample (no splits in windows). Invesco QQQ dividends, historical VT ex/pay and amounts corroborated on Yahoo and available Vanguard endpoint. Foreign taxes, personal tax and interest on cash excluded. VT brokerage executable proxy base 3bps adverse price + $1/order, stress 6bps + $2/order. No second exit fee in paid costs; daily NAV holds exit reserve. Realized plus open mark-to-liquidate P&L reconciled.",
+  "periods": [
+    [
+      "2020-01-01",
+      "2025-12-31"
+    ],
+    [
+      "2017-01-01",
+      "2026-09-30"
+    ]
+  ],
+  "capitals": [
+    1000,
+    5000,
+    10000,
+    25000
+  ],
+  "monthly": [
+    0,
+    500
+  ],
+  "tariffs": [
+    "base",
+    "stress"
+  ],
+  "budget": "Three new market/rule identifiers: QQQ/VAR, VT/VAR, QQQ/REL-VAR; five controls (QQQ/PAC, QQQ/PAC75, QQQ/REL, VT/PAC, VT/PAC75). Scenarios not new signals. If a candidate beats both relevant controls under both tariffs and DD<=35%, independent account verification then prospective consideration. No promotion from historic fit alone.",
+  "execution": "Opening price nudged against direction + fixed fee, cash and integer shares cap. Earn dividend rights before ex-day entry and hold receivable to documented pay date. Buy PAC residual funds at eligible open. Other rules rebalance on calendar decision/new external money/settled dividend; target equals pre-order cash+market inventory excluding unspendable receivable. No margin, end reserve includes modeled exit. Conditional regimes previous 126 closes +10/-10%, transition = first day of changed state, recovery = first 5 eligible sessions after exit from bear.",
+  "reuse": "Previously observed histories including years labeled walk-forward; preserve original data files, specs, cash curves. Common backtests exclude future samples."
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "autore": "Aronson",
+    "titolo": "Evidence-Based Technical Analysis",
+    "sha256": "8896ace097b7a9e185f337673e373784d592f5645203b234f2614dea1b1d4fb2",
+    "uso": "cap. 5 test di ipotesi e intervalli, cap. 6 data-mining bias. Per la ricerca si usa un massimo sincronizzato su blocchi di 20 giorni, non una certificazione di indipendenza."
+  },
+  {
+    "autore": "Carver",
+    "titolo": "Advanced Futures Trading Strategies",
+    "sha256": "4cdc406d2d894398dc5fad3f77653603fb4e35f8fe9272e23336eaa4bf0807f6",
+    "uso": "Strategie 4, 9, 21 per rischio, combinazioni, range; 26–27 per il lotto futuro di fattibilità sulla mean reversion conforme al trend lento. Originali su futures. Limiti di volume, dati spot, segnali binari e regole di conferma sono adattamenti."
+  },
+  {
+    "autore": "Carver",
+    "titolo": "Systematic Trading",
+    "sha256": "778215a1ad6d7371acfafbe9d6bbf3f9a45449da7a1d81609a68b58c2e855cb9",
+    "uso": "Parte sulla costruzione dei sistemi, capitoli 7, 9, 10 e 12 su forecast, costi di regole veloci e dimensionamento. Applicati al confronto fra frequenze e al budget di rischio."
+  },
+  {
+    "autore": "Chan",
+    "titolo": "Algorithmic Trading_ Winning",
+    "sha256": "7be40b64358c7fb51c0b3a9aaed0a1cd1f84dab12dac132f68830bde64cf2d46",
+    "uso": "Cap. 3 es. 3.2 pp. 71–72 sullo spread e le bande; cap. 4 pp. 93–95 su apertura e ritorno; cap. 6 momentum interday; cap. 7 pp. 155–157 e 164–166 su momentum intraday e imbalance; costi di attraversamento, orari UTC e prodotti testati sono adattamenti."
+  },
+  {
+    "autore": "Pardo",
+    "titolo": "The Evaluation and Optimization",
+    "sha256": "42606eef2c791ef27581478d96b37f74a69648fbd44696bf82a795dc1601b558",
+    "uso": "Cap. 11, validazione walk-forward. Selezione sul segmento precedente e verifica nel successivo. Il campione storico del progetto era già stato osservato."
+  },
+  {
+    "autore": "Tulchinsky et al.",
+    "titolo": "Finding Alphas",
+    "sha256": "2109cbc39603e24da3b5d37a1384c6cf3a8b208d57792ac6f00d1ba5155317c5",
+    "uso": "Cap. 9 Turnover di Patel e cap. 16 sulla robustezza: turnover per strategia e decisione di procedere soltanto dopo i costi. Nessun segnale direzionale attribuito al testo."
+  },
+  {
+    "autore": "Chan",
+    "titolo": "Quantitative trading",
+    "sha256": "b7d1f17cc0724a6306c39466f772ff66a62438ab15b22ef774b6e372badee6bd",
+    "uso": "Inventariato, lavoro precedente. Nessuna nuova regola del lotto è attribuita a questo libro."
+  },
+  {
+    "autore": "Jansen",
+    "titolo": "Machine Learning for Algorithmic",
+    "sha256": "3aa1ffc8005be86198b42331ba82d2d70d911a20c53e5f3ac1260997caa32d29",
+    "uso": "Inventariato. Nessuna nuova regola del lotto è attribuita a questo libro."
+  },
+  {
+    "autore": "Pik et al.",
+    "titolo": "Hands-On AI Trading",
+    "sha256": "e127922d470d435285a71b078ca6b715afe90cef44563c2272c29c94cf644697",
+    "uso": "Inventariato. Nessuna nuova regola del lotto è attribuita a questo libro."
+  }
+]

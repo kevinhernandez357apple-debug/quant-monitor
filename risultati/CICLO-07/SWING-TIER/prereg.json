@@ -1,0 +1,55 @@
+{
+  "id": "SWING-TIER",
+  "created": "2026-11-29T11:47:54.337900+00:00",
+  "selection": "Retain two previously observed active leaders and add the first two eligible crypto strategies by compound rate with historical close DD <=35% across product/timeframe, plus first eligible BTC. Select solely using SWING-01 base 10k 0/month cap 0.25% over 2020-25. Keep same spot PAC for each timeframe. This is an exploratory reaction to a historical selection.",
+  "primary_risk_leader": {
+    "ETH": "SWING-01|ETH|D1|EMAVOL|2020-01-01|2025-12-31|10000|0|base|0.0025",
+    "BTC": "SWING-01|BTC|D1|EMAVOL|2020-01-01|2025-12-31|10000|0|base|0.0025"
+  },
+  "first_two": [
+    "SWING-01|ETH|D1|EMAVOL|2020-01-01|2025-12-31|10000|0|base|0.0025",
+    "SWING-01|ETH|H4|EMAVOL|2020-01-01|2025-12-31|10000|0|base|0.0025"
+  ],
+  "target": {
+    "ETH|D1": [
+      "BLEND",
+      "EMAVOL",
+      "PAC"
+    ],
+    "ETH|H4": [
+      "EMAVOL",
+      "PAC"
+    ],
+    "BTC|D1": [
+      "MOM12",
+      "EMAVOL",
+      "PAC"
+    ]
+  },
+  "parent_accounts_sha": "d5012b0fcfa475f714d763f4dfcdea19f8e1b6dcfd65fed6dc949679458b37a9",
+  "parent_spec": "4456db73520c333cea2be255c79df27b398c7d7c9239f8d95ce596ccc8e38042",
+  "periods": [
+    [
+      "2020-01-01",
+      "2025-12-31"
+    ],
+    [
+      "2017-01-01",
+      "2026-09-30"
+    ]
+  ],
+  "initial": [
+    1000,
+    5000,
+    10000,
+    25000
+  ],
+  "monthly": [
+    0,
+    500
+  ],
+  "fee": "Kraken current official taker tier selected using only fills in prior 30*86400 seconds, computed independently for each isolated portfolio. Current schedule transferred to old dates is an execution sensitivity, not historical certification. Base execution allowance 10bp/side at eligible minute close; stress 25bp/side at minute high (buy)/low (sell). Same current-volume tier fee in both. Funding zero.",
+  "caps": "0.25% all; 0.10%, 1.0% also at 10,000",
+  "identity": "Do not add these duplicate timeframe/rule algorithms to count of unique signal trials; this addendum changes execution model. All accounts include deposited flows, unit NAV, own comparator, time-causal regime and USD accounting.",
+  "source": "https://www.kraken.com/pro/fees"
+}

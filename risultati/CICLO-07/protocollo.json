@@ -1,0 +1,30 @@
+{
+  "id": "QM07-COORD-01",
+  "registered": "2026-11-29T11:34:06.715242+00:00",
+  "local_base": "d54378f212315b6c50ee4b02ddfd456e47d4417d",
+  "public_base": "d3cae13126918d859d894b14dc41bf3465f6fffb",
+  "common": [
+    "2020-01-01",
+    "2025-12-31"
+  ],
+  "historical": "Previously viewed. Repeat accounting at four sizes, do not multiply old profits by a scalar. Each lane separately freezes strategy, data and execution. Subsequent sources or hypotheses are dated separately.",
+  "capital": [
+    1000,
+    5000,
+    10000,
+    25000
+  ],
+  "flows": [
+    0,
+    500
+  ],
+  "costs": [
+    "base",
+    "stress"
+  ],
+  "limits": "Three parallel campaign workers; at most three compute threads per worker, coordinator at two. No privileged service changes or brokerage orders.",
+  "rank": "Base 10k no flows on common dates; compare ranking within each instrument and execution regime; primary crypto cap .0025, stress .001, permissive .01 published separately. Keep equivalent-account PAC alternatives. Display conditional feasibility separately from model/verified fills. Global control whole shares VT, charge matching tariff scenario; same actual deposit dates. Annualized TWR, calendar-year own counterfactual and forward selection.",
+  "stability": "Count full years above matched own PAC, worst annual excess and check signs at stress/stricter capacity. Rank by number of years won, then worst annual excess, then CAGR edge. Require same dates. Historical drawdown threshold .35. Ranking is exploratory.",
+  "walk": "Prior 2020\u20132021 only for first selection; expanding calendar train, choose from eligible primary nonpassives by highest mean daily log advantage vs own benchmark, one locked selection per following year 2022 through 2025. Evaluate held-out annual net and same PAC, keep original paths not synthetic switched balance. Daily relative log max-statistic circular block bootstrap 20 calendar days, 999 replicates seed 71029 across unique curves in campaign, add-one p; include parents and acknowledge larger historic search.",
+  "next": "Preregister follow-up after first outcomes. Future data separate. An existing timer may run one new idempotent offline validation without affecting other services."
+}

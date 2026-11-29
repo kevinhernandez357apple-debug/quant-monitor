@@ -1,0 +1,23 @@
+{
+  "id": "GOLD-DIREZIONI",
+  "registered": "2026-11-29T11:53:52.729539+00:00",
+  "base_commit": "d54378f212315b6c50ee4b02ddfd456e47d4417d",
+  "change": "Directional variant; archive all four parents unchanged. Omit short instruction before any wallet admission. Long setup, timestamp, entry/exit quote paths, sizing, capital, margin and stop unaltered. Rerun chronological cash, quantities, capacity/overlap and rollover for fresh wallets.",
+  "hypothesis": "Price drift and short-covering rallies might make fading downward breaks harmful. Long-only may improve downside or return but may give up profitable shorts. Existing long/short outcomes have already been inspected.",
+  "source": "SWING/Carver strategy 21 context and independently authored G07 parent protocol. New adaptation only: admit longs and remain flat on sell instructions.",
+  "design": "4 new rule IDs, 512 scenarios: 4 sizes \u00d7 two flow \u00d7 two cost \u00d7 8 overlaps from two sources and three clock/venue series; compare identical original own-PAC and long/short parent. Assess on identical dates and costs, also compute both directions\u2019 gross ounces, USD friction and calendar holding time by causally assigned regime. Carry allocated to actual rollover day. No annualization on partial intervals.",
+  "inputs": {
+    "risultati/CICLO-07/GOLD-M15-RETEST-01/protocollo.json": "b1d40772b13de1ab1aa3bea32b63762a1cf97fbcf770213e109e6746a6b29010",
+    "risultati/CICLO-07/GOLD-M15-RETEST-01/protocollo-orologio.json": "dd3f36a5f1dc062018dae92bb91578e1adcbb066b132fd6fd131621df2847a3f",
+    "risultati/CICLO-07/GOLD-M15-RETEST-01/accounts.json.gz": "33b66704bb453fe99da2a8c0d07571cc0dab24f742dbc4300aa98df9f5e726fd",
+    "risultati/CICLO-07/GOLD-M15-RETEST-01/curves.json.gz": "fecb45306dc001333c22027cfc573ed46ba6b3790128101da85d3c53b1dc70a7",
+    "risultati/CICLO-07/GOLD-M15-RETEST-01/coverage-HistData.json": "3480c16dfd53ddacebc61920bb366297d2ff18f350d393deada380d24cfbd4db",
+    "risultati/CICLO-07/GOLD-M15-RETEST-01/coverage-HistData-EU.json": "62e5c66c20fd4dc9c028e920eaf0cf4dc5fe28779bb1f50479c453d0681db6a1",
+    "risultati/CICLO-07/GOLD-M15-RETEST-01/coverage-Exness.json": "9882c3e0e4c74f5c1a783bad50626e19f4392359554f029c5cfa1fbac12984cf",
+    "lean/ciclo07/gold_accounts.py": "717ec14f1b1624cf0ccbdd21bb1d454415f6a9ca7564e31877054d121d6e8e7f",
+    "lean/ciclo07/gold_signals.py": "461bef6b86bccd1464b07cfdab8a31bbdb29c0671995ffad7348a63480e38aa6",
+    "lean/ciclo07/gold_ticks.cpp": "d3180abf1d7872ebd56b6a78ceb1bf1df9ed67a53b93ac7e8491854edc9570ec",
+    "lean/ciclo07/metrics.py": "61e779ec99994c4c10dad932c8e725d98578f0dda6933ef7f05b27d21e68b872"
+  },
+  "criterion": "A promising result must retain positive compound return above own PAC across two independent feeds 2020-25. Secondary metric: maximum daily drawdown <=35%. Negative outcomes archived. All samples already inspected."
+}

@@ -1,5 +1,7 @@
 # Quant Monitor
 
+**CICLO-07, conti per Astra Pro.** Per confrontare il rendimento in dollari di swing, intraday, scalping e retest oro parti dal [resoconto](risultati/CICLO-07/README.md), dalle [classifiche](risultati/CICLO-07/classifiche.md) o dal [cruscotto offline](risultati/CICLO-07/dashboard.html). Il [CSV di tutti gli scenari](risultati/CICLO-07/conti-e-profitti.csv) comprende i quattro capitali e i due calendari di apporti.
+
 **CICLO-06 · Audit per Astra Pro, 29 novembre 2026.** La capacità del mercato cambia il confronto ETH con il PAC. Su QQQ i calendari divergono soprattutto nei recuperi. Sono disponibili la riconciliazione dei costi, i test sui tre mercati e le prove negative sui dodici scalper. [Rapporto](risultati/CICLO-06/README.md) · [Dashboard](risultati/CICLO-06/dashboard.html) · [Costi ETH per anno](risultati/CICLO-06/eth/README.md) · [Attribuzione QQQ](risultati/CICLO-06/qqq/README.md)
 
 **CICLO-05, consegna ad Astra Pro.** ETH a doppia conferma guida per rendimento storico. QQQ a forza relativa rispetto a SPY guida entro il 35% di drawdown. Sono disponibili le prove negative di scalping, i confronti sullo stesso contratto e le ricevute della ricerca automatica. [Risultati e limiti](risultati/CICLO-05/README.md) · [Classifiche leggibili su GitHub](risultati/CICLO-05/classifiche.md) · [Dashboard](risultati/CICLO-05/dashboard.html) · [Classifica con MULTI-04](risultati/CICLO-05/classifica-archivio.json.gz) · [Verifica indipendente](risultati/AUDIT-05/README.md)

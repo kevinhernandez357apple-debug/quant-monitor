@@ -1,0 +1,40 @@
+{
+  "head": "d54378f212315b6c50ee4b02ddfd456e47d4417d",
+  "registered_utc": "2026-11-29T11:34:53.464613+00:00",
+  "period": [
+    "2020-01-01",
+    "2025-12-31"
+  ],
+  "currency": "USD",
+  "initial": [
+    1000,
+    5000,
+    10000,
+    25000
+  ],
+  "monthly": [
+    0,
+    500
+  ],
+  "tariff": [
+    "base",
+    "stress"
+  ],
+  "venues": {
+    "primary_fx": "HistData indicative bid and ask, fixed UTC-5 -> UTC",
+    "secondary_fx": "Exness separate OTC quote provider 2023/24, same modeled tariffs; quotes do not establish actual fills or sizes",
+    "crypto": "Kraken native USD spot trades, no shorts or leverage; BTC and ETH volume caps .1%, .25%, 1%; matched previous and current minute capacity, base .4% exchange fee and .1% combined spread/slippage impact, stress .8% and .25%. M1 last print fill proxy not NBBO."
+  },
+  "source_sha": "cb20a38aadc178bbd14e51e8f3eb9b3395862b1c6fd40176bdf238bc1299f75a",
+  "books": "Ernest Chan, Algorithmic Trading (Wiley 2013), ch. 7 pp. 155–157 opening gap/early momentum in Eurex stock index future; ch.4 pp. 93–95 stock buy-on-gap reversal in a slow trend; ch.7 pp.164–166 trade imbalance/queue. Sections read in locally provided copy. The following UTC OTC/crypto session rules, thresholds, long/cash spot restriction, volume limits, 50% capital and exits are our adaptations.",
+  "common_account": "Flow on first calendar day of each month after inception; 10k book and alternatives paired with passive same product, identical deposits. FX/CFD use previously frozen SCALP-05 quantities, commissions/impact, half-notional active entry budget 50%, 5% margin, 2.5% maintenance floor, no OTC depth. Tax, credit interest excluded. Report all attempts incl negative, exploratory known data. Maximum 3 cores total.",
+  "calendar": "14 UTC fixed every day for spot and open business days OTC. Native M1 dates with trades and dated H1 quote sessions form calendars. Incorporate prior sessions for warm-up without preperiod trades; no orders based on future bars.",
+  "id": "C07-INTRADAY-01-A",
+  "experiments": {
+    "ORB5": "M5: observe full 14:00–14:05 midpoint/price range and following M5 close before 14:10. At 14:10 follow close strictly above high or below low; otherwise flat. Maximum one directional signal daily. Schedule flat at 14:35 UTC. Candle validation requires all five M1 bins in each bar.",
+    "FADE15": "M15: signed log movement from first to last observed price in first fifteen minutes; if abs >= median abs opening return from preceding 20 valid sessions and nonzero, trade opposite at 14:15 UTC through 14:50. Require all 15 historical M1 bins; same-weekend crypto considered.",
+    "MOM60": "H1: use 13:00–14:00 previously completed hour. Sign of open-close return. Require first and last quotes/prints within 5 min of hour boundaries and nonzero return, execute at 14:00; flat 14:55. Time-of-day filter is our adaptation; fails when prior move reverses."
+  },
+  "reference": "1%/.25%/.1% caps equally counted as execution scenarios; primary .25%. Crypto spot only positive signal target, account otherwise cash. Base submit at scheduled bar start and fill at its minute close, stress delay two full extra minutes. Enter only during five minutes after planned entry (unfilled remainder cancelled); exit child orders retry until quantity zero subject to volume/step, including next day if necessary. PAC invests new money to 100% on every flow/first date; carry unfilled quantity until execution. Crypto min .001 BTC / .01 ETH, precision 1e-8, no trade if notional budget too small. Quantities fixed before observing fill; can only reduce for post-price affordability, capacity and bounds. OTC market requests time+1 or +3 seconds (expire entry after 30s); exit at first quote after scheduled exit+lag; commissions, side, exact quote to quote NAV. No stop/target sequencing ambiguity for time exits. Four instruments x 3 signal families = 12; no fitting to returns. Market strength regimes based only on earlier observed closes over 126 returns. Compare same product, own passives, VT. Retain previous versions.",
+  "secondary": "Exness M5 and M15 where opening quotes exist; H1 prior hour requires separate extraction if available. Never substitute HistData prior-hour signal on Exness."
+}

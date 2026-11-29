@@ -1,0 +1,13 @@
+{
+  "id": "C07-ETH-DISLOCAZIONE-FORWARD",
+  "registered": "2026-11-29T11:56:59.666095+00:00",
+  "start": "2026-11-29T12:15:00+00:00",
+  "end_exclusive": "2026-12-06T11:00:00+00:00",
+  "input": "Unchanged C06-L2-ETH-1 public ETH/USD Kraken snapshots and receipt-time acceptance. No interpolation, retries of missing slots or private orders. Evaluate once after final scheduled slot; report coverage even on failure.",
+  "source": "Robert Carver, Advanced Futures Trading Strategies (2023), Strategies 26 and 27, fast mean reversion; safer mean reversion aligned with a slower trend. Original futures forecasts and passive limit execution. Here we ask whether actual displayed taker prices even permit a rebound after a rapid decline in a slower positive trend. All timing, thresholds and venue choices below are adaptations.",
+  "rule": "For slot t require strictly contiguous accepted slots t-96..t+2; prior 20 log returns ending at t-1 estimate sample volatility. Flag if last log return <= minus one such sigma and mid(t) > mid(t-96). Measure next-snapshot ask book at t+1 to next bid book t+2. Use exact volume available across top 100 levels for $10k cash, halving intended gross allocation to $5k for second diagnostic size. No overlapping candidate in adjacent slots.",
+  "cost": "Worst initial spot taker 0.80% each side (entry cash fee excluded from purchase budget; exit sold qty net fees). Stress adds 10 bp each side to published quote. No wallet annualization, taxable earnings or extrapolation. Price samples are snapshots, not simultaneous fills; no historical funding or leverage.",
+  "budget": "One hypothesis, two notionals, two drags; no parameter search.",
+  "criteria": "Coverage >=85% of scheduled slots and at least 30 valid non-overlapping events before interpreting economics; if short, record insufficient sample. Positive mean both costs only reopens a simulator, never constitutes promotion.",
+  "why": "No primary intraday configuration paid its costs; a brief structural feasibility probe on new, timestamped depth before spending more on scalping."
+}

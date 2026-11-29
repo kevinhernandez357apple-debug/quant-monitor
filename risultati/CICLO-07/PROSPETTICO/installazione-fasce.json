@@ -1,0 +1,28 @@
+{
+  "verified_utc": "2026-11-29T12:02:49.173274+00:00",
+  "service": "quant-monitor-multi04-forward.service",
+  "timer_active": "active",
+  "next_schedule_utc": "2026-11-30T00:45:00Z",
+  "dropin": "zz-ciclo07-crypto-tiers.conf",
+  "installed_matches": true,
+  "exit_status": 0,
+  "run_finish_local": "Sun 2026-11-29 13:02:01 CET",
+  "same_actual_depth_hash": {
+    "BTC": true,
+    "ETH": true
+  },
+  "tiers_bootstrap_observations": {
+    "BTC": 1,
+    "ETH": 1
+  },
+  "consumer_invocations": 2,
+  "new_http_calls_by_tier_consumer": 0,
+  "measured_returns": 0,
+  "paper_fills": 0,
+  "synthetic_checks": [
+    "40bp single-tier independent reimplementation agrees with fixed model across eight synthetic snapshots/orders incl. partials, size, cash, fees, NAV.",
+    "Charging pre-order volume 0 at 80bp, next portfolio-own transaction at 60bp, then rolling expiry at 30 days. Equality at cutoff, same-time orders excluded, PAC cash/size independent."
+  ],
+  "archive_source": "https://www.kraken.com/pro/fees",
+  "sha256_code": "90e307edfa336269b34d32357ea6f79e0b1836f904ca2d19dddacf7a0b65ed07"
+}

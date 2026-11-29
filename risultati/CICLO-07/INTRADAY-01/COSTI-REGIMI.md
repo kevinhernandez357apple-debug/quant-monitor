@@ -1,0 +1,11 @@
+# Costi, operazioni ed esposizione per regime
+
+Il [registro per fase di mercato](costi-regimi.json.gz) copre tutte le 32 curve esportate del lotto. I conti partono da 10.000 USD, senza apporti e con costi base, con partecipazione dello 0,25% dove applicabile. FX e oro confrontano due sedi di quotazione; la finestra HistData allineata è anch’essa inclusa. Le posizioni crypto sono ricostruite da barre Kraken M1.
+
+Su BTC MOM60 (Kraken), nei giorni rialzisti si chiudono 419 posizioni con costi di cassa di 3.888,00 USD, nei ribassi 204 con 1.285,73 USD e nei laterali 171 con 1.228,82 USD. L’esposizione media ponderata per tempo è rispettivamente 0,243%, 0,176% e 0,215% del patrimonio. Su XAU/USD ORB5 (HistData) i conteggi sono 264, 25 e 362, con costi di 261,64, 28,10 e 407,85 USD.
+
+Ogni riga distingue commissioni, spread, slippage, finanziamento, costo di cassa, variazione della riserva stimata per la liquidazione, eseguiti, operazioni concluse ed esposizione. L'esposizione intraday CFD usa il controvalore di ingresso e il tempo fra le due quote realmente abbinate all'ordine. Il passivo CFD usa il controvalore a fine giornata secondo il motore originario. Per le crypto si integra il tempo effettivo con inventario e si riporta come unico addebito l'ipotesi congiunta di spread e impatto, poiché il feed M1 non separa le due componenti. Il controllo riproduce le stesse decisioni e condivide gli stessi dati di base dei conti congelati.
+
+Le fasi esclusive sono rialzo, ribasso, laterale e warm-up, determinate esclusivamente dalle precedenti 126 osservazioni. L'analisi contiene inoltre le prime cinque sedute da ogni cambio e le prime venti sedute rialziste dopo la transizione, interrotte alla fine della fase. Questi due sottoinsiemi possono sovrapporsi. Le medie di esposizione riportano separatamente giorni di calendario e sedute eleggibili. i giorni interamente liquidi hanno esposizione zero.
+
+Le somme delle fasi esclusive riproducono i costi, la riserva finale, i conteggi e l'esposizione media pubblicati. Le differenze riscontrate sono inferiori a un milionesimo di USD sui costi e nulle sui conteggi degli ordini. Il comando di replica è `python3 -m lean.ciclo07.fast_regimes`. [Conti congelati](accounts.json.gz) · [Curve originali](curves.json.gz).

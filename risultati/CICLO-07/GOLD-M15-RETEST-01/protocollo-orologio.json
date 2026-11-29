@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-29T11:43:33.142980+00:00",
+  "reason": "Known GOLD-OROLOGI-02 finding: HistData XAU textual timestamps in EU summer are one hour later under the generic +5h convention than vendor-independent checks. All accounts with fixed advertised offset remain archived and identifiable.",
+  "test": "Reconstruct every original quote on the previously frozen EU seasonality, using corrected_hour from GOLD-OROLOGI-02, ensuring monotonic ordering, no ambiguous DST hours or lost prices. Rerun identical signals including UTC 07-16 gate, rollover, latency and balances. Distinguish this sensitivity from independent Exness; it is the same price feed.",
+  "support": "2023-24: full classified days (516) and four exact samples totaling 47892 ticks. Project sparse extension on prior and later years. Month-level limitations outside sampled years. No new parameter or outcome selection.",
+  "base_result_sha256": "80fd5ceb8be03aed7bddff1ed243a6975db371a4aca30c962e9fcd99069cee6a"
+}

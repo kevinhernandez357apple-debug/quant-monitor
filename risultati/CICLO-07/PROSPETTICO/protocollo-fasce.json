@@ -1,0 +1,79 @@
+{
+  "id": "C07-KRAKEN-FORWARD-TIER-02",
+  "registered_at": "2026-11-29T12:01:54.440327+00:00",
+  "fixed_parent_sha256": "a9c532e68c564f37b17a6a4d8cefcce50b73046ed2acb165a1db12623a7ece7d",
+  "spot_taker_tiers": [
+    [
+      0,
+      0.008
+    ],
+    [
+      2500,
+      0.006
+    ],
+    [
+      10000,
+      0.0038
+    ],
+    [
+      25000,
+      0.0035
+    ],
+    [
+      50000,
+      0.003
+    ],
+    [
+      100000,
+      0.0025
+    ],
+    [
+      250000,
+      0.0022
+    ],
+    [
+      500000,
+      0.002
+    ],
+    [
+      1000000,
+      0.0018
+    ],
+    [
+      2500000,
+      0.0015
+    ],
+    [
+      5000000,
+      0.0012
+    ],
+    [
+      10000000,
+      0.001
+    ],
+    [
+      50000000,
+      0.0009
+    ],
+    [
+      100000000,
+      0.0008
+    ],
+    [
+      250000000,
+      0.0007
+    ],
+    [
+      400000000,
+      0.0006
+    ],
+    [
+      500000000,
+      0.0005
+    ]
+  ],
+  "source": "https://www.kraken.com/pro/fees",
+  "fee_archive_sha256": "b34cdfeb6db90ff6d1cec8c384a79298c78a365ca4b53964f9a3d4e43efdec66",
+  "rules": "Same daily BTC MOM12 and ETH BLEND plus own passive per asset. Read the first original confirmed signal+L2 snapshot from the parent local immutable journal. No new OHLC or Depth requests. Only a post-registration D1 close can initialize wallets. Existing first quotes are zero-PnL bootstrap diagnostics.",
+  "execution": "One independent USD 10k wallet per rule and per PAC per asset. Identical target-change or outstanding-partial trigger, 25% per displayed level and 10bp adverse impact. Use one market order per daily book, one pre-order taker fee on its entire simulated multi-level execution. Compute tier from own fills at [t minus 30*86400s, t) USD notional excluding commissions, before deciding affordability. Orders trade only after a valid previously frozen signal. Re-evaluate exit reserve on the own 30d post-fill volume. Cash, holdings, volume, fees, order sizes and quantities recomputed. No historical or broker execution claims. Other trading activity, asset qualification discounts, futures turnover and special pairs ignored. Frozen fee table applies to this version. Receipt gaps, missed/late/duplicate slots inherit previous monitor chronology. Subsequent fee-schedule revisions require a new version."
+}

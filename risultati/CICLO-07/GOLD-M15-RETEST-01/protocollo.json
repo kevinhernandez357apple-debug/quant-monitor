@@ -1,0 +1,54 @@
+{
+  "id": "GOLD-M15-RETEST-01",
+  "registered_utc": "2026-11-29T11:36:22.543854+00:00",
+  "base_commit": "d54378f212315b6c50ee4b02ddfd456e47d4417d",
+  "screenshot": {
+    "sha256": "1eb401bc45b93ce972d6fcbf163f7b06fd5037e47c91e0d1bb275801459d5e6d",
+    "observed": "OANDA XAUUSD M15, Impulse Marker 70 1.2, red/green markers and two oblique magenta line segments. No visible code, causal pivot construction, exact levels, retest/confirmation rules, stop or sizing. Visual marks and subjective lines excluded from signal."
+  },
+  "research_source": {
+    "book": "Robert Carver, Advanced Futures Trading Strategies (2023), Strategy twenty-one: Breakout; “A breakout forecast” and surrounding breakout-intuition section; publisher EPUB has no fixed page. Source studies a continuous futures forecast relative to the historical range centre.",
+    "book_sha256": "4cdc406d2d894398dc5fad3f77653603fb4e35f8fe9272e23336eaa4bf0807f6",
+    "adaptation": "Personal synthetic XAU M15 binary breakout with strictly prior highs/lows. Confirmation, retest band, timing, ATR risk, optional moving average and all prices/trade rules below are additions. No personal Pine code inferred."
+  },
+  "families": {
+    "BO": "After at least 20 observed M15 bars, close strictly exceeds preceding 20 mid highs (BUY) or falls below preceding 20 mid lows (SELL). Only first crossover relative to previous bar prior range. No intrabar decision.",
+    "CONF": "Parent BO. One further consecutive wall-clock M15 close strictly past the same level in the direction of the break. A new breakout supersedes an older setup after the existing confirmation is processed.",
+    "RETEST": "Parent CONF. During the next eight contiguous M15 bars following the confirming bar, first range intersects frozen level ±0.10 × ATR at original break and closes back on the breakout side. A wrong-side close or missing M15 cancels the setup. Until fired or canceled a later confirmed setup replaces the old one. No use of retrospectively chosen diagonal lines.",
+    "FILTER": "Parent RETEST. Admit a BUY only when the retest close exceeds SMA50 and SMA50 is above its value five recorded bars previously. Invert for SELL. An unqualified retest terminates that setup."
+  },
+  "time": "UTC M15 mid-OHLC, native full trading sessions. Bars with no valid quotes are absent. Decision at theoretical close. Require at least 20 closed ranges for ATR20 (arithmetic mean of true ranges). Entry signals only Monday-Friday 07:00<=decision<16:00 UTC. Valid midrange highs/lows positive. Learned or discretionary screenshot levels excluded.",
+  "execution": "Paired bid/ask from original individual timestamps. Same ms merge min bid/max ask. Market entry at first quote >= decision+1s base / 3s stress with 30s expiry. Buy ask +slip, sell bid -slip. Freeze bracket 1.5× ATR20 on the chosen signal around actual fill. TP 2R, SL 1R; long triggers against bid and short against ask, first quote strictly after opening. Time exit after 4h actual elapsed; first tick after trigger+latency. Return next available quote through feed gaps; track waiting time, no ambiguous bar selection or invented liquidity. One open position per rule/account, reject overlapping signals. No limit orders. No historical quote size assumption.",
+  "finances": "USD CFD gold; contract 100 oz per lot; study minimum/step 0.01 lots = 1 oz. Initial margin 5%, stop-out 50% of initial margin (2.5% of current notional); total active notional capped at 2× pre-order equity; sizes floored by 1% of account risk per stop inclusive extra stop slippage & round trip commission. Modelling assumptions, no individual broker terms. Fees USD/oz per side 0.05/0.10, additional slippage each side 0.05/0.20. Bid/ask spread paid from quoted sides. Funding 5%/8% ACT/365 notional debited on either side at 17:00 NY (Wed triple, weekend none); conservative standardized scenario, no verified historical individual swap. Contributions 0/500 first calendar day of each later month; marked NAV includes hypothetical exit friction. Passive purchases ounces with full available USD at first actual quote on first trading day after each deposit, residual cash idle. Passive accrues same funding and margins; compare to VT on identical flows.",
+  "initial": [
+    1000,
+    5000,
+    10000,
+    25000
+  ],
+  "monthly": [
+    0,
+    500
+  ],
+  "cost": [
+    "base",
+    "stress"
+  ],
+  "windows": {
+    "common": [
+      "2020-01-01",
+      "2025-12-31"
+    ],
+    "native": [
+      "2009-06-01",
+      "2026-11-12"
+    ],
+    "dual_control": [
+      "2023-01-01",
+      "2024-12-31"
+    ]
+  },
+  "independent": "HistData raw, Exness Pro official XAUUSD unsuffixed normalized independently; with equal modeled cost parameters to isolate feed differences. Native for primary, common and dual for alternate where complete. Record coverage, DST, any missing months, gaps and executions; zero fills are counted. Current model in previously inspected history, no prospective validation.",
+  "regimes": "Prior daily closes only: daily log return over 20 sessions divided by sample standard deviation of preceding 20 one-session returns times sqrt(20), bull if >1, bear if <-1, else sideways. Regimes assigned entering each day. Transitions described separately, including first 5 sessions after bear->bull. No regime input in entry decisions.",
+  "criteria": "Positive after cost and drawdown <=35%; compare each child to parent, passive same CFD and VT. Keep loss/zero accounts, cost scenarios and every attempt. No promotion from current historical sample. Conditional next idea: reject setups not economically supported, preregister at most one change of session/trigger in future only when data support independent testing."
+}

@@ -1,0 +1,11 @@
+# Costi, operazioni ed esposizione per regime
+
+Il [registro per fase di mercato](costi-regimi.json.gz) copre tutte le 42 curve esportate del lotto. I conti partono da 10.000 USD, senza apporti e con costi base, con partecipazione dello 0,25% dove applicabile. Sono inclusi i due asset, le due sedi di quotazione e la finestra HistData con date identiche a Exness.
+
+Su XAU/USD BO5 (HistData), nei rialzi, ribassi e laterali si chiudono rispettivamente 560, 60 e 820 posizioni. Il relativo costo di cassa è 520,86, 64,22 e 944,33 USD. Le esposizioni medie ponderate per tempo sono 0,071%, 0,080% e 0,082%. Entro i primi venti giorni di recupero rialzista si chiudono 333 posizioni con costo di 314,18 USD. Questi giorni sono inclusi anche nel regime rialzista.
+
+Ogni riga distingue commissioni, spread, slippage, finanziamento, costo di cassa, variazione della riserva stimata per la liquidazione, eseguiti, operazioni concluse ed esposizione. L'esposizione intraday CFD usa il controvalore di ingresso e il tempo fra le due quote realmente abbinate all'ordine. Il passivo CFD usa il controvalore a fine giornata secondo il motore originario. Per le crypto si integra il tempo effettivo con inventario e si riporta come unico addebito l'ipotesi congiunta di spread e impatto, poiché il feed M1 non separa le due componenti. Il controllo riproduce le stesse decisioni e condivide gli stessi dati di base dei conti congelati.
+
+Le fasi esclusive sono rialzo, ribasso, laterale e warm-up, determinate esclusivamente dalle precedenti 126 osservazioni. L'analisi contiene inoltre le prime cinque sedute da ogni cambio e le prime venti sedute rialziste dopo la transizione, interrotte alla fine della fase. Questi due sottoinsiemi possono sovrapporsi. Le medie di esposizione riportano separatamente giorni di calendario e sedute eleggibili. i giorni interamente liquidi hanno esposizione zero.
+
+Le somme delle fasi esclusive riproducono i costi, la riserva finale, i conteggi e l'esposizione media pubblicati. Le differenze riscontrate sono inferiori a un milionesimo di USD sui costi e nulle sui conteggi degli ordini. Il comando di replica è `python3 -m lean.ciclo07.fast_regimes`. [Conti congelati](accounts.json.gz) · [Curve originali](curves.json.gz).
