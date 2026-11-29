@@ -1,0 +1,10 @@
+{
+  "id": "SCALP-05-Q",
+  "utc": "2026-11-29T03:12:21.846241+00:00",
+  "parent_sha": {
+    "books-XAUUSD.json.gz": "9b9d986c9f7e1548662e61fab35fcd3a8a6ab3e723aa59b3c137ed9ed01d0a0e",
+    "books-EURUSD.json.gz": "0af1168118d644d2e3cbb91a0fab7322ed3831f569e7784730e4346b8710689a"
+  },
+  "gap": "If otherwise admitted and an open position experienced a gap exceeding 30s between native snapshots, apply one additional entire range against the exit fill. Recompute realized P&L, fees and future order sizing. Not a worst-case bound; latency and partial fill cases already independent.",
+  "funding": "For 2025-12-01..2026-09-30, replace the hypothetical rollover in the same long-only CFD benchmark by archived OANDA BVI actual historical daily named-entity cash amounts. Active intraday accounts must verify no held-reset before reusing results. Keep all original accounts. Crossing time prices cannot produce date-specific account fills; funding here changes the benchmark only for actual flat-at-cutoff strategies."
+}

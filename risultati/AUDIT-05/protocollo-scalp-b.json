@@ -1,0 +1,17 @@
+{
+  "id": "AUDIT-05-SCALP-B",
+  "timestamp_utc": "2026-11-29T03:19:32.596103+00:00",
+  "primary_prereg_sha256": "c765649cdd596ead9005708a3ff02f8f6c434c9495f04948aadd5adfbf45f475",
+  "period": "2023-01-01..2024-12-31; warmup only from November/December 2022",
+  "venues": [
+    "Exness",
+    "HistData"
+  ],
+  "arms": [
+    "QI5",
+    "BO5T"
+  ],
+  "scenarios": "2 costs, 0/500 USD monthly",
+  "spec": "Reconstruct both new rules with fresh computations from timestamped quotes. Compare order and exit clocks, side, prices, lots, fees and cash with private primary orders. Report every mismatch; use primary prespecified costs on both feeds.",
+  "known": "Primary lot and same dates were already explored."
+}

@@ -1,0 +1,50 @@
+# Swing spot su Kraken · Consegna ad Astra Pro
+
+Fra le 32 regole del primo lotto, la versione ETH giornaliera a doppia conferma e peso variabile conserva il primo posto. La migliore idea aggiuntiva è il breakout a 40 barre con uscita a 20. Entrambe superano l’acquisto passivo ETH nel modello principale. Quando la quantità eseguibile scende allo 0,01% del volume precedente, entrambe finiscono sotto il passivo. La simulazione parte da 10.000 USD. Il test di capacità ripete i conti sotto ciascun vincolo e limita anche le vendite. [Sensibilità completa ai volumi](capacita.json.gz)
+
+| Mercato e regola | CAGR netto | PAC proprio | VT | DD giornaliero | Operazioni chiuse/anno | Giorni medi | Costi addebitati USD |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| ETH D1, doppia conferma e peso per forza | 109,28% | 79,74% | 12,44% | 59,81% | 2,05 | 104,30 | 1.272.719 |
+| ETH D1, breakout 40/20 | 105,28% | 79,74% | 12,44% | 72,38% | 2,36 | 76,78 | 713.362 |
+| ETH D1, due conferme | 104,51% | 79,74% | 12,44% | 61,99% | 2,26 | 94,77 | 935.037 |
+| ETH D1, EMA 16/64 | 101,18% | 79,74% | 12,44% | 61,96% | 2,26 | 92,86 | 746.208 |
+| ETH H4, EMA 16/64 | 95,16% | 79,57% | 12,44% | 72,85% | 11,08 | 22,30 | 3.181.883 |
+
+Tutte le righe coprono **1 gennaio 2017 – 30 settembre 2026**, costi base, zero versamenti successivi. I costi in dollari si applicano al controvalore crescente di tutti gli scambi. Il NAV finale accantona anche il costo di liquidare la posizione ancora aperta. Le 39 alternative dei due lotti comprendono quattro controlli passivi e un controllo passivo a esposizione ridotta. Diciotto chiudono sopra il passivo dello stesso strumento. Nessuna rispetta il limite del 35% di drawdown giornaliero e nessuna supera il passivo in tutti i nove anni civili completi. [Classifiche, anni sopra e sotto il PAC, rendimento annuale e recupero](classifiche.json.gz)
+
+## Che cosa cambia il risultato
+
+**Data di partenza.** Dal 2020 al settembre 2026 il breakout ETH 40/20 rende il 73,62% annuo contro il 56,62% del PAC. La doppia conferma a peso variabile rende il 55,69%. Il breakout supera il PAC su 38 delle 48 finestre di tre e cinque anni con partenze trimestrali e conti riavviati. Il suo CAGR in queste finestre varia dal 4,25% al 246,21%. Le finestre si sovrappongono. Nel 2017 il PAC ETH è salito dell’8.329%, il breakout del 2.036%. Nel 2018 il PAC ha perso l’82,46% e il breakout ha guadagnato l’1,38%. Il 2026 è parziale. [Partenze, tariffa avversa e PAC](partenze.json.gz) · [Intervalli fra halving BTC, fasi ETH e massimo storico disponibile](conti.json.gz)
+
+**Ingresso, uscita e frequenza.** Per BTC giornaliero la doppia conferma rende il 62,79% contro il 57,70% passivo. Su BTC H4 il PAC precede tutte le strategie. Su ETH giornaliero anticipare l’uscita del breakout da 20 a 10 barre precedenti abbassa il CAGR da 105,28% a 79,21% e il DD dal 72,38% al 60,72%. Richiedere una correzione di una deviazione standard durante la tendenza EMA positiva rende l’87,13%, inferiore al genitore EMA semplice. Il breakout ETH 40/20 accumula il 23,29% nei 1.379 giorni discontinui classificati come ribassisti sulla base di 126 chiusure precedenti. La doppia conferma con peso variabile accumula l’8,77% negli stessi giorni. [Confronti con ogni genitore](conti.json.gz) · [Attribuzione a rialzi, ribassi e lateralità](regimi.json)
+
+**Eseguibilità.** Sulla finestra comune il breakout ETH richiede 226 riduzioni dell’ordine al tetto di volume e arriva al 6,77% dei volumi della giornata di esecuzione. La doppia conferma con peso variabile incontra il tetto in 434 barre. Le OHLCV riportano prezzi battuti. La profondità al primo prezzo e l’impatto di uno specifico ordine restano ignoti. Riducendo il tetto all’1 per mille del volume precedente il breakout rende il 79,48% contro il 77,12% passivo. Con un tetto di un decimillesimo rende il 56,42% contro il 64,24%. Per la doppia conferma con peso variabile gli stessi due test danno 80,53% e 59,40%. Gli estremi interni alle candele portano il DD del breakout almeno al 74,59% e quello della doppia conferma a peso variabile almeno al 73,20%. [Protocollo di capacità](capacita-protocollo.json) · [Conti di capacità](capacita.json.gz) · [Qualità e interruzioni dei dati](copertura.json)
+
+**Test separato di dimensionamento.** Dopo la prima matrice il lotto B ha ridotto al 40% soltanto il peso obiettivo all’ordine. La salita dei prezzi può accrescere l’esposizione effettiva finché si mantiene la posizione. Il breakout rende il 55,59% con DD 62,98%, la doppia conferma con peso variabile il 56,84% con DD 56,61% e il passivo con lo stesso peso iniziale il 64,68% con DD 93,24%. Il vincolo all’apertura si è rivelato insufficiente per il limite del 35%. [Specifica depositata dopo A e prima di B](lotto-b/protocollo.json) · [144 conti](lotto-b/conti.json.gz)
+
+**Walk-forward.** Ogni gennaio dal 2020 si seleziona, per mercato e intervallo, il maggior CAGR nei tre anni civili precedenti. Il confronto comprende il PAC. Il portafoglio conserva il proprio capitale attraverso i cambi. Su ETH giornaliero, fino a settembre 2026, il criterio produce il 35,70% annuo con DD 79,02%, contro il passivo al 56,62%. La selezione che impone il 35% di DD in addestramento può rimanere liquida. Su BTC D1 realizza −1,09% annuo con DD 65,39%. Il limite misurato sul passato non vincola le perdite successive. [Regola di selezione](walk-protocollo.json) · [Scelte annuali e conti](walk-forward.json.gz)
+
+## Ipotesi, dati e contabilità
+
+* Il piano ha otto regole su ognuna delle quattro combinazioni fra BTC/ETH e D1/H4. EMA semplice, conferma solo all’ingresso e conferma su entrambi i lati isolano il contributo delle due decisioni. La dimensione per forza modifica la quantità. Breakout 40/20 e 40/10 cambiano l’uscita. Pullback con soglia 1 o 0,75 cambia l’ingresso. I riferimenti puntuali ai capitoli di Carver e Chan, l’asset originario, le formule adattate e le ipotesi di fallimento compaiono nella scheda congelata. Le tre serie originali ETH corrispondono in tutti i 4.125 target disponibili sullo stesso input Kraken. I conti del presente lotto applicano un nuovo modello di esecuzione a quelle serie. [Protocollo e impronte delle fonti](protocollo.json) · [Confronto con MULTI-04](genitori-congelati.json)
+* D1 usa candele native del mercato USD Kraken. H4 aggrega le sole H1 che contengono scambi, con intervalli UTC allineati alla mezzanotte. Sul periodo comune sono prive di scambi archiviati 12 H4 BTC e 13 ETH. Nessuna barra è interpolata. Un segnale formato sulla chiusura della barra i può essere eseguito all’apertura della barra nativa i+2, oppure i+3 nella prova ritardata. Il PAC investe alla prima apertura disponibile. Il tempo del primo scambio all’interno della barra è conosciuto solo alla risoluzione del feed. Le medie di durata riportano tempo di calendario fra apertura e chiusura dell’episodio, riferito alle etichette di barra, e includono esclusivamente le operazioni già complete. [Archivio ufficiale Kraken](https://support.kraken.com/articles/360047124832-downloadable-historical-ohlcvt-open-high-low-close-volume-trades-data)
+* La tariffa base è 0,40% di commissione più 0,10% di spread e slippage per lato. La tariffa avversa è 0,80% più 0,25%. Sono scenari uniformi, applicati anche agli anni antecedenti ai listini attuali. Il modello esprime il costo come addebito sul controvalore. La simulazione è spot long/liquidità, capitale in USD, senza leva, prestito o interessi sul contante. Fiscalità individuale e sconti per volume sono esclusi. Si arrotonda a otto decimali e si usa un minimo di studio di 0,001 BTC o 0,01 ETH. Entità e size del singolo investitore possono cambiare i costi effettivi. [Tariffe Kraken](https://www.kraken.com/features/fee-schedule) · [Motore in quantità discrete](../../lean/swing05/wallet.cpp)
+* Il conto con apporti aggiunge 500 USD all’inizio di ogni mese successivo al primo. Le unità del fondo sono emesse al valore liquidabile prima della negoziazione. Le classifiche principali usano CAGR del TWR e drawdown giornaliero corretto per flussi. Sono disponibili XIRR, capitale versato, uscite, esposizione, saldo e peggior eccesso annuale contro PAC e VT. Il benchmark VT usa il motore e le tariffe congelate MULTI-03. I diversi PAC H4 e D1 dello stesso strumento usano la capacità del rispettivo intervallo. Sul primo lotto sono stati eseguiti 1.904 conti di strategia o controllo contando separatamente periodi, ritardo, tariffa e apporti. I risultati storico-ciclici e le classifiche derivano da periodi già osservati. [Esecuzione, hash e deduplicazione](esecuzione.json) · [Conti del lotto A](conti.json.gz) · [Ordini comuni con quantità, saldo, commissioni e target](registri/)
+* Gli ordini pubblicati coprono tutti i 39 conti principali del confronto a costi base senza apporti. Gli altri registri ordine per ordine sono conservati sul Debian con impronta pubblica per mercato e intervallo. Il controllo statistico cumulativo è nel rapporto di integrazione del coordinatore. Gli short su perpetual appartengono a una sperimentazione separata. Il presente lotto produce esclusivamente saldi simulati.
+
+## Riprodurre
+
+Usare il clone con NumPy, SciPy, il compilatore C++17 e i file locali delle [fonti di mercato già acquisite](../MULTI-04/verifica/README.md). Il protocollo elenca le impronte della serie VT, dei CSV Kraken e delle risposte giornaliere. Dalla radice del repository, eseguire in sequenza:
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python3 -m lean.swing05.run
+python3 -m lean.swing05.walk
+python3 -m lean.swing05.allocation
+python3 -m lean.swing05.capacity
+python3 -m lean.swing05.evidence
+python3 -m lean.swing05.diagnostics
+python3 -m unittest discover -s tests -p 'test_swing05.py'
+```
+
+L’analisi successiva dovrebbe verificare l’impatto sul prezzo con dati di profondità o transazioni disaggregate, concentrandosi sui periodi in cui il vincolo di liquidità modifica l’ordine delle strategie. In assenza di profondità i tre scenari di capacità restano distinti. L’osservazione prospettica dei tre genitori precedenti conserva il suo protocollo originario.

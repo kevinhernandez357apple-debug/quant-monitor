@@ -1,0 +1,18 @@
+{
+  "id": "C05-REL-Q",
+  "registered_utc": "2026-11-29T03:17:07.087431+00:00",
+  "parent": "C05-REL-M",
+  "parent_receipt": "fbd7d59fe18584be45a59f593f65e6dafae78ee8b0baef18f325a77b2b711af0",
+  "trigger": "QQQ monthly relative CAGR 23.27% vs own 21.38%, while BTC, ETH and SPY trail own. Test less frequent changes on all four sleeves.",
+  "change": "Change only the revision date from first native bar each month to first native bar of each calendar quarter. Same 252 prior synchronized observations, long/cash, original peer universe, data, accounts, orders and tariffs. Compare quarterly REL with frozen monthly REL and own passive, annual wins, drawdown, absolute momentum control, stress and second venues.",
+  "source": "Chan, Algorithmic Trading, ch. 6 pp. 145\u2013147. Quarterly review is our adaptation. It may suppress turnover during persistent leadership or delay exit at reversals.",
+  "ids": [
+    "C05-REL-Q-BTC",
+    "C05-REL-Q-ETH",
+    "C05-REL-Q-SP500",
+    "C05-REL-Q-NASDAQ100"
+  ],
+  "execution": "Next scheduled invocation of quant-monitor-multi04-batch.timer after registration, one worker, no network/orders. Preserve monthly receipts. Recheck quarterly rule and monthly controls using independent cash and share arithmetic.",
+  "earliest_utc": "2026-11-29T03:35:00+00:00",
+  "limitations": "Period has been inspected, this is historical exploration."
+}

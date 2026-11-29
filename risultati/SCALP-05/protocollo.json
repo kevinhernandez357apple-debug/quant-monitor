@@ -1,0 +1,105 @@
+{
+  "id": "SCALP-05-A",
+  "registered_utc": "2026-11-29T03:07:00.027701+00:00",
+  "parent_commit": "199d4fc21e314e1fd8179d51cc0e165e69f85034",
+  "arms": {
+    "XAUUSD": [
+      "BO5",
+      "BO30",
+      "MR5",
+      "MR30"
+    ],
+    "EURUSD": [
+      "BO5",
+      "BO30",
+      "MR5",
+      "MR30"
+    ]
+  },
+  "feasibility": {
+    "XAUUSD": "Admitted. HistData OTC bid/ask ticks, monthly native archives. Independent Exness raw 2023/24 available. Research CFD in units of 1 ounce. Venue-specific fills and quantities at the touch unknown.",
+    "EURUSD": "Admitted. HistData OTC bid/ask ticks. Standard USD margin account, 1000 EUR increments. The early archives contain inverted sides and suspect values before the established 2009 quality cutoff. No exchange depth. Executable capacity unknown.",
+    "BTCUSDT": "Deferred. Spot OHLCV/tapes lack continuous touch/depth in current frozen holdings, and 8 sampled L1 futures snapshots are a different product. Fees can exceed a short target. Do not substitute perpetual or indicative candles.",
+    "ETHUSDT": "Deferred. Same availability issue as BTC; posted spot limits would require an independently acquired quote or depth stream with bid/ask time and sizes throughout. Crypto accounts and funding remain separate."
+  },
+  "books": {
+    "Ernest P. Chan, Algorithmic Trading (2013)": {
+      "sha256": "7be40b64358c7fb51c0b3a9aaed0a1cd1f84dab12dac132f68830bde64cf2d46",
+      "breakout": "Ch. 7, Opening Gap Strategy, printed pp. 155–157, ex. 7.1 FSTX. Author trades futures opening gaps outside prior range with a volatility threshold, exits at close. Here only the initial local 5-min range of an OTC session is used, no overnight gap or prior-day volatility, symmetric first break and bounded holding. Hypothesis is short continuation from clustered orders/stops. Sideways/liquidity shocks can reverse it.",
+      "reversion": "Ch. 4, Buy-on-Gap Model on SPX Stocks, printed pp. 93–95, ex. 4.1. Author buys selected downward-gapping index stocks above a slow average, ranks the gaps and exits at close. Here we test symmetric fading of the same range break, no cross section, no stock selection or moving average. Temporary imbalances may reverse; lasting news trends can exhaust the stop.",
+      "queues": "Ch. 7, High-Frequency Trading, pp. 165–166. Queue/size models require data unavailable here; no premium for passive limits."
+    }
+  },
+  "inputs_sha256": {
+    "raw_manifest": "bbe9010c9ce1b0f3470578cc03b5ec686378d60443d851e0317e82639e78e22a",
+    "gold_H1": "e5090cebb8ac3a9f0d3cdaeb63763263a9c1351e4731ad257b306ee3755c7b9e",
+    "eur_H1": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0",
+    "vt": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28",
+    "native_decoder": "1eaae06ff81cf6ebf0414ff057a88a0daf4a22355ca3417742cd998aad3856a3"
+  },
+  "periods": {
+    "common": [
+      "2017-01-01",
+      "2026-09-30"
+    ],
+    "native": [
+      "2009-06-01",
+      "2026-11-13"
+    ],
+    "history": "June 2009 after inverted/crossed early quotes. Native end fixed at latest common verified date of original OTC feed in the frozen H1 snapshot. Development through 2016; historical walk-forward 2017–26, 2026 partial. All used before."
+  },
+  "policies": {
+    "entry": "Mon–Fri UTC. Within 14:00 inclusive–14:05 exclusive capture all midpoint extremes, require one or more quotes in all 5 UTC minutes and nonzero range. Between 14:05 inclusive and 14:25 exclusive enter only the first strict break of range. BO follows; MR opposes. One trade per day, no overlapping positions. Market only. Earliest valid touch at or after trigger + latency, wait <=30s more for entry or let it expire. Reject backwards and non-positive/crossed records; collapse simultaneous timestamps into worst bid and worst ask. No inference about their true ordering.",
+    "exit": "From first strictly later quote, stop/target one opening range from actual slipped entry on executable bid for long or ask for short (OCO synthetic market triggers). First stop, target or holding deadline wins. At tie scheduled time also forces close. Apply same latency once; next available quote beyond arrival even after gap, continuing into subsequent observations if necessary. BO5/MR5 five minutes max from fill, BO30/MR30 thirty. In gaps broker could fill between observations. No limit priority or assumed resting TP fill.",
+    "quantity": "Nominal maximum 0.5x settled pre-entry equity including entry fee charged: floor(NAV*.5/(entry*(1+propFee)+fixedFee)/step)*step. For short use same magnitude; profit = signed units*(exit-entry) less entry and exit fees. No pyramiding; max 1x on passive cash contributions. Research initial margin 5% and maintenance 2.5% of gross notional. Liquidate on breach. No taxes. Long/short holding through a 17:00 NY boundary pays assumed financing independently of signal. PAC carries financing, no yield on cash.",
+    "costs": {
+      "XAUUSD": {
+        "step": 1,
+        "base": [
+          0.05,
+          0.05,
+          0,
+          1,
+          0.05,
+          0.02
+        ],
+        "stress": [
+          0.2,
+          0.1,
+          0,
+          3,
+          0.08,
+          0.08
+        ]
+      },
+      "EURUSD": {
+        "step": 1000,
+        "base": [
+          1e-05,
+          0,
+          3.5e-05,
+          1,
+          0.04,
+          0.02
+        ],
+        "stress": [
+          4e-05,
+          0,
+          7e-05,
+          3,
+          0.1,
+          0.08
+        ]
+      },
+      "order": "absolute slippage per side in quote currency, fixed fee per unit, proportional fee on traded USD, seconds delay, long and short annual financing debits. Bid/ask ticks used both sides. Overnight charged ACT/365 calendar at 17:00 America/New_York with three nights Wednesday and zero weekend; personal broker rates unknown."
+    },
+    "liquidity": "No size in HistData feed. Full market fills at indicative touch plus impact are assumptions. Additional capacity sensitivity fill 50% of rounded requested units, round downward to step, cancel entry remainder, full risk-reducing exit. Exclude queue-dependent/limit algorithms entirely.",
+    "PAC": "10k, +0 or +500 USD at calendar month start starting second month. Contract passive uses actual observed ask at first eligible H1 open for monthly deployment, spread + same fees + slip, 1x at entry. Daily liquidation bid valuation carries fees and slippage, financing according to same account. Independently priced adjusted global VT benchmark per MULTI-03 cost convention. DD is flow-adjusted. Primary ranking compares daily values. Report intraposition adverse excursions for active rules. Short holdings kept distinct from spot.",
+    "decisions": "Do not promote as sustained evidence unless both costs beat same product and VT on common period, all complete years exceed own PAC and daily drawdown <=35%. Separate cost, latency and partial fill sensitivities. Repeat annual walk-forward using only earlier years to select among eight, and report full attempted count. Cross-family multiplicity handled in coordinating report; one additional rule family only after a dated decision."
+  },
+  "resources": {
+    "core": 1,
+    "private_cache_limit_GiB": 16,
+    "network_required_for_backtest": false
+  }
+}

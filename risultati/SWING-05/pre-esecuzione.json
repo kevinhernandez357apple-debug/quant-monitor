@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-29T03:07:55.033842+00:00",
+  "sha256": {
+    "lean/swing05/inputs.py": "432b9df389e42250b4f89426e2d35746c38f01dbf6a74da65dafb9e9fa37f2d0",
+    "lean/swing05/engine.py": "f56a4612923c8a2fd7a1735953a8f0f55e51dda01fde1cb15bdd49d29941e316",
+    "lean/swing05/wallet.cpp": "8cd43086c92d6afda507c5121e494184cb380a9ebd11c35ad157a64713a3ea33",
+    "lean/swing05/run.py": "fcce9117cc63a92dc1ff4fe2102327b07479db0863ad519a318c528a39f4f1fc",
+    "risultati/SWING-05/protocollo.json": "26b04ae7bb9b24e0a3cc044569173389e79db9763836c36bbaafe20b095b893c"
+  },
+  "additional_period": "As requested by integration: same dates Jan 2020 through Sep 2026, independently restarted for like-for-like comparisons. Additional control and periods are scenarios."
+}

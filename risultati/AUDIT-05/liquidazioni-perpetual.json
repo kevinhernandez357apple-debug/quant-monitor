@@ -1,0 +1,164 @@
+{
+  "scenarios": [
+    {
+      "symbol": "BTC",
+      "tariff": "base",
+      "source_final_nav_usd": 92.17554927009975,
+      "published_extreme_mark": 18744.07503659,
+      "published_mark_hour_utc": "2022-06-18T08:00:00+00:00",
+      "scenarios": {
+        "frozen_with_fee_reserve": {
+          "first_crossing_minute_utc": "2022-06-18T08:19:00+00:00",
+          "threshold_usdt_per_coin": 18753.23443463595,
+          "minute_low": 18744.07503659,
+          "minute_open": 18898.7,
+          "position_units": 1.399,
+          "fee_rate": 0.0125,
+          "hypothetical_residual_usdt_range": [
+            92.28927700326676,
+            104.94309989622343
+          ],
+          "historic_term_quality": "uses the same frozen margin snapshot as the published study"
+        },
+        "maintenance_only": {
+          "first_crossing_minute_utc": "2022-06-18T18:02:00+00:00",
+          "threshold_usdt_per_coin": 18518.871934801664,
+          "minute_low": 18511.4300031,
+          "minute_open": 18614.2,
+          "position_units": 1.399,
+          "fee_rate": 0.0125,
+          "hypothetical_residual_usdt_range": [
+            0.0,
+            0.0
+          ],
+          "historic_term_quality": "uses the same frozen margin snapshot as the published study"
+        }
+      }
+    },
+    {
+      "symbol": "BTC",
+      "tariff": "stress",
+      "source_final_nav_usd": 2850.554298498011,
+      "published_extreme_mark": 20750.32370924,
+      "published_mark_hour_utc": "2022-06-15T05:00:00+00:00",
+      "scenarios": {
+        "frozen_with_fee_reserve": {
+          "first_crossing_minute_utc": "2022-06-15T05:31:00+00:00",
+          "threshold_usdt_per_coin": 20782.922512377572,
+          "minute_low": 20750.32370924,
+          "minute_open": 20865.5,
+          "position_units": 1.3960000000000001,
+          "fee_rate": 0.0125,
+          "hypothetical_residual_usdt_range": [
+            2856.3569026626137,
+            2901.295982727912
+          ],
+          "historic_term_quality": "uses the same frozen margin snapshot as the published study"
+        },
+        "maintenance_only": {
+          "first_crossing_minute_utc": "2022-06-15T08:03:00+00:00",
+          "threshold_usdt_per_coin": 20492.604508727884,
+          "minute_low": 20413.49083032,
+          "minute_open": 20540.17253709,
+          "position_units": 1.3960000000000001,
+          "fee_rate": 0.0125,
+          "hypothetical_residual_usdt_range": [
+            2394.109479371924,
+            2503.171640741115
+          ],
+          "historic_term_quality": "uses the same frozen margin snapshot as the published study"
+        }
+      }
+    },
+    {
+      "symbol": "ETH",
+      "tariff": "base",
+      "source_final_nav_usd": 0.0,
+      "published_extreme_mark": 988.66004756,
+      "published_mark_hour_utc": "2022-06-18T07:00:00+00:00",
+      "scenarios": {
+        "frozen_with_fee_reserve": {
+          "first_crossing_minute_utc": "2022-06-18T07:17:00+00:00",
+          "threshold_usdt_per_coin": 1002.2865446551056,
+          "minute_low": 995.3603814,
+          "minute_open": 1007.45982124,
+          "position_units": 77.921,
+          "fee_rate": 0.0125,
+          "hypothetical_residual_usdt_range": [
+            0.0,
+            312.3966793842992
+          ],
+          "historic_term_quality": "uses the same frozen margin snapshot as the published study"
+        },
+        "maintenance_only": {
+          "first_crossing_minute_utc": "2022-06-18T07:22:00+00:00",
+          "threshold_usdt_per_coin": 989.7076472573256,
+          "minute_low": 989.3421297,
+          "minute_open": 1002.57,
+          "position_units": 77.921,
+          "fee_rate": 0.0125,
+          "hypothetical_residual_usdt_range": [
+            0.0,
+            0.0
+          ],
+          "historic_term_quality": "uses the same frozen margin snapshot as the published study"
+        }
+      }
+    },
+    {
+      "symbol": "ETH",
+      "tariff": "stress",
+      "source_final_nav_usd": 7872.617678368781,
+      "published_extreme_mark": 1101.8098113,
+      "published_mark_hour_utc": "2022-06-14T01:00:00+00:00",
+      "scenarios": {
+        "frozen_with_fee_reserve": {
+          "first_crossing_minute_utc": "2022-06-14T01:52:00+00:00",
+          "threshold_usdt_per_coin": 1111.652052678402,
+          "minute_low": 1111.12084463,
+          "minute_open": 1116.42063255,
+          "position_units": 77.762,
+          "fee_rate": 0.0125,
+          "hypothetical_residual_usdt_range": [
+            8603.637239281219,
+            8644.428692037807
+          ],
+          "historic_term_quality": "uses the same frozen margin snapshot as the published study"
+        },
+        "maintenance_only": {
+          "first_crossing_minute_utc": "2022-06-14T02:26:00+00:00",
+          "threshold_usdt_per_coin": 1096.2124408356465,
+          "minute_low": 1091.00168307,
+          "minute_open": 1101.18,
+          "position_units": 77.762,
+          "fee_rate": 0.0125,
+          "hypothetical_residual_usdt_range": [
+            7058.68732606784,
+            7458.8212846229
+          ],
+          "historic_term_quality": "uses the same frozen margin snapshot as the published study"
+        }
+      }
+    }
+  ],
+  "archives": [
+    {
+      "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-06-18.zip",
+      "sha256": "4528465aeb6ad25f18f317916c454f4d8620be5040ae8068cd071bfad6852829"
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-06-15.zip",
+      "sha256": "0c9287c4e43dd99acaa79c8490150e5589f6a7e6bf2b4550879842bed6bf1b6c"
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/ETHUSDT/1m/ETHUSDT-1m-2022-06-18.zip",
+      "sha256": "40047a1b2a5438b37eff1d6b44485f1d80f210e8d53a7b591a222003a86cb954"
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/ETHUSDT/1m/ETHUSDT-1m-2022-06-14.zip",
+      "sha256": "c815edb5b9b0c94683561b4f47a6008b2a4d8a2ce0cdfa6d9ba16eb709edf191"
+    }
+  ],
+  "faq": "https://www.binance.com/en/support/faq/detail/360033525271",
+  "scope": "Only the four distinct funded passive liquidations. Minute mark prices bracket the trigger. The range applies the frozen clearance fee at the first crossing-minute mark, bounded between minute low and threshold/open. Actual clearance requires market executions, historical fee tables and broker liquidation notices. The stress 10% maintenance floor remains hypothetical."
+}

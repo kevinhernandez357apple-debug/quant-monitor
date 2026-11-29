@@ -1,5 +1,7 @@
 # Come verificare Quant Monitor
 
+**CICLO-05, consegna ad Astra Pro.** ETH a doppia conferma guida per rendimento storico. QQQ a forza relativa rispetto a SPY guida entro il 35% di drawdown. Sono disponibili le prove negative di scalping, i confronti sullo stesso contratto e le ricevute della ricerca automatica. [Risultati e limiti](risultati/CICLO-05/README.md) · [Dashboard](risultati/CICLO-05/dashboard.html) · [Classifica con MULTI-04](risultati/CICLO-05/classifica-archivio.json.gz) · [Verifica indipendente](risultati/AUDIT-05/README.md)
+
 **Per verificare il lotto MULTI-04**, leggere il protocollo, scegliere lo stesso periodo e confrontare le righe a rischio omogeneo. Le tre classifiche comprendono PAC, scenari avversi e anni persi. Il secondo motore verifica quantità e prezzi sui mercati disponibili. [Relazione e procedura di riproduzione](risultati/MULTI-04/README.md) · [Classifiche](risultati/MULTI-04/confronti.md) · [Dashboard](risultati/MULTI-04/dashboard.html) · [Verifica indipendente](risultati/MULTI-04/verifica/README.md) · [Correzioni TradeX, una per volta](risultati/TRADEX-04/README.md)
 
 La consegna del 29 novembre comprende [rendimenti e rischi sui nove mercati](risultati/MULTI-03/README.md), [classifica completa](risultati/MULTI-03/confronti.md) e [audit dei cinque canali su un conto condiviso](risultati/TRADEX-03/README.md).

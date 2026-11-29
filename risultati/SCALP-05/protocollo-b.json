@@ -1,0 +1,33 @@
+{
+  "id": "SCALP-05-B",
+  "utc": "2026-11-29T03:11:45.981594+00:00",
+  "parent_lot": "516c497b1f16b6590d5e62c77d550b553f84e227210581623ab89b9cefb94add",
+  "observed_before": {
+    "books-XAUUSD.json.gz": "9b9d986c9f7e1548662e61fab35fcd3a8a6ab3e723aa59b3c137ed9ed01d0a0e",
+    "books-EURUSD.json.gz": "0af1168118d644d2e3cbb91a0fab7322ed3831f569e7784730e4346b8710689a"
+  },
+  "arms": {
+    "EURUSD": [
+      "BO5T",
+      "QI5"
+    ],
+    "XAUUSD": [
+      "BO5T",
+      "QI5"
+    ]
+  },
+  "parent": {
+    "BO5T": "BO5",
+    "QI5": "BO5"
+  },
+  "scope": "Four additional configurations. Total twelve across both lots; the fee and timing sensitivities are scenarios. Historical used periods retained.",
+  "evidence": "All eight original strategies have negative base CAGR over 2017-01-01..2026-09-30. EURUSD BO5 loses 1.12% annually even though EURUSD passive contract loses 3.91%. Greatest XAU loss incurred trading range breaks without a regime.",
+  "BO5T": {
+    "source": "Chan, Algorithmic Trading, chapter 4, pp. 93–95 ex 4.1. Original uses a slow trend condition in the context of stock gap reversals. New adaptation restricts our existing first 5min breakout to the sign of last available 14 UTC session close vs the 20th preceding session-close observation inclusive (19 intervals). Excludes zero and insufficient history. Entry window, sizing and exits identical to BO5. An opposite break ends the opportunity for the day. Test whether fewer weak reversals cover the cost. May miss early trend changes."
+  },
+  "QI5": {
+    "source": "Chan, Algorithmic Trading, ch. 7 pp. 164–166 examines price pressure and queue imbalance; the source requires quote size for its own example. Personal quote-direction proxy discards size and queue rather than assuming they are available. This research signal is not the author’s strategy.",
+    "formula": "At 14:05 UTC count positive and negative consecutive midpoint changes strictly within 14:04:00.000 to 14:04:59.999 from distinct HistData timestamps. Drop ties. Need at least 10 changes and absolute (up-down)/(up+down) >= 0.40. Enter in the sign at earliest ask/bid >=14:05 + latency, entry expiry after another 30s. Need all five initial minutes and a nonzero opening range for bracket. Same one range stop/TP, 5min hold, sizing and exit as BO5. A quote imbalance could anticipate trend continuation or instead reverse immediately after transient repricing."
+  },
+  "decision": "Require positive absolute net return, improvement relative to unchanged parent, own passive and VT, base/stressed, DD <=35%; one representative per family per instrument. Archive otherwise. Keep prospective candidates unchanged."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "AUDIT-05",
+  "timestamp_utc": "2026-11-29T03:04:10.223470+00:00",
+  "parent_commit": "199d4fc21e314e1fd8179d51cc0e165e69f85034",
+  "scope": "Independently rebuild candidate signals, wallets and fill sequencing after the primary protocols freeze, without selecting new parameters.",
+  "swing": {
+    "pair": [
+      "BTC/USD",
+      "ETH/USD"
+    ],
+    "venues": [
+      "Kraken",
+      "Bitstamp"
+    ],
+    "native_utc": [
+      "H4",
+      "D1"
+    ],
+    "source": "Kraken public historical OHLCVT, Bitstamp api/v2/ohlc",
+    "source_cutoff": "2026-11-27 inclusive or latest common confirmed closed interval",
+    "timing": "Every signal uses completed positive-volume bars. Quotes for next execution strictly follow signal information. Check missing slots, zero volume, index alignment and multiple high/low orderings.",
+    "candidates": "All economically distinct primary signals where implementation can be reproduced; independent feed controls include both D1 and H4, two tariffs and zero/500. Cross-venue comparisons require identical dates after warmup.",
+    "capacity": "Sensitivity limiting simulated fill volume to 1% of previous known native bar volume when full execution is not assured. No claim for intrabar depth or queue priority."
+  },
+  "scalp": {
+    "markets": "Use admitted instruments from the four-market feasibility survey. Preserve both session-specific event order and original timestamps. Equal timestamp events retain source order; assess spreads, sign, lot, cash, cumulative fees and no overnight drift.",
+    "sample": "At least best rule and its parent, duplicated from independently decoded raw feed where possible. Alternative-provider test includes all common sessions on pricing cache with costs kept fixed."
+  },
+  "decision": "Report mismatches in cash, NAV, timestamp, quantity and scope. Simulation corroboration requires comparator equality within rounding and same sources, assumptions and risk basis. Share only summaries, hashes and sanitized references.",
+  "history_status": "Previous price history and strategy families were already examined. Different venue prices are a robustness check."
+}

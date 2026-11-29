@@ -1,0 +1,53 @@
+{
+  "id": "C05-FWD-QQQ-REL-M-v1",
+  "freeze_utc": "2026-11-29T03:19:52.776882+00:00",
+  "historical_rule": "C05-REL-M-NASDAQ100",
+  "historical_specification_sha256": "68d713a32be710176aa8345cbd8f460fc6fd7cb9a0f9901c0110ad92e95cade0",
+  "historical_receipt_sha256": "fbd7d59fe18584be45a59f593f65e6dafae78ee8b0baef18f325a77b2b711af0",
+  "historical_code_sha256": "9527cbcc99eff661e7615a3c23bb489a1b80bb621f1f6d60670471b7410dd609",
+  "warmup_sha256": {
+    "NASDAQ100": "52794bf1dda0723c30ac885f6cb253ba1e8dbd79476fad39bdf900621b8818a8",
+    "SP500": "416d9d957cde691a87de1bdf9320c07fbf71435354bc7548213ec9cb5c9b4c5f",
+    "GLOBAL": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28"
+  },
+  "first_eligible_month": "2026-12",
+  "tickers": [
+    "QQQ",
+    "SPY",
+    "VT"
+  ],
+  "seed": "Base USD 10000 for each sleeve, 0/500 each succeeding calendar month, cash yield and taxes zero. Base and stress historical tariff; fractional index units represent total return rather than actual broker shares.",
+  "decision": "Freeze REL/ABS conditionally on every new synchronized prior close using 252 intervals, strict >; condition is only valid on first mutually observed session of next month, immediately following the close used, having registered before regular open. PAC QQQ and VT always long. Each target attaches to its then-known archive digest. A late/stale receipt suspends the book rather than backfilling.",
+  "valuation": "Mark prospective ETFIQ EOD total return closes on dates later than freeze, after 16:00 New York. Pair only QQQ, SPY and VT sessions that all appear. Receive within 36 h of 16:00 ET. Start all sleeves at first valid monthly decision Dec or later. Paper index valuation at conditional precommitted target day close; excluded from executable P&L. Retain observed data vintages, flag missing after inception and freeze the observation on unbridgeable gap or revised close. No orders or fills from delayed EOD TRI. End-of-day ETFIQ vendor marks are private. No double-crediting splits/distributions. Official Nasdaq quote status is a diagnostic only; timestamped executable size/price feed remains unconnected.",
+  "sources": {
+    "series": "https://etfiq.com/data/series/{ticker}.json",
+    "methodology": "https://etfiq.com/methodology/",
+    "exchange_quote": "https://api.nasdaq.com/api/quote/{ticker}/info?assetclass=etf",
+    "issuer_QQQ": "https://www.invesco.com/us/en/financial-products/etfs/invesco-qqq-trust-series-1.html",
+    "issuer_SPY": "https://www.ssga.com/library-content/products/fund-data/etfs/us/distribution/SPDR_Dividend_Distribution_Schedule.pdf",
+    "issuer_VT": "https://investor.vanguard.com/content/dam/retail/us/en/pdfs/taxes/DIVDAT_2026.pdf"
+  },
+  "resource": "One existing daily timer; public endpoints per request bounded to 8 s and hard timeout 15 s each in isolated child; fail observably with no fill. Raw bodies local only.",
+  "tariffs": {
+    "base": {
+      "GLOBAL": [
+        3,
+        1
+      ],
+      "NASDAQ100": [
+        3,
+        1
+      ]
+    },
+    "stress": {
+      "GLOBAL": [
+        6,
+        2
+      ],
+      "NASDAQ100": [
+        6,
+        2
+      ]
+    }
+  }
+}

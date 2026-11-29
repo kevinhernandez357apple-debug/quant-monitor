@@ -1,0 +1,1090 @@
+[
+  {
+    "asset": "XAUUSD",
+    "tariff": "base",
+    "start": "2017-01-01",
+    "end": "2026-09-30",
+    "deposit": 0,
+    "own": {
+      "final": 25820.923271232874,
+      "twr": 1.5820923271232874,
+      "dd": 0.3464730639003122,
+      "carry": 8197.116728767118,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 31358.50345591306,
+      "twr": 2.1358503455913063,
+      "dd": 0.34232833591087897
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -4.440892098500626e-16,
+      "dd": 2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "base",
+    "start": "2017-01-01",
+    "end": "2026-09-30",
+    "deposit": 500,
+    "own": {
+      "final": 121782.1387978082,
+      "twr": 1.1756528488701332,
+      "dd": 0.29181138835128617,
+      "carry": 24959.780202191774,
+      "orders": 22,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 144145.1625306444,
+      "twr": 2.1150032270687937,
+      "dd": 0.34260554853285696
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -1.021405182655144e-14,
+      "dd": 0.0
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "base",
+    "start": "2009-06-01",
+    "end": "2026-11-13",
+    "deposit": 0,
+    "own": {
+      "final": 23485.876532191745,
+      "twr": 1.3485876532191745,
+      "dd": 0.6728387424277901,
+      "carry": 15572.573467808248,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 61255.795667502214,
+      "twr": 5.125579566750221,
+      "dd": 0.34231661811731706
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -4.440892098500626e-14,
+      "dd": -3.3306690738754696e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "base",
+    "start": "2009-06-01",
+    "end": "2026-11-13",
+    "deposit": 500,
+    "own": {
+      "final": 179957.10094308216,
+      "twr": 0.6495655310714235,
+      "dd": 0.5589476496790897,
+      "carry": 59639.612056917795,
+      "orders": 39,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 360218.24847946095,
+      "twr": 5.0625602151876015,
+      "dd": 0.3423848203941753
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 2.930988785010413e-14,
+      "dd": 2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "base",
+    "start": "2020-01-01",
+    "end": "2026-09-30",
+    "deposit": 0,
+    "own": {
+      "final": 20834.942440410952,
+      "twr": 1.0834942440410953,
+      "dd": 0.3294455293131151,
+      "carry": 4969.855559589042,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 21969.42923944113,
+      "twr": 1.1969429239441132,
+      "dd": 0.3423384257173844
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -1.2434497875801753e-14,
+      "dd": 1.1102230246251565e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "base",
+    "start": "2020-01-01",
+    "end": "2026-09-30",
+    "deposit": 500,
+    "own": {
+      "final": 81302.04815876712,
+      "twr": 0.9106881273427634,
+      "dd": 0.2900058159754523,
+      "carry": 12860.271841232865,
+      "orders": 14,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 88254.7923363621,
+      "twr": 1.1829170608148316,
+      "dd": 0.3432976273717079
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 3.1086244689504383e-15,
+      "dd": -2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "base",
+    "start": "2023-01-01",
+    "end": "2024-12-31",
+    "deposit": 0,
+    "own": {
+      "final": 12894.855547945204,
+      "twr": 0.28948555479452054,
+      "dd": 0.12600464974458048,
+      "carry": 1081.6044520547941,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 14195.478845670741,
+      "twr": 0.41954788456707415,
+      "dd": 0.11180919797195676
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -1.1102230246251565e-15,
+      "dd": 1.1102230246251565e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "base",
+    "start": "2023-01-01",
+    "end": "2024-12-31",
+    "deposit": 500,
+    "own": {
+      "final": 26012.667980821916,
+      "twr": 0.26946521679236324,
+      "dd": 0.12791108749103164,
+      "carry": 1628.2110191780812,
+      "orders": 5,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 27638.205693933174,
+      "twr": 0.415620156935683,
+      "dd": 0.11179935890496695
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 1.9984014443252818e-15,
+      "dd": -4.440892098500626e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "stress",
+    "start": "2017-01-01",
+    "end": "2026-09-30",
+    "deposit": 0,
+    "own": {
+      "final": 20899.453233972592,
+      "twr": 1.0899453233972594,
+      "dd": 0.43269308339311596,
+      "carry": 13115.386766027412,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 31335.559010694804,
+      "twr": 2.1335559010694802,
+      "dd": 0.342351980055945
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -2.2648549702353193e-14,
+      "dd": -5.551115123125783e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "stress",
+    "start": "2017-01-01",
+    "end": "2026-09-30",
+    "deposit": 500,
+    "own": {
+      "final": 101565.48462684931,
+      "twr": 0.6311361709731269,
+      "dd": 0.3371213730087086,
+      "carry": 35656.995373150676,
+      "orders": 18,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 143828.6765790039,
+      "twr": 2.1003459373546747,
+      "dd": 0.34264062652136595
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -3.9968028886505635e-15,
+      "dd": -5.551115123125783e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "stress",
+    "start": "2009-06-01",
+    "end": "2026-11-13",
+    "deposit": 0,
+    "own": {
+      "final": 14138.332451506874,
+      "twr": 0.4138332451506874,
+      "dd": 0.9312569836335649,
+      "carry": 24916.117548493134,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 61211.92998888391,
+      "twr": 5.121192998888391,
+      "dd": 0.34232852562217975
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 2.6645352591003757e-14,
+      "dd": 3.3306690738754696e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "stress",
+    "start": "2009-06-01",
+    "end": "2026-11-13",
+    "deposit": 500,
+    "own": {
+      "final": 135881.36800865753,
+      "twr": -0.023875030007378673,
+      "dd": 0.645530361452519,
+      "carry": 79876.4679913424,
+      "orders": 29,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 359396.29530820774,
+      "twr": 5.030149313898172,
+      "dd": 0.3423941860971955
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 5.329070518200751e-15,
+      "dd": -2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "stress",
+    "start": "2020-01-01",
+    "end": "2026-09-30",
+    "deposit": 0,
+    "own": {
+      "final": 17850.62910465754,
+      "twr": 0.7850629104657538,
+      "dd": 0.37272212006931205,
+      "carry": 7951.768895342455,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 21953.054988329528,
+      "twr": 1.195305498832953,
+      "dd": 0.3423721771857474
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 1.2878587085651816e-14,
+      "dd": -3.3306690738754696e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "stress",
+    "start": "2020-01-01",
+    "end": "2026-09-30",
+    "deposit": 500,
+    "own": {
+      "final": 71759.8597560548,
+      "twr": 0.5825018871893339,
+      "dd": 0.3248868542055837,
+      "carry": 18989.368243945195,
+      "orders": 12,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 88065.90206698334,
+      "twr": 1.1733942283699617,
+      "dd": 0.3434125323786411
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -4.440892098500626e-15,
+      "dd": -2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "stress",
+    "start": "2023-01-01",
+    "end": "2024-12-31",
+    "deposit": 0,
+    "own": {
+      "final": 12243.892876712329,
+      "twr": 0.22438928767123278,
+      "dd": 0.13849462236928822,
+      "carry": 1730.5671232876705,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 14184.544573185884,
+      "twr": 0.41845445731858844,
+      "dd": 0.11181871036736857
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -6.661338147750939e-16,
+      "dd": 3.3306690738754696e-16
+    }
+  },
+  {
+    "asset": "XAUUSD",
+    "tariff": "stress",
+    "start": "2023-01-01",
+    "end": "2024-12-31",
+    "deposit": 500,
+    "own": {
+      "final": 25022.013466191784,
+      "twr": 0.2063756630179303,
+      "dd": 0.13739444623653008,
+      "carry": 2545.3995338082195,
+      "orders": 5,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 27592.285029247014,
+      "twr": 0.4120989300916842,
+      "dd": 0.11203023564374748
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 1.7763568394002505e-15,
+      "dd": 2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "base",
+    "start": "2017-01-01",
+    "end": "2026-09-30",
+    "deposit": 0,
+    "own": {
+      "final": 6776.954176630821,
+      "twr": -0.32230458233691783,
+      "dd": 0.42797668288726487,
+      "carry": 3952.887608219176,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 31358.50345591306,
+      "twr": 2.1358503455913063,
+      "dd": 0.34232833591087897
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -4.440892098500626e-16,
+      "dd": 2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "base",
+    "start": "2017-01-01",
+    "end": "2026-09-30",
+    "deposit": 500,
+    "own": {
+      "final": 55898.280717821224,
+      "twr": -0.2678708360368408,
+      "dd": 0.37650082608349533,
+      "carry": 13167.180552328777,
+      "orders": 41,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 144145.1625306444,
+      "twr": 2.1150032270687937,
+      "dd": 0.34260554853285696
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -1.021405182655144e-14,
+      "dd": 0.0
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "base",
+    "start": "2009-06-01",
+    "end": "2026-11-13",
+    "deposit": 0,
+    "own": {
+      "final": 1992.1367021273945,
+      "twr": -0.8007863297872606,
+      "dd": 0.8103582386709998,
+      "carry": 5838.647313972604,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 61255.795667502214,
+      "twr": 5.125579566750221,
+      "dd": 0.34231661811731706
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -4.440892098500626e-14,
+      "dd": -3.3306690738754696e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "base",
+    "start": "2009-06-01",
+    "end": "2026-11-13",
+    "deposit": 500,
+    "own": {
+      "final": 75315.10983703355,
+      "twr": -0.6012829735432609,
+      "dd": 0.6196324309547991,
+      "carry": 31503.724995616456,
+      "orders": 62,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 360218.24847946095,
+      "twr": 5.0625602151876015,
+      "dd": 0.3423848203941753
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 2.930988785010413e-14,
+      "dd": 2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "base",
+    "start": "2020-01-01",
+    "end": "2026-09-30",
+    "deposit": 0,
+    "own": {
+      "final": 7675.408783605477,
+      "twr": -0.23245912163945226,
+      "dd": 0.29491801498367176,
+      "carry": 2414.0398947945146,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 21969.42923944113,
+      "twr": 1.1969429239441132,
+      "dd": 0.3423384257173844
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -1.2434497875801753e-14,
+      "dd": 1.1102230246251565e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "base",
+    "start": "2020-01-01",
+    "end": "2026-09-30",
+    "deposit": 500,
+    "own": {
+      "final": 43396.841810720536,
+      "twr": -0.22689777593495253,
+      "dd": 0.2892656913498217,
+      "carry": 7178.724685479452,
+      "orders": 31,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 88254.7923363621,
+      "twr": 1.1829170608148316,
+      "dd": 0.3432976273717079
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 3.1086244689504383e-15,
+      "dd": -2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "base",
+    "start": "2023-01-01",
+    "end": "2024-12-31",
+    "deposit": 0,
+    "own": {
+      "final": 8899.295407546573,
+      "twr": -0.11007045924534264,
+      "dd": 0.13312222285754416,
+      "carry": 778.9211457534236,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 14195.478845670741,
+      "twr": 0.41954788456707415,
+      "dd": 0.11180919797195676
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -1.1102230246251565e-15,
+      "dd": 1.1102230246251565e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "base",
+    "start": "2023-01-01",
+    "end": "2024-12-31",
+    "deposit": 500,
+    "own": {
+      "final": 19557.958850170548,
+      "twr": -0.10420622525214274,
+      "dd": 0.12606286118504018,
+      "carry": 1187.3003654794525,
+      "orders": 10,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 27638.205693933174,
+      "twr": 0.415620156935683,
+      "dd": 0.11179935890496695
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 1.9984014443252818e-15,
+      "dd": -4.440892098500626e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "stress",
+    "start": "2017-01-01",
+    "end": "2026-09-30",
+    "deposit": 0,
+    "own": {
+      "final": 846.3945491520299,
+      "twr": -0.915360545084797,
+      "dd": 0.9207085366254986,
+      "carry": 9882.219020547978,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 31335.559010694804,
+      "twr": 2.1335559010694802,
+      "dd": 0.342351980055945
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -2.2648549702353193e-14,
+      "dd": -5.551115123125783e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "stress",
+    "start": "2017-01-01",
+    "end": "2026-09-30",
+    "deposit": 500,
+    "own": {
+      "final": 41739.14730048219,
+      "twr": -0.5873175823783573,
+      "dd": 0.61297290799108,
+      "carry": 27244.413221917766,
+      "orders": 29,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 143828.6765790039,
+      "twr": 2.1003459373546747,
+      "dd": 0.34264062652136595
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -3.9968028886505635e-15,
+      "dd": -5.551115123125783e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "stress",
+    "start": "2009-06-01",
+    "end": "2026-11-13",
+    "deposit": 0,
+    "own": {
+      "final": 201.56139497260847,
+      "twr": -0.9798438605027392,
+      "dd": 0.980297845754635,
+      "carry": 7998.320726027393,
+      "orders": 2,
+      "margin_calls": 1,
+      "subhour_low_breaches_missed_by_open_checks": 3
+    },
+    "global_pac": {
+      "final": 61211.92998888391,
+      "twr": 5.121192998888391,
+      "dd": 0.34232852562217975
+    },
+    "own_delta": {
+      "final": 9.094947017729282e-13,
+      "twr": 0.0,
+      "dd": -1.1102230246251565e-16,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 2.6645352591003757e-14,
+      "dd": 3.3306690738754696e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "stress",
+    "start": "2009-06-01",
+    "end": "2026-11-13",
+    "deposit": 500,
+    "own": {
+      "final": 49287.56760368629,
+      "twr": -0.8593907264676808,
+      "dd": 0.8621887648079232,
+      "carry": 58970.85656301378,
+      "orders": 38,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 359396.29530820774,
+      "twr": 5.030149313898172,
+      "dd": 0.3423941860971955
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 5.329070518200751e-15,
+      "dd": -2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "stress",
+    "start": "2020-01-01",
+    "end": "2026-09-30",
+    "deposit": 0,
+    "own": {
+      "final": 4053.2376198136953,
+      "twr": -0.5946762380186305,
+      "dd": 0.5954522695271173,
+      "carry": 6035.099736986302,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 21953.054988329528,
+      "twr": 1.195305498832953,
+      "dd": 0.3423721771857474
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 1.2878587085651816e-14,
+      "dd": -3.3306690738754696e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "stress",
+    "start": "2020-01-01",
+    "end": "2026-09-30",
+    "deposit": 500,
+    "own": {
+      "final": 34902.5126068863,
+      "twr": -0.47750646651089046,
+      "dd": 0.4783605482638398,
+      "carry": 15625.697663013698,
+      "orders": 24,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 88065.90206698334,
+      "twr": 1.1733942283699617,
+      "dd": 0.3434125323786411
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -4.440892098500626e-15,
+      "dd": -2.220446049250313e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "stress",
+    "start": "2023-01-01",
+    "end": "2024-12-31",
+    "deposit": 0,
+    "own": {
+      "final": 7729.710242216438,
+      "twr": -0.22702897577835623,
+      "dd": 0.24091640623887622,
+      "carry": 1947.3028643835605,
+      "orders": 1,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 14184.544573185884,
+      "twr": 0.41845445731858844,
+      "dd": 0.11181871036736857
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": -6.661338147750939e-16,
+      "dd": 3.3306690738754696e-16
+    }
+  },
+  {
+    "asset": "EURUSD",
+    "tariff": "stress",
+    "start": "2023-01-01",
+    "end": "2024-12-31",
+    "deposit": 500,
+    "own": {
+      "final": 18022.888772797258,
+      "twr": -0.19978487662994338,
+      "dd": 0.21369179163306495,
+      "carry": 2831.30237260274,
+      "orders": 9,
+      "margin_calls": 0,
+      "subhour_low_breaches_missed_by_open_checks": 0
+    },
+    "global_pac": {
+      "final": 27592.285029247014,
+      "twr": 0.4120989300916842,
+      "dd": 0.11203023564374748
+    },
+    "own_delta": {
+      "final": 0.0,
+      "twr": 0.0,
+      "dd": 0.0,
+      "orders": 0,
+      "carry": 0.0,
+      "margin_calls": 0
+    },
+    "vt_delta": {
+      "final": 0.0,
+      "twr": 1.7763568394002505e-15,
+      "dd": 2.220446049250313e-16
+    }
+  }
+]

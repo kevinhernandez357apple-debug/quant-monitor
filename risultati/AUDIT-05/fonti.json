@@ -1,0 +1,406 @@
+{
+  "acquired": "2026-11-29T03:05:03.554494+00:00",
+  "venues": {
+    "BTC": {
+      "kraken": {
+        "archive_sha256": {
+          "XBTUSD_60.csv": "8e223ba40708314039ed95dfdff9c833d8f5341b43b59a95d73bc8aba132baed",
+          "XBTUSD_1440.csv": "27fd91e9528d421c606ff7cd37bf3b8a4eed3b39631beb09ac8aec36a9b69266",
+          "XBTUSD_1440_recent.json": "7dabbc465b25929f85c24c5254fef0ceb72342f274e8b4dab7569e251e1b5324"
+        },
+        "positive_hours": 102936
+      },
+      "bitstamp": {
+        "files": [
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1312156800&end=1326542400",
+            "sha256": "8499a841ba3d7dd5642ff0ae1c0e1ad43bdbe6ab5f167bf921c7353db7dc0418",
+            "rows": 895
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1326556800&end=1340942400",
+            "sha256": "0dc0146122dd24635119b9f28ca3a4f7752eb16f8693a1c9ad84c2d42f53d038",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1340956800&end=1355342400",
+            "sha256": "481330974ce90c35cb75a2a7cf3a5adc328c0e5826c22786d27d6987d492157e",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1355356800&end=1369742400",
+            "sha256": "4474dcc996ad0c8d09e4badb5d4052800f60eb2063f0efb019ce52e3d1915b1d",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1369756800&end=1384142400",
+            "sha256": "a84949331874352f190ed10a7911dd08db683de60dfd1b19f03740e3c175c60b",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1384156800&end=1398542400",
+            "sha256": "2502095d9ca21c8763f624a0a1d6ff5285e38e314749f3f82968a8658d423e57",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1398556800&end=1412942400",
+            "sha256": "0eb8a3dfdb7fe36eee6fe212e92dd20356b97f4b308bfd3507f47d209b4bc774",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1412956800&end=1427342400",
+            "sha256": "e6450b566b4aedf3bf5b65bacd3f63395c23581379ca5ace2442544316eb7e7a",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1427356800&end=1441742400",
+            "sha256": "befbf1c62a9606c84e2b029f8e7e5fd536749a9b09c39c0cc30f1928774eac4e",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1441756800&end=1456142400",
+            "sha256": "0fe6226ad7cbbf3331a81b25cd1a9d869a15a915ed820bcf36e9733922562502",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1456156800&end=1470542400",
+            "sha256": "9cc9db2dc10a457b0010765eebf501b436f54c5e58ca32e66fec954c0c87f536",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1470556800&end=1484942400",
+            "sha256": "ad302ec5b4a4105904cb6d09518a592e70e3477c5b512239a07ec0187074d18d",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1484956800&end=1499342400",
+            "sha256": "433a918f485e2f293baca1cf2b661dbd09ca25a919e0ac3b740452122c585359",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1499356800&end=1513742400",
+            "sha256": "9461abb9e0ebb98c55c48e83da1955882be310807ecb61b21c1e8b4a45caec04",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1513756800&end=1528142400",
+            "sha256": "f03771741a3f77de462a4936b55ed62803cb4f241244c198be43772b0add7b07",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1528156800&end=1542542400",
+            "sha256": "b34eb5ce6b2d5af032994819b447b5e6871635587ff0dda665b8ba69b4729dd4",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1542556800&end=1556942400",
+            "sha256": "fd7aed92b688cf8e99c7987dc51b58d81849383676cabdfee3eaed272e667e83",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1556956800&end=1571342400",
+            "sha256": "5c08aad30c560bbc13e8a9ad29138431c0323d6c4ea2840faf5bc25da22fd3d6",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1571356800&end=1585742400",
+            "sha256": "b4e10f4135f6ea46789beb2d01e378f3d1af5e2ee6d053abe15cddccda511052",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1585756800&end=1600142400",
+            "sha256": "bf6c6e518b29928f1d0312085d46342dab1aa4e7bf5560cfa5969c68d7e88a76",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1600156800&end=1614542400",
+            "sha256": "276016d45ace4523001061157a6713ab7208ce31d5247aff28064a912835c723",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1614556800&end=1628942400",
+            "sha256": "e68fd272d30733d48afdea8017898671024871e55a0c29544be7f5ed489bb87f",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1628956800&end=1643342400",
+            "sha256": "84586fe69a030e9a191fc7603223caf9f46e81381534e8417a5c608051b805ba",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1643356800&end=1657742400",
+            "sha256": "788183702bb4f5b8664df82c4a76debe2b8bbc6376f57c99dbbc61e00ca61e98",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1657756800&end=1672142400",
+            "sha256": "e16c7554b343721397ddc3d121d632b1c34d05845a63452860b56693431a8011",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1672156800&end=1686542400",
+            "sha256": "40ec8e8b13b3e2a812688b522ab22c7be4a557494911ef7a5deaad1a92cab5b7",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1686556800&end=1700942400",
+            "sha256": "cae386351339f0e51ed0ddb8869bfd1e06624086369e77f55d7ca60a1989bca6",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1700956800&end=1715342400",
+            "sha256": "b2a1b42dbeb3dfed78468203757820f57b832dd04dd72d62a74f6b5f9b451552",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1715356800&end=1729742400",
+            "sha256": "f68b9a853c412d598d0c4be990422e678def64b1686299a6926b7c9dceaff6a1",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1729756800&end=1744142400",
+            "sha256": "f156bc8c7c7150f56f617029e24b0e60df42ac35bc12640e72f52de2ed17c191",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1744156800&end=1758542400",
+            "sha256": "9dfdf53b52811f8887e21c08f48e9f2571569f06d8e22d6c994272c72ddd5340",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1758556800&end=1772942400",
+            "sha256": "a230d7ce967b44b62d9b5c1045665319d40633b25b8e797cb3b623d51edcdf6f",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=1000&start=1772956800&end=1787342400",
+            "sha256": "d88a7fd47841f14b0d47802cbea2a038fbdfd7c5e9219906a6bb10154b8212fd",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=14400&limit=588&start=1787356800&end=1795809600",
+            "sha256": "1be0c997e90a2bac2c94927780106c282eaac55e7bd3efe29246a42060997139",
+            "rows": 588
+          }
+        ],
+        "zero_volume_rows": 888
+      },
+      "checks": {
+        "D1": {
+          "overlap": 4786,
+          "first": "2013-10-06T00:00:00+00:00",
+          "last": "2026-11-27T00:00:00+00:00",
+          "first_venue": {
+            "rows": 4789,
+            "first": "2013-10-06T00:00:00+00:00",
+            "last": "2026-11-27T00:00:00+00:00",
+            "gap_count": 11,
+            "absent_slots": 12,
+            "max_absent_slots": 2
+          },
+          "second_venue": {
+            "rows": 5548,
+            "first": "2011-08-18T00:00:00+00:00",
+            "last": "2026-11-27T00:00:00+00:00",
+            "gap_count": 19,
+            "absent_slots": 33,
+            "max_absent_slots": 4
+          },
+          "median_abs_close_difference_bps": 4.657119571545021,
+          "p99_abs_close_difference_bps": 421.1494063405441
+        },
+        "H4": {
+          "overlap": 27345,
+          "first": "2013-10-06T20:00:00+00:00",
+          "last": "2026-09-30T20:00:00+00:00",
+          "first_venue": {
+            "rows": 27362,
+            "first": "2013-10-06T20:00:00+00:00",
+            "last": "2026-09-30T20:00:00+00:00",
+            "gap_count": 579,
+            "absent_slots": 1091,
+            "max_absent_slots": 13
+          },
+          "second_venue": {
+            "rows": 32595,
+            "first": "2011-08-18T12:00:00+00:00",
+            "last": "2026-11-27T20:00:00+00:00",
+            "gap_count": 309,
+            "absent_slots": 888,
+            "max_absent_slots": 29
+          },
+          "median_abs_close_difference_bps": 4.37056406425107,
+          "p99_abs_close_difference_bps": 347.731053161402
+        }
+      }
+    },
+    "ETH": {
+      "kraken": {
+        "archive_sha256": {
+          "ETHUSD_60.csv": "2d01e67714b628bde75a15eef88013e9f360671d65e01c82f7205c32673d06eb",
+          "ETHUSD_1440.csv": "63f81fbd846bf54f7a55e4ac98e8da42bd419ebbf70227fbf15272add46cec63",
+          "recent.json": "67acd69c199bc7b940967878e3bd7fe4b50a8ce96f226403fec97343a9b7e7be"
+        },
+        "positive_hours": 94244
+      },
+      "bitstamp": {
+        "files": [
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1501545600&end=1515931200",
+            "sha256": "696941601017e503ad15896b07dd15502850b4cb52e503d73288281ca003517d",
+            "rows": 906
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1515945600&end=1530331200",
+            "sha256": "1e7633e46030ba36acf7013e082d69c60502be926a65411a5b785680df27b806",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1530345600&end=1544731200",
+            "sha256": "9d2953663c2bd702304da580fec57f14eba8607f089e01839bcc11bad51c350e",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1544745600&end=1559131200",
+            "sha256": "8189942bc1d3a0c59820e2098ac1c5646d6d1416f8b30c72cef1d9625060f1c6",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1559145600&end=1573531200",
+            "sha256": "0ca3a9ac17483b2229e9582f350e72ebb3b11fa3397c78be79b8a6e4dc4cf78b",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1573545600&end=1587931200",
+            "sha256": "814ffe5c8c954f58ff99076f9181aed75b9d8503b034477b3a14d13975a5559f",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1587945600&end=1602331200",
+            "sha256": "50ce45072f54b38cd245cf60a3ea0a4b595482e2b561aa530a3d2994867634f7",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1602345600&end=1616731200",
+            "sha256": "815a06e69e76b36b43cb52a93b7431dc39a73fe612ec6e00db7f280629e4e847",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1616745600&end=1631131200",
+            "sha256": "3ffd53d009d5aedef6f57a6fff2a36257c0f0f9f43e418b1a17deb24403d3dc1",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1631145600&end=1645531200",
+            "sha256": "3be2c183cf09335a29d9ee0c81ef889d9fd2f46f660bc07faa955e28ba68e092",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1645545600&end=1659931200",
+            "sha256": "0bae84f033944a4ad1a3f99a66d2cac9e6959de68591726248daaae86b9196af",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1659945600&end=1674331200",
+            "sha256": "f5b48687a0fe8b70f3195d0bb07319addf2ee5a450d2ffaa6fd81e466152a763",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1674345600&end=1688731200",
+            "sha256": "445d9ab9e814e3735c98b5fece693aee5a0220f2bcee25a4736b2628acc2cdc1",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1688745600&end=1703131200",
+            "sha256": "9e8b55f0104f5e963764943594c59bf1e6743e8215816495b347bd8376fd01ee",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1703145600&end=1717531200",
+            "sha256": "ead565d3352238752a3a87a8d9565689ecada4c2eb90e08a5f4d23ff2357ba6f",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1717545600&end=1731931200",
+            "sha256": "3abdb2499dc4595f93dd2543267ad0d933201a2a4776e2a34dde39e2326b56be",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1731945600&end=1746331200",
+            "sha256": "b9e6bd50820366bd41da1b0be171440d950bb12c854030f57da7e0f70baed89e",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1746345600&end=1760731200",
+            "sha256": "fc667488e6188f8b5387f223c400c619554835f0f77700a8e3207b47bc70c6b9",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1760745600&end=1775131200",
+            "sha256": "61788daf951cecf863537219cd6eee1bfbf3549f2f5acfa0265e2946f0f3ba40",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=1000&start=1775145600&end=1789531200",
+            "sha256": "214be9753aa3bd424d57edd9d6045743a2ff468d27c179f87437d1837a668b93",
+            "rows": 1000
+          },
+          {
+            "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=14400&limit=436&start=1789545600&end=1795809600",
+            "sha256": "ac2c5183d7e447670b3ea2a77f31e74cefa88a5f6e82ec58b7da9955ed73e004",
+            "rows": 436
+          }
+        ],
+        "zero_volume_rows": 5
+      },
+      "checks": {
+        "D1": {
+          "overlap": 3390,
+          "first": "2017-08-16T00:00:00+00:00",
+          "last": "2026-11-27T00:00:00+00:00",
+          "first_venue": {
+            "rows": 4125,
+            "first": "2015-08-07T00:00:00+00:00",
+            "last": "2026-11-27T00:00:00+00:00",
+            "gap_count": 5,
+            "absent_slots": 6,
+            "max_absent_slots": 2
+          },
+          "second_venue": {
+            "rows": 3391,
+            "first": "2017-08-16T00:00:00+00:00",
+            "last": "2026-11-27T00:00:00+00:00",
+            "gap_count": 0,
+            "absent_slots": 0,
+            "max_absent_slots": 0
+          },
+          "median_abs_close_difference_bps": 3.2397977763432007,
+          "p99_abs_close_difference_bps": 82.81573498964856
+        },
+        "H4": {
+          "overlap": 19976,
+          "first": "2017-08-16T16:00:00+00:00",
+          "last": "2026-09-30T20:00:00+00:00",
+          "first_venue": {
+            "rows": 23987,
+            "first": "2015-08-07T12:00:00+00:00",
+            "last": "2026-09-30T20:00:00+00:00",
+            "gap_count": 209,
+            "absent_slots": 448,
+            "max_absent_slots": 12
+          },
+          "second_venue": {
+            "rows": 20337,
+            "first": "2017-08-16T16:00:00+00:00",
+            "last": "2026-11-27T20:00:00+00:00",
+            "gap_count": 2,
+            "absent_slots": 5,
+            "max_absent_slots": 4
+          },
+          "median_abs_close_difference_bps": 3.42750820153781,
+          "p99_abs_close_difference_bps": 100.66657597605611
+        }
+      }
+    }
+  }
+}

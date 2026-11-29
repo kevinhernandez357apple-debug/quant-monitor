@@ -1,0 +1,16 @@
+{
+  "id": "C05-FWD-1",
+  "registered": "2026-11-29T03:11:02.841886+00:00",
+  "source_result_sha": "fcdd9f0e5a7bd3095853f07ad3e07f0ad69b18de93d5ced811f101690a898652",
+  "primary": "Kraken ETH/USD D1",
+  "rules": [
+    "PAC",
+    "EMA16",
+    "EMA16C2",
+    "EMA16C2STRENGTH",
+    "BREAK40x20"
+  ],
+  "reason": "Monitor the best new ETH price-channel rule on the common first batch with three frozen comparators and the identical passive. Existing research observations are separate.",
+  "when": "First closed daily input as received, suppress backdated decisions. Execute from UTC day +2 at first actual subsequent observed bid/ask; initial decisions eligible no earlier than tomorrow UTC. Poll on existing research timer. One allocation per change, contribution or partial residual. Minimum ETH 0.01; cap at published top-of-book size and 1% previous market-day volume. Fee .004 and extra impact .001 base, .008 + .0025 adverse. Both monthly cash flows 0 or 500. No tax, no interest, no borrowing. USD closing mark from observed bid net of counterfactual sell fees. No exchange trade or order submission.",
+  "inputs": "Retain SHA of each official public Depth / OHLC response, bar revisions with real UTC receipt, and precise paper fill times. Skip stale quotes. First actionable data after freeze needed for forward performance. Holidays and missed polls never produce fills at unobserved prices."
+}

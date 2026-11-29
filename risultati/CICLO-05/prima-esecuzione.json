@@ -1,0 +1,14 @@
+{
+  "registered_utc": "2026-11-29T03:12:29.360148+00:00",
+  "id": "C05-trigger-1",
+  "evidence": {
+    "risultati/SWING-05/conti.json.gz": "fcdd9f0e5a7bd3095853f07ad3e07f0ad69b18de93d5ced811f101690a898652",
+    "risultati/SCALP-05/books-XAUUSD.json.gz": "9b9d986c9f7e1548662e61fab35fcd3a8a6ab3e723aa59b3c137ed9ed01d0a0e",
+    "risultati/SCALP-05/books-EURUSD.json.gz": "0af1168118d644d2e3cbb91a0fab7322ed3831f569e7784730e4346b8710689a"
+  },
+  "swing_compared": 32,
+  "swing_surviving": 0,
+  "scalp_compared": 8,
+  "scalp_positive": 0,
+  "question": "Nessuna regola swing della prima matrice combina drawdown fino al 35% e superiorità sul passivo. La forza relativa mensile rispetto a un mercato affine migliora il rendimento netto con meno rotazioni?"
+}

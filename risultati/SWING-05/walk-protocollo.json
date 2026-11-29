@@ -1,0 +1,5 @@
+{
+  "utc": "2026-11-29T03:08:38.902832+00:00",
+  "design": "Within each asset/timeframe pick highest CAGR on three preceding full years, all 8 rules plus PAC, once unconstrained and once daily drawdown <=35%; if none, cash. Alphabetical tie. Train in base zero-flow fresh accounts. Earliest new raw target first close in evaluation year, then normal 2-bar lag. Run single 2020\u2013Sep 2026 account retaining capital across switches, both tariff/deposit scenarios. Descriptive historical protocol refinement, all prior history previously studied.",
+  "code_sha256": "c123db25b3a15c43ce5eb8c063c763bb06ec09cd012d1e16b69601251e0f1406"
+}

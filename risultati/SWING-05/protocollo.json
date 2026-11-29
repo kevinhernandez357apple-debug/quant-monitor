@@ -1,0 +1,157 @@
+{
+  "id": "SWING-05-A",
+  "parent_commit": "199d4fc21e314e1fd8179d51cc0e165e69f85034",
+  "utc": "2026-11-29T03:05:22.091434+00:00",
+  "markets": {
+    "BTC/D1": {
+      "sha256": {
+        "XBTUSD_1440.csv": "27fd91e9528d421c606ff7cd37bf3b8a4eed3b39631beb09ac8aec36a9b69266",
+        "XBTUSD_60.csv": "8e223ba40708314039ed95dfdff9c833d8f5341b43b59a95d73bc8aba132baed",
+        "XBTUSD_1440_recent.json": "7dabbc465b25929f85c24c5254fef0ceb72342f274e8b4dab7569e251e1b5324"
+      },
+      "first": "2013-10-06",
+      "last": "2026-11-27",
+      "count": 4789,
+      "absent_slots": 12
+    },
+    "BTC/H4": {
+      "sha256": {
+        "XBTUSD_60.csv": "8e223ba40708314039ed95dfdff9c833d8f5341b43b59a95d73bc8aba132baed"
+      },
+      "first": "2013-10-06",
+      "last": "2026-09-30",
+      "count": 27362,
+      "absent_slots": 1091
+    },
+    "ETH/D1": {
+      "sha256": {
+        "ETHUSD_1440.csv": "63f81fbd846bf54f7a55e4ac98e8da42bd419ebbf70227fbf15272add46cec63",
+        "ETHUSD_60.csv": "2d01e67714b628bde75a15eef88013e9f360671d65e01c82f7205c32673d06eb",
+        "recent.json": "67acd69c199bc7b940967878e3bd7fe4b50a8ce96f226403fec97343a9b7e7be"
+      },
+      "first": "2015-08-07",
+      "last": "2026-11-27",
+      "count": 4125,
+      "absent_slots": 6
+    },
+    "ETH/H4": {
+      "sha256": {
+        "ETHUSD_60.csv": "2d01e67714b628bde75a15eef88013e9f360671d65e01c82f7205c32673d06eb"
+      },
+      "first": "2015-08-07",
+      "last": "2026-09-30",
+      "count": 23987,
+      "absent_slots": 448
+    }
+  },
+  "vt_sha256": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28",
+  "common": [
+    "2017-01-01",
+    "2026-09-30"
+  ],
+  "external_window": [
+    "2024-01-01",
+    "2025-12-31"
+  ],
+  "rules": {
+    "EMA16": {
+      "parent": "PAC",
+      "formula": "EMA(close,16)>EMA(close,64), 1 else 0, alpha=2/(n+1), first close seed, flat first 63 observations. MULTI-04 unchanged targets on D1.",
+      "source": "trend"
+    },
+    "EMA16ENTRY2": {
+      "parent": "EMA16",
+      "formula": "Require two consecutive EMA16 long signals to enter; exit on the first flat.",
+      "source": "trend"
+    },
+    "EMA16C2": {
+      "parent": "EMA16ENTRY2",
+      "formula": "Also require two consecutive zero readings to exit. Unchanged MULTI-04 double confirmation on D1.",
+      "source": "trend"
+    },
+    "EMA16C2STRENGTH": {
+      "parent": "EMA16C2",
+      "formula": "Multiply by 1/.25/.50 for close relative to 126 bars ago >1.10/<.90/otherwise. Zero before 126 observations. Exact MULTI-04 target logic on D1.",
+      "source": "risk"
+    },
+    "BREAK40x20": {
+      "parent": "PAC",
+      "formula": "Close strictly above maximum of preceding 40 highs enters, strictly below minimum of preceding 20 lows exits. Hold state otherwise.",
+      "source": "breakout"
+    },
+    "BREAK40x10": {
+      "parent": "BREAK40x20",
+      "formula": "Change only exit lookback from 20 to 10 previous lows.",
+      "source": "breakout"
+    },
+    "PULL1": {
+      "parent": "EMA16",
+      "formula": "While flat require active EMA16 and log(close/previous close) < minus 1.0 times SAMPLE SD of previous 20 log returns excluding current. Hold until EMA16 falls to zero.",
+      "source": "pullback"
+    },
+    "PULL075": {
+      "parent": "PULL1",
+      "formula": "Change only shock entry multiplier from 1.0 to .75. Same exit and sizing.",
+      "source": "pullback"
+    }
+  },
+  "books": {
+    "Carver": "4cdc406d2d894398dc5fad3f77653603fb4e35f8fe9272e23336eaa4bf0807f6",
+    "Chan": "7be40b64358c7fb51c0b3a9aaed0a1cd1f84dab12dac132f68830bde64cf2d46"
+  },
+  "sources": {
+    "trend": {
+      "source": "Carver, Advanced Futures Trading Strategies, strategies 5/8/9; EPUB has no fixed pagination",
+      "original": "Long-only slow trend and faster exponentially weighted forecasts on futures, separate return scaling.",
+      "adaptation": "Binary spot crossover and single-sided confirmation.",
+      "reason": "Information can diffuse over several bars.",
+      "failure": "Repeated reversals and fees in ranges."
+    },
+    "risk": {
+      "source": "Carver, Advanced Futures Trading Strategies, strategies 3/7/8; EPUB has no fixed pagination. Actual stepped mapping inherited from MULTI-04.",
+      "original": "Normalize size for risk and allow forecast magnitude to govern position.",
+      "adaptation": "Long-only step weights based on past 126 bars.",
+      "reason": "Limit exposure when recent trend is weak.",
+      "failure": "Lag when sharp reversals follow bear intervals."
+    },
+    "breakout": {
+      "source": "Carver, Advanced Futures Trading Strategies, strategy 21 Breakout, sections A breakout forecast and Different speeds of breakout",
+      "original": "Futures price location versus centre of historical range, normalized and smoothed.",
+      "adaptation": "Use distinct previous highs and lows; binary entry/exit instead of continuous forecast.",
+      "reason": "A break of the trading range may mark a persistent repricing.",
+      "failure": "False breakouts in directionless markets."
+    },
+    "pullback": {
+      "source": "Chan, Algorithmic Trading, ch. 4, Intraday Mean Reversion: Buy-on-Gap Model, pp. 92–96, especially p. 93",
+      "original": "SPX equities at the open, unusually weak opens versus prior lows, above moving average; cross-sectional ranking, same-day exit.",
+      "adaptation": "Individual crypto spot, close-to-close decline standardized against 20 prior returns, broader EMA trend, swing exit.",
+      "reason": "A liquidity-driven selloff can reverse inside an uptrend.",
+      "failure": "Structural repricing after a negative shock and missed persistent rallies."
+    }
+  },
+  "scenario": {
+    "initial_usd": 10000,
+    "monthly_usd": [
+      0,
+      500
+    ],
+    "cash_interest": 0,
+    "account": "Unitized USD spot without borrowing, taxes or yield. Injections first open in each later UTC month, transfer between NAV and units at pre-fill opening liquidation value. Project VT PAC same calendar, month starts on nontrading days held as cash until next native session; fees per MULTI-03.",
+    "fees": {
+      "base": 0.005,
+      "stress": 0.0105
+    },
+    "execution": "Every native close generates a target. Fill at open of native bar i+2 after signal i (extra delay scenario i+3). PAC immediately buy first open. Opening reference is first trade in slot; model charges 40bp taker+10bp spread/impact base per side or 80+25bp stress. Full desired trade floored to 8 decimals; cap each side at 1% of previous traded native bar volume, repeated each bar until requested size reachable. Study lot threshold BTC .001 or ETH .01, venue precision not assumed historically guaranteed. If a partial sale would leave subminimum dust keep minimum residual.",
+    "reallocation": "Initial target, changed target, new contribution or carried partial target generates rebalance. Compute target qty=weight*(cash+qty*open)/(open*(1+fee*weight)) for a new entry from cash, use exact solution cash+qty*open net cost and target fraction on both sides: trade=(w*(cash+qty*open)-qty*open)/(open*(1+sign(trade)*w*cost)). No churn on unchanged weight. Close NAV=cash+qty*close*(1-cost); do not insert artificial final sale or count last open cycle as a round trip.",
+    "duration": "First buy execution to final liquidation of that contiguous funded episode. Report completed trades only.",
+    "intrabar": "Flow-adjusted bounds across pre-fill open, post-fill open, H/L in either order, and close. Deposits valuation at opening. No stops or limit orders. Funding, borrowing and margin zero for spot.",
+    "capacity": "Lagged capacity rule is a hypothesis; publish observed current-bar participation and number of caps. Primary inputs are trades, not a quote book."
+  },
+  "windows": "Common 2017-01-01..2026-09-30, common-overlap control 2024–25, maximum own history after rule warmup with matched PAC/VT/parent, BTC halving/ETH merge ranges when tradable. Annual walk-forward selection using past three full years only; these are previously observed periods. Raw calendar returns, worst annual excess and annual wins/losses/ties.",
+  "evaluation": "Compare change vs direct parent, PAC and VT under base/stress and both deposit calendars; repeat additional bar delay. Eligible candidates require positive CAGR excess vs own under both costs and from multiple years; report DD35 independently. Select next conditional hypothesis after runs and preregister separately. No live orders. ",
+  "budget": "32 named strategy/timeframe/asset paths plus controls, 1 CPU thread and sequential markets, reserve memory <2 GiB. Three D1 ETH target definitions frozen from MULTI-04. Deposits, lag, costs and date ranges are scenarios.",
+  "primary_sources": [
+    "https://support.kraken.com/articles/360047124832-downloadable-historical-ohlcvt-open-high-low-close-volume-trades-data",
+    "https://www.kraken.com/features/fee-schedule"
+  ]
+}

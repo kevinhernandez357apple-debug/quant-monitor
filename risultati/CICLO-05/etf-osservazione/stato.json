@@ -1,0 +1,100 @@
+{
+  "protocol_sha256": "4533d734f699ed7dff3d7d8e517cd660d105a2fc59ef30c584d7e6986880d5c7",
+  "received_utc": "2026-11-29T03:21:40.328815+00:00",
+  "sources": {
+    "QQQ": {
+      "series": {
+        "last_bar": "2026-11-27",
+        "split_basis": "split adjusted to today's share basis, in dollars",
+        "tri_basis": "ETFIQ total return index, 100 on the first day, distributions reinvested on the ex-date",
+        "received_utc": "2026-11-29T03:21:37.046534+00:00",
+        "sha256": "d3b23dd862cc54ec92166597e3363b50fa91072b74a2b69ef513f74e67cf0fd1"
+      },
+      "quote": {
+        "exchange_status": "Closed",
+        "trade_stamp": "Nov 27, 2026",
+        "labeled_realtime": false,
+        "two_sided_and_sized": false,
+        "received_utc": "2026-11-29T03:21:38.079865+00:00",
+        "sha256": "014f8495bb32ca78664f60a19f4843607b5691348461fc2e5f692e2b0144cf9f"
+      }
+    },
+    "SPY": {
+      "series": {
+        "last_bar": "2026-11-27",
+        "split_basis": "split adjusted to today's share basis, in dollars",
+        "tri_basis": "ETFIQ total return index, 100 on the first day, distributions reinvested on the ex-date",
+        "received_utc": "2026-11-29T03:21:37.044776+00:00",
+        "sha256": "e7ac35513f864a9c85444688af3d1d7c1b8d551eb57a7235d0bc2be7979b08ef"
+      },
+      "quote": {
+        "exchange_status": "Closed",
+        "trade_stamp": "Nov 27, 2026",
+        "labeled_realtime": false,
+        "two_sided_and_sized": false,
+        "received_utc": "2026-11-29T03:21:40.151659+00:00",
+        "sha256": "6795c2202948c304ddf07520095b87f95d0d84ee51a90d33ee91e05070f9abcc"
+      }
+    },
+    "VT": {
+      "series": {
+        "last_bar": "2026-11-27",
+        "split_basis": "split adjusted to today's share basis, in dollars",
+        "tri_basis": "ETFIQ total return index, 100 on the first day, distributions reinvested on the ex-date",
+        "received_utc": "2026-11-29T03:21:37.162094+00:00",
+        "sha256": "65a5cd2bcdf6a6434ab76f759bd1902e6ccfe1b2932d9bd5f3bda8e44049ae52"
+      },
+      "quote": {
+        "exchange_status": "Closed",
+        "trade_stamp": "Nov 27, 2026",
+        "labeled_realtime": false,
+        "two_sided_and_sized": false,
+        "received_utc": "2026-11-29T03:21:40.328506+00:00",
+        "sha256": "4a2ea31271f726cd09b9a76b317ade93eafb8bcff1ffd6db9f90973efbcffaba"
+      }
+    }
+  },
+  "causal_sample": {
+    "months_matched": 35,
+    "first": "2024-01-02",
+    "last": "2026-11-02",
+    "matched_binary_targets": 70,
+    "historical_source_corporate_actions": {
+      "QQQ": {
+        "dividends": 90,
+        "splits": 1
+      },
+      "SPY": {
+        "dividends": 136
+      },
+      "VT": {
+        "dividends": 61
+      }
+    }
+  },
+  "execution": "pending timestamped executable quotes",
+  "first_eligible_month": "2026-12",
+  "latest_common_close": "2026-11-27",
+  "latest_conditional_anchor": "2026-11-27",
+  "conditional_if_next_session_begins_month": {
+    "REL": 0,
+    "ABS": 1,
+    "QQQ/PAC": 1,
+    "VT/PAC": 1
+  },
+  "missed_marks": 0,
+  "accounts": {},
+  "executable_fills": 0,
+  "last_prospective_mark": null,
+  "registered_intentions": 1,
+  "observed_postfreeze_mark_dates": 0,
+  "service_verification": {
+    "unit": "quant-monitor-multi04-forward.service",
+    "invocation": "f8d730ebf7524e47bbd237312b68ced8",
+    "last_result": "success",
+    "drop_in_exit_code": 0,
+    "daily_timer_utc": "00:45",
+    "next_scheduled_utc": "2026-11-30T00:45:00Z",
+    "rerun_same_anchor_added_intentions": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-29T03:09:53.818095+00:00",
+  "id": "SWING-05-B",
+  "decision_from_sha256": "fcdd9f0e5a7bd3095853f07ad3e07f0ad69b18de93d5ced811f101690a898652",
+  "source": "Carver, Advanced Futures Trading Strategies, strategies 3 and 7; size choices segregated from return forecast. Position-bias benchmark in Aronson (see prior MULTI-04).",
+  "seen": "No A rule on common dates had daily drawdown below 35%. ETH D1 range40/20 had highest CAGR among the new rules and the old EMA double-confirm strength had highest overall. Timing winner differs from 2020.",
+  "declared": [
+    "ETH/D1/BREAK40x20CAP40",
+    "ETH/D1/EMA16C2STRENGTHCAP40",
+    "ETH/D1/PACCAP40"
+  ],
+  "rules": "Change target notional only, to 0.40 times its parent. Account rebalances only under unchanged entry, exit, changed original weight, cashflow or pending participation cap. Price moves between decisions may push effective weight above forty per cent; same drift allowed for passive 40%. No parameter search.",
+  "hypothesis": "Will a conservative nominal allocation contain drawdown while retaining an advantage over passive gold-independent global equities and own passive ETH? Require daily and native-bar DD <=35%, same-asset and VT CAGR checks under base/stress, two cashflow cases and full historical phases. Compare raw and capped parents and passive-capped controls.",
+  "limitations": "40% is an exploratory sizing intervention selected after inspecting A; no inference of an independent historical test.",
+  "inputs": {
+    "ETHUSD_1440.csv": "63f81fbd846bf54f7a55e4ac98e8da42bd419ebbf70227fbf15272add46cec63",
+    "ETHUSD_60.csv": "2d01e67714b628bde75a15eef88013e9f360671d65e01c82f7205c32673d06eb",
+    "recent.json": "67acd69c199bc7b940967878e3bd7fe4b50a8ce96f226403fec97343a9b7e7be"
+  },
+  "code": "f5f4619dcaea5e52d34be4f369cba0f0b0c58ee70d33987b5585e232109c3583"
+}

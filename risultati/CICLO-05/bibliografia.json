@@ -1,0 +1,92 @@
+[
+  {
+    "id": "chan2013",
+    "author": "Ernest P. Chan",
+    "title": "Algorithmic Trading",
+    "section": "Ch. 6, Interday Momentum Strategies, pp. 145–147, esempio 6.2. Cap. 7, esempio del gap di apertura e cap. 3 sulle strategie di mean reversion.",
+    "consulted": true,
+    "usage": "L’autore ordina rendimenti passati tra titoli o contratti e testa portafogli long/short. Nella prosecuzione confrontiamo due soli mercati alla volta e usiamo liquidità per la gamba inattiva.",
+    "format": "pdf",
+    "sha256": "7be40b64358c7fb51c0b3a9aaed0a1cd1f84dab12dac132f68830bde64cf2d46"
+  },
+  {
+    "id": "carver2023",
+    "author": "Robert Carver",
+    "title": "Advanced Futures Trading Strategies",
+    "section": "Strategie 7–9 e 21, Constructing a breakout forecast. EPUB senza paginazione stabile.",
+    "consulted": true,
+    "usage": "Posizione del prezzo rispetto al centro del range storico e modulazione della previsione. Il nostro test sul perpetual usa soglie binarie e un’uscita più breve.",
+    "format": "epub",
+    "sha256": "4cdc406d2d894398dc5fad3f77653603fb4e35f8fe9272e23336eaa4bf0807f6"
+  },
+  {
+    "id": "carver2015",
+    "author": "Robert Carver",
+    "title": "Systematic Trading",
+    "section": "Sezione Position sizing, da p. 165, e Position sizing and measuring price volatility.",
+    "consulted": true,
+    "usage": "Collegare quantità, rischio stimato e valuta del conto. Nel test teniamo esposizione obiettivo iniziale al massimo unitaria e verifichiamo margine e costi in USD.",
+    "format": "mobi",
+    "sha256": "778215a1ad6d7371acfafbe9d6bbf3f9a45449da7a1d81609a68b58c2e855cb9"
+  },
+  {
+    "id": "aronson",
+    "author": "David Aronson",
+    "title": "Evidence-Based Technical Analysis",
+    "section": "Cap. 6, Data-Mining Bias, pp. 255–263 e 325–328.",
+    "consulted": true,
+    "usage": "Controllare il massimo tra molte regole confrontate. Blocchi sincroni di giorni sui differenziali netti per preservare dipendenza temporale e trasversale.",
+    "format": "pdf",
+    "sha256": "8896ace097b7a9e185f337673e373784d592f5645203b234f2614dea1b1d4fb2"
+  },
+  {
+    "id": "pardo",
+    "author": "Robert Pardo",
+    "title": "The Evaluation and Optimization of Trading Strategies",
+    "section": "Cap. 11, Walk-Forward Analysis, sezioni The Purpose of the Walk-Forward Analysis e An Example of a Walk-Forward Analysis (EPUB).",
+    "consulted": true,
+    "usage": "Scegliere sui dati precedenti e valutare sul segmento seguente, separando la data di scelta dalla prova. Gli storici già studiati rimangono esplorativi.",
+    "format": "epub",
+    "sha256": "42606eef2c791ef27581478d96b37f74a69648fbd44696bf82a795dc1601b558"
+  },
+  {
+    "id": "chan2009",
+    "author": "Ernest P. Chan",
+    "title": "Quantitative Trading",
+    "section": "Cap. 3 Backtesting, sezioni transaction costs e slippage, PDF pp. 82–86.",
+    "consulted": true,
+    "usage": "Contabilizzare spread, commissioni e impatto degli ordini come limiti alla capacità. Lo slippage simulato resta separato dal prezzo battuto.",
+    "format": "pdf",
+    "sha256": "b7d1f17cc0724a6306c39466f772ff66a62438ab15b22ef774b6e372badee6bd"
+  },
+  {
+    "id": "tulchinsky",
+    "author": "Igor Tulchinsky e collaboratori",
+    "title": "Finding Alphas",
+    "section": "How to Develop an Alpha. II: A Case Study, p. 35 stampata.",
+    "consulted": true,
+    "usage": "Guadagno per unità scambiata, turnover e drawdown. Confrontiamo il costo totale USD con il rendimento netto e la frequenza delle operazioni.",
+    "format": "pdf",
+    "sha256": "2109cbc39603e24da3b5d37a1384c6cf3a8b208d57792ac6f00d1ba5155317c5"
+  },
+  {
+    "id": "jansen",
+    "author": "Stefan Jansen",
+    "title": "Machine Learning for Algorithmic Trading, 2nd edition",
+    "section": "Timing of decisions – properly sequence signals and trades, PDF p. 382.",
+    "consulted": true,
+    "usage": "Il dato di chiusura diventa disponibile dopo la barra. I replay riportano il successivo prezzo ammissibile e misurano il costo del ritardo.",
+    "format": "pdf",
+    "sha256": "3aa1ffc8005be86198b42331ba82d2d70d911a20c53e5f3ac1260997caa32d29"
+  },
+  {
+    "id": "pik",
+    "author": "Jiri Pik, Ernest Chan, Jared Broad, Philip Sun, Vivek Singh",
+    "title": "Hands-On AI Trading with Python, QuantConnect, and AWS",
+    "section": "Cap. 8, AI for Risk Management and Optimization, discussione di figura 8.4 (EPUB).",
+    "consulted": true,
+    "usage": "Il confronto didattico isola il contributo del filtro escludendo costi. Per valutare un vantaggio negoziabile ripristiniamo costi e confronti di esecuzione. Nessun modello AI attribuito a questo ciclo.",
+    "format": "epub",
+    "sha256": "e127922d470d435285a71b078ca6b715afe90cef44563c2272c29c94cf644697"
+  }
+]

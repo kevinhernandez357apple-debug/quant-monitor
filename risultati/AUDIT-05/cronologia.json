@@ -1,0 +1,208 @@
+{
+  "crypto": {
+    "BTC": {
+      "D1": {
+        "hours_after_nominal_open": {
+          "0": 3556,
+          "15": 1,
+          "11": 1,
+          "1": 1,
+          "2": 1
+        },
+        "partial_H1_coverage": 17,
+        "slots_with_any_trade": 3560,
+        "candidate_fills": {
+          "PAC": {
+            "orders": 2,
+            "checked_with_H1": 2,
+            "first_quoted_hour_later_than_slot": 0,
+            "max_hours": 0
+          },
+          "BREAK40x20": {
+            "orders": 60,
+            "checked_with_H1": 60,
+            "first_quoted_hour_later_than_slot": 0,
+            "max_hours": 0
+          },
+          "EMA16C2STRENGTH": {
+            "orders": 140,
+            "checked_with_H1": 140,
+            "first_quoted_hour_later_than_slot": 0,
+            "max_hours": 0
+          }
+        }
+      },
+      "H4": {
+        "hours_after_nominal_open": {
+          "0": 21337,
+          "3": 2,
+          "2": 3,
+          "1": 6
+        },
+        "partial_H1_coverage": 22,
+        "slots_with_any_trade": 21348,
+        "candidate_fills": {
+          "PAC": {
+            "orders": 6,
+            "checked_with_H1": 6,
+            "first_quoted_hour_later_than_slot": 0,
+            "max_hours": 0
+          },
+          "BREAK40x20": {
+            "orders": 622,
+            "checked_with_H1": 622,
+            "first_quoted_hour_later_than_slot": 1,
+            "max_hours": 1
+          },
+          "EMA16C2STRENGTH": {
+            "orders": 1077,
+            "checked_with_H1": 1077,
+            "first_quoted_hour_later_than_slot": 0,
+            "max_hours": 0
+          }
+        }
+      }
+    },
+    "ETH": {
+      "D1": {
+        "hours_after_nominal_open": {
+          "0": 3554,
+          "2": 2,
+          "1": 2,
+          "11": 1
+        },
+        "partial_H1_coverage": 41,
+        "slots_with_any_trade": 3559,
+        "candidate_fills": {
+          "PAC": {
+            "orders": 4,
+            "checked_with_H1": 4,
+            "first_quoted_hour_later_than_slot": 0,
+            "max_hours": 0
+          },
+          "BREAK40x20": {
+            "orders": 273,
+            "checked_with_H1": 273,
+            "first_quoted_hour_later_than_slot": 1,
+            "max_hours": 1
+          },
+          "EMA16C2STRENGTH": {
+            "orders": 534,
+            "checked_with_H1": 534,
+            "first_quoted_hour_later_than_slot": 1,
+            "max_hours": 2
+          }
+        }
+      },
+      "H4": {
+        "hours_after_nominal_open": {
+          "0": 21329,
+          "1": 11,
+          "2": 5,
+          "3": 2
+        },
+        "partial_H1_coverage": 63,
+        "slots_with_any_trade": 21347,
+        "candidate_fills": {
+          "PAC": {
+            "orders": 19,
+            "checked_with_H1": 19,
+            "first_quoted_hour_later_than_slot": 0,
+            "max_hours": 0
+          },
+          "BREAK40x20": {
+            "orders": 1753,
+            "checked_with_H1": 1753,
+            "first_quoted_hour_later_than_slot": 6,
+            "max_hours": 3
+          },
+          "EMA16C2STRENGTH": {
+            "orders": 7903,
+            "checked_with_H1": 7903,
+            "first_quoted_hour_later_than_slot": 9,
+            "max_hours": 3
+          }
+        }
+      }
+    }
+  },
+  "intraday": {
+    "EURUSD": {
+      "sessions_per_feed": {
+        "HistData": 463,
+        "Exness": 519
+      },
+      "utc_days_with_both": 463,
+      "complete_first_five_minutes_on_both": 463,
+      "new_york_local_hour_for_14_utc": {
+        "HistData": {
+          "9": {
+            "observed": 174,
+            "complete_range": 174,
+            "median_daily_spread_bps": 0.2729195913174355,
+            "p95_largest_session_gap_s": 21.04385
+          },
+          "10": {
+            "observed": 289,
+            "complete_range": 289,
+            "median_daily_spread_bps": 0.18611749597436208,
+            "p95_largest_session_gap_s": 26.05359999999999
+          }
+        },
+        "Exness": {
+          "9": {
+            "observed": 179,
+            "complete_range": 179,
+            "median_daily_spread_bps": 0.5566172514255991,
+            "p95_largest_session_gap_s": 24.55489999999999
+          },
+          "10": {
+            "observed": 340,
+            "complete_range": 340,
+            "median_daily_spread_bps": 0.5529699184270528,
+            "p95_largest_session_gap_s": 29.0588
+          }
+        }
+      }
+    },
+    "XAUUSD": {
+      "sessions_per_feed": {
+        "HistData": 453,
+        "Exness": 516
+      },
+      "utc_days_with_both": 453,
+      "complete_first_five_minutes_on_both": 452,
+      "new_york_local_hour_for_14_utc": {
+        "HistData": {
+          "9": {
+            "observed": 171,
+            "complete_range": 171,
+            "median_daily_spread_bps": 1.6394660464028512,
+            "p95_largest_session_gap_s": 14.915
+          },
+          "10": {
+            "observed": 282,
+            "complete_range": 282,
+            "median_daily_spread_bps": 1.6450376264242912,
+            "p95_largest_session_gap_s": 13.466949999999997
+          }
+        },
+        "Exness": {
+          "9": {
+            "observed": 178,
+            "complete_range": 178,
+            "median_daily_spread_bps": 0.6171751460508059,
+            "p95_largest_session_gap_s": 11.962900000000001
+          },
+          "10": {
+            "observed": 338,
+            "complete_range": 337,
+            "median_daily_spread_bps": 0.5946099559840858,
+            "p95_largest_session_gap_s": 11.265649999999999
+          }
+        }
+      }
+    }
+  },
+  "method": "Kraken OHLCVT timestamps denote slots. Opening trade time cannot be recovered within the first H1. A late first H1 provides a lower bound on the delay. HistData is fixed UTC-5 throughout the year. Exness source timestamps are UTC. The same 14:00 UTC window is 09:00 or 10:00 in New York as daylight saving changes."
+}

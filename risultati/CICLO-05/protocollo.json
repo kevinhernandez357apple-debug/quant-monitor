@@ -1,0 +1,45 @@
+{
+  "id": "CICLO-05",
+  "registered_utc": "2026-11-29T03:06:27.217072+00:00",
+  "parent": "199d4fc21e314e1fd8179d51cc0e165e69f85034",
+  "primary_dates": [
+    "2017-01-01",
+    "2026-09-30"
+  ],
+  "secondary_derivative_dates": [
+    [
+      "2020-01-01",
+      "2026-09-30"
+    ],
+    [
+      "2024-01-01",
+      "2026-09-30"
+    ]
+  ],
+  "primary_ranks": "Only the same USD dates, 10000 at start, base or stress, +0 or +500/month. Compare passive investments in exactly the same product and VT. Rank by annualized unit NAV, separately with daily DD <=0.35. Show intraday DD when available. Keep passive alternatives. No rank for incomplete coverage.",
+  "discovery": "New and previously examined periods are exploratory. Use time-block resampling of aligned daily excess log returns versus own product, max across all available families in that period; 999 draws, mean block length 20 calendar days, seed 20261129. Include carry/fees and zeros on officially closed days. A trial without a trace cannot count as independent evidence.",
+  "budget": {
+    "swing": 36,
+    "spot_registered": 32,
+    "additional_derivative_accounts_as_configs": 4,
+    "scalp": 12,
+    "workers": "One computational process/core per lane, three lanes plus coordinator, BLAS one thread; scheduled follow-ups one process; reserve >=8 GiB free disk. No live orders."
+  },
+  "preserve": "MULTI-04 baseline, all three frozen ETH rules, ETH-NEUTRAL75 legacy automation, TradeX and Annaly operate separately.",
+  "short": {
+    "ids": [
+      "P5-BTC-BRK100-L",
+      "P5-BTC-BRK100-LS",
+      "P5-ETH-BRK100-L",
+      "P5-ETH-BRK100-LS"
+    ],
+    "product": "Binance USDT linear perpetual, USD reporting via prior conversion; input hashes of MULTI-04 short",
+    "source": "carver2023 strategy 21; binary long/cash from MULTI-03 BRK100",
+    "rule": "Same closing-price breakout above highest of preceding 100 spot daily closes; exit if below lowest of preceding 50. Long leg +1 on the derivative. The child changes only the inactive target from zero to -0.5. Executable from next day at 01 UTC on outright contract, original engine precision, impact, fees, funding and margin. Passive comparator always holds +1 in the identical perpetual, unchanged sizing conventions; also show VT and spot comparator separately.",
+    "why": "Downside persistence after the long stops might compensate for carry costs. Likely failure in choppy range and V-shaped rebounds. Test superiority of child over long/cash and identical-product PAC in base and adverse; full-year superiority and 35% drawdown remain mandatory for promotion."
+  },
+  "next_automation": {
+    "policy": "After signed first-lot results exist, derive and seal a separate family of cross-sectional momentum. If next-open active returns underperform own PAC or DD exceeds 35%, try rank against a peer with low-turnover month-end review. Otherwise use the same test as cross-market transfer. Fixed universe BTC vs ETH and QQQ vs SPY, one rule per asset, no shorts. Lookback 252 native observations; invest when own trailing simple return exceeds peer trailing return. Flat otherwise or on ties. Freeze 4 outputs before examining any follow-up performance. Compare matching parent (own positive-return 252 at monthly review), own passive and VT. A further test may change just the review calendar after observing attributable outcomes.",
+    "prerequisites": "Completed, nonempty, hashed first-lot artifacts. Existing user systemd research timer only. Store invocation signature, protocol, individual account calculations and independent check."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "EURUSD passive CFD 2009-06-01 through 2026-11-13, stress, no deposits",
+  "hourly_open_final": 201.56139497260847,
+  "hourly_low_flags": 3,
+  "observed_first_crossing": {
+    "utc": "2018-06-15T08:05:21.160000+00:00",
+    "bid": 1.15447,
+    "quantity": 7000,
+    "net_liquidation_usd": 201.6064077821975,
+    "source_archive_sha256": "21d916836c056f83f27a9522c3c760264a60ee16745c69b5f7cbad918df00aa4"
+  },
+  "change_usd": 0.04501280958902498,
+  "assumption": "Immediate liquidation on the first admissible bid meeting the 2.5% maintenance threshold, with modelled commission and slippage. Cash remains idle after liquidation. Broker rules, latency and fill are unverified."
+}
