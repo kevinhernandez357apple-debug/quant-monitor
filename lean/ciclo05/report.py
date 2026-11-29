@@ -122,10 +122,48 @@ def build():
     return rows
 
 
+def write_tables(rows):
+    def number(v,digits=2):
+        return '—' if v is None else f'{v:,.{digits}f}'.replace(',','~').replace('.',',').replace('~','.')
+    def pct(v):
+        return '—' if v is None else number(100*v,3 if 0<abs(v)<.0001 else 2)+'%'
+    def title(r):
+        return r['market']+' · '+r['rule']
+    def line(r):
+        duration=r['mean_days']
+        span='—' if duration is None else number(duration*1440,1)+' min' if duration<.1 else number(duration,1)+' g'
+        return '| '+' | '.join([title(r),r['product'],pct(r['net']),pct(r['own']),pct(r['vt']),pct(r['dd']),
+            number(r['per_year']),span,number(r['costs']),f"{r['wins']}/{r['losses']}/{r['ties']}",number(r['final'],0)])+' |'
+    text=['# Classifiche a parità di date','',
+        'Saldo in USD; rendimento annuo composto netto su patrimonio per quota, drawdown giornaliero. Le imposte personali sono escluse. Le righe di controllo includono i passivi. [Metodi, dati ed esecuzioni](README.md) · [Dashboard con filtri](dashboard.html)','',
+        '| Dal | Costi | USD/mese | Prima per rendimento | TWR ann. | DD | Prima entro DD 35% | TWR ann. | DD |',
+        '|---|---|---:|---|---:|---:|---|---:|---:|']
+    for start in STARTS:
+        for t in ('base','stress'):
+            for flow in (0,500):
+                matches=[r for r in rows if r['period'][0]==start and r['tariff']==t and r['monthly']==flow]
+                high=max(matches,key=lambda r:r['net'])
+                risk=max((r for r in matches if r['dd']<=.35),key=lambda r:r['net'])
+                text.append('| '+' | '.join([start,t,str(flow),title(high),pct(high['net']),pct(high['dd']),title(risk),pct(risk['net']),pct(risk['dd'])])+' |')
+    for start in STARTS:
+        section=sorted((r for r in rows if r['period'][0]==start and r['tariff']=='base' and not r['monthly']),key=lambda r:-r['net'])
+        text.extend(['',f'## {start} — {ENDS}','',
+            f'{len(section)} alternative ordinate per TWR annuo, base senza apporti. Gli anni confrontati sono quelli civili completi. Il 2026 è parziale.','',
+            '| Strumento · regola | Prodotto | Netto ann. | PAC | VT | DD | Chiuse/anno | Durata | Costi USD | Anni +/−/= | Saldo USD |','|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|'])
+        text.extend(line(r) for r in section)
+    (OUT/'classifiche.md').write_text('\n'.join(text)+'\n')
+
 def main():
     rows=build()
     rows.sort(key=lambda x:(x['period'],x['tariff'],x['monthly'],-x['net']))
     save(OUT/'classifiche.json.gz',rows)
+    later=OUT/'trimestrale/confronto.json.gz'
+    if later.is_file():
+        extra=[r for r in read('CICLO-05/trimestrale/confronto.json.gz')
+               if r['venue']=='PRIMARY' and r['period'][0] in STARTS and r['period'][1]==ENDS]
+        rows=sorted(rows+extra,key=lambda r:(tuple(r['period']),r['tariff'],r['monthly'],-r['net']))
+        save(OUT/'classifiche-con-prosecuzione.json.gz',rows)
+    write_tables(rows)
     compact=[]
     detail = ('market','lane','rule','product','period','tariff','monthly','net','own','vt','dd','within_bar_dd','per_year','mean_days','costs','wins','losses','ties','every_year','worst_excess_pp','final','capital','xirr','recovery_days','unrecovered','parent')
     for r in rows:compact.append({k:r[k] for k in detail})

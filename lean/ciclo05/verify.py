@@ -45,6 +45,19 @@ def verify():
             raise ValueError(('Capital versus TWR',key))
         if row['wins']+row['losses']+row['ties']!=row['annual_comparable']:
             raise ValueError(('Annual counts',key))
+    extra=BASE/'trimestrale/esito.json'
+    if extra.is_file():
+        quarterly=load(extra)
+        if quarterly['proposal']!=digest(extra.parent/'specifica.json'):
+            raise ValueError('Quarterly proposal mismatch')
+        for path,expected in quarterly['outputs'].items():
+            if digest(extra.parent/path)!=expected:
+                raise ValueError('Quarterly output mismatch: '+path)
+        if load(BASE/'coda-successiva.json')['quarterly']!=digest(extra):
+            raise ValueError('Next ETF proposal detached from quarterly result')
+        updated=load(BASE/'classifiche-con-prosecuzione.json.gz')
+        if len(updated)<=len(ranks):
+            raise ValueError('Quarterly runs are missing in the updated dashboard')
     subset=[r for r in ranks if r['period'][0]=='2017-01-01' and r['monthly']==0 and r['tariff']=='base']
     best=max(subset,key=lambda r:r['net'])
     risk=max((r for r in subset if r['dd']<=.35),key=lambda r:r['net'])
