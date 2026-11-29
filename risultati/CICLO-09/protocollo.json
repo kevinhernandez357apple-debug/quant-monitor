@@ -1,0 +1,17 @@
+{
+  "id": "C09-INTRADAY-VERIFICA",
+  "timestamp": "2026-11-29T14:00:58.681924+00:00",
+  "source_commit": "d4a197d358680bbcda9910f3dd38fed7f89e0b29",
+  "decision": "Prima contare per ogni prodotto/regola/capitale gli esiti con profitto dei cicli, NAV > USD liquidi sul secondo periodo, sia base sia stress; registrare separatamente robustezza in entrambi i periodi, superiorità del passivo proprio e validazione dopo freeze. Criteri cumulativi separati, conteggio completo delle alternative, nessun cambio di leva.",
+  "inference": "Per la continuazione Bybit 2 finestre da 21d: differenze NAV giornaliere (USD normalizzati per capitale) rispetto a cash e portafoglio passivo identico, 6 blocchi contigui di 7 giorni dagli ancoraggi preregistrati. Test esatto dei segni casuali dei P&L di blocco (ipotesi di simmetria/indipendenza dei blocchi, potenza bassa), 64 assegnazioni, p congiunto massimo dei due p e Holm su 6 confronti (3 capitali x 2 esecuzioni). Separare le due finestre, i capitali replicano gli stessi segnali. Kraken: giornate isolate, statistiche per sessione osservata e nessuna settimana/serie di perdite continua ricostruita; gate al periodo successivo e avverso separato dal confronto completo. I risultati erano storici al freeze, nuovi al test quando la relativa specifica è stata registrata. Solo le ricevute successive del collector locale costituiscono osservazione prospettica.",
+  "charge": "Nessun costo retail depositi/ritiri/tasse assunto nei conti già denominati in USD. Confronti esatti ai costi dei rispettivi protocolli; simulazioni BBO con limiti di visibilità.",
+  "sources_italy": "sede-italia.json",
+  "headref": "codex/ciclo08",
+  "preservation": "Nuovo ramo codex/ciclo09, nessuna variazione alle strategie e servizi congelati.",
+  "prior_files": {
+    "risultati/CICLO-08/protocollo.json": "cab460c4e56559f12f70017864af147973fb7cd95283e9240c86afff7d4c04d6",
+    "risultati/CICLO-08/CRYPTO/accounts.json.gz": "b856db8043a0afaf6f1c946c92a8dd3f17acf1d6c4914f10c625112ed197eec4",
+    "risultati/CICLO-08/FORWARD/protocollo.json": "7754f138fc7f43d37f05a71d2d047a431913e6ed960687434a8560fb4bd67811",
+    "risultati/CICLO-09/CONTINUO/protocollo.json": "426c52a1004e33c48dee0cf46a507915ca9efb49c3738e4d281a11da524fbb77"
+  }
+}

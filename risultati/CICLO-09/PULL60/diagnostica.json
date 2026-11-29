@@ -1,0 +1,6 @@
+{
+  "registered": "2026-11-29T14:03:56.016501+00:00",
+  "already_known": "The base-to-lag3 wallet change at 10k in Aug 2025 is -303.54 USD, inclusive of changed size and future trades.",
+  "next": "At each original base fill minute, take at most the intersection of original size and the displayed quantity allowed at 3 seconds (10% cap). Compare that quantity at the two side prices, keeping the original impact, commission and FX. Include only if both sizes meet venue lot+5 USDT minimum. This diagnostic is a mark of price difference on known inventory; it is not a chronological portfolio or an additional component of the NAV bridge. Publish both notional coverage and differences in directional executable price.",
+  "concentration": "Calculate concentration of realized closed USD P&L in top one and three positive trades and NAV change in top one and three days. Omitting a winner is arithmetic evidence of reliance, not a new strategy backtest."
+}

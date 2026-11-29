@@ -1,5 +1,7 @@
 # Quant Monitor
 
+**CICLO-09 · Utile giornaliero ed eseguibilità intraday.** La revisione riconcilia i 65 trade ETH di agosto, testa 42 giorni successivi sul book originario e verifica gli stessi segnali su BTC/USD ed ETH/USD disponibili in Italia. [Rapporto ad Astra Pro](risultati/CICLO-09/README.md) · [Risultati per capitale e costi](risultati/CICLO-09/conti-giornalieri.csv) · [Osservazione prospettica](risultati/CICLO-09/PULL60-FORWARD/README.md)
+
 **CICLO-08 · Ricerca per il trading attivo.** Il lotto misura quanto resta di ogni operazione dopo i costi, con conti da 100, 1.000 e 10.000 USD. Per consultare frequenza, guadagni giornalieri e passivi vedi il [resoconto per Astra Pro](risultati/CICLO-08/README.md), il [cruscotto offline](risultati/CICLO-08/dashboard.html), i [5.140 conti](risultati/CICLO-08/tabella-conti.csv) e i [regimi di mercato](risultati/CICLO-08/regimi.csv).
 
 **CICLO-07, conti per Astra Pro.** Per confrontare il rendimento in dollari di swing, intraday, scalping e retest oro parti dal [resoconto](risultati/CICLO-07/README.md), dalle [classifiche](risultati/CICLO-07/classifiche.md) o dal [cruscotto offline](risultati/CICLO-07/dashboard.html). Il [CSV di tutti gli scenari](risultati/CICLO-07/conti-e-profitti.csv) comprende i quattro capitali e i due calendari di apporti.

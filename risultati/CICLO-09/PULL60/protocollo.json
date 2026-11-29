@@ -1,0 +1,21 @@
+{
+  "id": "C09-PULL60-AUDIT",
+  "frozen": "2026-11-29T13:59:05.546666+00:00",
+  "base_commit": "d4a197d358680bbcda9910f3dd38fed7f89e0b29",
+  "scope": "Replay 12 original fully continuous Bybit Global ETH/USDT PULL60 accounts (no change of signal or dates). Previously inspected 2025-08-01 to 21 and 2026-02-01 to 21. Isolated fresh $100/1000/10000 accounts, original base/stress. Reconcile every timestamp, rounded quantity, fill, cash, fee and daily NAV. No live or prospective claim.",
+  "digests": {
+    "lean/ciclo08/crypto_engine.py": "d0fd9f555487aebce48c8d77cffa04787b68ba9211749cac83c93f883b86cdc0",
+    "lean/ciclo08/crypto_decode.cpp": "39dd729c29fbaca08414d0fd31e29ba19ff1dfff36f1bb3f831c1b04e0df4704",
+    "risultati/CICLO-08/CRYPTO/protocollo.json": "cfd7ac4baee5345c6918baea4fc75e50f40b69128793c309a54627f0339e4e34",
+    "risultati/CICLO-08/CRYPTO/qualita.json": "2623972963b2ec12a7ca91e463e3db6d5216d1cd2eb83e0616ec84c39ce0ce1c",
+    "risultati/CICLO-08/CRYPTO/accounts.json.gz": "b856db8043a0afaf6f1c946c92a8dd3f17acf1d6c4914f10c625112ed197eec4",
+    "risultati/CICLO-08/CRYPTO/curves.json.gz": "907f1a078c9e5f1b969017e45911592b049d6935aaeca899efbecc6a10389be6",
+    "risultati/CICLO-08/CRYPTO/fonte-contratti-fx.json": "cb5f15087fb24e29b643a4ca9adddf6c5bf6cb16ac26bbd1766f86110b472820"
+  },
+  "cost_basis": "Two weighted-average books: USD acquisition cost basis allocated to actual sale quantity vs net USD proceeds at sell FX; native USDT crypto gross acquisition cost vs proceeds in USDT (and translation at sell FX), distinct from quote-currency FX cash gains and mark on unsold ETH. Actual fee uses received base currency on buy and quote on sell. Realized-on-sale and completed-round-trip P&L are separately reported; FX into USD is modeled only at inception/terminal reserve, not after each sell. Streak sign epsilon 1e-8 USD, zeros break consecutive runs.",
+  "bridge": "Use two exact alternative additive identities, never add costs to a net P&L. 1. USD weighted-average realized ETH + open ETH bid gain + FX on disposed USDT and still-held USDT minus initial conversion, unsellable terminal dust, exit trading and terminal FX reserves. 2. Mark actual currency+inventory at each fill and closed minute midpoint; apply FX move to previously marked native wealth before the spot move, then entry/exit spread, impact and fees (buy fee on base qty marked at mid); subtract terminal bid/mid spread, dust, exit and FX reserves.",
+  "comparison": "Ordered one-component sensitivity path. Original base -> quote lag 1 to 3 seconds -> participation 10% to 2% -> impact 1 to 4bp -> FX conversion charge/reserve 20 to 50bp (stress). Same native signals in each. Counterfactual order chosen in advance; interactions depend on order. Also pair completed trades by original hourly signal; compare net realized USD on common minimum gross entry quantity, excess size, unmatched completions, and residual to bridge delta NAV. Identified execution scenarios, not new trading strategies.",
+  "capital": "Time-weight USD cost of ETH acquired, actual (microsecond) holding interval, average and maximum committed cost; in addition sample ETH marked inventory exposure USD at minute-end plus fills, report mean/peak. Scheduled time in force follows original; empty calendar days/weeks included. Group P&L by UTC day/week/regime and assign cycle profit entirely to completion timestamp; partial sale P&L separately assigned to time of each sale.",
+  "rules": "Previous 6h momentum measured C[t-2] vs C[t-8] + preceding close negative C[t-1]<C[t-2]. Eight consecutive complete H1 bars, each requires 60 represented minutes + last price <=10s before hour close. Entry after boundary + 1s or 3s, IOC 10s allowance, one purchase; exit at first minute boundary >= first fill +180 min, further sell IOC every minute while marketable. No short/no additions during an open cycle; material dust preserved and can become sellable. Publish counts and P&L without raw quotes or order files; private audit ordinals link receipts.",
+  "limitations": "Historical data already known; displayed size is an assumption not a broker fill. Global venue and FX conversion are not proven executable for Italian resident. No annualization."
+}

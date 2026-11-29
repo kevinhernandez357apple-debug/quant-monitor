@@ -1,0 +1,35 @@
+{
+  "id": "C09-L2-OBS-01",
+  "frozen": "2026-11-29T14:00:48.565658+00:00",
+  "cutoff_exclusive_utc": "2026-11-29T14:00:00+00:00",
+  "last_slot_allowed": 29932679,
+  "protocol08": "7754f138fc7f43d37f05a71d2d047a431913e6ed960687434a8560fb4bd67811",
+  "collector_code": "e3255f1cb1ff4e98ba6f2edcd0a9ecb53e0606518791e1672746d80a890ba6ed",
+  "code": "d85f1f0eb763f1783844559bee3c31286c01ce244bf19c749e1feecb81887cba",
+  "start_commit": "d4a197d358680bbcda9910f3dd38fed7f89e0b29",
+  "primary": "Replay esatto C08 per BTC/USD ed ETH/USD spot Kraken. Trigger size L1 imbalance (qb−qa)/(qb+qa)≥0,60, effettivamente ricevuto al minuto t. Primo t+1, ultimo t+6; richiedere tutte e sei le ricevute accettate. Bloccare ogni nuovo segnale sino a t+6 incluso. Ordini indipendenti da $100/1000/10000 con zero volume precedente per la tranche. 0,80% taker per lato; max 10% della quantità pubblicata per ciascun livello. Decimali e minimi dal contratto congelato dal monitor. Nessuna frizione implicita oltre spread, attraversamento della scala e fee. Calcolo Decimal in proprio e riscontro contro il kernel originario.",
+  "counterfactuals": [
+    "LAG30 e LAG90: per ciascun segnale primario maturo e integralmente osservato, acquisire il primo snapshot accettato ricevuto almeno 30 o 90 secondi dopo il tempo effettivo della rispettiva gamba primaria. Attesa extra ≤90 s rispetto al target, finestra interamente contigua dall’ingresso al nuovo exit. Risultati soltanto su coppie con entrambe le gambe ricevute prima del cutoff. Confronto primario riabbinato sugli stessi eventi, riportare sovrapposizioni fra eventi.",
+    "DEPTH3: stessi tempi del primario; ammettere al massimo 3% della quantità esposta per livello, separata dal ritardo."
+  ],
+  "control": "Per ciascuna size: cash a zero; PAC spot simulato al medesimo primo snapshot valido e liquidato all’ultimo, con le stesse due commissioni e ladder. Diagnostico separato sul prezzo midpoint tra le leg t+1/t+6 per ogni segnale; prezzo mai spacciato per trade. Conto long compounding ricalcolato cronologicamente con stessa fee orig conservativa, qty precisa non fissa; marcare in modo esplicito conti pendenti/incompleti e NAV finale alla scala disponibile.",
+  "data": "SQLite mode=ro e query_only, transazione di lettura; usare soltanto sampling.slot ≤ cutoff-1 e received < cutoff, mai nuovi record per valorizzare un evento precedente. Nessuna acquisizione esterna di prezzi.",
+  "inference": "Censura a cutoff fisso; conteggio operazioni per effettiva data UTC e finestra osservata. Quantificare ricevute vs previste, gap distinti ed età bid/ask. Prima di 200 eventi e 14 giorni: valori descrittivi, nessuna inferenza o proiezione daily/annua.",
+  "sources": [
+    {
+      "ref": "Gould & Bonart (2015), Queue Imbalance as a One-Tick-Ahead Price Predictor, abstract.",
+      "url": "https://arxiv.org/abs/1512.03492",
+      "adaptation": "Segnale del monitor C08 prende lo sbilanciamento delle migliori quantità bid/ask, ma cambia asset, orizzonte temporale, soglia e protocollo di esecuzione."
+    },
+    {
+      "ref": "Kraken Spot REST Get Order Book, sezione Get Order Book.",
+      "url": "https://docs.kraken.com/api-reference/market-data/get-order-book",
+      "use": "Snapshot L2 aggregato per prezzo, né una transazione né la posizione dell’ordine simulato nella coda."
+    },
+    {
+      "ref": "Kraken Pro fees, All fee tiers / tier 1, e AssetPairs già archiviato dal monitor.",
+      "url": "https://www.kraken.com/pro/fees",
+      "use": "Tariffa iniziale spot taker 0,80%/lato e minimo corrente del prodotto per ciascun evento isolato."
+    }
+  ]
+}

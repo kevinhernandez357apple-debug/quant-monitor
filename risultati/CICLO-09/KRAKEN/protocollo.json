@@ -1,0 +1,131 @@
+{
+  "id": "KRAKEN-09-QUOTE",
+  "utc": "2026-11-29T13:59:01.878930+00:00",
+  "head": "d4a197d358680bbcda9910f3dd38fed7f89e0b29",
+  "freeze": "Written before fetching new target files. Historical recordings independently unavailable to C08 sample selection, observed later by researcher, not prospective.",
+  "requested": [
+    {
+      "asset": "BTC",
+      "day": "2026-03-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/03/01/XBT-USD.csv.gz"
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-03-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/03/01/ETH-USD.csv.gz"
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-04-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/04/01/XBT-USD.csv.gz"
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-04-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/04/01/ETH-USD.csv.gz"
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-05-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/05/01/XBT-USD.csv.gz"
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-05-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/05/01/ETH-USD.csv.gz"
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-06-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/06/01/XBT-USD.csv.gz"
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-06-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/06/01/ETH-USD.csv.gz"
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-07-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/07/01/XBT-USD.csv.gz"
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-07-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/07/01/ETH-USD.csv.gz"
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-08-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/08/01/XBT-USD.csv.gz"
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-08-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/08/01/ETH-USD.csv.gz"
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-09-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/09/01/XBT-USD.csv.gz"
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-09-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/09/01/ETH-USD.csv.gz"
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-10-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/10/01/XBT-USD.csv.gz"
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-10-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/10/01/ETH-USD.csv.gz"
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-11-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/11/01/XBT-USD.csv.gz"
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-11-01",
+      "url": "https://datasets.tardis.dev/v1/kraken/quotes/2026/11/01/ETH-USD.csv.gz"
+    }
+  ],
+  "chronological_groups": {
+    "early": "March, April, May, June 2026",
+    "late": "July, August, September, October, November 2026"
+  },
+  "universe": "Kraken native BTC/USD and ETH/USD spot ONLY; local collector message timestamps, bid/ask and quoted sizes. Two instruments x three active rules; baselines PAC and USD cash. Simulated wallets reset each first day at 00 UTC. Never carry NAV/risk/30-day volume across missing dates or annualize any of them. Same-venue book independent of earlier Bybit products, not an independent distributor for these same dates.",
+  "rules": {
+    "PULL60": {
+      "tf": "H1",
+      "rule": "Prior 6h net return positive and latest hourly close-to-close move negative: buy next eligible quote and exit after 3 hours (persistence with pullback)."
+    },
+    "FADE15": {
+      "tf": "M15",
+      "rule": "Buy when log midpoint close below mean of prior 12 completed closes minus 1.5 sample SD; sell at or above that prior mean or after 90m."
+    },
+    "IMB1": {
+      "tf": "M1",
+      "rule": "At completed 1m close, enter long if top-one bid quantity >=4 times offered quantity (imbalance>=.6) on two consecutive quote bars AND midpoint higher than prior minute. Exit after 5m. Cooldown to next decision after exit."
+    }
+  },
+  "source": {
+    "mean_reversion": "Chan, Algorithmic Trading 2013 ch.3, Bollinger Bands pp.70\u201372, consulted locally. Author compares deviation from moving mean against volatility to trade an approximately stationary spread. C08 adaptation: one spot asset, prior 12 log closing prices, 1.5 SD; previously frozen.",
+    "pullback": "Chan ch.6 Time Series Momentum pp.133\u2013135, consulted locally. Past own returns as indication of trend. C08 combines positive previous 6h return with a 1h downward pullback; 3h clock and numbers are project rules. Should suffer in sustained reversals.",
+    "orderbook": "Gould & Bonart, Queue Imbalance as a One-Tick-Ahead Price Predictor in a Limit Order Book, abstract, https://arxiv.org/abs/1512.03492 . Original cross-sectional NASDAQ one-tick conditional probability used a fitted logistic function. C08 deterministic 4:1 two-minute imbalance plus upward mid-price, five-minute hold, crypto: transfer with no refitting; stale quotes or cancelations can erase edge.",
+    "book_sha": "7be40b64358c7fb51c0b3a9aaed0a1cd1f84dab12dac132f68830bde64cf2d46",
+    "C08_protocol": "cfd7ac4baee5345c6918baea4fc75e50f40b69128793c309a54627f0339e4e34",
+    "C08_signal_wallet": "d0fd9f555487aebce48c8d77cffa04787b68ba9211749cac83c93f883b86cdc0",
+    "C08_decoder": "39dd729c29fbaca08414d0fd31e29ba19ff1dfff36f1bb3f831c1b04e0df4704"
+  },
+  "warmup": "Primary exact frozen signal on recorded quote minutes only. Cold start: require 2 fresh M1 for IMB1, 13 complete M15 for FADE15 and 8 consecutive complete H1 (7 prior close indices plus current) for PULL60; every minute at least one observation and final quote <=10s at bar close. No assumed first-8h PULL entries. Sensitivity for PULL only: pre-day previous 8 native Kraken trade H1 closing prices if available from official private M1 archive, use only fully closed hours; substitute only for absent previous-day BBO, never fill intraday missing bars. Compare eligible signal agreement using trade vs BBO closing prices on shared intraday H1. A proxy experiment, not equivalent parent. If unavailable label. Prior-day native trade return for regime plus/minus 1%; lack of observation unknown.",
+  "wallet": "Reuse C08 spot Kraken wallet for strict parent. Own fiat spot with no funding, no USD/USDT conversion. Cash zero interest. Fully allocated buy limited to 10% best displayed offer in base or 2% stress; sell with matching participation on best bid; lag 1/3s first native message within 10s, impact extra 1/4bp per side. No queue priority or resting limit. Round units down to Kraken lot decimals, observable current venue min order qty and notional. Taker fee from own trailing 30-day volume on frozen published schedule; zero prior volume on each reset. Closing at last bid less liquidation costs is a mark, not necessarily an executable full liquidation. No taxes. Capital 100/1000/10000; no external flows.",
+  "input_gate": "Try all 18 named gzip samples without account. Validate expected venue/symbol, order, paired positive bid/ask sizes, gzip CRC and file hash, capture timestamps. Need >=80% of all 1440 UTC minutes on that symbol-day; exclude low coverage from equity metrics and report. Matched BTC/ETH comparison only same-date passing gate. No cherry-picking dates or replacement; any uninterrupted extension requires new pre-registration before acquisition.",
+  "diagnostics": "On each complete qualifying buy signal (including when an actual wallet already invested) score observed midpoint change from permitted first executable quote after lag to same after +5, +90 or +180 min respectively, discarding horizon past day or missing quotes. This is fixed-horizon opportunity, not actual FADE exit. Effective two-sided break-even = ask-side modeled purchase including fee divided by bid-side modeled proceeds inclusive fee, normalized by contemporaneous mids. Freeze this diagnostic under entry-level fee initially; ledger uses actual tiers. Report count, gross mean bp, average break-even bp and net both cohorts. Daily separated accounts: gains/losses, drawdown, marked vs realized, deployed inventory, number fills/round trips/week and consecutive losses within day only, best/worst day summary. No contiguous weekly estimates. Qualify cases only if positive adjusted for cash/passive, costs adverse and both cohorts. Reject trivial nontrading/evidence based on a single observation.",
+  "budget": "Two parser workers, 3 GiB private compressed cap, no raw publication and no new continuous service."
+}

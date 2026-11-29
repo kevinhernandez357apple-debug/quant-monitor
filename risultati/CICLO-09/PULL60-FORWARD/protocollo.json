@@ -1,0 +1,30 @@
+{
+  "id": "C09-KRA-USD-H1-SNAPSHOT",
+  "preregistered_utc": "2026-11-29T14:02:25.464214+00:00",
+  "periods_utc_exclusive": [
+    [
+      "2026-11-30",
+      "2026-12-10"
+    ],
+    [
+      "2026-12-10",
+      "2026-12-20"
+    ]
+  ],
+  "symbols": [
+    "ETH",
+    "BTC"
+  ],
+  "hypothesis": "Replica prospettica del pullback H1 ETH/USD; BTC/USD è controllo di trasferibilità. Chan ch.3 e 6; adattamento Quant Monitor: prosecuzione su sei ore dopo ritracciamento di un’ora, uscita dopo tre ore. Il campionamento sul book REST già raccolto è una variante di esecuzione esplicita. La classificazione economica richiede profitto realizzato e sopra liquidità in entrambi i periodi a costi avversi, confrontando anche PAC. Il solo capitale valorizzato non qualifica il test.",
+  "observation": "Usare esclusivamente il registro SQLite locale di A08 già attivo; nessun endpoint, nuova sottoscrizione o timer. Midpoint del primo snapshot accettato del minuto 00 UTC di 8 ore consecutive, tutte osservate dopo questo freeze. Al confine t: mid[t−1h]>mid[t−7h] e mid[t]<mid[t−1h]. Non interpolare. Differisce dalla chiusura dell’ultima quotazione del vecchio feed: il segnale è noto solo alla ricezione del nuovo snapshot.",
+  "execution": "Conto iniziale indipendente a ogni finestra/size; nessun versamento, short o leva. Al prossimo minuto UTC base o secondo minuto stress compra sul miglior ask più 1/4 bp; cap 10%/2% del miglior livello osservato. Dopo 180 minuti di calendario dal timestamp del fill, primo snapshot con received >= entry_received+180min (+0/1min stress), vendita al miglior bid meno 1/4bp; ritenta se gap o parziale. Un solo acquisto per segnale e nessun nuovo acquisto mentre la posizione è vendibile. Residui restano di proprietà, a NAV prudenziale zero fino al minimo. Stop a nuovi segnali a meno di tre ore più tre minuti dal termine; se aperta conservare posizione e riportare valore terminale e P&L realizzato separatamente. Quantità = floor a 8 decimali(min(cash inclusa commissione, cap ask)); lato vendita applica quantità e minimi analoghi. PAC compra ai primi snapshot ammissibili dalla stessa latenza fino a investimento dei fondi ammissibili e usa le stesse spese/riserve di uscita; cash senza interessi.",
+  "fee": "Base usa i tier taker da turnover realizzato nel portafoglio nei trenta giorni precedenti (ogni finestra è più breve). Stress applica 0,80% pieno sia in acquisto sia in vendita. Quote native USD. Nessuna imposta o costo bonifico.",
+  "base_prior_sha256": "c6199105a7a0a9ac711d16f5e390157423658586d38bf408f5f9b84b43ad4aa8",
+  "contract_sha256": "b76907becf61c2dddeda346040e26415573bb1d8fc15227760bf2ae1e3f90fce",
+  "capital": [
+    100,
+    1000,
+    10000
+  ],
+  "coverage_gate": "Per la validazione di ciascun prodotto e finestra richiedere almeno il 98% degli snapshot minutali e tutti i confini orari per i segnali. Segnalare assenze, ordini mancati, giorni/sett. incompleti. Non conteggiare assunzioni di mancato riempimento come profitti. Le serie di nuove ricevute non hanno un risultato al momento della progettazione."
+}

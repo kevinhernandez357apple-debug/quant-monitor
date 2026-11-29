@@ -1,0 +1,41 @@
+{
+  "id": "C09-PULL60-HOLD",
+  "utc": "2026-11-29T13:59:08.044866+00:00",
+  "parent": "d4a197d358680bbcda9910f3dd38fed7f89e0b29",
+  "source_hash": {
+    "lean/ciclo08/crypto_engine.py": "d0fd9f555487aebce48c8d77cffa04787b68ba9211749cac83c93f883b86cdc0",
+    "lean/ciclo08/crypto_decode.cpp": "39dd729c29fbaca08414d0fd31e29ba19ff1dfff36f1bb3f831c1b04e0df4704",
+    "lean/ciclo08/crypto_run.py": "deccb6e99358b9f1db0827f723445302c0fb6e4b3a8571893af3589c4dd3fcab",
+    "risultati/CICLO-08/CRYPTO/protocollo.json": "cfd7ac4baee5345c6918baea4fc75e50f40b69128793c309a54627f0339e4e34",
+    "risultati/CICLO-08/CRYPTO/fonte-contratti-fx.json": "cb5f15087fb24e29b643a4ca9adddf6c5bf6cb16ac26bbd1766f86110b472820"
+  },
+  "reason": "Replica esatta, senza nuova configurazione: dopo i due intervalli storici già selezionati, prendere meccanicamente i successivi 42 giorni in due conti di 21 giorni riavviati; nessun cambio a regole PULL60, conto, venue o tariffa.",
+  "periods": [
+    [
+      "2026-02-22",
+      "2026-03-14"
+    ],
+    [
+      "2026-03-15",
+      "2026-04-04"
+    ]
+  ],
+  "asset": "ETH",
+  "venue": "Bybit Global spot ETH/USDT; valorizzazione in USD, esclusivamente diagnostica di trasferibilità sulla stessa sede del candidato. Filone operativo italiano distinto su Kraken.",
+  "rules": [
+    "PAC",
+    "PULL60"
+  ],
+  "capital": [
+    100,
+    1000,
+    10000
+  ],
+  "cost": [
+    "base",
+    "stress"
+  ],
+  "gate": "Rispondere separatamente: positivo sul secondo intervallo in stress; positivo sia a base sia a stress su ENTRAMBI i nuovi intervalli, con P&L cicli realizzati aggregato positivo e saldo finale sopra liquidità in ciascuno; poi confrontare anche i PAC propri. Nessun aggettivo di conferma prospettica. Singoli periodi illustrativi. Non cercare date alternative se dati assenti.",
+  "sources": "Canale spot ufficiale Orderbook Bybit e orari di pubblicazione, Kraken USDT/USD H1 preesistente; stessa fascia commissionale/precisioni. Verificare gap e simboli nelle fonti, gap critici interdicono i risultati.",
+  "budget": "2 download/cache normalizzazioni in parallelo, 6 GiB ulteriori e almeno 10 GiB liberi. Solo archivi pubblici; no ordini."
+}

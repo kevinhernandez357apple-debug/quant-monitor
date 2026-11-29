@@ -1,0 +1,5943 @@
+{
+  "id": "OFI09-KRAKEN-1M5",
+  "freeze_sha256": "e18aeead35f936bd9b06a776bccda7d04d0df0b27509ea3b30890dbc85fa7f41",
+  "script_sha256": "b1efbd3dab9a7077aaf31a86eb611dfd0f3b99517a37a30a48e9aaaa7fc8a039",
+  "advance_account": {
+    "BTC": false,
+    "ETH": false
+  },
+  "cohorts": [
+    {
+      "asset": "BTC",
+      "group": "early",
+      "selected": 219,
+      "joint_anchors": 219,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 219,
+          "mean_bp": 9.71976955395168,
+          "median_bp": 8.025541179388362,
+          "positive_pct": 98.17351598173516
+        },
+        "base": {
+          "n": 219,
+          "mean_bp": 0.43197802080371056,
+          "median_bp": 0.46628847161778175,
+          "positive_pct": 51.598173515981735
+        },
+        "stress": {
+          "n": 219,
+          "mean_bp": 0.3284630546186901,
+          "median_bp": 0.46628847161778175,
+          "positive_pct": 51.141552511415526
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 103,
+          "mean_bp": 9.447072624230621,
+          "median_bp": 7.676668769494022,
+          "positive_pct": 96.11650485436893
+        },
+        "base": {
+          "n": 103,
+          "mean_bp": 0.051121783375601734,
+          "median_bp": 0.0,
+          "positive_pct": 48.54368932038835
+        },
+        "stress": {
+          "n": 103,
+          "mean_bp": -0.22933835615557926,
+          "median_bp": -0.17329508826047224,
+          "positive_pct": 48.54368932038835
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 116,
+          "mean_bp": 9.961905620859174,
+          "median_bp": 8.316730536693795,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 116,
+          "mean_bp": 0.7701520936924627,
+          "median_bp": 1.3874571995892149,
+          "positive_pct": 54.310344827586206
+        },
+        "stress": {
+          "n": 116,
+          "mean_bp": 0.8237522383234295,
+          "median_bp": 1.498633290495932,
+          "positive_pct": 53.44827586206897
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 103,
+            "entries": 75,
+            "full_exits": 59,
+            "capacity_rejected": 28,
+            "incomplete_exits": 16,
+            "net_usd_full_exits": -93.62108028056986,
+            "net_bp_full_exits": {
+              "n": 59,
+              "mean_bp": -158.6803790165383,
+              "median_bp": -159.5722750901593,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 29,
+              "mean_bp": -157.1704605034915,
+              "median_bp": -157.18000836427137,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 7499.973749103087,
+              "gross": 1.337620644000019,
+              "spread": 0.12463676100007276,
+              "impact": 1.4880625338487004,
+              "fees": 119.04500173750891,
+              "pnl_marked": -119.32008038835758,
+              "residual_mark": 1244.3351725120408,
+              "pnl_residual_zero": -1363.6552529003984
+            }
+          },
+          "stress": {
+            "signals": 103,
+            "entries": 56,
+            "full_exits": 35,
+            "capacity_rejected": 47,
+            "incomplete_exits": 21,
+            "net_usd_full_exits": -57.840619922651825,
+            "net_bp_full_exits": {
+              "n": 35,
+              "mean_bp": -165.25960310066918,
+              "median_bp": -165.81250356044768,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 29,
+              "mean_bp": -163.19664167111378,
+              "median_bp": -163.08392941909378,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 5599.97744282733,
+              "gross": 1.0783224570000385,
+              "spread": 0.032893964000044754,
+              "impact": 4.4430676535308,
+              "fees": 88.86134972524485,
+              "pnl_marked": -92.2589888857753,
+              "residual_mark": 1706.928104311116,
+              "pnl_residual_zero": -1799.1870931968915
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 103,
+            "entries": 44,
+            "full_exits": 24,
+            "capacity_rejected": 59,
+            "incomplete_exits": 20,
+            "net_usd_full_exits": -384.6315175096594,
+            "net_bp_full_exits": {
+              "n": 24,
+              "mean_bp": -160.2631957923272,
+              "median_bp": -159.21644424728237,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 9,
+              "mean_bp": -161.1166899435481,
+              "median_bp": -159.91022014146938,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 43999.98476789545,
+              "gross": 1.509736553500276,
+              "spread": 0.23966986950064906,
+              "impact": 8.729409786306201,
+              "fees": 698.3527818884428,
+              "pnl_marked": -705.8121249907497,
+              "residual_mark": 16813.344515951423,
+              "pnl_residual_zero": -17519.156640942172
+            }
+          },
+          "stress": {
+            "signals": 103,
+            "entries": 25,
+            "full_exits": 14,
+            "capacity_rejected": 78,
+            "incomplete_exits": 11,
+            "net_usd_full_exits": -238.10564375561728,
+            "net_bp_full_exits": {
+              "n": 14,
+              "mean_bp": -170.07552023020648,
+              "median_bp": -168.77905130226426,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 9,
+              "mean_bp": -166.90913026301266,
+              "median_bp": -165.81250356044944,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 24999.991065515413,
+              "gross": -4.8054745484995784,
+              "spread": 0.22507208650079666,
+              "impact": 19.831317199987605,
+              "fees": 396.6263600975013,
+              "pnl_marked": -421.4882239324879,
+              "residual_mark": 9351.240736676062,
+              "pnl_residual_zero": -9772.728960608549
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 103,
+            "entries": 17,
+            "full_exits": 8,
+            "capacity_rejected": 86,
+            "incomplete_exits": 9,
+            "net_usd_full_exits": -1243.3786478853963,
+            "net_bp_full_exits": {
+              "n": 8,
+              "mean_bp": -155.4223373688151,
+              "median_bp": -155.3792121670935,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -167.59517539159845,
+              "median_bp": -167.59517539159845,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 169999.99298641607,
+              "gross": 46.22303109200659,
+              "spread": 0.23926568700567685,
+              "impact": 33.7313830366491,
+              "fees": 2698.5106061449155,
+              "pnl_marked": -2686.258223776569,
+              "residual_mark": 81964.15971220708,
+              "pnl_residual_zero": -84650.41793598364
+            }
+          },
+          "stress": {
+            "signals": 103,
+            "entries": 3,
+            "full_exits": 2,
+            "capacity_rejected": 100,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": -347.01389215127165,
+            "net_bp_full_exits": {
+              "n": 2,
+              "mean_bp": -173.5069489768306,
+              "median_bp": -173.5069489768306,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -173.4928492201197,
+              "median_bp": -173.4928492201197,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 29999.99909924106,
+              "gross": -18.204640706498417,
+              "spread": 0.325745577502457,
+              "impact": 23.792590938884803,
+              "fees": 475.8518780749321,
+              "pnl_marked": -518.1748552978188,
+              "residual_mark": 9828.838470500346,
+              "pnl_residual_zero": -10347.013325798165
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "BTC",
+      "group": "late",
+      "selected": 295,
+      "joint_anchors": 295,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 295,
+          "mean_bp": 6.846399781959784,
+          "median_bp": 5.810036898514781,
+          "positive_pct": 97.62711864406779
+        },
+        "base": {
+          "n": 295,
+          "mean_bp": -0.43588325826841273,
+          "median_bp": 0.23068508986145986,
+          "positive_pct": 50.50847457627118
+        },
+        "stress": {
+          "n": 295,
+          "mean_bp": -0.5222104236785661,
+          "median_bp": 0.23068508986145986,
+          "positive_pct": 50.847457627118644
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 156,
+          "mean_bp": 7.255980297300307,
+          "median_bp": 6.071091531517636,
+          "positive_pct": 98.07692307692308
+        },
+        "base": {
+          "n": 156,
+          "mean_bp": -1.0824888705342737,
+          "median_bp": -0.2529086177344153,
+          "positive_pct": 48.07692307692308
+        },
+        "stress": {
+          "n": 156,
+          "mean_bp": -1.24319434238836,
+          "median_bp": -0.31722738319583943,
+          "positive_pct": 48.07692307692308
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 139,
+          "mean_bp": 6.386726685606389,
+          "median_bp": 5.314183378297699,
+          "positive_pct": 97.12230215827338
+        },
+        "base": {
+          "n": 139,
+          "mean_bp": 0.2898036159292448,
+          "median_bp": 0.6964764238492904,
+          "positive_pct": 53.23741007194245
+        },
+        "stress": {
+          "n": 139,
+          "mean_bp": 0.28695138436983564,
+          "median_bp": 0.5882416880476082,
+          "positive_pct": 53.9568345323741
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 156,
+            "entries": 110,
+            "full_exits": 82,
+            "capacity_rejected": 46,
+            "incomplete_exits": 28,
+            "net_usd_full_exits": -133.56735667661474,
+            "net_bp_full_exits": {
+              "n": 82,
+              "mean_bp": -162.88762820221854,
+              "median_bp": -162.290314181412,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 38,
+              "mean_bp": -163.0713803752487,
+              "median_bp": -162.40997552065892,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 10999.960745018354,
+              "gross": -2.968175064999886,
+              "spread": 0.1231204010001642,
+              "impact": 2.18200453294,
+              "fees": 174.56036510823643,
+              "pnl_marked": -179.83366510717633,
+              "residual_mark": 2081.5131303249545,
+              "pnl_residual_zero": -2261.3467954321313
+            }
+          },
+          "stress": {
+            "signals": 156,
+            "entries": 79,
+            "full_exits": 53,
+            "capacity_rejected": 77,
+            "incomplete_exits": 26,
+            "net_usd_full_exits": -89.12591713617944,
+            "net_bp_full_exits": {
+              "n": 53,
+              "mean_bp": -168.1627602017114,
+              "median_bp": -167.28637891226887,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 38,
+              "mean_bp": -168.90154473366454,
+              "median_bp": -167.98737670606766,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 7899.971118330468,
+              "gross": -1.0909830130000069,
+              "spread": 0.05136127900008512,
+              "impact": 6.266854485595197,
+              "fees": 125.33709336740573,
+              "pnl_marked": -132.74629214500047,
+              "residual_mark": 2019.268534385579,
+              "pnl_residual_zero": -2152.01482653058
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 156,
+            "entries": 64,
+            "full_exits": 45,
+            "capacity_rejected": 92,
+            "incomplete_exits": 19,
+            "net_usd_full_exits": -739.2340968355144,
+            "net_bp_full_exits": {
+              "n": 45,
+              "mean_bp": -164.27430785801823,
+              "median_bp": -163.11311606838808,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 6,
+              "mean_bp": -162.8272243686824,
+              "median_bp": -162.16458566837642,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 63999.97624941791,
+              "gross": -17.644094141498584,
+              "spread": 0.2584936345017488,
+              "impact": 12.695348013390797,
+              "fees": 1015.6278553933341,
+              "pnl_marked": -1046.225791182724,
+              "residual_mark": 14955.158952031114,
+              "pnl_residual_zero": -16001.38474321384
+            }
+          },
+          "stress": {
+            "signals": 156,
+            "entries": 32,
+            "full_exits": 9,
+            "capacity_rejected": 124,
+            "incomplete_exits": 23,
+            "net_usd_full_exits": -150.77684830800422,
+            "net_bp_full_exits": {
+              "n": 9,
+              "mean_bp": -167.52989903792746,
+              "median_bp": -167.8430701494027,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 6,
+              "mean_bp": -168.7908036676995,
+              "median_bp": -168.4370713109339,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 31999.987202539036,
+              "gross": -11.670429275000338,
+              "spread": 0.1905800230002596,
+              "impact": 25.381916172160796,
+              "fees": 507.6383613984457,
+              "pnl_marked": -544.8812868686055,
+              "residual_mark": 16972.026745025913,
+              "pnl_residual_zero": -17516.90803189452
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 156,
+            "entries": 7,
+            "full_exits": 0,
+            "capacity_rejected": 149,
+            "incomplete_exits": 7,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 69999.99654218805,
+              "gross": -78.90650200499665,
+              "spread": 0.09376359800065773,
+              "impact": 13.879599426309502,
+              "fees": 1110.3680173049725,
+              "pnl_marked": -1203.2478823342772,
+              "residual_mark": 54878.46833580871,
+              "pnl_residual_zero": -56081.71621814298
+            }
+          },
+          "stress": {
+            "signals": 156,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 156,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "group": "early",
+      "selected": 214,
+      "joint_anchors": 214,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 214,
+          "mean_bp": 11.190699634493495,
+          "median_bp": 7.178715261061952,
+          "positive_pct": 90.18691588785046
+        },
+        "base": {
+          "n": 214,
+          "mean_bp": -0.537119806911258,
+          "median_bp": -1.3739317522498684,
+          "positive_pct": 44.85981308411215
+        },
+        "stress": {
+          "n": 214,
+          "mean_bp": -0.259278603768174,
+          "median_bp": -1.5253083559607639,
+          "positive_pct": 43.45794392523364
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 123,
+          "mean_bp": 11.139020121570976,
+          "median_bp": 7.554034136421084,
+          "positive_pct": 87.8048780487805
+        },
+        "base": {
+          "n": 123,
+          "mean_bp": -1.0215695252978552,
+          "median_bp": -1.8079200806631057,
+          "positive_pct": 43.90243902439025
+        },
+        "stress": {
+          "n": 123,
+          "mean_bp": -0.9523722102710133,
+          "median_bp": -1.4228763570389713,
+          "positive_pct": 42.27642276422764
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 91,
+          "mean_bp": 11.260552162949203,
+          "median_bp": 6.78805389540571,
+          "positive_pct": 93.4065934065934
+        },
+        "base": {
+          "n": 91,
+          "mean_bp": 0.11768585640249268,
+          "median_bp": -0.8539473717261714,
+          "positive_pct": 46.15384615384615
+        },
+        "stress": {
+          "n": 91,
+          "mean_bp": 0.6775402269994005,
+          "median_bp": -1.773977717962616,
+          "positive_pct": 45.05494505494506
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 123,
+            "entries": 82,
+            "full_exits": 64,
+            "capacity_rejected": 41,
+            "incomplete_exits": 18,
+            "net_usd_full_exits": -104.42888920048006,
+            "net_bp_full_exits": {
+              "n": 64,
+              "mean_bp": -163.1701566387532,
+              "median_bp": -164.31850909252205,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 16,
+              "mean_bp": -164.96436011475907,
+              "median_bp": -167.85814159239095,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 8199.999105309616,
+              "gross": -0.26505322470023185,
+              "spread": 0.7269472930998818,
+              "impact": 1.62672206728768,
+              "fees": 130.1377661766148,
+              "pnl_marked": -132.75648876170249,
+              "residual_mark": 1256.8978401209874,
+              "pnl_residual_zero": -1389.6543288826904
+            }
+          },
+          "stress": {
+            "signals": 123,
+            "entries": 37,
+            "full_exits": 23,
+            "capacity_rejected": 86,
+            "incomplete_exits": 14,
+            "net_usd_full_exits": -39.01998035963169,
+            "net_bp_full_exits": {
+              "n": 23,
+              "mean_bp": -169.6521057083623,
+              "median_bp": -169.69259953100695,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 16,
+              "mean_bp": -169.90296853846004,
+              "median_bp": -173.06126491715398,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 3699.999613559497,
+              "gross": -1.5818699926500526,
+              "spread": 0.38788583895001233,
+              "impact": 2.934545594077921,
+              "fees": 58.69091818477707,
+              "pnl_marked": -63.59521961045483,
+              "residual_mark": 866.0461017526751,
+              "pnl_residual_zero": -929.6413213631298
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 123,
+            "entries": 13,
+            "full_exits": 2,
+            "capacity_rejected": 110,
+            "incomplete_exits": 11,
+            "net_usd_full_exits": -34.17958127683505,
+            "net_bp_full_exits": {
+              "n": 2,
+              "mean_bp": -170.8979088014305,
+              "median_bp": -170.8979088014305,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 12999.99985157654,
+              "gross": 16.1825097756989,
+              "spread": 0.9308930049992885,
+              "impact": 2.58063230087913,
+              "fees": 206.45057186903702,
+              "pnl_marked": -193.77958739921633,
+              "residual_mark": 8293.271702927172,
+              "pnl_residual_zero": -8487.05129032639
+            }
+          },
+          "stress": {
+            "signals": 123,
+            "entries": 3,
+            "full_exits": 1,
+            "capacity_rejected": 120,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": -17.24323009660702,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -172.4323020294514,
+              "median_bp": -172.4323020294514,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 2999.999968236231,
+              "gross": -6.453332834650073,
+              "spread": 0.8533315948501147,
+              "impact": 2.377077689829,
+              "fees": 47.54157717790618,
+              "pnl_marked": -57.22531929723493,
+              "residual_mark": 1913.9599285452766,
+              "pnl_residual_zero": -1971.1852478425117
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 123,
+            "entries": 1,
+            "full_exits": 0,
+            "capacity_rejected": 122,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 9999.999992928892,
+              "gross": -11.684730401998378,
+              "spread": 0.04951156950108073,
+              "impact": 1.98275516566785,
+              "fees": 158.62042264082157,
+              "pnl_marked": -172.33741977798854,
+              "residual_mark": 9636.660195026974,
+              "pnl_residual_zero": -9808.997614804963
+            }
+          },
+          "stress": {
+            "signals": 123,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 123,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "group": "late",
+      "selected": 262,
+      "joint_anchors": 260,
+      "missing_quote": {
+        "base": 2,
+        "stress": 1
+      },
+      "both": {
+        "concurrent": {
+          "n": 260,
+          "mean_bp": 8.358541788785798,
+          "median_bp": 6.6144164318932,
+          "positive_pct": 90.38461538461539
+        },
+        "base": {
+          "n": 260,
+          "mean_bp": -1.475686522454573,
+          "median_bp": -0.4420218583367497,
+          "positive_pct": 48.07692307692308
+        },
+        "stress": {
+          "n": 260,
+          "mean_bp": -1.4617239216512257,
+          "median_bp": -0.43424696668181717,
+          "positive_pct": 48.84615384615385
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 137,
+          "mean_bp": 7.89161035793165,
+          "median_bp": 6.131296748546067,
+          "positive_pct": 89.05109489051095
+        },
+        "base": {
+          "n": 137,
+          "mean_bp": -0.6451922999409606,
+          "median_bp": -0.5264617920364145,
+          "positive_pct": 46.715328467153284
+        },
+        "stress": {
+          "n": 137,
+          "mean_bp": -0.5835986716846692,
+          "median_bp": -0.745296866232481,
+          "positive_pct": 48.175182481751825
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 123,
+          "mean_bp": 8.878619886566437,
+          "median_bp": 7.423557694262728,
+          "positive_pct": 91.869918699187
+        },
+        "base": {
+          "n": 123,
+          "mean_bp": -2.400708542652661,
+          "median_bp": 0.0,
+          "positive_pct": 49.59349593495935
+        },
+        "stress": {
+          "n": 123,
+          "mean_bp": -2.43979838706113,
+          "median_bp": -0.38160049607993685,
+          "positive_pct": 49.59349593495935
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 137,
+            "entries": 84,
+            "full_exits": 55,
+            "capacity_rejected": 53,
+            "incomplete_exits": 29,
+            "net_usd_full_exits": -88.6861709088646,
+            "net_bp_full_exits": {
+              "n": 55,
+              "mean_bp": -161.2476032910617,
+              "median_bp": -160.75180686101905,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 12,
+              "mean_bp": -161.54038548268537,
+              "median_bp": -160.04818232139087,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 8399.999021170515,
+              "gross": -0.633641380550084,
+              "spread": 0.332527300149828,
+              "impact": 1.6664032056041502,
+              "fees": 133.31225722126695,
+              "pnl_marked": -135.9448291075708,
+              "residual_mark": 1946.2385589443275,
+              "pnl_residual_zero": -2082.183388051898
+            }
+          },
+          "stress": {
+            "signals": 137,
+            "entries": 42,
+            "full_exits": 15,
+            "capacity_rejected": 95,
+            "incomplete_exits": 27,
+            "net_usd_full_exits": -25.12077516047053,
+            "net_bp_full_exits": {
+              "n": 15,
+              "mean_bp": -167.4718535570825,
+              "median_bp": -165.95727526467203,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 12,
+              "mean_bp": -166.75413001166783,
+              "median_bp": -165.0703971412122,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 4199.999440393192,
+              "gross": -0.4005622451999867,
+              "spread": 0.10838247570007502,
+              "impact": 3.3317965112769214,
+              "fees": 66.6359318541615,
+              "pnl_marked": -70.47667308633815,
+              "residual_mark": 1979.6906567695692,
+              "pnl_residual_zero": -2050.167329855907
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 137,
+            "entries": 13,
+            "full_exits": 4,
+            "capacity_rejected": 124,
+            "incomplete_exits": 9,
+            "net_usd_full_exits": -64.38663901820041,
+            "net_bp_full_exits": {
+              "n": 4,
+              "mean_bp": -160.966599136198,
+              "median_bp": -161.14678353650314,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 12999.999871448827,
+              "gross": -4.158155155949978,
+              "spread": 0.19011709634984864,
+              "impact": 2.5786723159193503,
+              "fees": 206.2937887521658,
+              "pnl_marked": -213.2207333203844,
+              "residual_mark": 7188.268779770263,
+              "pnl_residual_zero": -7401.489513090646
+            }
+          },
+          "stress": {
+            "signals": 137,
+            "entries": 2,
+            "full_exits": 0,
+            "capacity_rejected": 135,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 1999.999977018776,
+              "gross": -1.6792907536001802,
+              "spread": 0.007681690399818353,
+              "impact": 1.5859921133240003,
+              "fees": 31.71984766479182,
+              "pnl_marked": -34.992812222115845,
+              "residual_mark": 1943.2913793691346,
+              "pnl_residual_zero": -1978.2841915912504
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 137,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 137,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 137,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 137,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "days": [
+    {
+      "asset": "BTC",
+      "day": "2026-03-01",
+      "group": "early",
+      "selected": 53,
+      "joint_anchors": 53,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 53,
+          "mean_bp": 15.42935588482177,
+          "median_bp": 12.1847465025271,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 53,
+          "mean_bp": -0.4631928414837889,
+          "median_bp": -4.704821168100004,
+          "positive_pct": 41.509433962264154
+        },
+        "stress": {
+          "n": 53,
+          "mean_bp": -0.7842731823958288,
+          "median_bp": -4.914557440379719,
+          "positive_pct": 39.62264150943396
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 27,
+          "mean_bp": 15.173020710289709,
+          "median_bp": 10.549945722910792,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 27,
+          "mean_bp": -0.46320448387453583,
+          "median_bp": -6.994756902494181,
+          "positive_pct": 33.333333333333336
+        },
+        "stress": {
+          "n": 27,
+          "mean_bp": -0.7082680895705891,
+          "median_bp": -6.154319563045352,
+          "positive_pct": 33.333333333333336
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 26,
+          "mean_bp": 15.69555010452814,
+          "median_bp": 12.429677001415396,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 26,
+          "mean_bp": -0.4631807513087838,
+          "median_bp": -0.3298007963131733,
+          "positive_pct": 50.0
+        },
+        "stress": {
+          "n": 26,
+          "mean_bp": -0.8632015480220397,
+          "median_bp": -2.8050380562594235,
+          "positive_pct": 46.15384615384615
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 27,
+            "entries": 18,
+            "full_exits": 11,
+            "capacity_rejected": 9,
+            "incomplete_exits": 7,
+            "net_usd_full_exits": -17.07774293909874,
+            "net_bp_full_exits": {
+              "n": 11,
+              "mean_bp": -155.2526997277775,
+              "median_bp": -167.59517539159646,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 6,
+              "mean_bp": -152.67459692360168,
+              "median_bp": -161.65948122786608,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1799.9943990090208,
+              "gross": 0.7210220610000475,
+              "spread": 0.05862660300002182,
+              "impact": 0.3571722747774001,
+              "fees": 28.573781452275636,
+              "pnl_marked": -28.26855826905299,
+              "residual_mark": 486.6355080594084,
+              "pnl_residual_zero": -514.9040663284612
+            }
+          },
+          "stress": {
+            "signals": 27,
+            "entries": 13,
+            "full_exits": 8,
+            "capacity_rejected": 14,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -13.333914968451424,
+            "net_bp_full_exits": {
+              "n": 8,
+              "mean_bp": -166.67457333320112,
+              "median_bp": -173.5069489768307,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 6,
+              "mean_bp": -158.9313003513859,
+              "median_bp": -167.5607154049263,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1299.994678772919,
+              "gross": 0.80483672450003,
+              "spread": 0.005119494500017113,
+              "impact": 1.0316491637312002,
+              "fees": 20.632980715528863,
+              "pnl_marked": -20.864912649259992,
+              "residual_mark": 447.94249357873775,
+              "pnl_residual_zero": -468.80740622799783
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 27,
+            "entries": 11,
+            "full_exits": 3,
+            "capacity_rejected": 16,
+            "incomplete_exits": 8,
+            "net_usd_full_exits": -51.25622802504631,
+            "net_bp_full_exits": {
+              "n": 3,
+              "mean_bp": -170.85416664997365,
+              "median_bp": -171.78341724601944,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 2,
+              "mean_bp": -170.38954135195078,
+              "median_bp": -170.38954135195078,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 10999.996036329903,
+              "gross": -3.508143472999743,
+              "spread": 0.01630076400030502,
+              "impact": 2.1819682196071004,
+              "fees": 174.5574603881234,
+              "pnl_marked": -180.26387284473094,
+              "residual_mark": 7476.485391855684,
+              "pnl_residual_zero": -7656.749264700414
+            }
+          },
+          "stress": {
+            "signals": 27,
+            "entries": 7,
+            "full_exits": 4,
+            "capacity_rejected": 20,
+            "incomplete_exits": 3,
+            "net_usd_full_exits": -73.23795721654369,
+            "net_bp_full_exits": {
+              "n": 4,
+              "mean_bp": -183.09496567115548,
+              "median_bp": -176.29963882037575,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 2,
+              "mean_bp": -176.28553906366517,
+              "median_bp": -176.28553906366517,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 6999.997610290622,
+              "gross": -3.938560399499873,
+              "spread": 0.04229772350030298,
+              "impact": 5.551739982781201,
+              "fees": 111.03481239437001,
+              "pnl_marked": -120.5674105001508,
+              "residual_mark": 2815.4600680856133,
+              "pnl_residual_zero": -2936.027478585764
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 27,
+            "entries": 7,
+            "full_exits": 2,
+            "capacity_rejected": 20,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -339.3785786539429,
+            "net_bp_full_exits": {
+              "n": 2,
+              "mean_bp": -169.68929631880926,
+              "median_bp": -169.68929631880926,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -167.59517539159845,
+              "median_bp": -167.59517539159845,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 69999.99747150979,
+              "gross": 12.93721379300257,
+              "spread": 0.10368817700174601,
+              "impact": 13.8887829898022,
+              "fees": 1111.1026289173556,
+              "pnl_marked": -1112.1578862911647,
+              "residual_mark": 48946.99231432259,
+              "pnl_residual_zero": -50059.15020061375
+            }
+          },
+          "stress": {
+            "signals": 27,
+            "entries": 2,
+            "full_exits": 2,
+            "capacity_rejected": 25,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": -347.01389215127165,
+            "net_bp_full_exits": {
+              "n": 2,
+              "mean_bp": -173.5069489768306,
+              "median_bp": -173.5069489768306,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -173.4928492201197,
+              "median_bp": -173.4928492201197,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 19999.999665594165,
+              "gross": -13.901209673999148,
+              "spread": 0.029609035001723474,
+              "impact": 15.861096612554801,
+              "fees": 317.22197682971586,
+              "pnl_marked": -347.01389215127165,
+              "residual_mark": 0.0,
+              "pnl_residual_zero": -347.01389215127165
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-03-01",
+      "group": "early",
+      "selected": 57,
+      "joint_anchors": 57,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 57,
+          "mean_bp": 20.8277987548615,
+          "median_bp": 17.957843144662533,
+          "positive_pct": 92.98245614035088
+        },
+        "base": {
+          "n": 57,
+          "mean_bp": -2.6409728240417225,
+          "median_bp": -8.063532673483476,
+          "positive_pct": 33.333333333333336
+        },
+        "stress": {
+          "n": 57,
+          "mean_bp": -1.5976368185262015,
+          "median_bp": -6.36598341812844,
+          "positive_pct": 31.57894736842105
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 26,
+          "mean_bp": 25.162231030038544,
+          "median_bp": 18.475828068315046,
+          "positive_pct": 92.3076923076923
+        },
+        "base": {
+          "n": 26,
+          "mean_bp": -5.725907647152538,
+          "median_bp": -8.437819810244163,
+          "positive_pct": 34.61538461538461
+        },
+        "stress": {
+          "n": 26,
+          "mean_bp": -4.858053369103515,
+          "median_bp": -6.650149882830858,
+          "positive_pct": 30.76923076923077
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 31,
+          "mean_bp": 17.192468459551723,
+          "median_bp": 17.45283608586501,
+          "positive_pct": 93.54838709677419
+        },
+        "base": {
+          "n": 31,
+          "mean_bp": -0.05360813369071845,
+          "median_bp": -5.870476861389307,
+          "positive_pct": 32.25806451612903
+        },
+        "stress": {
+          "n": 31,
+          "mean_bp": 1.1369060948612257,
+          "median_bp": -4.785362420829387,
+          "positive_pct": 32.25806451612903
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 26,
+            "entries": 19,
+            "full_exits": 12,
+            "capacity_rejected": 7,
+            "incomplete_exits": 7,
+            "net_usd_full_exits": -21.00270199303361,
+            "net_bp_full_exits": {
+              "n": 12,
+              "mean_bp": -175.02252997756182,
+              "median_bp": -173.71743837404114,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 4,
+              "mean_bp": -175.56043953933238,
+              "median_bp": -175.81074987463356,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1899.9998223338632,
+              "gross": -1.0152208942000054,
+              "spread": 0.3907336397999791,
+              "impact": 0.37680580163980004,
+              "fees": 30.144465255947633,
+              "pnl_marked": -31.9272255915874,
+              "residual_mark": 501.12166223794327,
+              "pnl_residual_zero": -533.0488878295305
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 12,
+            "full_exits": 7,
+            "capacity_rejected": 14,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -12.57457361700068,
+            "net_bp_full_exits": {
+              "n": 7,
+              "mean_bp": -179.63678492639664,
+              "median_bp": -173.69022780485645,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 4,
+              "mean_bp": -176.38537624893664,
+              "median_bp": -173.76971280222335,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1199.99989659649,
+              "gross": -1.944207501799994,
+              "spread": 0.27866460209999316,
+              "impact": 0.9511109214450002,
+              "fees": 19.022225542090737,
+              "pnl_marked": -22.196208567435633,
+              "residual_mark": 398.3024789852469,
+              "pnl_residual_zero": -420.4986875526825
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 26,
+            "entries": 2,
+            "full_exits": 0,
+            "capacity_rejected": 24,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 1999.9999769047563,
+              "gross": 18.43610888740009,
+              "spread": 0.6038003181000775,
+              "impact": 0.39856894452857,
+              "fees": 31.885501296438743,
+              "pnl_marked": -14.451761671667327,
+              "residual_mark": 1876.4742728074823,
+              "pnl_residual_zero": -1890.9260344791496
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 2,
+            "full_exits": 0,
+            "capacity_rejected": 24,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 1999.9999744031797,
+              "gross": -5.869797816849972,
+              "spread": 0.8487003645500136,
+              "impact": 1.583979500954,
+              "fees": 31.679611518274182,
+              "pnl_marked": -39.98208920062791,
+              "residual_mark": 1913.9599285452766,
+              "pnl_residual_zero": -1953.9420177459046
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 26,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 26,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 26,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-04-01",
+      "group": "early",
+      "selected": 63,
+      "joint_anchors": 63,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 63,
+          "mean_bp": 8.584353083841142,
+          "median_bp": 8.316645327905992,
+          "positive_pct": 98.41269841269842
+        },
+        "base": {
+          "n": 63,
+          "mean_bp": 1.9031176019186387,
+          "median_bp": -0.3525401620363411,
+          "positive_pct": 49.20634920634921
+        },
+        "stress": {
+          "n": 63,
+          "mean_bp": 1.9619078789228404,
+          "median_bp": -0.3525401620363411,
+          "positive_pct": 49.20634920634921
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 27,
+          "mean_bp": 7.349569679622233,
+          "median_bp": 7.676668769494022,
+          "positive_pct": 96.29629629629629
+        },
+        "base": {
+          "n": 27,
+          "mean_bp": 0.8157398671768016,
+          "median_bp": 0.8154273021077074,
+          "positive_pct": 51.851851851851855
+        },
+        "stress": {
+          "n": 27,
+          "mean_bp": 0.7617300991477927,
+          "median_bp": 0.8154273021077074,
+          "positive_pct": 51.851851851851855
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 36,
+          "mean_bp": 9.510440637005324,
+          "median_bp": 9.064026109384947,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 36,
+          "mean_bp": 2.7186509029750163,
+          "median_bp": -0.82003836783473,
+          "positive_pct": 47.22222222222222
+        },
+        "stress": {
+          "n": 36,
+          "mean_bp": 2.862041213754126,
+          "median_bp": -0.6989215791763925,
+          "positive_pct": 47.22222222222222
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 27,
+            "entries": 20,
+            "full_exits": 15,
+            "capacity_rejected": 7,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -23.853429047866527,
+            "net_bp_full_exits": {
+              "n": 15,
+              "mean_bp": -159.02331752042636,
+              "median_bp": -157.3499781312442,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 9,
+              "mean_bp": -157.33835136261814,
+              "median_bp": -157.18000836427137,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1999.9946138203961,
+              "gross": 0.3306189029999533,
+              "spread": 0.00953187399998284,
+              "impact": 0.3968167583769,
+              "fees": 31.74534041328238,
+              "pnl_marked": -31.821070142659295,
+              "residual_mark": 411.39766707484034,
+              "pnl_residual_zero": -443.21873721749967
+            }
+          },
+          "stress": {
+            "signals": 27,
+            "entries": 17,
+            "full_exits": 10,
+            "capacity_rejected": 10,
+            "incomplete_exits": 7,
+            "net_usd_full_exits": -16.44698793837732,
+            "net_bp_full_exits": {
+              "n": 10,
+              "mean_bp": -164.470494395768,
+              "median_bp": -164.44821648977074,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 9,
+              "mean_bp": -163.09992316971366,
+              "median_bp": -163.08392941909378,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1699.9934629438594,
+              "gross": 0.39356281049998715,
+              "spread": 0.01377248349997849,
+              "impact": 1.3488136125188002,
+              "fees": 26.976271035046956,
+              "pnl_marked": -27.945294320565623,
+              "residual_mark": 613.8202099752681,
+              "pnl_residual_zero": -641.7655042958336
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 27,
+            "entries": 16,
+            "full_exits": 11,
+            "capacity_rejected": 11,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -176.37758920001363,
+            "net_bp_full_exits": {
+              "n": 11,
+              "mean_bp": -160.34330814596171,
+              "median_bp": -157.88759010755706,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 3,
+              "mean_bp": -162.49392986476366,
+              "median_bp": -159.91022014146938,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 15999.995599061502,
+              "gross": 2.598558696999871,
+              "spread": 0.0553576730000393,
+              "impact": 3.1745391930162006,
+              "fees": 253.9631334067352,
+              "pnl_marked": -254.59447157575153,
+              "residual_mark": 4753.020050672683,
+              "pnl_residual_zero": -5007.614522248434
+            }
+          },
+          "stress": {
+            "signals": 27,
+            "entries": 9,
+            "full_exits": 4,
+            "capacity_rejected": 18,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -67.53395178489211,
+            "net_bp_full_exits": {
+              "n": 4,
+              "mean_bp": -168.8349341212979,
+              "median_bp": -168.47516219483092,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 3,
+              "mean_bp": -168.06730521865973,
+              "median_bp": -165.81250356044944,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 8999.996657239968,
+              "gross": -1.4018598499996622,
+              "spread": 0.09846414700046431,
+              "impact": 7.139398360878001,
+              "fees": 142.7879720185968,
+              "pnl_marked": -151.4276943764744,
+              "residual_mark": 3956.079501837511,
+              "pnl_residual_zero": -4107.507196213985
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 27,
+            "entries": 4,
+            "full_exits": 3,
+            "capacity_rejected": 23,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": -468.6459942339461,
+            "net_bp_full_exits": {
+              "n": 3,
+              "mean_bp": -156.21533814724805,
+              "median_bp": -156.06663219246622,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 39999.99807979163,
+              "gross": 4.7338618680025375,
+              "spread": 0.05804815900126206,
+              "impact": 7.9361815654867005,
+              "fees": 634.894521498285,
+              "pnl_marked": -638.1548893547715,
+              "residual_mark": 9823.73955162818,
+              "pnl_residual_zero": -10461.894440982951
+            }
+          },
+          "stress": {
+            "signals": 27,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 27,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-04-01",
+      "group": "early",
+      "selected": 57,
+      "joint_anchors": 57,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 57,
+          "mean_bp": 10.01833085802328,
+          "median_bp": 7.7856963625344555,
+          "positive_pct": 87.71929824561404
+        },
+        "base": {
+          "n": 57,
+          "mean_bp": -2.999410007829327,
+          "median_bp": -3.0996757081691584,
+          "positive_pct": 40.35087719298246
+        },
+        "stress": {
+          "n": 57,
+          "mean_bp": -3.191514057489315,
+          "median_bp": -3.522507649711404,
+          "positive_pct": 38.59649122807018
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 32,
+          "mean_bp": 10.052221375748127,
+          "median_bp": 8.56132255589892,
+          "positive_pct": 84.375
+        },
+        "base": {
+          "n": 32,
+          "mean_bp": -2.2208171404922497,
+          "median_bp": -2.0754991381066734,
+          "positive_pct": 43.75
+        },
+        "stress": {
+          "n": 32,
+          "mean_bp": -2.484412836266658,
+          "median_bp": -2.8084842292463996,
+          "positive_pct": 40.625
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 25,
+          "mean_bp": 9.974950995335474,
+          "median_bp": 6.324621752483717,
+          "positive_pct": 92.0
+        },
+        "base": {
+          "n": 25,
+          "mean_bp": -3.9960088780207847,
+          "median_bp": -3.19035387123634,
+          "positive_pct": 36.0
+        },
+        "stress": {
+          "n": 25,
+          "mean_bp": -4.0966036206543155,
+          "median_bp": -3.936851034713751,
+          "positive_pct": 36.0
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 32,
+            "entries": 25,
+            "full_exits": 21,
+            "capacity_rejected": 7,
+            "incomplete_exits": 4,
+            "net_usd_full_exits": -33.65536553415343,
+            "net_bp_full_exits": {
+              "n": 21,
+              "mean_bp": -160.2636639802337,
+              "median_bp": -160.2314381314873,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 10,
+              "mean_bp": -159.21635503899898,
+              "median_bp": -157.58744230039932,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 2499.9997083832322,
+              "gross": 0.12343629634981633,
+              "spread": 0.1086065411498688,
+              "impact": 0.49598357293780004,
+              "fees": 39.6786858231602,
+              "pnl_marked": -40.159839640897985,
+              "residual_mark": 217.03906478065184,
+              "pnl_residual_zero": -257.19890442154974
+            }
+          },
+          "stress": {
+            "signals": 32,
+            "entries": 18,
+            "full_exits": 11,
+            "capacity_rejected": 14,
+            "incomplete_exits": 7,
+            "net_usd_full_exits": -18.076033822520614,
+            "net_bp_full_exits": {
+              "n": 11,
+              "mean_bp": -164.32759941795075,
+              "median_bp": -166.36596495998054,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 10,
+              "mean_bp": -165.5355872746955,
+              "median_bp": -167.12604092342053,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1799.9997777580734,
+              "gross": 0.40428040184997593,
+              "spread": 0.08241090105003715,
+              "impact": 1.4281287999684,
+              "fees": 28.562574969385597,
+              "pnl_marked": -29.66883426855398,
+              "residual_mark": 375.98953672502955,
+              "pnl_residual_zero": -405.6583709935835
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 32,
+            "entries": 6,
+            "full_exits": 1,
+            "capacity_rejected": 26,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -16.867975307756183,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -168.67975644351213,
+              "median_bp": -168.67975644351213,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 5999.999916527065,
+              "gross": 0.5861542433989179,
+              "spread": 0.18452142109913797,
+              "impact": 1.19039730148251,
+              "fees": 95.23178379729455,
+              "pnl_marked": -96.02054827647726,
+              "residual_mark": 3694.326984604796,
+              "pnl_residual_zero": -3790.3475328812733
+            }
+          },
+          "stress": {
+            "signals": 32,
+            "entries": 1,
+            "full_exits": 1,
+            "capacity_rejected": 31,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": -17.24323009660702,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -172.4323020294514,
+              "median_bp": -172.4323020294514,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 999.9999938330511,
+              "gross": -0.5835350178001011,
+              "spread": 0.00463123030010109,
+              "impact": 0.793098188875,
+              "fees": 15.861965659631995,
+              "pnl_marked": -17.24323009660702,
+              "residual_mark": 0.0,
+              "pnl_residual_zero": -17.24323009660702
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 32,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 32,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 32,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 32,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-05-01",
+      "group": "early",
+      "selected": 46,
+      "joint_anchors": 46,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 46,
+          "mean_bp": 6.977949748985704,
+          "median_bp": 5.248989036418239,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 46,
+          "mean_bp": 2.5441803168113135,
+          "median_bp": 2.2137906670610663,
+          "positive_pct": 58.69565217391305
+        },
+        "stress": {
+          "n": 46,
+          "mean_bp": 2.1896104194214603,
+          "median_bp": 2.1819471638684362,
+          "positive_pct": 58.69565217391305
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 23,
+          "mean_bp": 7.770611832066445,
+          "median_bp": 5.254966429846242,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 23,
+          "mean_bp": 2.1299932093664316,
+          "median_bp": 0.012919904988084596,
+          "positive_pct": 52.17391304347826
+        },
+        "stress": {
+          "n": 23,
+          "mean_bp": 1.578827572599098,
+          "median_bp": 0.012919904988084596,
+          "positive_pct": 52.17391304347826
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 23,
+          "mean_bp": 6.185287665904964,
+          "median_bp": 5.196171805285088,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 23,
+          "mean_bp": 2.958367424256196,
+          "median_bp": 4.57491126416909,
+          "positive_pct": 65.21739130434783
+        },
+        "stress": {
+          "n": 23,
+          "mean_bp": 2.8003932662438222,
+          "median_bp": 4.57491126416909,
+          "positive_pct": 65.21739130434783
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 23,
+            "entries": 18,
+            "full_exits": 16,
+            "capacity_rejected": 5,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": -25.100195796308626,
+            "net_bp_full_exits": {
+              "n": 16,
+              "mean_bp": -156.87701703397988,
+              "median_bp": -159.98989704485618,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 7,
+              "mean_bp": -153.51768138502118,
+              "median_bp": -154.929443659525,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1799.9915058302918,
+              "gross": 0.5024915400000262,
+              "spread": 0.0035710160000594566,
+              "impact": 0.3571553532979999,
+              "fees": 28.572427864703585,
+              "pnl_marked": -28.430662694001597,
+              "residual_mark": 159.43144045783237,
+              "pnl_residual_zero": -187.86210315183396
+            }
+          },
+          "stress": {
+            "signals": 23,
+            "entries": 13,
+            "full_exits": 8,
+            "capacity_rejected": 10,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -12.958007013885265,
+            "net_bp_full_exits": {
+              "n": 8,
+              "mean_bp": -161.97588097227637,
+              "median_bp": -162.6302493508691,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 7,
+              "mean_bp": -160.16808218010462,
+              "median_bp": -160.8347146482417,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1299.9942798718062,
+              "gross": 0.0670372445000297,
+              "spread": 0.004489585500040834,
+              "impact": 1.0313539794412,
+              "fees": 20.627079388671493,
+              "pnl_marked": -21.595885709112636,
+              "residual_mark": 316.8487445653524,
+              "pnl_residual_zero": -338.44463027446494
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 23,
+            "entries": 8,
+            "full_exits": 6,
+            "capacity_rejected": 15,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": -93.80335504120569,
+            "net_bp_full_exits": {
+              "n": 6,
+              "mean_bp": -156.3390110136403,
+              "median_bp": -156.72605600630948,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 3,
+              "mean_bp": -156.75585015262706,
+              "median_bp": -158.52266835309536,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 7999.996200790243,
+              "gross": 1.6277628920001475,
+              "spread": 0.01018259800022188,
+              "impact": 1.5873038773076,
+              "fees": 126.98430889054376,
+              "pnl_marked": -126.95403247385161,
+              "residual_mark": 1152.59138073262,
+              "pnl_residual_zero": -1279.545413206472
+            }
+          },
+          "stress": {
+            "signals": 23,
+            "entries": 4,
+            "full_exits": 3,
+            "capacity_rejected": 19,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": -48.79798807759187,
+            "net_bp_full_exits": {
+              "n": 3,
+              "mean_bp": -162.66002562606096,
+              "median_bp": -164.42578405349778,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 3,
+              "mean_bp": -162.66002562606096,
+              "median_bp": -164.42578405349778,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 3999.998340619659,
+              "gross": 0.7654861034999997,
+              "spread": 0.03343379050011135,
+              "impact": 3.17362534555,
+              "fees": 63.4725045684326,
+              "pnl_marked": -65.91407760098298,
+              "residual_mark": 982.8834570648911,
+              "pnl_residual_zero": -1048.797534665874
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 23,
+            "entries": 5,
+            "full_exits": 2,
+            "capacity_rejected": 18,
+            "incomplete_exits": 3,
+            "net_usd_full_exits": -283.8322958866502,
+            "net_bp_full_exits": {
+              "n": 2,
+              "mean_bp": -141.91615256764965,
+              "median_bp": -141.91615256764965,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 49999.9979383427,
+              "gross": 19.286665376001487,
+              "spread": 0.0635965840018577,
+              "impact": 9.921564854200401,
+              "fees": 793.725172957577,
+              "pnl_marked": -784.4236690197758,
+              "residual_mark": 23193.427846256305,
+              "pnl_residual_zero": -23977.85151527608
+            }
+          },
+          "stress": {
+            "signals": 23,
+            "entries": 1,
+            "full_exits": 0,
+            "capacity_rejected": 22,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 9999.999433646894,
+              "gross": -4.303431032499267,
+              "spread": 0.2961365425007335,
+              "impact": 7.931494326330001,
+              "fees": 158.62990124521622,
+              "pnl_marked": -171.16096314654715,
+              "residual_mark": 9828.838470500346,
+              "pnl_residual_zero": -9999.999433646894
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-05-01",
+      "group": "early",
+      "selected": 40,
+      "joint_anchors": 40,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 40,
+          "mean_bp": 5.962637586462677,
+          "median_bp": 4.422736316993525,
+          "positive_pct": 92.5
+        },
+        "base": {
+          "n": 40,
+          "mean_bp": 2.3884566516167993,
+          "median_bp": 1.2229720627915386,
+          "positive_pct": 60.0
+        },
+        "stress": {
+          "n": 40,
+          "mean_bp": 2.3781321258358745,
+          "median_bp": 0.9930094724075467,
+          "positive_pct": 57.5
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 25,
+          "mean_bp": 5.196076639137193,
+          "median_bp": 2.956558303328638,
+          "positive_pct": 88.0
+        },
+        "base": {
+          "n": 25,
+          "mean_bp": 2.4873195579607996,
+          "median_bp": 0.39288185387675867,
+          "positive_pct": 52.0
+        },
+        "stress": {
+          "n": 25,
+          "mean_bp": 2.7964299425657035,
+          "median_bp": 0.39288185387675867,
+          "positive_pct": 52.0
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 15,
+          "mean_bp": 7.240239165338482,
+          "median_bp": 5.6517850762571875,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 15,
+          "mean_bp": 2.223685141043467,
+          "median_bp": 1.625609054204391,
+          "positive_pct": 73.33333333333333
+        },
+        "stress": {
+          "n": 15,
+          "mean_bp": 1.6809690979528265,
+          "median_bp": 1.7794063373210989,
+          "positive_pct": 66.66666666666667
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 25,
+            "entries": 18,
+            "full_exits": 14,
+            "capacity_rejected": 7,
+            "incomplete_exits": 4,
+            "net_usd_full_exits": -22.02931236259964,
+            "net_bp_full_exits": {
+              "n": 14,
+              "mean_bp": -157.3522489030773,
+              "median_bp": -163.25997799668954,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 1799.999793466083,
+              "gross": 0.6497087608999073,
+              "spread": 0.0816142726999506,
+              "impact": 0.3571639149021801,
+              "fees": 28.573112737698807,
+              "pnl_marked": -28.362182164401048,
+              "residual_mark": 343.0801691227749,
+              "pnl_residual_zero": -371.442351287176
+            }
+          },
+          "stress": {
+            "signals": 25,
+            "entries": 4,
+            "full_exits": 2,
+            "capacity_rejected": 21,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": -3.414632500877971,
+            "net_bp_full_exits": {
+              "n": 2,
+              "mean_bp": -170.731636078382,
+              "median_bp": -170.731636078382,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 399.9999556661145,
+              "gross": -0.09108205590004943,
+              "spread": 0.021297601199975646,
+              "impact": 0.31728839707228,
+              "fees": 6.345768301060503,
+              "pnl_marked": -6.775436355232799,
+              "residual_mark": 91.75408604239867,
+              "pnl_residual_zero": -98.52952239763148
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 25,
+            "entries": 2,
+            "full_exits": 0,
+            "capacity_rejected": 23,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 1999.9999820349813,
+              "gross": -0.26668934415030016,
+              "spread": 0.023875275449731545,
+              "impact": 0.39675665822748,
+              "fees": 31.740532890650098,
+              "pnl_marked": -32.427854168477324,
+              "residual_mark": 1442.9892297601943,
+              "pnl_residual_zero": -1475.4170839286717
+            }
+          },
+          "stress": {
+            "signals": 25,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 25,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 25,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 25,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 25,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 25,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-06-01",
+      "group": "early",
+      "selected": 57,
+      "joint_anchors": 57,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 57,
+          "mean_bp": 7.878486626044385,
+          "median_bp": 7.305803144993517,
+          "positive_pct": 94.73684210526316
+        },
+        "base": {
+          "n": 57,
+          "mean_bp": -2.0662508129744075,
+          "median_bp": 1.1579537458783484,
+          "positive_pct": 57.89473684210526
+        },
+        "stress": {
+          "n": 57,
+          "mean_bp": -1.944252421702702,
+          "median_bp": 0.7968866463103907,
+          "positive_pct": 57.89473684210526
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 26,
+          "mean_bp": 7.162094908869355,
+          "median_bp": 6.558459339213174,
+          "positive_pct": 88.46153846153847
+        },
+        "base": {
+          "n": 26,
+          "mean_bp": -2.0477982875731593,
+          "median_bp": 0.9340350813924481,
+          "positive_pct": 57.69230769230769
+        },
+        "stress": {
+          "n": 26,
+          "mean_bp": -2.3607061197072463,
+          "median_bp": 0.6604555760991726,
+          "positive_pct": 57.69230769230769
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 31,
+          "mean_bp": 8.479331292062152,
+          "median_bp": 7.305803144993517,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 31,
+          "mean_bp": -2.0817271246012603,
+          "median_bp": 1.4845927979045825,
+          "positive_pct": 58.064516129032256
+        },
+        "stress": {
+          "n": 31,
+          "mean_bp": -1.594968674989213,
+          "median_bp": 2.190081136308475,
+          "positive_pct": 58.064516129032256
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 26,
+            "entries": 19,
+            "full_exits": 17,
+            "capacity_rejected": 7,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": -27.589712497295963,
+            "net_bp_full_exits": {
+              "n": 17,
+              "mean_bp": -162.292978212949,
+              "median_bp": -160.71165664371694,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 7,
+              "mean_bp": -164.46097730013318,
+              "median_bp": -159.5722750901593,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1899.9932304433798,
+              "gross": -0.21651186000000797,
+              "spread": 0.052907268000008625,
+              "impact": 0.37691814739639995,
+              "fees": 30.153452007247303,
+              "pnl_marked": -30.7997892826437,
+              "residual_mark": 186.87055691995954,
+              "pnl_residual_zero": -217.67034620260327
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 13,
+            "full_exits": 9,
+            "capacity_rejected": 13,
+            "incomplete_exits": 4,
+            "net_usd_full_exits": -15.101710001937818,
+            "net_bp_full_exits": {
+              "n": 9,
+              "mean_bp": -167.79750334688,
+              "median_bp": -165.94365311179374,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 7,
+              "mean_bp": -170.0055603665469,
+              "median_bp": -165.94365311179374,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1299.9950212387464,
+              "gross": -0.1871143225000085,
+              "spread": 0.00951240050000832,
+              "impact": 1.0312508978396,
+              "fees": 20.625018585997513,
+              "pnl_marked": -21.852896206837045,
+              "residual_mark": 328.31665619175766,
+              "pnl_residual_zero": -350.16955239859465
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 26,
+            "entries": 9,
+            "full_exits": 4,
+            "capacity_rejected": 17,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -63.19434524339374,
+            "net_bp_full_exits": {
+              "n": 4,
+              "mean_bp": -157.98593584462768,
+              "median_bp": -156.11672168978856,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -151.52178673585922,
+              "median_bp": -151.52178673585922,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 8999.9969317138,
+              "gross": 0.7915584375000001,
+              "spread": 0.1578288345000829,
+              "impact": 1.7855984963753,
+              "fees": 142.84787920304032,
+              "pnl_marked": -143.9997480964156,
+              "residual_mark": 3431.2476926904383,
+              "pnl_residual_zero": -3575.247440786854
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 5,
+            "full_exits": 3,
+            "capacity_rejected": 21,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": -48.53574667658961,
+            "net_bp_full_exits": {
+              "n": 3,
+              "mean_bp": -161.78586905829795,
+              "median_bp": -161.5082236939564,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -157.42910170562135,
+              "median_bp": -157.42910170562135,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 4999.99845736516,
+              "gross": -0.23054040250004165,
+              "spread": 0.050876425499918006,
+              "impact": 3.9665535107784002,
+              "fees": 79.33107111610185,
+              "pnl_marked": -83.57904145487976,
+              "residual_mark": 1596.817709688046,
+              "pnl_residual_zero": -1680.3967511429257
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 26,
+            "entries": 1,
+            "full_exits": 1,
+            "capacity_rejected": 25,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": -151.5217791108571,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -151.52178673585885,
+              "median_bp": -151.52178673585885,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 9999.999496771921,
+              "gross": 9.265290055000001,
+              "spread": 0.013932767000810996,
+              "impact": 1.9848536271598003,
+              "fees": 158.78828277169816,
+              "pnl_marked": -151.5217791108571,
+              "residual_mark": 0.0,
+              "pnl_residual_zero": -151.5217791108571
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 26,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-06-01",
+      "group": "early",
+      "selected": 60,
+      "joint_anchors": 60,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 60,
+          "mean_bp": 6.634580506477805,
+          "median_bp": 5.632036618001268,
+          "positive_pct": 88.33333333333333
+        },
+        "base": {
+          "n": 60,
+          "mean_bp": 1.850331944549477,
+          "median_bp": -0.07674074864183478,
+          "positive_pct": 50.0
+        },
+        "stress": {
+          "n": 60,
+          "mean_bp": 2.0395115615510035,
+          "median_bp": 0.19990717904705413,
+          "positive_pct": 50.0
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 40,
+          "mean_bp": 6.607711704246455,
+          "median_bp": 5.7953006316013855,
+          "positive_pct": 87.5
+        },
+        "base": {
+          "n": 40,
+          "mean_bp": 0.802592669026547,
+          "median_bp": -0.42720805685014795,
+          "positive_pct": 45.0
+        },
+        "stress": {
+          "n": 40,
+          "mean_bp": 0.4689516982436803,
+          "median_bp": -0.6911742231363593,
+          "positive_pct": 45.0
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 20,
+          "mean_bp": 6.688318110940505,
+          "median_bp": 5.632036618001268,
+          "positive_pct": 90.0
+        },
+        "base": {
+          "n": 20,
+          "mean_bp": 3.945810495595336,
+          "median_bp": 2.8261472448526392,
+          "positive_pct": 60.0
+        },
+        "stress": {
+          "n": 20,
+          "mean_bp": 5.1806312881656496,
+          "median_bp": 3.0407240136831604,
+          "positive_pct": 60.0
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 40,
+            "entries": 20,
+            "full_exits": 17,
+            "capacity_rejected": 20,
+            "incomplete_exits": 3,
+            "net_usd_full_exits": -27.741509310693374,
+            "net_bp_full_exits": {
+              "n": 17,
+              "mean_bp": -163.18536687773374,
+              "median_bp": -163.34075584913765,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 2,
+              "mean_bp": -172.51222664441315,
+              "median_bp": -172.51222664441315,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1999.9997811264395,
+              "gross": -0.02297738774995002,
+              "spread": 0.14599283945008312,
+              "impact": 0.3967687778079,
+              "fees": 31.74150235980818,
+              "pnl_marked": -32.307241364816036,
+              "residual_mark": 195.65694397961772,
+              "pnl_residual_zero": -227.96418534443382
+            }
+          },
+          "stress": {
+            "signals": 40,
+            "entries": 3,
+            "full_exits": 3,
+            "capacity_rejected": 37,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": -4.954740419232422,
+            "net_bp_full_exits": {
+              "n": 3,
+              "mean_bp": -165.15802368444454,
+              "median_bp": -178.58165301883844,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 2,
+              "mean_bp": -178.77505943632937,
+              "median_bp": -178.77505943632937,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 299.99998353881847,
+              "gross": 0.04913916320001506,
+              "spread": 0.005512734600006422,
+              "impact": 0.23801747559223999,
+              "fees": 4.760349372240229,
+              "pnl_marked": -4.954740419232422,
+              "residual_mark": 0.0,
+              "pnl_residual_zero": -4.954740419232422
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 40,
+            "entries": 3,
+            "full_exits": 1,
+            "capacity_rejected": 37,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": -17.31160596907887,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -173.1160611593489,
+              "median_bp": -173.1160611593489,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 2999.9999761097392,
+              "gross": -2.573064010949798,
+              "spread": 0.11869599035034166,
+              "impact": 0.5949093966405701,
+              "fees": 47.592753884653604,
+              "pnl_marked": -50.879423282594416,
+              "residual_mark": 1279.4812157547008,
+              "pnl_residual_zero": -1330.3606390372952
+            }
+          },
+          "stress": {
+            "signals": 40,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 40,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 40,
+            "entries": 1,
+            "full_exits": 0,
+            "capacity_rejected": 39,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 9999.999992928892,
+              "gross": -11.684730401998378,
+              "spread": 0.04951156950108073,
+              "impact": 1.98275516566785,
+              "fees": 158.62042264082157,
+              "pnl_marked": -172.33741977798854,
+              "residual_mark": 9636.660195026974,
+              "pnl_residual_zero": -9808.997614804963
+            }
+          },
+          "stress": {
+            "signals": 40,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 40,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-07-01",
+      "group": "late",
+      "selected": 72,
+      "joint_anchors": 72,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 72,
+          "mean_bp": 9.386854220750918,
+          "median_bp": 8.18291970526408,
+          "positive_pct": 94.44444444444444
+        },
+        "base": {
+          "n": 72,
+          "mean_bp": -1.4954134989734718,
+          "median_bp": -1.7138934371052628,
+          "positive_pct": 44.44444444444444
+        },
+        "stress": {
+          "n": 72,
+          "mean_bp": -1.3869991667060342,
+          "median_bp": -2.1614899652899755,
+          "positive_pct": 45.833333333333336
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 39,
+          "mean_bp": 10.040119507385176,
+          "median_bp": 8.412093211953575,
+          "positive_pct": 97.43589743589743
+        },
+        "base": {
+          "n": 39,
+          "mean_bp": -3.2240702221975064,
+          "median_bp": -3.874298636741269,
+          "positive_pct": 35.8974358974359
+        },
+        "stress": {
+          "n": 39,
+          "mean_bp": -3.273717464934804,
+          "median_bp": -3.3724026750991953,
+          "positive_pct": 35.8974358974359
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 33,
+          "mean_bp": 8.614813427455884,
+          "median_bp": 7.989128128138567,
+          "positive_pct": 90.9090909090909
+        },
+        "base": {
+          "n": 33,
+          "mean_bp": 0.5475444466549331,
+          "median_bp": 0.9470890119922526,
+          "positive_pct": 54.54545454545455
+        },
+        "stress": {
+          "n": 33,
+          "mean_bp": 0.8427588221097836,
+          "median_bp": 0.6964764238492904,
+          "positive_pct": 57.57575757575758
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 39,
+            "entries": 30,
+            "full_exits": 16,
+            "capacity_rejected": 9,
+            "incomplete_exits": 14,
+            "net_usd_full_exits": -26.65267036523764,
+            "net_bp_full_exits": {
+              "n": 16,
+              "mean_bp": -166.57958736854408,
+              "median_bp": -167.14233213019955,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 6,
+              "mean_bp": -171.56277367402208,
+              "median_bp": -170.2085929964848,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 2999.992650526013,
+              "gross": -1.6610747859999981,
+              "spread": 0.10119532299999462,
+              "impact": 0.5950008922863,
+              "fees": 47.6000727927201,
+              "pnl_marked": -49.957343794006306,
+              "residual_mark": 1042.0964409990456,
+              "pnl_residual_zero": -1092.0537847930518
+            }
+          },
+          "stress": {
+            "signals": 39,
+            "entries": 17,
+            "full_exits": 9,
+            "capacity_rejected": 22,
+            "incomplete_exits": 8,
+            "net_usd_full_exits": -15.626499962691994,
+            "net_bp_full_exits": {
+              "n": 9,
+              "mean_bp": -173.62824151976562,
+              "median_bp": -174.64727989141102,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 6,
+              "mean_bp": -177.01610172667543,
+              "median_bp": -175.43473498224603,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1699.996052621092,
+              "gross": -0.6520853479999857,
+              "spread": 0.034345694000011646,
+              "impact": 1.3483891784488,
+              "fees": 26.96778576555533,
+              "pnl_marked": -29.002605986004056,
+              "residual_mark": 671.7348256555896,
+              "pnl_residual_zero": -700.7374316415937
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 39,
+            "entries": 12,
+            "full_exits": 5,
+            "capacity_rejected": 27,
+            "incomplete_exits": 7,
+            "net_usd_full_exits": -86.16063635999421,
+            "net_bp_full_exits": {
+              "n": 5,
+              "mean_bp": -172.32134847155527,
+              "median_bp": -170.32615434056535,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -170.32615434056535,
+              "median_bp": -170.32615434056535,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 11999.996033772424,
+              "gross": -8.437894887999757,
+              "spread": 0.10031619400016967,
+              "impact": 2.379859701542,
+              "fees": 190.38878295392888,
+              "pnl_marked": -201.30685373747065,
+              "residual_mark": 5305.309219619448,
+              "pnl_residual_zero": -5506.616073356919
+            }
+          },
+          "stress": {
+            "signals": 39,
+            "entries": 6,
+            "full_exits": 1,
+            "capacity_rejected": 33,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -17.622216525981344,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -176.22219007308303,
+              "median_bp": -176.22219007308303,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -176.22219007308303,
+              "median_bp": -176.22219007308303,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 5999.998867667928,
+              "gross": -0.5280061175003146,
+              "spread": 0.12231188049983147,
+              "impact": 4.759739736084,
+              "fees": 95.1947968026976,
+              "pnl_marked": -100.60485453678154,
+              "residual_mark": 3826.404955213542,
+              "pnl_residual_zero": -3927.0098097503237
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 39,
+            "entries": 2,
+            "full_exits": 0,
+            "capacity_rejected": 37,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 19999.99941629797,
+              "gross": -14.405650812998026,
+              "spread": 0.0338155010007422,
+              "impact": 3.9664131201020005,
+              "fees": 317.313061159733,
+              "pnl_marked": -335.7189405938316,
+              "residual_mark": 14511.610567735714,
+              "pnl_residual_zero": -14847.329508329545
+            }
+          },
+          "stress": {
+            "signals": 39,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 39,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-07-01",
+      "group": "late",
+      "selected": 61,
+      "joint_anchors": 60,
+      "missing_quote": {
+        "base": 1,
+        "stress": 1
+      },
+      "both": {
+        "concurrent": {
+          "n": 60,
+          "mean_bp": 10.31220015092843,
+          "median_bp": 8.56499130664712,
+          "positive_pct": 81.66666666666667
+        },
+        "base": {
+          "n": 60,
+          "mean_bp": -1.8818566940274246,
+          "median_bp": -2.2420980756526765,
+          "positive_pct": 48.333333333333336
+        },
+        "stress": {
+          "n": 60,
+          "mean_bp": -1.6591033261525634,
+          "median_bp": -0.9318863715102044,
+          "positive_pct": 48.333333333333336
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 37,
+          "mean_bp": 10.572312414165964,
+          "median_bp": 6.006025091838119,
+          "positive_pct": 81.08108108108108
+        },
+        "base": {
+          "n": 37,
+          "mean_bp": 1.1003711829410254,
+          "median_bp": 2.218805965419346,
+          "positive_pct": 51.351351351351354
+        },
+        "stress": {
+          "n": 37,
+          "mean_bp": 1.5134637941867333,
+          "median_bp": 2.3453495521641443,
+          "positive_pct": 54.054054054054056
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 23,
+          "mean_bp": 9.893758683981096,
+          "median_bp": 11.730609991719154,
+          "positive_pct": 82.6086956521739
+        },
+        "base": {
+          "n": 23,
+          "mean_bp": -6.67935371349841,
+          "median_bp": -2.788942154241525,
+          "positive_pct": 43.47826086956522
+        },
+        "stress": {
+          "n": 23,
+          "mean_bp": -6.7627982588723,
+          "median_bp": -1.7973182771791052,
+          "positive_pct": 39.130434782608695
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 37,
+            "entries": 23,
+            "full_exits": 10,
+            "capacity_rejected": 14,
+            "incomplete_exits": 13,
+            "net_usd_full_exits": -16.2634393490071,
+            "net_bp_full_exits": {
+              "n": 10,
+              "mean_bp": -162.63440646012538,
+              "median_bp": -158.75950192240708,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -165.65894403362512,
+              "median_bp": -165.65894403362512,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 2299.9998217540324,
+              "gross": -0.11060470804997051,
+              "spread": 0.19103339475001668,
+              "impact": 0.45627337681860003,
+              "fees": 36.50187038679848,
+              "pnl_marked": -37.25978186641704,
+              "residual_mark": 659.7158681839808,
+              "pnl_residual_zero": -696.9756500503977
+            }
+          },
+          "stress": {
+            "signals": 37,
+            "entries": 6,
+            "full_exits": 2,
+            "capacity_rejected": 31,
+            "incomplete_exits": 4,
+            "net_usd_full_exits": -3.5755102474475393,
+            "net_bp_full_exits": {
+              "n": 2,
+              "mean_bp": -178.77553379256327,
+              "median_bp": -178.77553379256327,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -168.7772167408795,
+              "median_bp": -168.7772167408795,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 599.9999422667837,
+              "gross": -0.1993422616999849,
+              "spread": 0.0380074592000353,
+              "impact": 0.47590509046996005,
+              "fees": 9.518102568918307,
+              "pnl_marked": -10.231357380288259,
+              "residual_mark": 355.682974840527,
+              "pnl_residual_zero": -365.9143322208152
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 37,
+            "entries": 1,
+            "full_exits": 1,
+            "capacity_rejected": 36,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": -16.565894348888037,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -165.65894403362546,
+              "median_bp": -165.65894403362546,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 999.9999967116471,
+              "gross": -0.4940243459999667,
+              "spread": 0.006099066000133129,
+              "impact": 0.1983428461332,
+              "fees": 15.86742809075473,
+              "pnl_marked": -16.565894348888037,
+              "residual_mark": 0.0,
+              "pnl_residual_zero": -16.565894348888037
+            }
+          },
+          "stress": {
+            "signals": 37,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 37,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 37,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 37,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 37,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 37,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-08-01",
+      "group": "late",
+      "selected": 34,
+      "joint_anchors": 34,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 34,
+          "mean_bp": 3.1759479619092637,
+          "median_bp": 2.0586191506810625,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 34,
+          "mean_bp": 1.314709471684543,
+          "median_bp": 0.4365130750172419,
+          "positive_pct": 58.8235294117647
+        },
+        "stress": {
+          "n": 34,
+          "mean_bp": 1.2636917518013382,
+          "median_bp": 0.4365130750172419,
+          "positive_pct": 58.8235294117647
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 17,
+          "mean_bp": 2.804225629804294,
+          "median_bp": 2.1261218664481163,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 17,
+          "mean_bp": 0.6810722497541111,
+          "median_bp": 0.4760246231660936,
+          "positive_pct": 58.8235294117647
+        },
+        "stress": {
+          "n": 17,
+          "mean_bp": 0.6170514759994874,
+          "median_bp": 0.4760246231660936,
+          "positive_pct": 58.8235294117647
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 17,
+          "mean_bp": 3.547670294014234,
+          "median_bp": 1.9911164349140087,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 17,
+          "mean_bp": 1.9483466936149754,
+          "median_bp": 0.3970015268683902,
+          "positive_pct": 58.8235294117647
+        },
+        "stress": {
+          "n": 17,
+          "mean_bp": 1.910332027603189,
+          "median_bp": 0.3970015268683902,
+          "positive_pct": 58.8235294117647
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 17,
+            "entries": 8,
+            "full_exits": 7,
+            "capacity_rejected": 9,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": -11.210284750922824,
+            "net_bp_full_exits": {
+              "n": 7,
+              "mean_bp": -160.14750592849458,
+              "median_bp": -160.24545375925186,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 4,
+              "mean_bp": -159.0765490856763,
+              "median_bp": -160.47965924576715,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 799.9974025999178,
+              "gross": 0.09159365100001834,
+              "spread": 0.0012616960000045698,
+              "impact": 0.1587228051913,
+              "fees": 12.697824343038436,
+              "pnl_marked": -12.766215193229698,
+              "residual_mark": 16.46659838139941,
+              "pnl_residual_zero": -29.232813574629105
+            }
+          },
+          "stress": {
+            "signals": 17,
+            "entries": 7,
+            "full_exits": 6,
+            "capacity_rejected": 10,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": -9.95800669312871,
+            "net_bp_full_exits": {
+              "n": 6,
+              "mean_bp": -165.9672175984824,
+              "median_bp": -166.95102251068533,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 4,
+              "mean_bp": -164.9793325572943,
+              "median_bp": -166.3816011037405,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 699.9979872389596,
+              "gross": 0.09811249500001384,
+              "spread": 0.003935166000011501,
+              "impact": 0.5553694963276001,
+              "fees": 11.107389625184547,
+              "pnl_marked": -11.568581792512092,
+              "residual_mark": 18.36205995707193,
+              "pnl_residual_zero": -29.930641749584026
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 17,
+            "entries": 4,
+            "full_exits": 4,
+            "capacity_rejected": 13,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": -63.630585563930595,
+            "net_bp_full_exits": {
+              "n": 4,
+              "mean_bp": -159.07654908567673,
+              "median_bp": -160.47965924576778,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 3999.9978558827934,
+              "gross": 0.6602689839999543,
+              "spread": 0.006306069999908234,
+              "impact": 0.793636407421,
+              "fees": 63.490912070509665,
+              "pnl_marked": -63.630585563930595,
+              "residual_mark": 0.0,
+              "pnl_residual_zero": -63.630585563930595
+            }
+          },
+          "stress": {
+            "signals": 17,
+            "entries": 4,
+            "full_exits": 0,
+            "capacity_rejected": 13,
+            "incomplete_exits": 4,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 3999.9986690112028,
+              "gross": 1.1339961860000927,
+              "spread": 0.03462558400006916,
+              "impact": 3.1737725333896005,
+              "fees": 63.47544714980608,
+              "pnl_marked": -65.54984908119525,
+              "residual_mark": 2236.509065940628,
+              "pnl_residual_zero": -2302.058915021823
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 17,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 17,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 17,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 17,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-08-01",
+      "group": "late",
+      "selected": 18,
+      "joint_anchors": 17,
+      "missing_quote": {
+        "base": 1,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 17,
+          "mean_bp": 11.515750867529833,
+          "median_bp": 6.023636641154795,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 17,
+          "mean_bp": 2.911545311486049,
+          "median_bp": 1.6899857441521338,
+          "positive_pct": 58.8235294117647
+        },
+        "stress": {
+          "n": 17,
+          "mean_bp": 2.6333422389853762,
+          "median_bp": 2.2461274356433414,
+          "positive_pct": 64.70588235294117
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 10,
+          "mean_bp": 4.1109623783264215,
+          "median_bp": 4.149208338775079,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 10,
+          "mean_bp": 2.1842044656413817,
+          "median_bp": 1.4084122914870267,
+          "positive_pct": 60.0
+        },
+        "stress": {
+          "n": 10,
+          "mean_bp": 1.8161190744808706,
+          "median_bp": 1.8176065180008916,
+          "positive_pct": 70.0
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 7,
+          "mean_bp": 22.094020137820422,
+          "median_bp": 20.162229241260654,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 7,
+          "mean_bp": 3.950603662692715,
+          "median_bp": 1.6899857441521338,
+          "positive_pct": 57.142857142857146
+        },
+        "stress": {
+          "n": 7,
+          "mean_bp": 3.8008039025632416,
+          "median_bp": 2.4802533674217475,
+          "positive_pct": 57.142857142857146
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 10,
+            "entries": 5,
+            "full_exits": 4,
+            "capacity_rejected": 5,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": -6.40086803909989,
+            "net_bp_full_exits": {
+              "n": 4,
+              "mean_bp": -160.02172311783636,
+              "median_bp": -159.6463078885555,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 2,
+              "mean_bp": -159.51603238785916,
+              "median_bp": -159.51603238785916,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 499.9999369540168,
+              "gross": 0.03642672214996669,
+              "spread": 0.009685197449967087,
+              "impact": 0.09919909120799,
+              "fees": 7.93592727524598,
+              "pnl_marked": -8.008384841753937,
+              "residual_mark": 93.99160870823269,
+              "pnl_residual_zero": -101.99999354998663
+            }
+          },
+          "stress": {
+            "signals": 10,
+            "entries": 3,
+            "full_exits": 2,
+            "capacity_rejected": 7,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": -3.301407443277128,
+            "net_bp_full_exits": {
+              "n": 2,
+              "mean_bp": -165.0703971412122,
+              "median_bp": -165.0703971412122,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 2,
+              "mean_bp": -165.0703971412122,
+              "median_bp": -165.0703971412122,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 299.99995803378056,
+              "gross": 0.0673017037500061,
+              "spread": 0.008362111949998773,
+              "impact": 0.23802358062352003,
+              "fees": 4.760471423863707,
+              "pnl_marked": -4.939555412687184,
+              "residual_mark": 37.30520525586673,
+              "pnl_residual_zero": -42.24476066855392
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 10,
+            "entries": 1,
+            "full_exits": 1,
+            "capacity_rejected": 9,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": -16.075180564983953,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -160.75180686101973,
+              "median_bp": -160.75180686101973,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 999.9999924655266,
+              "gross": 0.0,
+              "spread": 0.005402855599995086,
+              "impact": 0.19839231734644006,
+              "fees": 15.871385392037487,
+              "pnl_marked": -16.075180564983953,
+              "residual_mark": 0.0,
+              "pnl_residual_zero": -16.075180564983953
+            }
+          },
+          "stress": {
+            "signals": 10,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 10,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 10,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 10,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 10,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 10,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-09-01",
+      "group": "late",
+      "selected": 67,
+      "joint_anchors": 67,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 67,
+          "mean_bp": 8.436910098766322,
+          "median_bp": 7.128719460574029,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 67,
+          "mean_bp": -0.06465804873257043,
+          "median_bp": -0.4493455923371137,
+          "positive_pct": 47.76119402985075
+        },
+        "stress": {
+          "n": 67,
+          "mean_bp": -0.5009073029232342,
+          "median_bp": -1.1931788658525733,
+          "positive_pct": 46.26865671641791
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 30,
+          "mean_bp": 9.09551955153646,
+          "median_bp": 7.197422941045417,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 30,
+          "mean_bp": -0.08158245447361293,
+          "median_bp": -2.501405079810004,
+          "positive_pct": 36.666666666666664
+        },
+        "stress": {
+          "n": 30,
+          "mean_bp": -0.7792639281890925,
+          "median_bp": -2.882365350799776,
+          "positive_pct": 36.666666666666664
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 37,
+          "mean_bp": 7.902902434358103,
+          "median_bp": 7.020511681317121,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 37,
+          "mean_bp": -0.05093555759118459,
+          "median_bp": 0.9307989251183812,
+          "positive_pct": 56.75675675675676
+        },
+        "stress": {
+          "n": 37,
+          "mean_bp": -0.27521274189686296,
+          "median_bp": 0.9307989251183812,
+          "positive_pct": 54.054054054054056
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 30,
+            "entries": 19,
+            "full_exits": 14,
+            "capacity_rejected": 11,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -22.996159835732556,
+            "net_bp_full_exits": {
+              "n": 14,
+              "mean_bp": -164.2588830919428,
+              "median_bp": -162.6977216275221,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 5,
+              "mean_bp": -168.38470782686443,
+              "median_bp": -168.7245310753698,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1899.9931030264956,
+              "gross": -0.39872687700000725,
+              "spread": 0.005479784000003752,
+              "impact": 0.37690464336449997,
+              "fees": 30.15237179252533,
+              "pnl_marked": -30.933483096889844,
+              "residual_mark": 467.93306635254214,
+              "pnl_residual_zero": -498.8665494494319
+            }
+          },
+          "stress": {
+            "signals": 30,
+            "entries": 14,
+            "full_exits": 9,
+            "capacity_rejected": 16,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -15.097089247384673,
+            "net_bp_full_exits": {
+              "n": 9,
+              "mean_bp": -167.74605614304554,
+              "median_bp": -167.8430701494027,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 5,
+              "mean_bp": -174.3197933577381,
+              "median_bp": -176.1359316540836,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1399.9944083016994,
+              "gross": -0.08161453399999642,
+              "spread": 0.0063077560000334,
+              "impact": 1.1106272393760002,
+              "fees": 22.21254506887133,
+              "pnl_marked": -23.41109459824726,
+              "residual_mark": 393.43486781628076,
+              "pnl_residual_zero": -416.84596241452806
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 30,
+            "entries": 10,
+            "full_exits": 7,
+            "capacity_rejected": 20,
+            "incomplete_exits": 3,
+            "net_usd_full_exits": -114.4028797303406,
+            "net_bp_full_exits": {
+              "n": 7,
+              "mean_bp": -163.43276668070055,
+              "median_bp": -162.2609940648562,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -161.21605526836476,
+              "median_bp": -161.21605526836476,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 9999.9952560336,
+              "gross": 0.8202304270000746,
+              "spread": 0.04335367500011059,
+              "impact": 1.9840053377740003,
+              "fees": 158.7204264004186,
+              "pnl_marked": -159.92755498619215,
+              "residual_mark": 2949.5094316430477,
+              "pnl_residual_zero": -3109.43698662924
+            }
+          },
+          "stress": {
+            "signals": 30,
+            "entries": 8,
+            "full_exits": 4,
+            "capacity_rejected": 22,
+            "incomplete_exits": 4,
+            "net_usd_full_exits": -66.16619162682662,
+            "net_bp_full_exits": {
+              "n": 4,
+              "mean_bp": -165.41554096309184,
+              "median_bp": -167.24048233330996,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -166.63789451721718,
+              "median_bp": -166.63789451721718,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 7999.996398576842,
+              "gross": -2.299945090000074,
+              "spread": 0.010228742000222935,
+              "impact": 6.3457407554711995,
+              "fees": 126.91482250198027,
+              "pnl_marked": -135.57073708945165,
+              "residual_mark": 3729.150155193632,
+              "pnl_residual_zero": -3864.720892283084
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 30,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 30,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 30,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 30,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-09-01",
+      "group": "late",
+      "selected": 72,
+      "joint_anchors": 72,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 72,
+          "mean_bp": 7.99822518994555,
+          "median_bp": 7.971071580832323,
+          "positive_pct": 90.27777777777777
+        },
+        "base": {
+          "n": 72,
+          "mean_bp": -3.9413550349405266,
+          "median_bp": -1.8061668797331176,
+          "positive_pct": 41.666666666666664
+        },
+        "stress": {
+          "n": 72,
+          "mean_bp": -4.085595426555468,
+          "median_bp": -1.8507956523017288,
+          "positive_pct": 41.666666666666664
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 32,
+          "mean_bp": 7.926558338454786,
+          "median_bp": 8.505928289891385,
+          "positive_pct": 87.5
+        },
+        "base": {
+          "n": 32,
+          "mean_bp": -5.166696861287623,
+          "median_bp": -4.8799196831134095,
+          "positive_pct": 34.375
+        },
+        "stress": {
+          "n": 32,
+          "mean_bp": -5.5469927397325955,
+          "median_bp": -5.754192694844562,
+          "positive_pct": 31.25
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 40,
+          "mean_bp": 8.055558671138163,
+          "median_bp": 7.37599795114785,
+          "positive_pct": 92.5
+        },
+        "base": {
+          "n": 40,
+          "mean_bp": -2.9610815738628506,
+          "median_bp": -0.24344671864184875,
+          "positive_pct": 47.5
+        },
+        "stress": {
+          "n": 40,
+          "mean_bp": -2.9164775760137656,
+          "median_bp": -0.12943132448983707,
+          "positive_pct": 50.0
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 32,
+            "entries": 13,
+            "full_exits": 11,
+            "capacity_rejected": 19,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": -18.402424834418596,
+            "net_bp_full_exits": {
+              "n": 11,
+              "mean_bp": -167.2947896157326,
+              "median_bp": -171.3313231014314,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -182.2543150233015,
+              "median_bp": -182.2543150233015,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1299.9998623623776,
+              "gross": -0.6348158366000591,
+              "spread": 0.03611937099996243,
+              "impact": 0.25784359603774004,
+              "fees": 20.62748821976737,
+              "pnl_marked": -21.5562670234051,
+              "residual_mark": 13.63799934093306,
+              "pnl_residual_zero": -35.19426636433815
+            }
+          },
+          "stress": {
+            "signals": 32,
+            "entries": 14,
+            "full_exits": 1,
+            "capacity_rejected": 18,
+            "incomplete_exits": 13,
+            "net_usd_full_exits": -1.8412529904507124,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -184.12532464474302,
+              "median_bp": -184.12532464474302,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -184.12532464474302,
+              "median_bp": -184.12532464474302,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1399.9997769465542,
+              "gross": -0.8402672073500289,
+              "spread": 0.019298572849978393,
+              "impact": 1.1103228411055202,
+              "fees": 22.206459572720902,
+              "pnl_marked": -24.176348194026332,
+              "residual_mark": 957.2656581166963,
+              "pnl_residual_zero": -981.4420063107224
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 32,
+            "entries": 3,
+            "full_exits": 1,
+            "capacity_rejected": 29,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": -16.15417580703854,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -161.54176021198654,
+              "median_bp": -161.54176021198654,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 2999.9999729703113,
+              "gross": -0.5734536727001194,
+              "spread": 0.028552376299882713,
+              "impact": 0.5951183714129601,
+              "fees": 47.609470194641645,
+              "pnl_marked": -48.80659461505445,
+              "residual_mark": 1230.5329090958267,
+              "pnl_residual_zero": -1279.3395037108812
+            }
+          },
+          "stress": {
+            "signals": 32,
+            "entries": 1,
+            "full_exits": 0,
+            "capacity_rejected": 31,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 999.9999822609185,
+              "gross": -2.4417476384001535,
+              "spread": 0.004016032299905034,
+              "impact": 0.7923551407254001,
+              "fees": 15.847110640951747,
+              "pnl_marked": -19.085229452377234,
+              "residual_mark": 980.9147528085413,
+              "pnl_residual_zero": -999.9999822609185
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 32,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 32,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 32,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 32,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-10-01",
+      "group": "late",
+      "selected": 64,
+      "joint_anchors": 64,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 64,
+          "mean_bp": 7.606162209701749,
+          "median_bp": 6.2775078608034995,
+          "positive_pct": 98.4375
+        },
+        "base": {
+          "n": 64,
+          "mean_bp": -2.3335706696925134,
+          "median_bp": -1.8003619847006824,
+          "positive_pct": 46.875
+        },
+        "stress": {
+          "n": 64,
+          "mean_bp": -2.3162101693207857,
+          "median_bp": -1.747958271220984,
+          "positive_pct": 48.4375
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 44,
+          "mean_bp": 7.500248944810379,
+          "median_bp": 5.906648675974013,
+          "positive_pct": 97.72727272727273
+        },
+        "base": {
+          "n": 44,
+          "mean_bp": -2.3222888904667816,
+          "median_bp": 0.8476497608000955,
+          "positive_pct": 52.27272727272727
+        },
+        "stress": {
+          "n": 44,
+          "mean_bp": -2.3388072075105932,
+          "median_bp": 0.5602019886152831,
+          "positive_pct": 52.27272727272727
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 20,
+          "mean_bp": 7.839171392462764,
+          "median_bp": 7.427108674737393,
+          "positive_pct": 100.0
+        },
+        "base": {
+          "n": 20,
+          "mean_bp": -2.358390583989123,
+          "median_bp": -2.1333021066261004,
+          "positive_pct": 35.0
+        },
+        "stress": {
+          "n": 20,
+          "mean_bp": -2.26649668530321,
+          "median_bp": -2.5688204750107246,
+          "positive_pct": 40.0
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 44,
+            "entries": 36,
+            "full_exits": 30,
+            "capacity_rejected": 8,
+            "incomplete_exits": 6,
+            "net_usd_full_exits": -48.77360942967849,
+            "net_bp_full_exits": {
+              "n": 30,
+              "mean_bp": -162.5794011626189,
+              "median_bp": -161.45869548966743,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 15,
+              "mean_bp": -160.28397729054242,
+              "median_bp": -159.84251434891362,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 3599.9850775081245,
+              "gross": -1.1742867959998766,
+              "spread": 0.011360974000161337,
+              "impact": 0.7140927675636,
+              "fees": 57.12742235360623,
+              "pnl_marked": -59.027162891169894,
+              "residual_mark": 368.82263915292947,
+              "pnl_residual_zero": -427.84980204409925
+            }
+          },
+          "stress": {
+            "signals": 44,
+            "entries": 28,
+            "full_exits": 20,
+            "capacity_rejected": 16,
+            "incomplete_exits": 8,
+            "net_usd_full_exits": -33.633963769423275,
+            "net_bp_full_exits": {
+              "n": 20,
+              "mean_bp": -168.17065387632928,
+              "median_bp": -165.81780100591521,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 15,
+              "mean_bp": -166.25984899377605,
+              "median_bp": -165.55739985275775,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 2799.987682860723,
+              "gross": -0.641320511000031,
+              "spread": 0.0051165840000065195,
+              "impact": 2.22106534231,
+              "fees": 44.4213089147987,
+              "pnl_marked": -47.28881135210848,
+              "residual_mark": 684.9687996060302,
+              "pnl_residual_zero": -732.2576109581386
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 44,
+            "entries": 28,
+            "full_exits": 22,
+            "capacity_rejected": 16,
+            "incomplete_exits": 6,
+            "net_usd_full_exits": -361.40723590133143,
+            "net_bp_full_exits": {
+              "n": 22,
+              "mean_bp": -164.27606470885436,
+              "median_bp": -163.72842097363713,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 3,
+              "mean_bp": -162.09645555335825,
+              "median_bp": -163.11311606838808,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 27999.991526579095,
+              "gross": -11.217687498498938,
+              "spread": 0.0792075395013386,
+              "impact": 5.55386868498,
+              "fees": 444.3095038359161,
+              "pnl_marked": -461.16026755889595,
+              "residual_mark": 4840.492670329343,
+              "pnl_residual_zero": -5301.652937888241
+            }
+          },
+          "stress": {
+            "signals": 44,
+            "entries": 9,
+            "full_exits": 3,
+            "capacity_rejected": 35,
+            "incomplete_exits": 6,
+            "net_usd_full_exits": -50.48499983760803,
+            "net_bp_full_exits": {
+              "n": 3,
+              "mean_bp": -168.28340570792236,
+              "median_bp": -170.2362481046506,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 3,
+              "mean_bp": -168.28340570792236,
+              "median_bp": -170.2362481046506,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 8999.995655261306,
+              "gross": -9.450291992499968,
+              "spread": 0.017046971500137453,
+              "impact": 7.136210759988001,
+              "fees": 142.7242454952447,
+              "pnl_marked": -159.32779521923226,
+              "residual_mark": 3985.155928608584,
+              "pnl_residual_zero": -4144.483723827817
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 44,
+            "entries": 4,
+            "full_exits": 0,
+            "capacity_rejected": 40,
+            "incomplete_exits": 4,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 39999.99771927159,
+              "gross": -56.573463611998626,
+              "spread": 0.04716198800103188,
+              "impact": 7.930051850031201,
+              "fees": 634.4041932989965,
+              "pnl_marked": -698.9548707490267,
+              "residual_mark": 31847.243725654727,
+              "pnl_residual_zero": -32546.198596403752
+            }
+          },
+          "stress": {
+            "signals": 44,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 44,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-10-01",
+      "group": "late",
+      "selected": 61,
+      "joint_anchors": 61,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 61,
+          "mean_bp": 7.726804408673655,
+          "median_bp": 7.255456862422793,
+          "positive_pct": 93.44262295081967
+        },
+        "base": {
+          "n": 61,
+          "mean_bp": -0.3528688809846688,
+          "median_bp": 1.000824753731866,
+          "positive_pct": 55.73770491803279
+        },
+        "stress": {
+          "n": 61,
+          "mean_bp": -0.2995674841002926,
+          "median_bp": 1.2570175779125226,
+          "positive_pct": 55.73770491803279
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 32,
+          "mean_bp": 7.86598984074384,
+          "median_bp": 6.845557703334393,
+          "positive_pct": 90.625
+        },
+        "base": {
+          "n": 32,
+          "mean_bp": -0.6898923210557287,
+          "median_bp": 2.103256667576048,
+          "positive_pct": 53.125
+        },
+        "stress": {
+          "n": 32,
+          "mean_bp": -0.3116687044812586,
+          "median_bp": 2.502160300204004,
+          "positive_pct": 56.25
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 29,
+          "mean_bp": 7.573220483630694,
+          "median_bp": 7.61829361426547,
+          "positive_pct": 96.55172413793103
+        },
+        "base": {
+          "n": 29,
+          "mean_bp": 0.019019052886845734,
+          "median_bp": 0.5929714354557802,
+          "positive_pct": 58.62068965517241
+        },
+        "stress": {
+          "n": 29,
+          "mean_bp": -0.28621441333508757,
+          "median_bp": 0.8155019507172234,
+          "positive_pct": 55.172413793103445
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 32,
+            "entries": 23,
+            "full_exits": 15,
+            "capacity_rejected": 9,
+            "incomplete_exits": 8,
+            "net_usd_full_exits": -23.832026763145038,
+            "net_bp_full_exits": {
+              "n": 15,
+              "mean_bp": -158.88020038562755,
+              "median_bp": -156.5625638518986,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 3,
+              "mean_bp": -160.92716620888748,
+              "median_bp": -159.34455778176266,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 2299.999690850429,
+              "gross": -0.25107951855005295,
+              "spread": 0.054955382849928895,
+              "impact": 0.4562729111684,
+              "fees": 36.50183313829992,
+              "pnl_marked": -37.26414095086824,
+              "residual_mark": 700.1839630471138,
+              "pnl_residual_zero": -737.4481039979819
+            }
+          },
+          "stress": {
+            "signals": 32,
+            "entries": 8,
+            "full_exits": 5,
+            "capacity_rejected": 24,
+            "incomplete_exits": 3,
+            "net_usd_full_exits": -8.20334554266529,
+            "net_bp_full_exits": {
+              "n": 5,
+              "mean_bp": -164.06692780972065,
+              "median_bp": -163.05258448859658,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 3,
+              "mean_bp": -166.0267488922087,
+              "median_bp": -163.05258448859658,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 799.9999288140077,
+              "gross": 0.4304971824000101,
+              "spread": 0.03131272160001323,
+              "impact": 0.6348263855234401,
+              "fees": 12.696526433078526,
+              "pnl_marked": -12.932168357801899,
+              "residual_mark": 202.67664704421753,
+              "pnl_residual_zero": -215.6088154020194
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 32,
+            "entries": 4,
+            "full_exits": 1,
+            "capacity_rejected": 28,
+            "incomplete_exits": 3,
+            "net_usd_full_exits": -15.591388297289882,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -155.91388543816032,
+              "median_bp": -155.91388543816032,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 3999.9999387506027,
+              "gross": -2.9203879599499,
+              "spread": 0.08641220205004542,
+              "impact": 0.7932707443395001,
+              "fees": 63.461661952600124,
+              "pnl_marked": -67.26173285893935,
+              "residual_mark": 2935.2037646575404,
+              "pnl_residual_zero": -3002.46549751648
+            }
+          },
+          "stress": {
+            "signals": 32,
+            "entries": 1,
+            "full_exits": 0,
+            "capacity_rejected": 31,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 999.9999947578576,
+              "gross": 0.7624568847999733,
+              "spread": 0.0036656580999133185,
+              "impact": 0.7936369725986001,
+              "fees": 15.872737023840076,
+              "pnl_marked": -15.90758276973861,
+              "residual_mark": 962.3766265605933,
+              "pnl_residual_zero": -978.2842093303319
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 32,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 32,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 32,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 32,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-11-01",
+      "group": "late",
+      "selected": 58,
+      "joint_anchors": 58,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 58,
+          "mean_bp": 3.1687041903603355,
+          "median_bp": 2.434249577534242,
+          "positive_pct": 96.55172413793103
+        },
+        "base": {
+          "n": 58,
+          "mean_bp": 1.518356910776497,
+          "median_bp": 1.376071241567245,
+          "positive_pct": 60.3448275862069
+        },
+        "stress": {
+          "n": 58,
+          "mean_bp": 1.45938940670343,
+          "median_bp": 0.7591092479442008,
+          "positive_pct": 60.3448275862069
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 26,
+          "mean_bp": 3.4546111448616403,
+          "median_bp": 2.7288720145990375,
+          "positive_pct": 96.15384615384616
+        },
+        "base": {
+          "n": 26,
+          "mean_bp": 1.9200165935108802,
+          "median_bp": 1.046289057607952,
+          "positive_pct": 65.38461538461539
+        },
+        "stress": {
+          "n": 26,
+          "mean_bp": 1.9050855232315675,
+          "median_bp": 1.046289057607952,
+          "positive_pct": 65.38461538461539
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 32,
+          "mean_bp": 2.9364047898280257,
+          "median_bp": 2.0769010338000937,
+          "positive_pct": 96.875
+        },
+        "base": {
+          "n": 32,
+          "mean_bp": 1.19200841855481,
+          "median_bp": 1.376071241567245,
+          "positive_pct": 56.25
+        },
+        "stress": {
+          "n": 32,
+          "mean_bp": 1.0972613120243184,
+          "median_bp": 0.7591092479442008,
+          "positive_pct": 56.25
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 26,
+            "entries": 17,
+            "full_exits": 15,
+            "capacity_rejected": 9,
+            "incomplete_exits": 2,
+            "net_usd_full_exits": -23.9346322950432,
+            "net_bp_full_exits": {
+              "n": 15,
+              "mean_bp": -159.5648783346658,
+              "median_bp": -160.06708684945633,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 8,
+              "mean_bp": -160.60580217251936,
+              "median_bp": -159.80780892080773,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1699.9925113578067,
+              "gross": 0.17431974299997768,
+              "spread": 0.0038226239999999546,
+              "impact": 0.33728342453429994,
+              "fees": 26.982673826346307,
+              "pnl_marked": -27.149460131880602,
+              "residual_mark": 186.19438543903806,
+              "pnl_residual_zero": -213.34384557091863
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 13,
+            "full_exits": 9,
+            "capacity_rejected": 13,
+            "incomplete_exits": 4,
+            "net_usd_full_exits": -14.810357463550787,
+            "net_bp_full_exits": {
+              "n": 9,
+              "mean_bp": -164.56013651199171,
+              "median_bp": -165.03452029212897,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 8,
+              "mean_bp": -166.3435071993363,
+              "median_bp": -165.710153768096,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1299.9949873079956,
+              "gross": 0.18592488499999243,
+              "spread": 0.001656079000022069,
+              "impact": 1.0314032291328,
+              "fees": 20.62806399299582,
+              "pnl_marked": -21.475198416128578,
+              "residual_mark": 250.76798135060716,
+              "pnl_residual_zero": -272.2431797667357
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 26,
+            "entries": 10,
+            "full_exits": 7,
+            "capacity_rejected": 16,
+            "incomplete_exits": 3,
+            "net_usd_full_exits": -113.63275927991754,
+            "net_bp_full_exits": {
+              "n": 7,
+              "mean_bp": -162.3325892215199,
+              "median_bp": -162.23079176920933,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -159.13176994308967,
+              "median_bp": -159.13176994308967,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 9999.995577149999,
+              "gross": 0.5309888340000739,
+              "spread": 0.0293101560002217,
+              "impact": 1.9839778816738,
+              "fees": 158.71823013256105,
+              "pnl_marked": -160.20052933623458,
+              "residual_mark": 1859.847630439276,
+              "pnl_residual_zero": -2020.0481597755104
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 5,
+            "full_exits": 1,
+            "capacity_rejected": 21,
+            "incomplete_exits": 4,
+            "net_usd_full_exits": -16.50344031758823,
+            "net_bp_full_exits": {
+              "n": 1,
+              "mean_bp": -165.0345202921297,
+              "median_bp": -165.0345202921297,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 1,
+              "mean_bp": -165.0345202921297,
+              "median_bp": -165.0345202921297,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 4999.997612021766,
+              "gross": -0.5261822610000748,
+              "spread": 0.0063668449999985865,
+              "impact": 3.966452387228,
+              "fees": 79.32904944871714,
+              "pnl_marked": -83.82805094194475,
+              "residual_mark": 3194.8066400695284,
+              "pnl_residual_zero": -3278.634691011473
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 26,
+            "entries": 1,
+            "full_exits": 0,
+            "capacity_rejected": 25,
+            "incomplete_exits": 1,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 9999.999406618475,
+              "gross": -7.92738758,
+              "spread": 0.012786108998883626,
+              "impact": 1.9831344561763002,
+              "fees": 158.65076284624297,
+              "pnl_marked": -168.57407099141892,
+              "residual_mark": 8519.614042418267,
+              "pnl_residual_zero": -8688.188113409686
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 26,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-11-01",
+      "group": "late",
+      "selected": 50,
+      "joint_anchors": 50,
+      "missing_quote": {
+        "base": 0,
+        "stress": 0
+      },
+      "both": {
+        "concurrent": {
+          "n": 50,
+          "mean_bp": 6.230276173508442,
+          "median_bp": 5.0653847640547145,
+          "positive_pct": 94.0
+        },
+        "base": {
+          "n": 50,
+          "mean_bp": -0.29921600472047066,
+          "median_bp": -0.4859615407237783,
+          "positive_pct": 44.0
+        },
+        "stress": {
+          "n": 50,
+          "mean_bp": -0.256647017616096,
+          "median_bp": -0.8602945986768695,
+          "positive_pct": 46.0
+        }
+      },
+      "up": {
+        "concurrent": {
+          "n": 26,
+          "mean_bp": 5.519380545956739,
+          "median_bp": 5.115888447622119,
+          "positive_pct": 96.15384615384616
+        },
+        "base": {
+          "n": 26,
+          "mean_bp": 1.402451166070919,
+          "median_bp": -0.4854164220813306,
+          "positive_pct": 42.30769230769231
+        },
+        "stress": {
+          "n": 26,
+          "mean_bp": 1.283261425550993,
+          "median_bp": -0.8605727663207885,
+          "positive_pct": 42.30769230769231
+        }
+      },
+      "down": {
+        "concurrent": {
+          "n": 24,
+          "mean_bp": 7.000413103356121,
+          "median_bp": 4.60024220032107,
+          "positive_pct": 91.66666666666667
+        },
+        "base": {
+          "n": 24,
+          "mean_bp": -2.142688773077809,
+          "median_bp": -0.6621918478910693,
+          "positive_pct": 45.833333333333336
+        },
+        "stress": {
+          "n": 24,
+          "mean_bp": -1.9248811643804433,
+          "median_bp": 0.11110084369603257,
+          "positive_pct": 50.0
+        }
+      },
+      "long_tickets": {
+        "100": {
+          "base": {
+            "signals": 26,
+            "entries": 20,
+            "full_exits": 15,
+            "capacity_rejected": 6,
+            "incomplete_exits": 5,
+            "net_usd_full_exits": -23.78741192319397,
+            "net_bp_full_exits": {
+              "n": 15,
+              "mean_bp": -158.58276882522148,
+              "median_bp": -160.78521121799503,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 5,
+              "mean_bp": -157.75156066658337,
+              "median_bp": -155.31459690100738,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1999.9997092496587,
+              "gross": 0.3264319605000318,
+              "spread": 0.04073395409995294,
+              "impact": 0.39681423037142005,
+              "fees": 31.7451382011552,
+              "pnl_marked": -31.85625442512648,
+              "residual_mark": 478.70911966406686,
+              "pnl_residual_zero": -510.5653740891933
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 11,
+            "full_exits": 5,
+            "capacity_rejected": 15,
+            "incomplete_exits": 6,
+            "net_usd_full_exits": -8.19925893662986,
+            "net_bp_full_exits": {
+              "n": 5,
+              "mean_bp": -163.9851955590682,
+              "median_bp": -161.17622269411083,
+              "positive_pct": 0.0
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 5,
+              "mean_bp": -163.9851955590682,
+              "median_bp": -161.17622269411083,
+              "positive_pct": 0.0
+            },
+            "total_usd_independent_probes": {
+              "spent": 1099.9998343320656,
+              "gross": 0.1412483377000112,
+              "spread": 0.011401610100049343,
+              "impact": 0.8727186135544801,
+              "fees": 17.454371855580074,
+              "pnl_marked": -18.19724374153448,
+              "residual_mark": 426.76017151226176,
+              "pnl_residual_zero": -444.95741525379617
+            }
+          }
+        },
+        "1000": {
+          "base": {
+            "signals": 26,
+            "entries": 4,
+            "full_exits": 0,
+            "capacity_rejected": 22,
+            "incomplete_exits": 4,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 3999.99997055074,
+              "gross": -0.17028917729999182,
+              "spread": 0.06365059639979227,
+              "impact": 0.79354803668725,
+              "fees": 63.48384312213182,
+              "pnl_marked": -64.5113309325186,
+              "residual_mark": 3022.5321060168944,
+              "pnl_residual_zero": -3087.0434369494133
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 26,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        },
+        "10000": {
+          "base": {
+            "signals": 26,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 26,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          },
+          "stress": {
+            "signals": 26,
+            "entries": 0,
+            "full_exits": 0,
+            "capacity_rejected": 26,
+            "incomplete_exits": 0,
+            "net_usd_full_exits": 0,
+            "net_bp_full_exits": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "net_bp_same_full_exits_both_costs": {
+              "n": 0,
+              "mean_bp": null,
+              "median_bp": null,
+              "positive_pct": null
+            },
+            "total_usd_independent_probes": {
+              "spent": 0,
+              "gross": 0,
+              "spread": 0,
+              "impact": 0,
+              "fees": 0,
+              "pnl_marked": 0,
+              "residual_mark": 0,
+              "pnl_residual_zero": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "asset": "BTC",
+      "day": "2026-03-01",
+      "sha256": "35135e30290edafa225284278c7f268acef6f2ab8c848ef4e4d54785d966e048",
+      "raw": 1105920,
+      "collapsed_timestamps": 3117,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1437,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-03-01",
+      "sha256": "5071fc167ed6859b3fccd68fd19efb8e19555d0dafe969e14dc9031938f178ed",
+      "raw": 2076718,
+      "collapsed_timestamps": 5750,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1437,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-04-01",
+      "sha256": "3275cafe7437e0b33ad85a8b5c567b905c3e361fb2a5192f00c0980321d992b8",
+      "raw": 857718,
+      "collapsed_timestamps": 8478,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1439,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-04-01",
+      "sha256": "385ce737393088f87aa98c08a129ebe967da43cf54a036ef8804f80e682d8698",
+      "raw": 1119151,
+      "collapsed_timestamps": 6297,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1439,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-05-01",
+      "sha256": "7983dd9cd98e70c188a1c0d239aa158b553142d3930f58b893334b7042cca916",
+      "raw": 475377,
+      "collapsed_timestamps": 5244,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1427,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-05-01",
+      "sha256": "7a7108ee0c13ff1fbbc750424ff5baf3ab5606ec2e9e0ac1dcf858afc5d4209d",
+      "raw": 621133,
+      "collapsed_timestamps": 3875,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1425,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-06-01",
+      "sha256": "cc5fbee1ae52d3eb38381990048bbfbd51a2f7f5aade612df7fc58e6a41968f6",
+      "raw": 862680,
+      "collapsed_timestamps": 8798,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1435,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-06-01",
+      "sha256": "13875be0095224e5cd2c88d32209d3740b82aacdd228430474262b8673b78da4",
+      "raw": 780603,
+      "collapsed_timestamps": 5050,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1437,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-07-01",
+      "sha256": "079f60d41e57bfa029b9aee5e9815e0bd17b52e678c38c0aed31dd06e284498c",
+      "raw": 1308600,
+      "collapsed_timestamps": 15180,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1439,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-07-01",
+      "sha256": "080c872ee583a56858836182cb207bd81a97143047d93c0dab9a867fa6f4e387",
+      "raw": 1342180,
+      "collapsed_timestamps": 13183,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1435,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-08-01",
+      "sha256": "6c2b036d09751e6847bb488788582780f1083b185a04dec862037b2c7a574981",
+      "raw": 475968,
+      "collapsed_timestamps": 5752,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1409,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-08-01",
+      "sha256": "dec144361fdd43272c9164472d9600f50fc8434e88380c051e9cfce1d1d91883",
+      "raw": 448348,
+      "collapsed_timestamps": 2058,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1337,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-09-01",
+      "sha256": "13c4b67da9bdf88011c70c053b0ac486a2b46e955efe8c2186f0f22a0bacfea2",
+      "raw": 989246,
+      "collapsed_timestamps": 7389,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1439,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-09-01",
+      "sha256": "aa238a9c58e1085c65c2605e92db83b136e2276aa289147a6832156081eeb8a1",
+      "raw": 838339,
+      "collapsed_timestamps": 4310,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1439,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-10-01",
+      "sha256": "0cf04f1e284f98705f399ce7a05800ce6ffaa7b218a52921ec3776b624fc7945",
+      "raw": 887213,
+      "collapsed_timestamps": 39688,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 1,
+      "eligible_normalized_minutes": 1436,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-10-01",
+      "sha256": "d38bfe4702dbec690f0f57228693f4ac279c0f5576a9fe7de7bf26c1b1b13a4c",
+      "raw": 970136,
+      "collapsed_timestamps": 36948,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 1,
+      "eligible_normalized_minutes": 1436,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "BTC",
+      "day": "2026-11-01",
+      "sha256": "422fe116fb505fbb0c221cee6c48402466400eaed0a9b7d36d8e5a0af0ed7ea2",
+      "raw": 297219,
+      "collapsed_timestamps": 15536,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1437,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    },
+    {
+      "asset": "ETH",
+      "day": "2026-11-01",
+      "sha256": "7e5d35fb4ce3f114d71d6d3c4e8b47b0837ba1ecf45831b7114b5a321e187fa4",
+      "raw": 366182,
+      "collapsed_timestamps": 14863,
+      "backwards": 0,
+      "invalid_states": 0,
+      "gap_transitions_over_60s": 0,
+      "eligible_normalized_minutes": 1433,
+      "compared_anchor_minutes": 2880,
+      "coverage": 1440
+    }
+  ]
+}
