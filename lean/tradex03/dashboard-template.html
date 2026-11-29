@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conti TradeX | Quant Monitor</title>
+<style>
+*{box-sizing:border-box}body{font:1rem/1.55 system-ui,sans-serif;margin:0;color:#1a3033;background:#f5f8f7}main{max-width:82rem;margin:auto;padding:clamp(1rem,3vw,3rem)}h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:.6rem 0}p{max-width:82ch}a{color:#005950}section{background:white;border:1px solid #b9cac5;border-radius:.4rem;padding:clamp(.7rem,2vw,1.4rem);margin:1.4rem 0}form{display:flex;flex-wrap:wrap;gap:1.1rem}label{display:grid;gap:.4rem;font-weight:600;max-width:100%}select{font:inherit;color:inherit;border:1px solid #849c96;border-radius:.25rem;max-width:100%;padding:.4rem;background:white}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums;margin:1rem 0}caption{text-align:left;font-weight:600;padding:.5rem 0}th,td{text-align:right;padding:.6rem .55rem;border-bottom:1px solid #d9e2df}th:first-child,td:first-child{text-align:left}th{font-weight:650}tbody tr:nth-last-child(-n+2){background:#eff7f4}
+</style>
+<main>
+<a href="README.md">Relazione TradeX</a>
+<h1>TradeX, il conto dopo i segnali</h1>
+<p>Confronta i cinque conti separati con i due portafogli che impegnano capitale e margine in comune. Il patrimonio finale comprende le posizioni ancora aperte. Tutte le cifre monetarie sono in USD.</p>
+<section>
+<form>
+<label>Segnali e versione del parser<select id="version"><option value="corrected">707 segnali · due correzioni verificate</option><option value="previous">706 segnali · campione di confronto originale</option></select></label>
+<label>Scadenze e gestione<select id="scenario"></select></label>
+</form>
+<div class="scroll"><table><caption id="caption"></caption><thead><tr><th scope="col">Conto</th><th scope="col">Iniziale</th><th scope="col">Finale</th><th scope="col">Rendimento</th><th scope="col">Drawdown a tick</th><th scope="col">Chiuse</th><th scope="col">Positive</th><th scope="col">Aperte</th><th scope="col">P/L aperto</th><th scope="col">Profit factor</th></tr></thead><tbody id="rows"></tbody></table></div>
+<a id="source">Apri i dati dello scenario</a>
+</section>
+<p>Il modello usa quote bid/ask Exness e ipotesi sui lotti, sul margine e sul finanziamento. Il rendimento del follower richiede un estratto conto autorizzato. Il drawdown misura il calo dal massimo sugli istanti quotati mentre le posizioni sono aperte. Un trattino indica un rapporto senza denominatore.</p>
+<p><a href="indipendente.md">Confronto dei due motori</a> · <a href="parser-corretto/effetti.json">Effetto delle correzioni</a> · <a href="receiver.json">Copertura prospettica</a></p>
+</main>
+<script type="application/json" id="payload">{{payload}}</script>
+<script>
+const {data, labels} = JSON.parse(document.querySelector("#payload").textContent);
+const version = document.querySelector("#version");
+const scenario = document.querySelector("#scenario");
+const money = new Intl.NumberFormat("it-IT",{minimumFractionDigits:2,maximumFractionDigits:2});
+const percent = new Intl.NumberFormat("it-IT",{style:"percent",minimumFractionDigits:2,maximumFractionDigits:2});
+for (const [key,name] of Object.entries(labels)) scenario.add(new Option(name,key));
+scenario.value="e4h24-managed";
+function show() {
+  const choice = data[version.value][scenario.value];
+  const body = document.querySelector("#rows");
+  body.replaceChildren();
+  for (const [book,initial,nav,dd,closed,wins,open,mark,pf] of choice.rows) {
+    const name = book.startsWith("shared") ? "Comune · " + money.format(initial).split(",")[0] : book;
+    const row = body.insertRow();
+    const heading = document.createElement("th");
+    heading.scope="row";
+    heading.textContent=name;
+    row.append(heading);
+    const cells = [money.format(initial),money.format(nav),percent.format(nav/initial-1),percent.format(dd),closed,wins,open,money.format(mark),pf===null ? "—" : money.format(pf)];
+    for (const value of cells) row.insertCell().textContent=value;
+  }
+  document.querySelector("#source").href=choice.source;
+  document.querySelector("#caption").textContent="Risultati simulati · " + version.selectedOptions[0].textContent;
+}
+scenario.onchange=show;
+version.onchange=show;
+show();
+</script></html>

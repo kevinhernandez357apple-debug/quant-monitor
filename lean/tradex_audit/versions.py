@@ -7,6 +7,7 @@ import argparse
 import re
 import numpy as np
 from lean.annaly.quotes import DT
+from lean.tradex03.parser_correction import prospective_text
 from lean.astra_revision.design import save
 from lean.astra_revision.prospective import collection
 from .account import run
@@ -100,7 +101,7 @@ def assemble(revisions, baseline):
                     ops[room, chain].append(dict(id=r["seq"], at=at, ops=new_ops))
             continue
         known_rows[key] = "seen"
-        current = fields(data)
+        current = fields(dict(data, text=prospective_text(data)))
         if key not in roots:
             if current:
                 current["known"] = at

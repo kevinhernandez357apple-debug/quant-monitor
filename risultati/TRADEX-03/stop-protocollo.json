@@ -1,0 +1,5 @@
+{
+  "frozen_utc": "2026-11-29T00:03:12.242494+00:00",
+  "parent": "e4h24-managed",
+  "change": "Ignore only post-fill stop modifications that increase distance against the position. Pending changes, entry range, full exits and partials remain unchanged. Compare funded dollars by room versus original risk journeys and pooled 1000/5000. Test assumed rather than follower policy."
+}

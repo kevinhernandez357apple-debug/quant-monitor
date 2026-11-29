@@ -1,0 +1,42 @@
+{
+  "id": "MULTI-03-NEXT",
+  "parent": "MULTI-03",
+  "period": [
+    "2016-08-09",
+    "2026-11-27"
+  ],
+  "classification": "nuova strategia per i job settimanali, replica del genitore per il controllo",
+  "selection": "Historical leaders from extended common comparison. Historical follow-up on already seen data. All outcomes kept.",
+  "hypothesis": "Test whether fewer decision days reduce whipsaw and costs. Preserve native daily indicator, costs, cashflows and next native close. Hold last accepted target if no quote on the specified weekday. Test separately against parent, own PAC and VT.",
+  "source": "Carver, Advanced Futures Trading Strategies (2023), strategies 7–9; weekly review is a project adaptation.",
+  "jobs": [
+    {
+      "id": "QQQ-M12-REPLICA",
+      "asset": "NASDAQ100",
+      "parent": "MOM12",
+      "weekday": null,
+      "not_before": "2026-11-29T00:00:00+00:00"
+    },
+    {
+      "id": "QQQ-M12-FRI",
+      "asset": "NASDAQ100",
+      "parent": "MOM12",
+      "weekday": 4,
+      "not_before": "2026-11-29T02:00:00+00:00"
+    },
+    {
+      "id": "ETH-EMA16-FRI",
+      "asset": "ETH",
+      "parent": "EMA16",
+      "weekday": 4,
+      "not_before": "2026-11-29T03:00:00+00:00"
+    },
+    {
+      "id": "JPY-EMA16-FRI",
+      "asset": "JPYUSD",
+      "parent": "EMA16",
+      "weekday": 4,
+      "not_before": "2026-11-29T04:00:00+00:00"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Come verificare Quant Monitor
 
+La consegna del 29 novembre comprende [rendimenti e rischi sui nove mercati](risultati/MULTI-03/README.md), [classifica completa](risultati/MULTI-03/confronti.md) e [audit dei cinque canali su un conto condiviso](risultati/TRADEX-03/README.md).
+
 **Nuova consegna ad Astra Pro.** Su 207 istruzioni distinte di Annaly, il capitale da 10.000 USD chiude a 9.189,34 USD con i tre target originari o 10.692,57 USD con uscita integrale a 50 pip. MULTI-02 comprende 48 proposte, quattro varianti successive, la replica Kraken e il primo esperimento generato dalla ricorrenza autonoma. [Verifica Annaly](risultati/TELEGRAM-ANNALY-01/README.md) · [Risultati MULTI-02 e coda](risultati/MULTI-02/README.md) · [Dashboard delle 52 regole](risultati/MULTI-02/dashboard.html)
 
 **Campagna multiasset per Astra Pro.** 118 configurazioni concluse su sette strumenti. Nella validazione 2023–2025 due regole su ETH chiudono sopra entrambi i PAC, con drawdown superiori al 40%. Il timer ha generato ed eseguito 22 varianti dalle prime 96. [Consegne e risultati](risultati/MULTI-01/README.md) · [Tabella completa](risultati/MULTI-01/confronti.md) · [Dashboard scaricabile](risultati/MULTI-01/dashboard.html) · [Correzione oraria dell’oro](risultati/GOLD-OROLOGI-02/README.md)

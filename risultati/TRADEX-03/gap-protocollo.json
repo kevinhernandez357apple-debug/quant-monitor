@@ -1,0 +1,6 @@
+{
+  "frozen_utc": "2026-11-29T00:11:56.543207+00:00",
+  "parent": "e4h24-managed",
+  "cause": "Four TITAN held FX positions censored on 61-120 s without quote updates",
+  "change": "Keep the identical pre-entry 60s gate and the same admitted price paths up to fill. For already-entered EURUSD, GBPUSD, USDCAD paths censored while open, allow at most 180s between observed quotes. No interpolated fills. Use first observed tradable quote, leave jumps and undetectable crossed thresholds ambiguous. Recompute all cash books. Gold and BTC retain 60s. This sensitivity is simulated and separate from the 105 core accounting checks."
+}

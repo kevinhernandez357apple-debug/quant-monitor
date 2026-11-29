@@ -1,0 +1,61 @@
+{
+  "parent": "02f3a119e2df00966a7bb00502c8bae7aba6f3df",
+  "frozen_utc": "2026-11-29T00:01:51.624392+00:00",
+  "unit": "room plus native root message ID, earliest retained levels from 02, full numeric bracket, ambiguous unresolved, only one root position",
+  "modes": [
+    "static",
+    "managed"
+  ],
+  "clocks": {
+    "legacy4": [
+      4,
+      "from_levels",
+      4
+    ],
+    "e4h4": [
+      4,
+      "from_fill",
+      4
+    ],
+    "e4h24": [
+      4,
+      "from_fill",
+      24
+    ],
+    "e1h24": [
+      1,
+      "from_fill",
+      24
+    ],
+    "e24h24": [
+      24,
+      "from_fill",
+      24
+    ],
+    "e4h_open": [
+      4,
+      "until_exit_or_data_gap",
+      null
+    ]
+  },
+  "entry": "zone, original one-second allowance, zero risk prior to known stop; updates native or unique context in four hours as established by 02 regardless of simulated time limit",
+  "gaps": "60s interruption. For an open ticket unresolved price path, first observed liquidation quote after gap for balance sensitivity, unresolved/open at source cutoff separately. No synthetic exit price across an unobserved interval.",
+  "account": "modeled equity USD 1000 per room; all five combined at 1000 and 5000, equal rights, sorted lexicographically by room and integer root. At a timestamp old exits before new entries. Hedge exposure gross without margin credit. Budget 1% equity/ticket and 3% total, 5% of gross notional simulated margin, size at step and no fractional exits smaller than step. Historic spread, slippage and rollover as 02. Risk- and position-specific changes reported separately.",
+  "measurement": "Derive drawdown from each observed millisecond quote across open symbols, marking liquidatable USD NAV. Include cash and event states. Measure minimum equity/used margin and compare to 50% STP stop-out; only claim execution-equivalent account if there are zero observed stop-out encounters. Explicit gap valuations retain last observed price. Risk stop-widening private funded incidence and queued exposures; risk not forcibly reduced after change. Horizon sensitivities recompute every ticket, static and managed; net realized expiry P&L and alternate minus legacy are distinct.",
+  "evidence": "No general 4h deadline found in 4363 channel posts. Test separated times as modeling choices. With no confirmed broker statement do not attach +50% or losses to a person.",
+  "hashes": {
+    "APEX": "61f757c67007049325f41f8d1e9ccd1390626d386d997476afed1ddf22b8f782",
+    "AURUM": "0bcf9436dc7b47f7e30b6e04540a9e75df9b49635afb83ac26a429bb6ccf8a5e",
+    "NINJA": "52b8c681f9f7c27c3aef65e9e426d2463040710172b5b3b2b3de97470103dfec",
+    "SNIPER": "21803ab047005aca73a82f676df3866b2a93f267d6a76a8fe0b0faf718c23388",
+    "TITAN": "deb1cac888fd61c0c1359157b78dcf6fa8311f76bc8fb91e3977c6c22c06f890"
+  },
+  "archive_hashes": {
+    "APEX": "fbea7ce45b92d1cbd06853e51a6d6b2ed29c389fd2fcc4ac368b2fee5e736f45",
+    "AURUM": "9cd1bc42691ffbd9dc4061977bf7dca08c37a3f6347a3dc9e8f56e9e0190053d",
+    "NINJA": "c0d42f54c006a2034ffc6ce3f8ae23b35d7d94c51af16c325497ef1507001eb9",
+    "SNIPER": "db300209da66135a78c8ec675fa1e30c85bfceae0fa26f5a2230b3a011d64e48",
+    "TITAN": "5b95f9a99b4be602b2210de490b9ff6a63c74123df50a7ccb8cdfa125f85dc99"
+  },
+  "quotes_manifest_sha": "3fbc72b7b9df6fee599e2d1ee0497342e447f01169c4a3929c6a3cd3c6c5f832"
+}

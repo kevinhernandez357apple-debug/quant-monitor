@@ -1,0 +1,10 @@
+[Unit]
+Description=Quant Monitor, osservazione prospettica MULTI-03
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documenti/ChatGPT/quant-monitor-github
+ExecStart=/usr/bin/python3 -m lean.multi03.forward
+Nice=10
+Environment=OPENBLAS_NUM_THREADS=1
+UMask=0077
+TimeoutStartSec=8min

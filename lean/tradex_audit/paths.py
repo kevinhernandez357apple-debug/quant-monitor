@@ -43,9 +43,20 @@ class Prices:
         return q[-1] if len(q) else None
 
 
-def path(s, q, updates, mode, entry_model="zone", delay=0):
+def path(
+    s,
+    q,
+    updates,
+    mode,
+    entry_model="zone",
+    delay=0,
+    *,
+    horizon_ms=HORIZON,
+    allow_widen=True,
+    gap_ms=GAP,
+):
     start = s["known"] + delay
-    end = start + HORIZON
+    end = start + horizon_ms
     d = s["side"]
     out = dict(
         id=s["id"],
@@ -68,9 +79,9 @@ def path(s, q, updates, mode, entry_model="zone", delay=0):
     ask = q["ask"]
     ep = ask if d == 1 else bid
     xp = bid if d == 1 else ask
-    gaps = np.flatnonzero(np.diff(times.astype("int64"), prepend=start) > GAP)
+    gaps = np.flatnonzero(np.diff(times.astype("int64"), prepend=start) > gap_ms)
     first_gap = int(gaps[0]) if len(gaps) else len(q)
-    if times[0] > start + GAP:
+    if times[0] > start + gap_ms:
         return out
     updates = (
         [u for u in updates if u["ops"] and start <= u["at"] + delay < end]
@@ -130,7 +141,7 @@ def path(s, q, updates, mode, entry_model="zone", delay=0):
     if idx >= first_gap:
         out["status"] = (
             "gap_before_entry"
-            if first_gap < len(q) or end - int(times[-1]) > GAP
+            if first_gap < len(q) or end - int(times[-1]) > gap_ms
             else "no_entry"
         )
         return out
@@ -222,7 +233,8 @@ def path(s, q, updates, mode, entry_model="zone", delay=0):
                 if mode == "option_full":
                     op = "close"
                 else:
-                    stop = entry
+                    if allow_widen or d * (entry - stop) >= 0:
+                        stop = entry
                     out["events"].append(
                         dict(at=int(times[ix]), kind="set_stop", price=stop, source=key)
                     )
@@ -239,7 +251,10 @@ def path(s, q, updates, mode, entry_model="zone", delay=0):
                 targets[:] = v["targets"][: len(targets)]
                 op, v = "stop", v["sl"]
             if op == "be" or op == "stop":
-                stop = entry if op == "be" else float(v)
+                proposed_stop = entry if op == "be" else float(v)
+                if not allow_widen and d * (proposed_stop - stop) < 0:
+                    continue
+                stop = proposed_stop
                 out["events"].append(
                     dict(at=int(times[ix]), kind="set_stop", price=stop, source=key)
                 )
@@ -279,10 +294,10 @@ def path(s, q, updates, mode, entry_model="zone", delay=0):
                     return out
     if active_through(first_gap):
         return out
-    if first_gap < len(q) or end - int(times[-1]) > GAP:
+    if first_gap < len(q) or end - int(times[-1]) > gap_ms:
         out["status"] = "gap_open"
         return out
-    if not len(post_expiry) or int(post_expiry["ms"][0]) - int(times[-1]) > GAP:
+    if not len(post_expiry) or int(post_expiry["ms"][0]) - int(times[-1]) > gap_ms:
         out.update(status="gap_open", uncertain_at=end)
         return out
     at = int(post_expiry["ms"][0])

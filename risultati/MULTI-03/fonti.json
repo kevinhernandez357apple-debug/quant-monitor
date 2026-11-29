@@ -1,0 +1,104 @@
+{
+  "cutoff": "2026-11-27",
+  "instruments": {
+    "BTC": {
+      "first": "2010-07-18",
+      "last": "2026-11-27",
+      "rows": 5977,
+      "sha256": "e403dfcde821d3e3229872d6b78621b6c112ad29c6fb88d3b53138bbde7e07cb",
+      "source": "Coin Metrics PriceUSD USD end-of-day reference. Native post-2014 observations preserved."
+    },
+    "ETH": {
+      "first": "2015-08-08",
+      "last": "2026-11-27",
+      "rows": 4130,
+      "sha256": "89526f3b2f8ecc63dbce1c4ca7efcd12000eba2964d12311605d819b2bfe7952",
+      "source": "Frozen MULTI-01 native series"
+    },
+    "EURUSD": {
+      "first": "1999-01-04",
+      "last": "2026-11-27",
+      "rows": 7146,
+      "sha256": "eca36b2f01e29dbb85d01bacaae8b379bb7ee317d09751da000cc3100c209a02",
+      "source": "ECB reference USD per EUR"
+    },
+    "GBPUSD": {
+      "first": "1999-01-04",
+      "last": "2026-11-27",
+      "rows": 7146,
+      "sha256": "cab4d938fd7cda4a50391e860519460fbd0d12768e294b09f79d6959f432b2e8",
+      "source": "ECB cross in USD per held foreign unit"
+    },
+    "GLOBAL": {
+      "first": "2008-06-26",
+      "last": "2026-11-27",
+      "rows": 4635,
+      "sha256": "8802fd4d1fd44d79876b740a40c11aa5bbbac52c38208e834a7211a5a0191c28",
+      "source": "Frozen MULTI-01 native series"
+    },
+    "GOLD_ETC": {
+      "first": "2009-11-13",
+      "last": "2026-11-27",
+      "rows": 4324,
+      "sha256": "8c5445de00e599aeef1b9fee55a3409031a43baca7bcb25b5f2edadca81f4ef7",
+      "source": "Issuer data retained from November 2020, precede with EUR trading-day close in USD."
+    },
+    "JPYUSD": {
+      "first": "1999-01-04",
+      "last": "2026-11-27",
+      "rows": 7146,
+      "sha256": "6007a7318af8ac7772760195eec397b6304adb3e6a81354a8ba47ab0ee9fd58b",
+      "source": "ECB cross in USD per held foreign unit"
+    },
+    "NASDAQ100": {
+      "first": "1999-03-10",
+      "last": "2026-11-27",
+      "rows": 6974,
+      "sha256": "52794bf1dda0723c30ac885f6cb253ba1e8dbd79476fad39bdf900621b8818a8",
+      "source": "Frozen MULTI-01 native series"
+    },
+    "SP500": {
+      "first": "1993-01-29",
+      "last": "2026-11-27",
+      "rows": 8516,
+      "sha256": "416d9d957cde691a87de1bdf9320c07fbf71435354bc7548213ec9cb5c9b4c5f",
+      "source": "Frozen MULTI-01 native series"
+    }
+  },
+  "previous_snapshot": "3386c7aae4423a8ade2abb0ae9af8897d8a9eb04282198e0f409592ad282ea85",
+  "seams": {
+    "BTC": {
+      "first_retained": "2015-01-01",
+      "kept_from_original": 4349,
+      "last_extension": "2014-12-31",
+      "max_overlap_gap_bps": 0.0,
+      "median_overlap_gap_bps": 0.0,
+      "new_before": 1628,
+      "overlap_n": 90,
+      "seam_provider_gap_bps": 0.0
+    },
+    "EURUSD": {
+      "first_retained": "2008-01-02",
+      "kept_from_original": 4842,
+      "last_extension": "2007-12-31",
+      "max_overlap_gap_bps": 0.0,
+      "median_overlap_gap_bps": 0.0,
+      "new_before": 2304,
+      "overlap_n": 4842,
+      "seam_provider_gap_bps": 0.0
+    },
+    "GOLD_ETC": {
+      "excluded_without_volume_or_same_day_fx": 10,
+      "first_retained": "2020-11-27",
+      "kept_from_original": 1529,
+      "last_extension": "2020-11-26",
+      "max_overlap_gap_bps": 339.0798833054786,
+      "median_overlap_gap_bps": 0.8269014709396445,
+      "new_before": 2795,
+      "overlap_n": 1524,
+      "seam_provider_gap_bps": 0.4162036325842696,
+      "source": "Yahoo Finance 4GLD.DE last exchange price x same-day ECB USD/EUR",
+      "venue": "GER"
+    }
+  }
+}

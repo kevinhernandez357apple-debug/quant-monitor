@@ -1,0 +1,113 @@
+{
+  "EURUSD": {
+    "availability": "First timestamped paired bid/ask no more than 60s after the 16:00 Europe/Berlin H1 start label. Source OTC quotations from irregular snapshot, no depth or broker fill evidence. Same-day time differs from the ECB fixing.",
+    "days_by_year": {
+      "2004": 12,
+      "2009": 158,
+      "2010": 260,
+      "2011": 259,
+      "2012": 260,
+      "2013": 259,
+      "2014": 258,
+      "2015": 259,
+      "2016": 259,
+      "2017": 259,
+      "2018": 259,
+      "2019": 259,
+      "2020": 259,
+      "2021": 259,
+      "2022": 260,
+      "2023": 199,
+      "2024": 260,
+      "2025": 259,
+      "2026": 225
+    },
+    "estimated_clock": "UTC-05:00 fixed (no DST)",
+    "excluded": {
+      "stale_sparse_or_crossed_minutes": 4
+    },
+    "first": "2004-03-08",
+    "last": "2026-11-13",
+    "max_gap_calendar_days": 1886,
+    "max_quote_delay_s": 41.0,
+    "median_spread_bps": 0.3631741578383648,
+    "rows": 4482,
+    "sha256": "b1acdabea65004a64730c26ea9d89ef66c12650add0dc94cd9f5c86846e85bc0",
+    "sides_sha256": "fa0ac07ef942c4d2ed9447c7d3d4c41d8648fbca936974f587f979942afeec68",
+    "source_sha256": "21c56606947ada7fed03192edaf825225df380075eaceb532254c12830db9da0"
+  },
+  "GBPUSD": {
+    "availability": "First timestamped paired bid/ask no more than 60s after the 16:00 Europe/Berlin H1 start label. Source OTC quotations from irregular snapshot, no depth or broker fill evidence. Same-day time differs from the ECB fixing.",
+    "days_by_year": {
+      "2004": 8,
+      "2009": 158,
+      "2010": 260,
+      "2011": 259,
+      "2012": 260,
+      "2013": 259,
+      "2014": 258,
+      "2015": 259,
+      "2016": 259,
+      "2017": 259,
+      "2018": 259,
+      "2019": 259,
+      "2020": 259,
+      "2021": 259,
+      "2022": 259,
+      "2023": 199,
+      "2024": 260,
+      "2025": 259,
+      "2026": 226
+    },
+    "estimated_clock": "UTC-05:00 fixed (no DST)",
+    "excluded": {
+      "stale_sparse_or_crossed_minutes": 6
+    },
+    "first": "2004-03-11",
+    "last": "2026-11-13",
+    "max_gap_calendar_days": 1886,
+    "max_quote_delay_s": 41.0,
+    "median_spread_bps": 0.7358414964937814,
+    "rows": 4478,
+    "sha256": "8ff8af991a157893219013d4588d9d8cd07d839fb6089f607ea2fecb6dd9f0c1",
+    "sides_sha256": "8af9dacb07ea82bc4095fe5e6693e566281bc7892b374b24c51d2079eeffa7a8",
+    "source_sha256": "f45c5cd9af07e792881e9b91ddec0631e93e1e2d7730b50bd1d8401ed656569f"
+  },
+  "JPYUSD": {
+    "availability": "First timestamped paired bid/ask no more than 60s after the 16:00 Europe/Berlin H1 start label. Source OTC quotations from irregular snapshot, no depth or broker fill evidence. Same-day time differs from the ECB fixing.",
+    "days_by_year": {
+      "2004": 9,
+      "2009": 157,
+      "2010": 259,
+      "2011": 253,
+      "2012": 260,
+      "2013": 259,
+      "2014": 258,
+      "2015": 259,
+      "2016": 259,
+      "2017": 259,
+      "2018": 258,
+      "2019": 258,
+      "2020": 259,
+      "2021": 259,
+      "2022": 260,
+      "2023": 204,
+      "2024": 260,
+      "2025": 259,
+      "2026": 226
+    },
+    "estimated_clock": "UTC-05:00 fixed (no DST)",
+    "excluded": {
+      "stale_sparse_or_crossed_minutes": 14
+    },
+    "first": "2004-03-10",
+    "last": "2026-11-13",
+    "max_gap_calendar_days": 1888,
+    "max_quote_delay_s": 59.337,
+    "median_spread_bps": 0.4628114473105696,
+    "rows": 4475,
+    "sha256": "8c2b4fd0b901b37dd5e35ed1c421479b88429b317a1dff821dc43cf8a7376305",
+    "sides_sha256": "91ae1f91b0eb11761d2051adaa17897ccab739238ecd7e0bdd14fec443619bf7",
+    "source_sha256": "cad62012d0f672a40419afe903ed9b12cef5e9ed840912cfc8e3c23fcb62c994"
+  }
+}

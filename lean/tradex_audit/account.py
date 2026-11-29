@@ -33,7 +33,17 @@ def notion(pos, price):
     return usd(abs(pos["qty"]) * price, pos["symbol"], price)
 
 
-def run(paths, prices, feed, friction=True, initial=1000.0):
+def run(
+    paths,
+    prices,
+    feed,
+    friction=True,
+    initial=1000.0,
+    *,
+    margin_by_symbol=None,
+    carry_rate=0.08,
+):
+    margin_rates = margin_by_symbol or {}
     cash = initial
     pos = {}
     finalized = {}
@@ -53,7 +63,28 @@ def run(paths, prices, feed, friction=True, initial=1000.0):
         for n, e in enumerate(p["events"]):
             times[e["at"]]["orders"].append((key, n, e))
         terminal = p["events"][-1]["at"] if p["events"] else start
-        if p["status"] not in ("tp1", "tp2", "sl", "manual", "time"):
+        if "account_exit" in p:
+            # New horizon studies hand over only the causal fallback quote, never a size.
+            fallback = p["account_exit"]
+            if fallback is None:
+                missing_market["open_at_cutoff"] += 1
+                terminal = max(terminal, p["observation_end"])
+                times[terminal]["final_mark"]
+            else:
+                terminal = fallback["at"]
+                times[terminal]["orders"].append(
+                    (
+                        key,
+                        1000,
+                        dict(
+                            at=terminal,
+                            kind="uncertainty_exit",
+                            price=fallback["price"],
+                            fraction=1.0,
+                        ),
+                    )
+                )
+        elif p["status"] not in ("tp1", "tp2", "sl", "manual", "time"):
             # Missing quote periods destroy the actual broker sequence. The model exits
             # at the first observed quote after uncertainty, never drops the entered trade.
             q = prices.interval(feed, p["symbol"], start, p["known"] + 14400000)
@@ -113,7 +144,7 @@ def run(paths, prices, feed, friction=True, initial=1000.0):
                 px = float(quote["bid" if o["d"] == 1 else "ask"])
                 o["mark"] = px
             pnl += usd(o["qty"] * o["d"] * (px - o["entry"]), o["symbol"], px)
-            margin += notion(o, px) * 0.05
+            margin += notion(o, px) * margin_rates.get(o["symbol"], 0.05)
             risk += max(
                 0.0, usd(o["qty"] * o["d"] * (o["entry"] - o["stop"]), o["symbol"], px)
             )
@@ -173,7 +204,7 @@ def run(paths, prices, feed, friction=True, initial=1000.0):
                     if quote is not None
                     else o["mark"]
                 )
-                cost = notion(o, px) * 0.08 * days / 365
+                cost = notion(o, px) * carry_rate * days / 365
                 cash -= cost
                 o["net"] -= cost
                 ledger.append(
@@ -202,7 +233,10 @@ def run(paths, prices, feed, friction=True, initial=1000.0):
                 0.0, min(0.01 * equity * p.get("risk_share", 1.0), 0.03 * equity - risk)
             )
             quantity = size(
-                min(allowance / price_risk, max(0.0, equity - margin) / (0.05 * nom)),
+                min(
+                    allowance / price_risk,
+                    max(0.0, equity - margin) / (margin_rates.get(symbol, 0.05) * nom),
+                ),
                 STEP[symbol],
             )
             if quantity <= 0:
@@ -254,7 +288,7 @@ def run(paths, prices, feed, friction=True, initial=1000.0):
             worst_loss=min(loss, default=None),
             cumulative_loss=sum(loss),
             top3_loss=sum(sorted(loss)[:3]),
-            fees_slippage_convention="spread plus assumed market-order slippage and 8% annual rollover; no separate commission"
+            fees_slippage_convention=f"spread plus assumed market-order slippage and {carry_rate:.0%} annual rollover; no separate commission"
             if friction
             else "bid/ask only",
             max_event_drawdown=dd,

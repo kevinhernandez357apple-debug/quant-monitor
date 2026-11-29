@@ -1,0 +1,29 @@
+{
+  "id": "TRADEX-03-I",
+  "base": "02f3a119e2df00966a7bb00502c8bae7aba6f3df",
+  "utc": "2026-11-29T00:01:24.563220+00:00",
+  "prior": "Replica delle cinque sale con lotti discreti e del conto condiviso. Su traiettorie di prezzo comuni, quantità e ammissioni del primo motore non sono input.",
+  "cohort": "Tutti i ticket dell’archivio esteso, inclusi BTC e ultimo snapshot APEX, con prezzi e gestione ricostruibili. Identità sala più radice.",
+  "clocks": [
+    "legacy4",
+    "e4h4",
+    "e4h24",
+    "e1h24",
+    "e24h24",
+    "e4h_open"
+  ],
+  "exits": [
+    "static",
+    "managed"
+  ],
+  "accounts": {
+    "single": 1000,
+    "shared": [
+      1000,
+      5000
+    ]
+  },
+  "method": "Interprete separato di eventi pre-sizing, cassa e contratti a passi interi. Prezzi di mark e conversioni direttamente dai CSV Exness, lookup as-of. Rollover prima delle chiusure di posizioni preesistenti, poi ingressi ordinati per sala e ID, poi ordini nello stesso timestamp relativi ai nuovi ingressi. Allargamenti di stop aggiornano il rischio corrente. Limite di rischio aggregato 3%, massimo 1% per ingresso, margine simulato 5%, tasso rollover modellato 8%.",
+  "test": "A ogni scenario verificare per posizione ammissione, qty iniziale, tempo e prezzo di ogni uscita, importi e carry. Per campione storico confrontare anche mark di cassa/equity/margine/rischio. Tolleranza numerica 1e-7 USD, qte 1e-8; registrare difformità. Gap come 02; nessuna misura imputata al follower.",
+  "inputs": "Campionamento 02 dei messaggi e protezioni già verificati dal secondo parser. Nella presente verifica le traiettorie TP/SL/manuali sono input comuni per isolare la contabilità. Non passare mai conti, lotti o profitti del primario all’interprete indipendente."
+}

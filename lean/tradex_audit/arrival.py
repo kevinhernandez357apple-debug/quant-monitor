@@ -41,6 +41,18 @@ def record(file, room, data, kind, pts=None):
         return cursor.rowcount == 1
 
 
+def record_poll(file, started, status, observations):
+    """A successful empty poll is distinguishable from an unobserved interval."""
+    with closing(sqlite3.connect(file, timeout=20)) as db, db:
+        db.execute("""CREATE TABLE IF NOT EXISTS coverage
+                      (seq INTEGER PRIMARY KEY, started TEXT NOT NULL, ended TEXT NOT NULL,
+                       status TEXT NOT NULL, rooms_json TEXT NOT NULL)""")
+        db.execute(
+            "INSERT INTO coverage(started,ended,status,rooms_json) VALUES(?,?,?,?)",
+            (started, now(), status, json.dumps(observations, sort_keys=True)),
+        )
+
+
 async def attach(client, monitor):
     lookup = {
         x["peer"]: x["name"]
@@ -79,20 +91,31 @@ async def attach(client, monitor):
     async def recover():
         from telethon import errors
 
+        await asyncio.to_thread(record_poll, file, now(), "receiver_started", {})
         while True:
+            began = now()
+            visits = {}
             try:
                 async for dialog in client.iter_dialogs():
                     if dialog.id not in lookup:
                         continue
+                    room = lookup[dialog.id]
+                    count = 0
                     async for message in client.iter_messages(dialog.entity, limit=100):
                         data = row(message, now())
                         if data["post"]:
+                            count += 1
                             await asyncio.to_thread(
                                 record, file, lookup[dialog.id], data, "recovery"
                             )
+                    visits[room] = count
+                status = "complete" if len(visits) == len(lookup) else "incomplete"
+                await asyncio.to_thread(record_poll, file, began, status, visits)
             except errors.FloodWaitError as exc:
+                await asyncio.to_thread(record_poll, file, began, "flood_wait", visits)
                 await asyncio.sleep(exc.seconds + 1)
             except Exception as exc:
+                await asyncio.to_thread(record_poll, file, began, "error", visits)
                 await monitor.error("trade_research_recovery", exc)
             await asyncio.sleep(300)
 

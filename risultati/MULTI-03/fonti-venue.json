@@ -1,0 +1,446 @@
+{
+  "BITSTAMP": {
+    "BTC": {
+      "first": "2011-08-18",
+      "first_liquidity_10k_bound": "2012-04-24",
+      "last": "2026-11-27",
+      "missing_between_first_and_last": 33,
+      "raw_sources": [
+        "bitstamp-BTC-2011-08-18",
+        "bitstamp-BTC-2014-02-03",
+        "bitstamp-BTC-2016-07-22",
+        "bitstamp-BTC-2019-01-08",
+        "bitstamp-BTC-2021-06-26",
+        "bitstamp-BTC-2023-12-13",
+        "bitstamp-BTC-2026-05-31"
+      ],
+      "rows": 5548,
+      "sha256": "e6722aed6b58d119a6730266535fb4b124f093370f3cb18e809a3094f1aa9a94",
+      "volume_sha256": "49e69242fb587d19863958aaf80232f60a12dcdfba3490cd06d28fc99ffe2fd2",
+      "yearly": {
+        "2011": {
+          "days_dollar_upper_bound_below_10000": 106,
+          "days_dollar_upper_bound_below_500": 82,
+          "median_daily_turnover_lower_usd": 224.6696225,
+          "median_daily_turnover_upper_usd": 246.2085499982,
+          "positive_volume_days": 106
+        },
+        "2012": {
+          "days_dollar_upper_bound_below_10000": 200,
+          "days_dollar_upper_bound_below_500": 36,
+          "median_daily_turnover_lower_usd": 6954.5433199506,
+          "median_daily_turnover_upper_usd": 7118.952905982,
+          "positive_volume_days": 366
+        },
+        "2013": {
+          "days_dollar_upper_bound_below_10000": 1,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 990654.149093404,
+          "median_daily_turnover_upper_usd": 1059568.2878207846,
+          "positive_volume_days": 365
+        },
+        "2014": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 4912414.524604834,
+          "median_daily_turnover_upper_usd": 5155537.007108972,
+          "positive_volume_days": 365
+        },
+        "2015": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 3024845.992077007,
+          "median_daily_turnover_upper_usd": 3171919.0280155116,
+          "positive_volume_days": 362
+        },
+        "2016": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 2346460.39306943,
+          "median_daily_turnover_upper_usd": 2403002.2016778886,
+          "positive_volume_days": 366
+        },
+        "2017": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 29941017.074132476,
+          "median_daily_turnover_upper_usd": 32166042.24549625,
+          "positive_volume_days": 365
+        },
+        "2018": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 59561814.22119136,
+          "median_daily_turnover_upper_usd": 63488091.14524188,
+          "positive_volume_days": 365
+        },
+        "2019": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 43699458.03073775,
+          "median_daily_turnover_upper_usd": 45566400.06546818,
+          "positive_volume_days": 365
+        },
+        "2020": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 68263240.67635275,
+          "median_daily_turnover_upper_usd": 70591220.47831328,
+          "positive_volume_days": 366
+        },
+        "2021": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 152954892.6370141,
+          "median_daily_turnover_upper_usd": 164937124.75146997,
+          "positive_volume_days": 365
+        },
+        "2022": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 47875719.7692234,
+          "median_daily_turnover_upper_usd": 50015795.5030415,
+          "positive_volume_days": 365
+        },
+        "2023": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 45259536.186501,
+          "median_daily_turnover_upper_usd": 46664635.00223182,
+          "positive_volume_days": 365
+        },
+        "2024": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 123729580.77235621,
+          "median_daily_turnover_upper_usd": 128873423.15795651,
+          "positive_volume_days": 366
+        },
+        "2025": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 154543823.3069205,
+          "median_daily_turnover_upper_usd": 158311714.7278756,
+          "positive_volume_days": 365
+        },
+        "2026": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 108019405.2291394,
+          "median_daily_turnover_upper_usd": 112171990.01076338,
+          "positive_volume_days": 331
+        }
+      },
+      "zero_volume_candles_removed": 33
+    },
+    "ETH": {
+      "first": "2017-08-16",
+      "first_liquidity_10k_bound": "2017-08-17",
+      "last": "2026-11-27",
+      "missing_between_first_and_last": 0,
+      "raw_sources": [
+        "bitstamp-ETH-2017-01-01",
+        "bitstamp-ETH-2019-06-20",
+        "bitstamp-ETH-2021-12-06",
+        "bitstamp-ETH-2024-05-24",
+        "bitstamp-ETH-2026-11-10"
+      ],
+      "rows": 3391,
+      "sha256": "623748aef07017fd289285f7f6d36d1ce98a99814432f9c699eba40a1c0bdfaa",
+      "volume_sha256": "92dfc62a44b07c2666b2857d79b6ec6bf31b6da84f2ec6d3b73c081c70a44179",
+      "yearly": {
+        "2017": {
+          "days_dollar_upper_bound_below_10000": 1,
+          "days_dollar_upper_bound_below_500": 1,
+          "median_daily_turnover_lower_usd": 8339855.64442078,
+          "median_daily_turnover_upper_usd": 8912348.737104863,
+          "positive_volume_days": 138
+        },
+        "2018": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 9777511.24002048,
+          "median_daily_turnover_upper_usd": 10708217.239184167,
+          "positive_volume_days": 365
+        },
+        "2019": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 5492343.952731299,
+          "median_daily_turnover_upper_usd": 5896275.605024625,
+          "positive_volume_days": 365
+        },
+        "2020": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 11241244.837003551,
+          "median_daily_turnover_upper_usd": 12081731.984563855,
+          "positive_volume_days": 366
+        },
+        "2021": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 92497913.55470078,
+          "median_daily_turnover_upper_usd": 100384650.80828571,
+          "positive_volume_days": 365
+        },
+        "2022": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 24148568.33614335,
+          "median_daily_turnover_upper_usd": 26382847.42879153,
+          "positive_volume_days": 365
+        },
+        "2023": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 10276223.60991652,
+          "median_daily_turnover_upper_usd": 10716877.01550557,
+          "positive_volume_days": 365
+        },
+        "2024": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 16283194.666321687,
+          "median_daily_turnover_upper_usd": 17094705.721683487,
+          "positive_volume_days": 366
+        },
+        "2025": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 32334595.589099184,
+          "median_daily_turnover_upper_usd": 34203718.15327516,
+          "positive_volume_days": 365
+        },
+        "2026": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 23104460.71097505,
+          "median_daily_turnover_upper_usd": 24309774.69625331,
+          "positive_volume_days": 331
+        }
+      },
+      "zero_volume_candles_removed": 0
+    }
+  },
+  "KRAKEN": {
+    "BTC": {
+      "archive_member": "XBTUSD_1440.csv",
+      "archive_rest_common": 662,
+      "archive_rest_max_ohlc_gap_bps": 0.0,
+      "archive_rest_max_volume_difference": 0.0151474395717,
+      "archive_sha256": "27fd91e9528d421c606ff7cd37bf3b8a4eed3b39631beb09ac8aec36a9b69266",
+      "first": "2013-10-06",
+      "last": "2026-11-27",
+      "manifest_url": "https://assets.kraken.com/marketing/institutions/OHLCVT_Full_PARTS_SHA256SUMS.txt",
+      "missing_between_first_and_last": 12,
+      "recent_sha256": "7dabbc465b25929f85c24c5254fef0ceb72342f274e8b4dab7569e251e1b5324",
+      "rest_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440",
+      "rows": 4789,
+      "sha256": "57f8dc3e82f372f9562fc468e733968886f770f2bc5d68bd08b40c3a1debadac",
+      "volume_sha256": "6dfcd956afd3794558dfd5215789377b94502b3c1e46ca0e5bfcb666adb3ceb7",
+      "yearly": {
+        "2013": {
+          "days_dollar_upper_bound_below_10000": 38,
+          "days_dollar_upper_bound_below_500": 8,
+          "median_daily_turnover_lower_usd": 10364.625416,
+          "median_daily_turnover_upper_usd": 12423.33125,
+          "positive_volume_days": 85
+        },
+        "2014": {
+          "days_dollar_upper_bound_below_10000": 260,
+          "days_dollar_upper_bound_below_500": 49,
+          "median_daily_turnover_lower_usd": 3973.8184416,
+          "median_daily_turnover_upper_usd": 4119.660546737265,
+          "positive_volume_days": 355
+        },
+        "2015": {
+          "days_dollar_upper_bound_below_10000": 176,
+          "days_dollar_upper_bound_below_500": 20,
+          "median_daily_turnover_lower_usd": 9975.364192103998,
+          "median_daily_turnover_upper_usd": 10670.454488149602,
+          "positive_volume_days": 365
+        },
+        "2016": {
+          "days_dollar_upper_bound_below_10000": 2,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 528004.2046823045,
+          "median_daily_turnover_upper_usd": 540516.5166770038,
+          "positive_volume_days": 366
+        },
+        "2017": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 15919335.841764355,
+          "median_daily_turnover_upper_usd": 17049434.085293937,
+          "positive_volume_days": 365
+        },
+        "2018": {
+          "days_dollar_upper_bound_below_10000": 1,
+          "days_dollar_upper_bound_below_500": 1,
+          "median_daily_turnover_lower_usd": 34501732.33311375,
+          "median_daily_turnover_upper_usd": 36253684.65469631,
+          "positive_volume_days": 365
+        },
+        "2019": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 34075681.047469914,
+          "median_daily_turnover_upper_usd": 35891097.27006818,
+          "positive_volume_days": 365
+        },
+        "2020": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 50597802.76231348,
+          "median_daily_turnover_upper_usd": 52880440.26317772,
+          "positive_volume_days": 366
+        },
+        "2021": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 192163249.94157094,
+          "median_daily_turnover_upper_usd": 203903535.8486443,
+          "positive_volume_days": 365
+        },
+        "2022": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 79521453.55421911,
+          "median_daily_turnover_upper_usd": 82311431.56143591,
+          "positive_volume_days": 365
+        },
+        "2023": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 71839327.0843475,
+          "median_daily_turnover_upper_usd": 73651024.01322255,
+          "positive_volume_days": 365
+        },
+        "2024": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 124847334.58082646,
+          "median_daily_turnover_upper_usd": 131654783.88993675,
+          "positive_volume_days": 366
+        },
+        "2025": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 141757259.43930453,
+          "median_daily_turnover_upper_usd": 145596888.99491894,
+          "positive_volume_days": 365
+        },
+        "2026": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 146777420.08345798,
+          "median_daily_turnover_upper_usd": 150530158.31284344,
+          "positive_volume_days": 331
+        }
+      }
+    },
+    "ETH": {
+      "archive_member": "ETHUSD_1440.csv",
+      "archive_rest_common": 662,
+      "archive_rest_max_ohlc_gap_bps": 0.0,
+      "archive_rest_max_volume_difference": 2.462e-08,
+      "archive_sha256": "63f81fbd846bf54f7a55e4ac98e8da42bd419ebbf70227fbf15272add46cec63",
+      "first": "2015-08-07",
+      "last": "2026-11-27",
+      "manifest_url": "https://assets.kraken.com/marketing/institutions/OHLCVT_Full_PARTS_SHA256SUMS.txt",
+      "missing_between_first_and_last": 6,
+      "recent_sha256": "67acd69c199bc7b940967878e3bd7fe4b50a8ce96f226403fec97343a9b7e7be",
+      "rest_url": "https://api.kraken.com/0/public/OHLC?pair=ETHUSD&interval=1440",
+      "rows": 4125,
+      "sha256": "552a52b8db4b7f32645333e726c1bebb86d91b0baef6762a5e4ef1cabfa78b92",
+      "volume_sha256": "2041e0299aff1c21d35fcbf701bc5f6eeeb55453934ca8a6dceb930c0d481ba0",
+      "yearly": {
+        "2015": {
+          "days_dollar_upper_bound_below_10000": 136,
+          "days_dollar_upper_bound_below_500": 58,
+          "median_daily_turnover_lower_usd": 657.7524394576146,
+          "median_daily_turnover_upper_usd": 803.1357100221855,
+          "positive_volume_days": 142
+        },
+        "2016": {
+          "days_dollar_upper_bound_below_10000": 20,
+          "days_dollar_upper_bound_below_500": 3,
+          "median_daily_turnover_lower_usd": 228279.51682135108,
+          "median_daily_turnover_upper_usd": 245620.16435681336,
+          "positive_volume_days": 366
+        },
+        "2017": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 9851097.120712426,
+          "median_daily_turnover_upper_usd": 10420698.420623459,
+          "positive_volume_days": 365
+        },
+        "2018": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 20829950.151876003,
+          "median_daily_turnover_upper_usd": 22803087.492481165,
+          "positive_volume_days": 364
+        },
+        "2019": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 9557590.11317956,
+          "median_daily_turnover_upper_usd": 10180252.038551552,
+          "positive_volume_days": 365
+        },
+        "2020": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 17234309.065008655,
+          "median_daily_turnover_upper_usd": 18356139.29591318,
+          "positive_volume_days": 366
+        },
+        "2021": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 140316899.64059553,
+          "median_daily_turnover_upper_usd": 149413778.35389236,
+          "positive_volume_days": 365
+        },
+        "2022": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 66854159.965647,
+          "median_daily_turnover_upper_usd": 72301623.87144832,
+          "positive_volume_days": 365
+        },
+        "2023": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 34726370.01893568,
+          "median_daily_turnover_upper_usd": 35880940.64419021,
+          "positive_volume_days": 365
+        },
+        "2024": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 38907716.0803079,
+          "median_daily_turnover_upper_usd": 40527315.71766418,
+          "positive_volume_days": 366
+        },
+        "2025": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 71723264.55097106,
+          "median_daily_turnover_upper_usd": 76414645.96238917,
+          "positive_volume_days": 365
+        },
+        "2026": {
+          "days_dollar_upper_bound_below_10000": 0,
+          "days_dollar_upper_bound_below_500": 0,
+          "median_daily_turnover_lower_usd": 52402947.53192427,
+          "median_daily_turnover_upper_usd": 54349079.97665981,
+          "positive_volume_days": 331
+        }
+      }
+    }
+  }
+}

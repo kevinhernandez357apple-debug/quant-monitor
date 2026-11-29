@@ -1,0 +1,49 @@
+{
+  "charts_nonmarket_rows_dropped": 1150,
+  "comparisons": {
+    "issuer_nav_vs_market_close": {
+      "first": "2016-10-25",
+      "last": "2026-11-27",
+      "median_bps": 1.9608815906202448,
+      "n": 2537,
+      "p95_bps": 7.478569296752724
+    },
+    "issuer_quote_mid_vs_market_close": {
+      "first": "2025-01-02",
+      "last": "2026-09-30",
+      "median_bps": 0.8322785694736545,
+      "n": 437,
+      "p95_bps": 5.241649227074596
+    },
+    "total_return_vs_ETFIQ": {
+      "composite_market_return": 4.852717961255372,
+      "first": "2016-10-25",
+      "issuer_nav_return": 4.850267187155737,
+      "last": "2026-11-27"
+    }
+  },
+  "cusip": "46090E103",
+  "distributions_max_abs_difference_per_share": 0.000500000000000056,
+  "ex_dates": 41,
+  "independent_of_ETFIQ_Tiingo": "Issuer fund valuation and distribution schedule. Fund NAV can differ from market prints, and the issued midpoint is not a firm quote. The actual-price check uses Yahoo market bars, with unknown upstream-vendor overlap.",
+  "issuer": "Invesco",
+  "last_unmatched_ex_date": null,
+  "nav": {
+    "first": "2016-10-25",
+    "last": "2026-11-27",
+    "rows": 2537,
+    "sha256": "e3274f304a8076829d444a975e1102f809ea537a98e3c4a0dc77cde02964d24f"
+  },
+  "nominal_nav": {
+    "first": "2016-10-25",
+    "last": "2026-11-27",
+    "rows": 2537,
+    "sha256": "2883e2fb67858e1d1e2abe2cc7b8c879c01136067fe20a42e3c80d0c68d2451c"
+  },
+  "source_urls": {
+    "distributions": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/distribution?idType=cusip&productType=ETF",
+    "nav": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/navs?idType=cusip&productType=ETF",
+    "premium": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/navs?idType=cusip&productType=ETF&variationType=premiumDiscounts"
+  },
+  "unmatched_yahoo_ex_dates": 0
+}

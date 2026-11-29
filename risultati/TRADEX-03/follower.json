@@ -1,0 +1,45 @@
+{
+  "status": "awaiting_authorized_statement",
+  "period": null,
+  "initial_equity": null,
+  "final_equity": null,
+  "return_claim": "50% reported, unreconciled",
+  "matched_executions": null,
+  "differences": [
+    {
+      "cause": "signal_selection",
+      "usd": null,
+      "status": "needs trades and account history"
+    },
+    {
+      "cause": "entry_fill_time_price",
+      "usd": null,
+      "status": "needs trades and account history"
+    },
+    {
+      "cause": "quantity_rounding_and_layers",
+      "usd": null,
+      "status": "needs trades and account history"
+    },
+    {
+      "cause": "stop_targets_partials_or_manual",
+      "usd": null,
+      "status": "needs trades and account history"
+    },
+    {
+      "cause": "commission_spread_and_swap",
+      "usd": null,
+      "status": "needs trades and account history"
+    },
+    {
+      "cause": "flows_and_start_or_end_open_positions",
+      "usd": null,
+      "status": "needs trades and account history"
+    },
+    {
+      "cause": "missing_versions_quotes_or_broker_specifications",
+      "usd": null,
+      "status": "needs trades and account history"
+    }
+  ]
+}

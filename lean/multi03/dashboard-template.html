@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quant Monitor · Rendimenti multiasset</title>
+<style>
+:root{color-scheme:light;--ink:#102d37;--sub:#42616b;--line:#d2dfe1;--blue:#005e6d;--paper:#f5f8f7}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 Inter,Arial,sans-serif}main{max-width:1450px;margin:auto;padding:24px clamp(14px,3vw,48px) 48px}nav{display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:16px}a{color:var(--blue)}h1{font-size:clamp(28px,4.5vw,54px);line-height:1.1;margin:26px 0 6px}h2{font-size:22px;margin:22px 0 8px}p{max-width:900px;color:var(--sub)}form{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 14px}label{font-size:13px;font-weight:650}select{display:block;width:100%;margin-top:4px;font:inherit;padding:8px;border:1px solid #9db6bd;border-radius:5px;background:white;color:var(--ink)}section{background:white;border:1px solid var(--line);border-radius:6px;padding:16px;margin-top:12px}.scroll{overflow:auto;max-height:57vh}table{border-collapse:separate;border-spacing:0;font-size:14px;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:7px 10px;white-space:nowrap;border-bottom:1px solid var(--line)}th{background:#e9f1f0;position:sticky;top:0}th:nth-child(1),td:nth-child(1),th:nth-child(2),td:nth-child(2){text-align:left}tr[aria-selected=true]{background:#d7ebe6}button{background:transparent;border:0;color:var(--blue);font:inherit;font-weight:650;cursor:pointer;text-decoration:underline;text-underline-offset:2px}#detail p{margin:5px 0}.years{overflow:auto}.years table{width:auto}.years td,.years th{text-align:right}output{color:var(--sub)}
+</style>
+<main><nav><a href="README.md">Relazione per Astra Pro</a><a href="fonti.md">Fonti e negoziabilità</a><a href="../TRADEX-03/dashboard.html">Conti TradeX</a></nav>
+<h1>Rendimenti multiasset</h1><p>Capitale iniziale di 10.000 USD. Seleziona una regola per consultare gli anni, i costi e il tempo impiegato per recuperare il drawdown.</p>
+<form id="filters">
+<label>Universo<select id="group"><option value="all">53 strategie e 10 PAC</option><option value="initial">36 regole iniziali e 9 PAC</option><option value="long">Massimo storico delle regole iniziali</option></select></label>
+<label>Classifica<select id="order"><option value="annualized">Rendimento annuo</option><option value="risk35">Rendimento con drawdown ≤ 35%</option><option value="stability">Stabilità sopra il PAC</option></select></label>
+<label>Costi<select id="tariff"><option value="base">Base</option><option value="stress">Avversi</option></select></label>
+<label>Versamento mensile<select id="deposit"><option value="0">0 USD</option><option value="500">500 USD</option></select></label>
+</form><output id="count" aria-live="polite"></output>
+<section class="scroll"><table><thead><tr><th>Mercato</th><th>Strategia</th><th>Ann. netto</th><th>Drawdown</th><th>PAC proprio</th><th>Vantaggio pp</th><th>VT</th><th>Stabilità</th><th>Anni vinti / persi / pari</th></tr></thead><tbody id="rows"></tbody></table></section>
+<section id="detail" aria-live="polite"></section></main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const data=JSON.parse(document.getElementById('data').textContent);
+const el=id=>document.getElementById(id), pct=x=>x==null?'—':(100*x).toLocaleString('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2})+'%', n=(x,k=2)=>x==null?'—':x.toLocaleString('it-IT',{maximumFractionDigits:k,minimumFractionDigits:k});
+const labels={PAC:'PAC',EMA16:'EMA 16/64',EMA32:'EMA 32/128',BRK100:'Breakout 100/50',MOM12:'Momentum 12 mesi',z20:'Ritorno alla media',vol21:'Budget di volatilità',blend:'EMA + momentum',rotation:'Rotazione VT/oro'};
+function name(x){const [base,...suffix]=x.split('-');if(!labels[base])return x;return labels[base]+(suffix.length?' · '+(suffix[0]==='cap75'?'peso obiettivo 75%':'conferma 2 chiusure'):'')}
+let visible=[];
+function detail(i){
+const r=visible[i];if(!r){el('detail').textContent='Nessuna riga.';return}
+Array.from(el('rows').children).forEach((tr,j)=>tr.setAttribute('aria-selected',j===i));
+const full=new Set(r.complete_years);const yrs=Object.keys(r.years);
+const source = ({BTC:'Fixing spot e controlli su borse crypto',ETH:'Fixing spot e controlli su borse crypto',NASDAQ100:'Serie total return, verifiche su NAV Invesco e aperture',GLOBAL:'ETF globale, serie total return',SP500:'ETF USA, serie total return',GOLD_ETC:'Chiusure ETC in EUR convertite in USD',JPYUSD:'JPY detenuti, fixing BCE in USD per JPY',EURUSD:'EUR detenuti, fixing BCE',GBPUSD:'GBP detenute, fixing BCE'})[r.asset] || 'Paniere VT e Xetra-Gold';
+el('detail').innerHTML='<h2>'+r.instrument+' · '+name(r.rule)+'</h2><p>'+r.start+' — '+r.end+' · '+source+' · simulazione storica.</p><p>Saldo <b>'+n(r.final)+' USD</b> su '+n(r.deposited,0)+' USD versati · TWR cumulato '+pct(r.twr)+' · XIRR '+pct(r.xirr)+'.</p><p>Peggior anno completo '+pct(r.worst_full_year)+' · '+r.dd_recovery_days+' giorni dal picco '+(r.dd_unrecovered?'alla fine del periodo, recupero ancora aperto':'al recupero del drawdown massimo')+' · esposizione media '+pct(r.exposure)+'.</p><p>'+r.orders+' ordini · costi di negoziazione '+n(r.fees)+' USD · custodia/finanziamento '+n(r.carry)+' USD · riserva di liquidazione finale '+n(r.closing_reserve)+' USD.</p><p>Vantaggio annuo su VT '+n(r.excess_vt_pp)+' pp · criterio sopra il proprio PAC ogni anno '+(r.every_year_own?'soddisfatto':'non raggiunto')+'.</p><div class="years"><table><tr>'+yrs.map(y=>'<th>'+y+(full.has(y)?'':' (parz.)')+'</th>').join('')+'</tr><tr>'+yrs.map(y=>'<td>'+pct(r.years[y])+'</td>').join('')+'</tr></table></div>';
+}
+function render(){
+const g=el('group').value;const o=el('order');o.options[2].disabled=g==='long';if(g==='long'&&o.value==='stability')o.value='annualized';
+visible=data[g].filter(r=>r.tariff===el('tariff').value&&r.deposit===Number(el('deposit').value)&&(o.value!=='risk35'||r.dd<=.35)).sort((a,b)=> (o.value==='stability'?b.stable_score-a.stable_score||a.stress_drawdown-b.stress_drawdown:b.cagr-a.cagr)||a.asset.localeCompare(b.asset)||a.rule.localeCompare(b.rule));
+el('count').textContent=visible.length+' alternative · '+(g==='long'?'Date di partenza diverse, riportate per ciascun risultato.':'Date comuni dal 9 agosto 2016 al 27 novembre 2026.');
+el('rows').innerHTML=visible.map((r,i)=>'<tr><td>'+r.instrument+'</td><td><button type="button" data-i="'+i+'">'+name(r.rule)+'</button></td><td>'+pct(r.cagr)+'</td><td>'+pct(r.dd)+'</td><td>'+pct(r.cagr_own)+'</td><td>'+n(r.excess_own_pp)+'</td><td>'+pct(r.cagr_vt)+'</td><td>'+pct(r.stable_score)+'</td><td>'+r.years_above_below_tied_own.join(' / ')+'</td></tr>').join('');detail(0);
+}el('filters').addEventListener('change',render);el('rows').addEventListener('click',e=>{const b=e.target.closest('button');if(b)detail(Number(b.dataset.i))});render();
+</script></html>

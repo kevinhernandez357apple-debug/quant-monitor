@@ -151,7 +151,7 @@ class Market:
         return tuple(out)
 
     @lru_cache(maxsize=None)
-    def basket(self,assets,method,interval,static,start,end,tariff,monthly):
+    def basket(self,assets,method,interval,static,start,end,tariff,monthly,*,daily_curve=False):
         """All legs share one cash wallet; new buy budgets fixed before potential fills."""
         n=len(assets);p=self.p
         fee=[p["fees"][tariff][a][0]/10000 for a in assets]
@@ -163,6 +163,7 @@ class Market:
         prices=[self.mark(a,start-DAY) for a in assets]
         sales={}; buys={}; needs=None; sales_settlement=None
         cash=10000.; fees=carry=exposure=0.;orders=0
+        turnover=0.
         flows=[];navs=[]
         prev_alloc=None
         for i,d in enumerate(days):
@@ -201,6 +202,7 @@ class Market:
                 if j in sales:
                     q=min(units[j],sales.pop(j));gross=q*prices[j]
                     if gross>flat[j]:
+                        turnover+=gross
                         cost=gross*fee[j]+flat[j];units[j]-=q;cash+=gross-cost;fees+=cost;orders+=1
                     sales_settlement=d
                 if j in buys:
@@ -208,11 +210,20 @@ class Market:
                     if budget>cash+1e-6:raise ArithmeticError("Budgets supérieur à la trésorerie")
                     gross=(min(budget,cash)-flat[j])/(1+fee[j])
                     if gross>0:
+                        turnover+=gross
                         cost=gross*fee[j]+flat[j];units[j]+=gross/prices[j];cash-=gross+cost;fees+=cost;orders+=1
             marked=[u*x for u,x in zip(units,prices)]
             if cash< -1e-6 or min(units)<-1e-8:raise ArithmeticError("Leva o short inattesi")
             navs.append(cash+sum(max(0,m*(1-f)-c) for m,f,c in zip(marked,fee,flat)))
             exposure+=sum(marked)/(cash+sum(marked))
+        if daily_curve:
+            prior=np.r_[10000.,np.asarray(navs)[:-1]]
+            index=np.cumprod(np.asarray(navs)/(prior+np.asarray(flows)))
+            if daily_curve == "detail":
+                reserve=cash+sum(u*p for u,p in zip(units,prices))-navs[-1]
+                return dict(index=index,navs=navs,flows=flows,fees=fees,carry=carry,exposure=exposure/len(days),
+                            orders=orders,reserve=reserve,turnover=turnover)
+            return index
         return public_account(metrics(days,navs,flows,orders,fees,carry,exposure),start,end,monthly)
 
     @lru_cache(maxsize=None)

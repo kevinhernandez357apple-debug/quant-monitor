@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-11-29T00:06:07.678759+00:00",
+  "parent": "e4h24-managed",
+  "variants": {
+    "cap500": "0.2% gross notional margin on FX and gold only, BTC stays 5%, carry unchanged. Upper leverage advertised by Bullwaves, actual account-specific availability unknown.",
+    "swap_zero": "Only replace modeled 8% carry with zero, keep 5% margin and bid/ask costs. Sensitivity to absence of funding. Separate model, no assumption of swap-free eligibility."
+  }
+}

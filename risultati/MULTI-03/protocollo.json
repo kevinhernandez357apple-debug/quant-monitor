@@ -1,0 +1,116 @@
+{
+  "id": "MULTI-03",
+  "utc": "2026-11-29T00:02:26.098084+00:00",
+  "parent": "02f3a119e2df00966a7bb00502c8bae7aba6f3df",
+  "as_of": "2026-11-27",
+  "assets": [
+    "BTC",
+    "ETH",
+    "GLOBAL",
+    "SP500",
+    "NASDAQ100",
+    "GOLD_ETC",
+    "EURUSD",
+    "GBPUSD",
+    "JPYUSD"
+  ],
+  "protocol_revision": 1,
+  "base_configs": {
+    "EMA16": "MULTI-01 EMA(16,64), seed first native close, first decision after 64 closes",
+    "EMA32": "MULTI-01 EMA(32,128), first decision after 128 closes",
+    "MOM12": "Current close strictly above last available native close on or before the same date twelve calendar months earlier, clamp Feb29 to Feb28. First decision also needs the past reference.",
+    "BRK100": "MULTI-01 enter above highest 100 prior closes, exit below lowest 50, persistent. First decision after 101 closes."
+  },
+  "cashflows": [
+    0,
+    500
+  ],
+  "initial_usd": 10000,
+  "tariffs": {
+    "base": {
+      "GLOBAL": [
+        3,
+        1
+      ],
+      "SP500": [
+        2,
+        1
+      ],
+      "NASDAQ100": [
+        3,
+        1
+      ],
+      "GOLD_ETC": [
+        8,
+        4
+      ],
+      "BTC": [
+        85,
+        0
+      ],
+      "ETH": [
+        85,
+        0
+      ],
+      "EURUSD": [
+        1,
+        2
+      ],
+      "GBPUSD": [
+        1,
+        2
+      ],
+      "JPYUSD": [
+        1,
+        2
+      ]
+    },
+    "stress": {
+      "GLOBAL": [
+        6,
+        2
+      ],
+      "SP500": [
+        4,
+        2
+      ],
+      "NASDAQ100": [
+        6,
+        2
+      ],
+      "GOLD_ETC": [
+        16,
+        8
+      ],
+      "BTC": [
+        125,
+        0
+      ],
+      "ETH": [
+        125,
+        0
+      ],
+      "EURUSD": [
+        2,
+        4
+      ],
+      "GBPUSD": [
+        2,
+        4
+      ],
+      "JPYUSD": [
+        2,
+        4
+      ]
+    }
+  },
+  "cost_rule": "One-way bps plus flat USD on buys and sells. Exit reserve on every mark. Xetra-Gold custody 0.36% per annum, incremental FX stress 2% per annum whilst held. USD/EUR/GBP/JPY interest zero; no leverage, no borrowing, sell USD to hold foreign currency. Published USDJPY market line expressed economically as JPY in USD. No futures, CFDs, taxes, staking or crypto yield. ETF total return or adjusted prices. Liquid fractional holdings as research assumption.",
+  "dates": "Stop all studies on 2026-11-27 UTC or earlier supported market day. First eligible close after known signal. Max per asset/rule plus inception PAC. VT comparison unavailable prior to VT inception. Separate matched overlap. Common comparison starts on first date all nine support every rule after warm-up. Non-trading days marked at latest quote. USD flows first calendar day after first month, no trading between venue closes.",
+  "periods": "BTC block halving boundaries by UTC day intersected with available evidence, use half-open intervals; report complete, partial and censored. ETH launch/pre-DAO, DAO-to-Merge and post-Merge, diagnostic only. Isolate last partial civil year; full annuals and boundary months listed. Restart monthly 3y and 5y windows. Primary rank uses common dates zero flows base. Additional maximum-history and contributed rankings explicit.",
+  "ranking": "1 maximum annualized daily net TWR. 2 same under maximum 35% daily liquidatable TWR drawdown. Include own passive portfolios once in both. 3 common evaluation dates, count/share of monthly rolling 3y/5y restarts and full civil years with own excess > 0 at BOTH costs. Equal weight for available horizon groups, show missing groups, observations and medians. Passive has zero excess and ties. Rank tie by smaller stress DD then ID. Window dependence explicit.",
+  "walkforward": "Expanding eligible universe. On Jan 1 of each test year rank baseline rules and all PACs using only preceding three completed calendar years, full prior warm-up and dates. Two frozen policies: highest historical net TWR CAGR and highest among DD <=35%; fall back to USD if none. Hold chosen market and rule for next calendar year; compare chosen-market PAC and VT. Comparison additionally limited to all nine where possible. Historical selection is retrospective.",
+  "adaptive": "Freeze top three distinct-asset active parents by adverse own excess in three-year training ending 2021-12-31, require positive if available, base DD <=35 preferred then adverse excess. Change only exposure cap to 75%, separately sole change two native closes confirmation. Fit no parameters in 2022+ test. Compare parent/PAC/VT and yearly contributions. Existing candidates remain frozen.",
+  "statistics": "Same-date 20-calendar-day circular blocks, 999 synchronized draws centered under null, seed 29112026. Max mean log excess over own benchmark across tested correlated configurations; primary matrix, separate enlarged family after children and alternative rules. One-sided family-wise adjusted probabilities, known historical overlap and universe selection. Window counts descriptive only.",
+  "extensions": "Distinct fixed research comparisons over common dates: ETF mean reversion 20-day two-sigma (Chan/Carver fast mean reversion adaptation), BTC volatility budgeting 21-bar annual volatility 18%, VT combined EMA16 + calendar momentum equal-weight, BTC daily TradingView Study 1.35 exposed prior frozen signal, monthly VT/gold relative twelve-month momentum rotation. For cross-asset rotation compare basket contributions, VT, gold and costs. Include every trial and limitation.",
+  "venues": "Repeat eligible crypto rules with independently sourced realized exchange trade data including contemporaneous availability, mid/close vs fill limitation and explicitly reported source overlap. Treat fixing vs venue as different observation types. Conditional old BTC early period quality to report independently, no risk guarantee."
+}

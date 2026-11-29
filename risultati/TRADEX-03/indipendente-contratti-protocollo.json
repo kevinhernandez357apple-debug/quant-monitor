@@ -1,0 +1,9 @@
+{
+  "utc": "2026-11-29T00:07:02.507687+00:00",
+  "input": "e4h24-managed pre-sizing",
+  "variants": {
+    "e4h24-cap500": "Solo margine 0,2% per XAU/FX, 5% BTC",
+    "e4h24-swap_zero": "Solo finanziamento zero"
+  },
+  "comparison": "Sette conti USD per variante. Ciascun account determina quantità e ammissioni in autonomia."
+}

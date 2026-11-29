@@ -1,5 +1,7 @@
 # Quant Monitor
 
+**29 novembre 2026 · Estensione a nove mercati e revisione dei cinque canali.** Su date comuni, ETH EMA 16/64 rende il 90,15% annuo con drawdown del 67,51%. Con drawdown massimo del 35% emerge QQQ momentum a dodici mesi. Nel conto condiviso TradeX da 5.000 USD il saldo corretto è 3.315,36 USD. [Relazione MULTI-03](risultati/MULTI-03/README.md) · [Tutte le 63 alternative](risultati/MULTI-03/confronti.md) · [Dashboard multiasset](risultati/MULTI-03/dashboard.html) · [Audit TradeX](risultati/TRADEX-03/README.md) · [Dashboard TradeX](risultati/TRADEX-03/dashboard.html)
+
 **Revisione dei cinque canali TradeX.** Confronto su 4.363 messaggi, 706 ticket completi e due fonti tick. Sono disponibili i conti a pari condizioni, il controllo delle inversioni, otto backtest TradingView e tutti i 96 nuovi registri GOLD. [Relazione per Astra Pro](risultati/TRADEX-02/README.md) · [Checkpoint oro](risultati/GOLD-363/README.md)
 
 **Revisione Astra Pro, 28 novembre 2026.** Verifica di 32 script TradingView, rotazione VT/Xetra-Gold con controlli negoziabili, replay Annaly senza edit e nuovi esperimenti multiasset. [Relazione e risultati](risultati/REVISIONE-ASTRA-01/README.md) · [Dashboard](risultati/REVISIONE-ASTRA-01/dashboard.html)

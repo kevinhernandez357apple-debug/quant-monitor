@@ -1,0 +1,7 @@
+[Unit]
+Description=Quant Monitor, coda di ricerca MULTI-03
+[Timer]
+OnCalendar=hourly
+Persistent=true
+[Install]
+WantedBy=timers.target

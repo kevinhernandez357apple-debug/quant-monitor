@@ -1,0 +1,607 @@
+{
+  "comparisons": {
+    "BTC": {
+      "data--venues/BITSTAMP": {
+        "correlation": 0.9514673667998885,
+        "days": 5548,
+        "first": "2011-08-18",
+        "last": "2026-11-27",
+        "median_absolute_level_difference_bps": 14.254973221573541,
+        "median_absolute_log_return_difference_bps": 19.678067727117053,
+        "p95_absolute_level_difference_bps": 160.0811002671243,
+        "p95_absolute_log_return_difference_bps": 170.53743681816545,
+        "pairs": 5528,
+        "return_correlation_first_d_second_d_plus_calendar_offset": {
+          "-1": {
+            "pairs": 5511,
+            "rho": -0.005722541362688606
+          },
+          "0": {
+            "pairs": 5528,
+            "rho": 0.9514673667998885
+          },
+          "1": {
+            "pairs": 5528,
+            "rho": -0.006982114579292947
+          }
+        }
+      },
+      "data--venues/KRAKEN": {
+        "correlation": 0.948231113729593,
+        "days": 4789,
+        "first": "2013-10-06",
+        "last": "2026-11-27",
+        "median_absolute_level_difference_bps": 13.604373674134251,
+        "median_absolute_log_return_difference_bps": 19.565934667188195,
+        "p95_absolute_level_difference_bps": 175.94468437281964,
+        "p95_absolute_log_return_difference_bps": 202.06452179606794,
+        "pairs": 4777,
+        "return_correlation_first_d_second_d_plus_calendar_offset": {
+          "-1": {
+            "pairs": 4766,
+            "rho": -0.02732378315125362
+          },
+          "0": {
+            "pairs": 4777,
+            "rho": 0.948231113729593
+          },
+          "1": {
+            "pairs": 4777,
+            "rho": -0.01745601436793802
+          }
+        }
+      },
+      "venues/BITSTAMP--venues/KRAKEN": {
+        "correlation": 0.9514009935127951,
+        "days": 4786,
+        "first": "2013-10-06",
+        "last": "2026-11-27",
+        "median_absolute_level_difference_bps": 4.655240789939175,
+        "median_absolute_log_return_difference_bps": 6.204335318436282,
+        "p95_absolute_level_difference_bps": 161.66666666666774,
+        "p95_absolute_log_return_difference_bps": 193.9512450703368,
+        "pairs": 4773,
+        "return_correlation_first_d_second_d_plus_calendar_offset": {
+          "-1": {
+            "pairs": 4762,
+            "rho": -0.04212196361358625
+          },
+          "0": {
+            "pairs": 4773,
+            "rho": 0.9514009935127951
+          },
+          "1": {
+            "pairs": 4773,
+            "rho": -0.019516116900975704
+          }
+        }
+      }
+    },
+    "ETH": {
+      "data--venues/BITSTAMP": {
+        "correlation": 0.9916222613671344,
+        "days": 3391,
+        "first": "2017-08-16",
+        "last": "2026-11-27",
+        "median_absolute_level_difference_bps": 12.140761899865904,
+        "median_absolute_log_return_difference_bps": 18.12599693643441,
+        "p95_absolute_level_difference_bps": 76.36915711517477,
+        "p95_absolute_log_return_difference_bps": 110.65704261731445,
+        "pairs": 3390,
+        "return_correlation_first_d_second_d_plus_calendar_offset": {
+          "-1": {
+            "pairs": 3389,
+            "rho": -0.03924635729483205
+          },
+          "0": {
+            "pairs": 3390,
+            "rho": 0.9916222613671344
+          },
+          "1": {
+            "pairs": 3390,
+            "rho": -0.055940576600759594
+          }
+        }
+      },
+      "data--venues/KRAKEN": {
+        "correlation": 0.9859497258488279,
+        "days": 4124,
+        "first": "2015-08-08",
+        "last": "2026-11-27",
+        "median_absolute_level_difference_bps": 13.896819638989921,
+        "median_absolute_log_return_difference_bps": 20.254020177741616,
+        "p95_absolute_level_difference_bps": 109.44639379944388,
+        "p95_absolute_log_return_difference_bps": 140.43428790686073,
+        "pairs": 4118,
+        "return_correlation_first_d_second_d_plus_calendar_offset": {
+          "-1": {
+            "pairs": 4113,
+            "rho": -0.017006298623616148
+          },
+          "0": {
+            "pairs": 4118,
+            "rho": 0.9859497258488279
+          },
+          "1": {
+            "pairs": 4118,
+            "rho": -0.03973258717362681
+          }
+        }
+      },
+      "venues/BITSTAMP--venues/KRAKEN": {
+        "correlation": 0.9984387143331822,
+        "days": 3390,
+        "first": "2017-08-16",
+        "last": "2026-11-27",
+        "median_absolute_level_difference_bps": 3.238703362625772,
+        "median_absolute_log_return_difference_bps": 4.575654867433956,
+        "p95_absolute_level_difference_bps": 25.586353944562212,
+        "p95_absolute_log_return_difference_bps": 34.27503447666506,
+        "pairs": 3388,
+        "return_correlation_first_d_second_d_plus_calendar_offset": {
+          "-1": {
+            "pairs": 3387,
+            "rho": -0.059731817212386025
+          },
+          "0": {
+            "pairs": 3388,
+            "rho": 0.9984387143331822
+          },
+          "1": {
+            "pairs": 3387,
+            "rho": -0.06029991728149124
+          }
+        }
+      }
+    },
+    "EURUSD": {
+      "FED": {
+        "correlation": 0.632823886329816,
+        "days": 6902,
+        "first": "1999-01-04",
+        "last": "2026-11-20",
+        "median_absolute_level_difference_bps": 17.927540897468287,
+        "median_absolute_log_return_difference_bps": 28.254822315108623,
+        "p95_absolute_level_difference_bps": 74.14775296139098,
+        "p95_absolute_log_return_difference_bps": 102.22270171680856,
+        "pairs": 6901
+      },
+      "HISTDATA": {
+        "correlation": 0.8531217218796334,
+        "days": 4416,
+        "first": "2009-05-25",
+        "last": "2026-11-13",
+        "median_absolute_level_difference_bps": 8.617130012245067,
+        "median_absolute_log_return_difference_bps": 13.532458247953372,
+        "p95_absolute_level_difference_bps": 39.04020035725431,
+        "p95_absolute_log_return_difference_bps": 59.09923522193661,
+        "pairs": 4415
+      }
+    },
+    "GBPUSD": {
+      "FED": {
+        "correlation": 0.6898292492854509,
+        "days": 6902,
+        "first": "1999-01-04",
+        "last": "2026-11-20",
+        "median_absolute_level_difference_bps": 17.211442176408575,
+        "median_absolute_log_return_difference_bps": 25.986018738440244,
+        "p95_absolute_level_difference_bps": 66.27651814476998,
+        "p95_absolute_log_return_difference_bps": 92.29901397236739,
+        "pairs": 6901
+      },
+      "HISTDATA": {
+        "correlation": 0.8931655032898941,
+        "days": 4416,
+        "first": "2009-05-25",
+        "last": "2026-11-13",
+        "median_absolute_level_difference_bps": 8.967529794443596,
+        "median_absolute_log_return_difference_bps": 13.805185836207992,
+        "p95_absolute_level_difference_bps": 35.43237274611255,
+        "p95_absolute_log_return_difference_bps": 51.62592252606417,
+        "pairs": 4413
+      }
+    },
+    "GLOBAL": {
+      "YAHOO_TR": {
+        "correlation": 0.9999994004253575,
+        "days": 4635,
+        "first": "2008-06-26",
+        "last": "2026-11-27",
+        "median_absolute_log_return_difference_bps": 0.0012108297019392845,
+        "p95_absolute_log_return_difference_bps": 0.013181051565381435,
+        "pairs": 4634
+      }
+    },
+    "JPYUSD": {
+      "FED": {
+        "correlation": 0.6985454708194531,
+        "days": 6902,
+        "first": "1999-01-04",
+        "last": "2026-11-20",
+        "median_absolute_level_difference_bps": 16.974273797394357,
+        "median_absolute_log_return_difference_bps": 26.432649238745093,
+        "p95_absolute_level_difference_bps": 70.08749090908984,
+        "p95_absolute_log_return_difference_bps": 99.37070758587213,
+        "pairs": 6901
+      },
+      "HISTDATA": {
+        "correlation": 0.8801031162517606,
+        "days": 4413,
+        "first": "2009-05-25",
+        "last": "2026-11-13",
+        "median_absolute_level_difference_bps": 8.217294969679045,
+        "median_absolute_log_return_difference_bps": 13.099164350944097,
+        "p95_absolute_level_difference_bps": 39.49614225934095,
+        "p95_absolute_log_return_difference_bps": 58.362699737652385,
+        "pairs": 4412
+      }
+    },
+    "NASDAQ100": {
+      "INVESCO_NAV": {
+        "correlation": 0.9988079536830368,
+        "days": 2537,
+        "first": "2016-10-25",
+        "last": "2026-11-27",
+        "median_absolute_log_return_difference_bps": 2.713770601392147,
+        "p95_absolute_log_return_difference_bps": 10.960801094965952,
+        "pairs": 2536
+      },
+      "YAHOO_TR": {
+        "correlation": 0.9996430410888393,
+        "days": 6974,
+        "first": "1999-03-10",
+        "last": "2026-11-27",
+        "median_absolute_log_return_difference_bps": 0.0009160718116105887,
+        "p95_absolute_log_return_difference_bps": 1.076378740163808,
+        "pairs": 6973
+      }
+    },
+    "SP500": {
+      "YAHOO_TR": {
+        "correlation": 0.9999940809390742,
+        "days": 8516,
+        "first": "1993-01-29",
+        "last": "2026-11-27",
+        "median_absolute_log_return_difference_bps": 0.0011563860959247496,
+        "p95_absolute_log_return_difference_bps": 0.009561092530348779,
+        "pairs": 8515
+      }
+    }
+  },
+  "previous_native_files": 7,
+  "previous_snapshot": "3386c7aae4423a8ade2abb0ae9af8897d8a9eb04282198e0f409592ad282ea85",
+  "raw_receipts": [
+    {
+      "bytes": 110914,
+      "key": "bitstamp-BTC-2011-08-18",
+      "retrieved_utc": "2026-11-29T00:05:33.948200+00:00",
+      "sha256": "adff5fd9536c099831fdb75a83a67c545acfb424d652577b269fd22bb0f0ae11",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=900&start=1313625600"
+    },
+    {
+      "bytes": 115626,
+      "key": "bitstamp-BTC-2014-02-03",
+      "retrieved_utc": "2026-11-29T00:05:33.956668+00:00",
+      "sha256": "7841582b621799417d1df5eb44b540985e8882209225e360f55be3344814121f",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=900&start=1391385600"
+    },
+    {
+      "bytes": 118732,
+      "key": "bitstamp-BTC-2016-07-22",
+      "retrieved_utc": "2026-11-29T00:05:33.926792+00:00",
+      "sha256": "6c2f5bf159c0828ffca72c3c943342aec3d7de0db27c2de84f968c1ec1304aaf",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=900&start=1469145600"
+    },
+    {
+      "bytes": 120720,
+      "key": "bitstamp-BTC-2019-01-08",
+      "retrieved_utc": "2026-11-29T00:05:34.175009+00:00",
+      "sha256": "ae3f6bf56948c5b38d7df06cf25217555db055f0892aa03a401b149688196e15",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=900&start=1546905600"
+    },
+    {
+      "bytes": 122301,
+      "key": "bitstamp-BTC-2021-06-26",
+      "retrieved_utc": "2026-11-29T00:05:34.173774+00:00",
+      "sha256": "1062d903154ea736fe968443493558a0d48bddeb09889d7f4c2f7980cda17bdd",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=900&start=1624665600"
+    },
+    {
+      "bytes": 123088,
+      "key": "bitstamp-BTC-2023-12-13",
+      "retrieved_utc": "2026-11-29T00:05:34.208933+00:00",
+      "sha256": "206d2d54a95047e9e87336f947808147cd0ae43e58069a262ed5433ebb642609",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=900&start=1702425600"
+    },
+    {
+      "bytes": 24607,
+      "key": "bitstamp-BTC-2026-05-31",
+      "retrieved_utc": "2026-11-29T00:05:34.285385+00:00",
+      "sha256": "029cfe56e94092c8e035871de7d098bf6e8baddd3292ffc53a2d9731bdd75df3",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=181&start=1780185600"
+    },
+    {
+      "bytes": 86802,
+      "key": "bitstamp-ETH-2017-01-01",
+      "retrieved_utc": "2026-11-29T00:05:33.985135+00:00",
+      "sha256": "c71c992873f1a4a3ea24f7f8cec598c20cd4af91461b456849532297d2d5ad2e",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=86400&limit=900&start=1483228800"
+    },
+    {
+      "bytes": 117415,
+      "key": "bitstamp-ETH-2019-06-20",
+      "retrieved_utc": "2026-11-29T00:05:33.961397+00:00",
+      "sha256": "4d168c5224efb77b395691d76c760d331b51e6d0957f5d3ba281b250e3785155",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=86400&limit=900&start=1560988800"
+    },
+    {
+      "bytes": 119118,
+      "key": "bitstamp-ETH-2021-12-06",
+      "retrieved_utc": "2026-11-29T00:05:33.938221+00:00",
+      "sha256": "70fdd058df7c42cd713fbe9a45fddeeb875f68b184ab0d803ddd8bf371d10e84",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=86400&limit=900&start=1638748800"
+    },
+    {
+      "bytes": 118404,
+      "key": "bitstamp-ETH-2024-05-24",
+      "retrieved_utc": "2026-11-29T00:05:34.131319+00:00",
+      "sha256": "451146b05ed32a51d1c1a6dbfd4772e3dbc7085c52f4dd7c94cfa609ed129f0c",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=86400&limit=900&start=1716508800"
+    },
+    {
+      "bytes": 2393,
+      "key": "bitstamp-ETH-2026-11-10",
+      "retrieved_utc": "2026-11-29T00:05:34.069414+00:00",
+      "sha256": "c3d92696f41bcf3a6cece3fd4c70156ef57e49fee0f97e647b735f3188fac216",
+      "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=86400&limit=18&start=1794268800"
+    },
+    {
+      "bytes": 160,
+      "key": "block-210000-header",
+      "retrieved_utc": "2026-11-29T00:07:11.750079+00:00",
+      "sha256": "fbfcf3422a0f2f8ac43f28a52addb2f0aca9c450b9ca88fa45916aa4cd554fd5",
+      "url": "https://blockstream.info/api/block/000000000000048b95347e83192f69cf0366076336c639f9b7228e9ba171342e/header"
+    },
+    {
+      "bytes": 64,
+      "key": "block-210000-id",
+      "retrieved_utc": "2026-11-29T00:07:10.700248+00:00",
+      "sha256": "aafb8b7014bb88faf7e4c5cd61dd3b4c439e5cf0e0ec852d24686498625c14d9",
+      "url": "https://blockstream.info/api/block-height/210000"
+    },
+    {
+      "bytes": 429,
+      "key": "block-210000-json",
+      "retrieved_utc": "2026-11-29T00:07:11.228384+00:00",
+      "sha256": "b31d6ee4fe9e852af53f283c69a3590b7be9d5a97d81081e4a9a1fea43ae222d",
+      "url": "https://blockstream.info/api/block/000000000000048b95347e83192f69cf0366076336c639f9b7228e9ba171342e"
+    },
+    {
+      "bytes": 64,
+      "key": "block-210000-node2",
+      "retrieved_utc": "2026-11-29T00:07:11.834508+00:00",
+      "sha256": "aafb8b7014bb88faf7e4c5cd61dd3b4c439e5cf0e0ec852d24686498625c14d9",
+      "url": "https://mempool.space/api/block-height/210000"
+    },
+    {
+      "bytes": 160,
+      "key": "block-420000-header",
+      "retrieved_utc": "2026-11-29T00:07:11.747695+00:00",
+      "sha256": "94623f66f01f55ec9e978239e4530bae95ecc09398374c62bf2639f5aa98579e",
+      "url": "https://blockstream.info/api/block/000000000000000002cce816c0ab2c5c269cb081896b7dcb34b8422d6b74ffa1/header"
+    },
+    {
+      "bytes": 64,
+      "key": "block-420000-id",
+      "retrieved_utc": "2026-11-29T00:07:10.690167+00:00",
+      "sha256": "a659f1ae51ceac9d38f718c5e05fb21f90474f35ad0d961de6dfdfde45ecb229",
+      "url": "https://blockstream.info/api/block-height/420000"
+    },
+    {
+      "bytes": 438,
+      "key": "block-420000-json",
+      "retrieved_utc": "2026-11-29T00:07:11.225174+00:00",
+      "sha256": "90ba5956cc3498f24055221d02749cdadc827b5fedba1c4c8924f94608d75d0e",
+      "url": "https://blockstream.info/api/block/000000000000000002cce816c0ab2c5c269cb081896b7dcb34b8422d6b74ffa1"
+    },
+    {
+      "bytes": 64,
+      "key": "block-420000-node2",
+      "retrieved_utc": "2026-11-29T00:07:11.832990+00:00",
+      "sha256": "a659f1ae51ceac9d38f718c5e05fb21f90474f35ad0d961de6dfdfde45ecb229",
+      "url": "https://mempool.space/api/block-height/420000"
+    },
+    {
+      "bytes": 160,
+      "key": "block-630000-header",
+      "retrieved_utc": "2026-11-29T00:07:12.083562+00:00",
+      "sha256": "68fe9eb4f79c238b5114077ed5ac0bac247ec7a8c78b37b8d4bd73e4c06a3e8e",
+      "url": "https://blockstream.info/api/block/000000000000000000024bead8df69990852c202db0e0097c1a12ea637d7e96d/header"
+    },
+    {
+      "bytes": 64,
+      "key": "block-630000-id",
+      "retrieved_utc": "2026-11-29T00:07:11.039380+00:00",
+      "sha256": "8a2d51ab945aade0c4b39769becd7c42f6a674cbd11d1811bfe74b4707b779e1",
+      "url": "https://blockstream.info/api/block-height/630000"
+    },
+    {
+      "bytes": 440,
+      "key": "block-630000-json",
+      "retrieved_utc": "2026-11-29T00:07:11.565674+00:00",
+      "sha256": "3b52429cc53fbbf691f3e7a4cf414c266a8730c428cf385072a2e223be36b2a3",
+      "url": "https://blockstream.info/api/block/000000000000000000024bead8df69990852c202db0e0097c1a12ea637d7e96d"
+    },
+    {
+      "bytes": 64,
+      "key": "block-630000-node2",
+      "retrieved_utc": "2026-11-29T00:07:12.165833+00:00",
+      "sha256": "8a2d51ab945aade0c4b39769becd7c42f6a674cbd11d1811bfe74b4707b779e1",
+      "url": "https://mempool.space/api/block-height/630000"
+    },
+    {
+      "bytes": 160,
+      "key": "block-840000-header",
+      "retrieved_utc": "2026-11-29T00:07:12.268156+00:00",
+      "sha256": "8d5e04dac5abd67db0e2233f26357d76a03678a23a15698e4f82792d321f88fb",
+      "url": "https://blockstream.info/api/block/0000000000000000000320283a032748cef8227873ff4872689bf23f1cda83a5/header"
+    },
+    {
+      "bytes": 64,
+      "key": "block-840000-id",
+      "retrieved_utc": "2026-11-29T00:07:11.227099+00:00",
+      "sha256": "7e5798ee96644cd190c8f1148f09721be9a9cbfad3945fb25712210420d51446",
+      "url": "https://blockstream.info/api/block-height/840000"
+    },
+    {
+      "bytes": 439,
+      "key": "block-840000-json",
+      "retrieved_utc": "2026-11-29T00:07:11.747800+00:00",
+      "sha256": "c41e11b9a5e4833765f8eb31f555e8e4ac0a2f31f7bf9f1f92ce29bdfd95efc1",
+      "url": "https://blockstream.info/api/block/0000000000000000000320283a032748cef8227873ff4872689bf23f1cda83a5"
+    },
+    {
+      "bytes": 64,
+      "key": "block-840000-node2",
+      "retrieved_utc": "2026-11-29T00:07:12.350708+00:00",
+      "sha256": "7e5798ee96644cd190c8f1148f09721be9a9cbfad3945fb25712210420d51446",
+      "url": "https://mempool.space/api/block-height/840000"
+    },
+    {
+      "bytes": 146131,
+      "key": "btc-cm-early",
+      "retrieved_utc": "2026-11-29T00:03:51.552844+00:00",
+      "sha256": "8668d047fb9e8d36ada19f8e1844ca40523648d3a7976c76477186b630972e80",
+      "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&start_time=2009-01-01&end_time=2015-03-31&page_size=10000"
+    },
+    {
+      "bytes": 1568673,
+      "key": "ecb-GBP",
+      "retrieved_utc": "2026-11-29T00:03:52.245238+00:00",
+      "sha256": "e2095e28873adc2df5699e8c3cddb7c3ff0b5c91b4d440a5cf02f7a733debb05",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.GBP.EUR.SP00.A?startPeriod=1999-01-01&endPeriod=2026-11-27&format=csvdata"
+    },
+    {
+      "bytes": 1536508,
+      "key": "ecb-JPY",
+      "retrieved_utc": "2026-11-29T00:04:25.245254+00:00",
+      "sha256": "b0b470aefa322f5ad56c1683b1588cc8fd00cfd9be84c05e52d2d7d88f78c18a",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.JPY.EUR.SP00.A?startPeriod=1999-01-01&endPeriod=2026-11-27&format=csvdata"
+    },
+    {
+      "bytes": 1493562,
+      "key": "ecb-USD",
+      "retrieved_utc": "2026-11-29T00:03:52.364392+00:00",
+      "sha256": "1f09451ddb728275f4a7cb05c4201e471e805cc155ab11897303bede4e072411",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=1999-01-01&endPeriod=2026-11-27&format=csvdata"
+    },
+    {
+      "bytes": 747643,
+      "key": "etf-QQQ-yahoo",
+      "retrieved_utc": "2026-11-29T00:07:09.916219+00:00",
+      "sha256": "fa1896ad88def09be1f6e04a202ec323cb688f5ac6dfee4bd285269dee6a1f0d",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=725846400&period2=1795824000&interval=1d&events=div%2Csplits%2CcapitalGains"
+    },
+    {
+      "bytes": 861420,
+      "key": "etf-SPY-yahoo",
+      "retrieved_utc": "2026-11-29T00:07:10.009099+00:00",
+      "sha256": "8f9cdcb48073311446599f0243e3abc3bae8348cd4f500d914b8331e42347328",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=725846400&period2=1795824000&interval=1d&events=div%2Csplits%2CcapitalGains"
+    },
+    {
+      "bytes": 499592,
+      "key": "etf-VT-yahoo",
+      "retrieved_utc": "2026-11-29T00:07:09.746931+00:00",
+      "sha256": "bf4dda0dd8e4170970c97b433d8bdc8840562e9cfe49fafdcf6794b1a6fc9124",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VT?period1=725846400&period2=1795824000&interval=1d&events=div%2Csplits%2CcapitalGains"
+    },
+    {
+      "bytes": 1135307,
+      "key": "fed-EURUSD-00",
+      "retrieved_utc": "2026-11-29T00:07:10.638091+00:00",
+      "sha256": "dcdf7f56fff19391dc4e4d8c525e34232e57134f22f096b3d77c9ce4801ddfaf",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+    },
+    {
+      "bytes": 577497,
+      "key": "fed-EURUSD-96",
+      "retrieved_utc": "2026-11-29T00:07:10.277222+00:00",
+      "sha256": "143dcd2151eb407c615c8cc3d3ba9818a07a5ec839bab5174e6d41b7834a9d34",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat96_eu.htm"
+    },
+    {
+      "bytes": 1135307,
+      "key": "fed-GBPUSD-00",
+      "retrieved_utc": "2026-11-29T00:07:10.441015+00:00",
+      "sha256": "bfb9bcf4cc6e04aeec437941bf692b590ce5ca118ceea91f0f6d50319e0c7c97",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm"
+    },
+    {
+      "bytes": 885575,
+      "key": "fed-GBPUSD-89",
+      "retrieved_utc": "2026-11-29T00:07:09.675559+00:00",
+      "sha256": "5d9a333c4a34e5a7e08a477bc37a3d096cfd1cbd4c5224402e8c7ef5cb512f22",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat89_uk.htm"
+    },
+    {
+      "bytes": 466644,
+      "key": "fed-GBPUSD-96",
+      "retrieved_utc": "2026-11-29T00:07:10.087565+00:00",
+      "sha256": "481116c184d8afff8e065c5479b8da1f4207a0c7d5caa0e48533357b740593f6",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat96_uk.htm"
+    },
+    {
+      "bytes": 1135307,
+      "key": "fed-JPYUSD-00",
+      "retrieved_utc": "2026-11-29T00:07:32.217375+00:00",
+      "sha256": "dfcdf3aa8e3d6df8ccc6ce7268d8d29bde17dba3f9d9a4be4a5279a2924506b0",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm"
+    },
+    {
+      "bytes": 838275,
+      "key": "fed-JPYUSD-89",
+      "retrieved_utc": "2026-11-29T00:07:10.138513+00:00",
+      "sha256": "2a99e501bf099bd24fb98093421b4a5974afff1dfc11f249d015d319874ef7fd",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat89_ja.htm"
+    },
+    {
+      "bytes": 442725,
+      "key": "fed-JPYUSD-96",
+      "retrieved_utc": "2026-11-29T00:07:31.933370+00:00",
+      "sha256": "f51edc57443db9a9251872cbe31d3721a16b74b15c23d543664c29d9ee31449f",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat96_ja.htm"
+    },
+    {
+      "bytes": 462528,
+      "key": "gold-xetr-daily",
+      "retrieved_utc": "2026-11-29T00:04:26.521158+00:00",
+      "sha256": "945c2614b3f1ac17c92e4d59989156c9c2285075db659ab3348f583b97f88262",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/4GLD.DE?period1=1195516800&period2=1795824000&interval=1d"
+    },
+    {
+      "bytes": 27437,
+      "key": "qqq-invesco-distributions",
+      "retrieved_utc": "2026-11-29T00:11:24.599788+00:00",
+      "sha256": "8cac48440d684d73a51016d1b98323b2ffd85a378bd82f987c43c807f0ae1aa2",
+      "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/distribution?idType=cusip&productType=ETF"
+    },
+    {
+      "bytes": 173427,
+      "key": "qqq-invesco-nav",
+      "retrieved_utc": "2026-11-29T00:11:23.934773+00:00",
+      "sha256": "18b4a48fed6c67facf2397161f4c0e9b8317f930d564bf08577c4811655767fa",
+      "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/navs?idType=cusip&productType=ETF"
+    },
+    {
+      "bytes": 56820,
+      "key": "qqq-invesco-premium",
+      "retrieved_utc": "2026-11-29T00:11:24.646493+00:00",
+      "sha256": "40a0bc581fca3df104c3c15b75acff32de570528b8f1209e750f6774910765af",
+      "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/navs?idType=cusip&productType=ETF&variationType=premiumDiscounts"
+    }
+  ],
+  "return_comparison": "Common observed dates only. Consecutive UTC calendar days for crypto; at most seven days between observed endpoints for other assets. Rates are correlations, not execution evidence. Indicative and exchange levels compared at each series' own fixing time. No gap interpolation.",
+  "validated_price_files": 33
+}

@@ -1,0 +1,7 @@
+[Unit]
+Description=Quant Monitor, registrazione giornaliera delle decisioni MULTI-03
+[Timer]
+OnCalendar=*-*-* 00:35:00 UTC
+Persistent=true
+[Install]
+WantedBy=timers.target

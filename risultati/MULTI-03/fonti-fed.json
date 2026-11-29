@@ -1,0 +1,66 @@
+{
+  "EURUSD": {
+    "first": "1999-01-04",
+    "last": "2026-11-20",
+    "rows": 6993,
+    "sha256": "f2a10ef03d542eeba69f4bd4f9a9f36cd144d1e8403ab0fe4363c4ea6fc34f7b",
+    "sources": [
+      {
+        "sha256": "143dcd2151eb407c615c8cc3d3ba9818a07a5ec839bab5174e6d41b7834a9d34",
+        "url": "https://www.federalreserve.gov/releases/h10/hist/dat96_eu.htm",
+        "valid": 252
+      },
+      {
+        "sha256": "dcdf7f56fff19391dc4e4d8c525e34232e57134f22f096b3d77c9ce4801ddfaf",
+        "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+        "valid": 6741
+      }
+    ]
+  },
+  "GBPUSD": {
+    "first": "1971-01-04",
+    "last": "2026-11-20",
+    "rows": 14014,
+    "sha256": "57d3ce10a20d8835c3a6c96767c1fe1955734009ed0a90a295b140ab7f347e7d",
+    "sources": [
+      {
+        "sha256": "5d9a333c4a34e5a7e08a477bc37a3d096cfd1cbd4c5224402e8c7ef5cb512f22",
+        "url": "https://www.federalreserve.gov/releases/h10/hist/dat89_uk.htm",
+        "valid": 4757
+      },
+      {
+        "sha256": "481116c184d8afff8e065c5479b8da1f4207a0c7d5caa0e48533357b740593f6",
+        "url": "https://www.federalreserve.gov/releases/h10/hist/dat96_uk.htm",
+        "valid": 2516
+      },
+      {
+        "sha256": "bfb9bcf4cc6e04aeec437941bf692b590ce5ca118ceea91f0f6d50319e0c7c97",
+        "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm",
+        "valid": 6741
+      }
+    ]
+  },
+  "JPYUSD": {
+    "first": "1971-01-04",
+    "last": "2026-11-20",
+    "rows": 14008,
+    "sha256": "497c474ecda2ca0dea5835e44075b85fbc56c9b49bbbe2c73b39a6c222b21794",
+    "sources": [
+      {
+        "sha256": "2a99e501bf099bd24fb98093421b4a5974afff1dfc11f249d015d319874ef7fd",
+        "url": "https://www.federalreserve.gov/releases/h10/hist/dat89_ja.htm",
+        "valid": 4751
+      },
+      {
+        "sha256": "f51edc57443db9a9251872cbe31d3721a16b74b15c23d543664c29d9ee31449f",
+        "url": "https://www.federalreserve.gov/releases/h10/hist/dat96_ja.htm",
+        "valid": 2516
+      },
+      {
+        "sha256": "dfcdf3aa8e3d6df8ccc6ce7268d8d29bde17dba3f9d9a4be4a5279a2924506b0",
+        "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+        "valid": 6741
+      }
+    ]
+  }
+}

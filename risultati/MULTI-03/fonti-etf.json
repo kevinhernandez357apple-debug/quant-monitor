@@ -1,0 +1,117 @@
+{
+  "GLOBAL": {
+    "corporate_action_counts": {
+      "dividends": 61
+    },
+    "dividend_events": 61,
+    "events_sha256": "4b611df54c834026fc3b1518050e782c807aaf5d1449f105769a17482ba3b282",
+    "exchange": "NYSEArca",
+    "missing_or_no_volume": [],
+    "raw_sha256": "bf4dda0dd8e4170970c97b433d8bdc8840562e9cfe49fafdcf6794b1a6fc9124",
+    "series": {
+      "YAHOO": {
+        "first": "2008-06-26",
+        "last": "2026-11-27",
+        "rows": 4635,
+        "sha256": "d7cae46998597f08ee453100055882429c8624f28b713f7cafa17de6daa72b59"
+      },
+      "YAHOO_AS_TRADED": {
+        "first": "2008-06-26",
+        "last": "2026-11-27",
+        "rows": 4635,
+        "sha256": "51c9bd13beb6de494019801a3770e6f7efc3b4b08e2d34e0e1a371a42bf3236d"
+      },
+      "YAHOO_QUOTES": {
+        "first": "2008-06-26",
+        "last": "2026-11-27",
+        "rows": 4635,
+        "sha256": "51c9bd13beb6de494019801a3770e6f7efc3b4b08e2d34e0e1a371a42bf3236d"
+      },
+      "YAHOO_TR": {
+        "first": "2008-06-26",
+        "last": "2026-11-27",
+        "rows": 4635,
+        "sha256": "6ba36a45a1006b23b34f2328bbf6d8ac3809aabd3198b0646232d606b105d283"
+      }
+    },
+    "split_events": 0,
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/VT?period1=725846400&period2=1795824000&interval=1d&events=div%2Csplits%2CcapitalGains"
+  },
+  "NASDAQ100": {
+    "corporate_action_counts": {
+      "dividends": 90,
+      "splits": 1
+    },
+    "dividend_events": 90,
+    "events_sha256": "4195222c2d09b06cce1c3dc1b30553b59bfa8fd1bcac1ddf835a6d95555e76e6",
+    "exchange": "NasdaqGM",
+    "missing_or_no_volume": [],
+    "raw_sha256": "fa1896ad88def09be1f6e04a202ec323cb688f5ac6dfee4bd285269dee6a1f0d",
+    "series": {
+      "YAHOO": {
+        "first": "1999-03-10",
+        "last": "2026-11-27",
+        "rows": 6974,
+        "sha256": "e4fb8bb202137ba5bdd66ffd477399eacb31124ff9e3963e06fb21025e421a5f"
+      },
+      "YAHOO_AS_TRADED": {
+        "first": "1999-03-10",
+        "last": "2026-11-27",
+        "rows": 6974,
+        "sha256": "f9751ea5c9f08714f4bed4cc4e40dc0bfd7c31e34ca927c05ee4581aa663f162"
+      },
+      "YAHOO_QUOTES": {
+        "first": "1999-03-10",
+        "last": "2026-11-27",
+        "rows": 6974,
+        "sha256": "a82a9e500e3a12c54b571c901d863c72a3b3b40a767545f049677004e3919c4f"
+      },
+      "YAHOO_TR": {
+        "first": "1999-03-10",
+        "last": "2026-11-27",
+        "rows": 6974,
+        "sha256": "7b88dd6192c6ed47e1e3049c65ff8f6896f84f3c6759186bf714c428cee06c2a"
+      }
+    },
+    "split_events": 1,
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=725846400&period2=1795824000&interval=1d&events=div%2Csplits%2CcapitalGains"
+  },
+  "SP500": {
+    "corporate_action_counts": {
+      "dividends": 136
+    },
+    "dividend_events": 136,
+    "events_sha256": "181b5a578330214af1b5c5ac72b0a4b0b732634cb0746bf04332a00b2b5ba315",
+    "exchange": "NYSEArca",
+    "missing_or_no_volume": [],
+    "raw_sha256": "8f9cdcb48073311446599f0243e3abc3bae8348cd4f500d914b8331e42347328",
+    "series": {
+      "YAHOO": {
+        "first": "1993-01-29",
+        "last": "2026-11-27",
+        "rows": 8516,
+        "sha256": "8e359d4a7833b9c4eaab709697d6cb8e8f4d17d3a6210702f84041683e3605c9"
+      },
+      "YAHOO_AS_TRADED": {
+        "first": "1993-01-29",
+        "last": "2026-11-27",
+        "rows": 8516,
+        "sha256": "a8ae5f6f05bccdb935c79855ce230375722b637be6400029dff2bf3ef5332127"
+      },
+      "YAHOO_QUOTES": {
+        "first": "1993-01-29",
+        "last": "2026-11-27",
+        "rows": 8516,
+        "sha256": "a8ae5f6f05bccdb935c79855ce230375722b637be6400029dff2bf3ef5332127"
+      },
+      "YAHOO_TR": {
+        "first": "1993-01-29",
+        "last": "2026-11-27",
+        "rows": 8516,
+        "sha256": "201cfbf4bd002d1a3e3914a75b928edf23a5c78676f7e22577b56d32a2670294"
+      }
+    },
+    "split_events": 0,
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=725846400&period2=1795824000&interval=1d&events=div%2Csplits%2CcapitalGains"
+  }
+}

@@ -164,11 +164,13 @@ def instructions(text):
     return ops
 
 
-def collect(room):
+def collect(room, transform=None):
     rows = sorted(
         [json.loads(l) for l in (ROOT / "storico" / (room + ".jsonl")).open()],
         key=lambda r: r["id"],
     )
+    if transform:
+        rows = [dict(r, text=transform(r["text"])) for r in rows]
     byid = {r["id"]: r for r in rows}
     signals = {}
     counts = Counter()

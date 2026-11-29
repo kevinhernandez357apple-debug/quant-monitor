@@ -1,0 +1,9 @@
+[Unit]
+Description=Quant Monitor, esperimenti MULTI-03 preregistrati
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documenti/ChatGPT/quant-monitor-github
+ExecStart=/usr/bin/python3 -m lean.multi03.queue
+UMask=0077
+Environment=OPENBLAS_NUM_THREADS=1
+Nice=10
