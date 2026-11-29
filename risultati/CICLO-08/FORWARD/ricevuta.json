@@ -1,0 +1,74 @@
+{
+  "protocol": "7754f138fc7f43d37f05a71d2d047a431913e6ed960687434a8560fb4bd67811",
+  "state": "collecting",
+  "observed_utc": "2026-11-29T13:28:03.442799+00:00",
+  "start_slot": 29932632,
+  "end_exclusive": 29972952,
+  "broker_orders": 0,
+  "assets": {
+    "BTC": {
+      "expected": 17,
+      "received": 17,
+      "usable": 16,
+      "missed": 0,
+      "pending": 1,
+      "unpriced": 0,
+      "resolved": 1,
+      "independent_notionals": {
+        "100": {
+          "priced": 1,
+          "mean_net_usd": -0.82549537744,
+          "clipped": 0,
+          "depth_or_minimum": 0,
+          "descriptive_gate": false
+        },
+        "1000": {
+          "priced": 1,
+          "mean_net_usd": -8.5361444192,
+          "clipped": 0,
+          "depth_or_minimum": 0,
+          "descriptive_gate": false
+        },
+        "10000": {
+          "priced": 1,
+          "mean_net_usd": -89.9903970116,
+          "clipped": 0,
+          "depth_or_minimum": 0,
+          "descriptive_gate": false
+        }
+      }
+    },
+    "ETH": {
+      "expected": 17,
+      "received": 17,
+      "usable": 16,
+      "missed": 0,
+      "pending": 0,
+      "unpriced": 0,
+      "resolved": 1,
+      "independent_notionals": {
+        "100": {
+          "priced": 1,
+          "mean_net_usd": -1.7631592158176,
+          "clipped": 0,
+          "depth_or_minimum": 0,
+          "descriptive_gate": false
+        },
+        "1000": {
+          "priced": 1,
+          "mean_net_usd": -18.3656372835552,
+          "clipped": 0,
+          "depth_or_minimum": 0,
+          "descriptive_gate": false
+        },
+        "10000": {
+          "priced": 1,
+          "mean_net_usd": -196.0181376643856,
+          "clipped": 0,
+          "depth_or_minimum": 0,
+          "descriptive_gate": false
+        }
+      }
+    }
+  }
+}

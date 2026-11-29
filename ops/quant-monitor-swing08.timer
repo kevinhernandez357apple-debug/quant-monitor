@@ -1,0 +1,9 @@
+[Unit]
+Description=Quant Monitor osservazione prospettica a chiusura H4 UTC
+[Timer]
+OnActiveSec=5s
+OnCalendar=*-*-* 00,04,08,12,16,20:00,01,02,03:10 UTC
+AccuracySec=1s
+Persistent=true
+[Install]
+WantedBy=timers.target

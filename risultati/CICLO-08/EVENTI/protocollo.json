@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-29T13:15:37.287890+00:00",
+  "id": "OTC-08-B-FOMC",
+  "parent": "OTC-08-A results 0/10 after costs",
+  "calendar_sha": "888cadcbd5e650aab51a1216d6454e463de0e28a967935dbbcd54cbed8e10985",
+  "sources": {
+    "official_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+    "historical_2020": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+    "original": "Ernest Chan, Algorithmic Trading, ch.7 p.163: UK policy/macro announcement momentum had historically persisted briefly on GBP/USD. Read local passage. Clare & Courtenay (BoE WP 125), abstract, UK contracts/exchange rates reacting at increasing speed; not a tested gold strategy.",
+    "working_paper": "https://www.bankofengland.co.uk/working-paper/2001/assessing-the-impact-of-macroeconomic-news-announcements-on-securities-prices"
+  },
+  "hypothesis": "Official US rate statement may induce short-lived gold price adjustment. Single signal/holding horizon set before examining any quote at the events. Same clock and same day of preceding week as placebo to compare ordinary intraday movement, not control for every other news item.",
+  "sample": "Only scheduled 14:00 New York FOMC statement with explicit official release hour and EDT/EST consistent with calendar. Use price movement only after published release time. Cash benchmark, passive same OTC gold contract. No-text no-surprise signal, no portfolio real orders.",
+  "rule": "r=log(mid at last native tick strictly before release+60s / last native mid strictly before release). Both marks no older than 5s and only if all 3 half-open 20s bins from release to +60s contain a quote. Buy positive, sell negative, no trade on tie. Decision release+60s. Time exit release+10min. Apply first BBO after 1/3s legs with 30s entry expiry; no stop/tp. No binding fills on single raw quote expected; no order book. Closing order may fill later on native tick.",
+  "placebo": "Exactly 7 calendar days earlier at 14:00 New York, excluding all known FOMC statement dates non-overlapping with other tests. No search for substitutes. Other data releases not excluded. Keep unmatched records; paired check only both cohorts filled.",
+  "scenario": "XAUUSD 100/1k/10k, 50% notional, whole ounce, cost and collateral from OTC-08-A. Because spreads and depth around announcements can change quickly, model native BBO and add independent diagnostic stress-10s delay and $0.50/oz slippage per side at 10k (base/stress main tables). No direct receipt evidence; posted time is not measured feed delay.",
+  "comparison": "2020\u20132025 on both native HistData-EU and Exness. Chronological 2020\u201322 and 2023\u201325 restarted. Previous history exploratory. Report counts including zero days/weeks, net after costs, matched date placebo, phase and raw number of news events. Paired confidence via exact/binomial sign test, descriptive only; multiple prior research attempts. No retuning.",
+  "input_feed_hashes": {
+    "HistData-EU": "3f32b0fbd17ea10d1469e184bed949f175125a43dbfe2b97127a02a71c4f5be5",
+    "Exness": "1cb6e663032e2914b102b70b85bc10343f9a122c9ab671e6703abdb03d20fcdf"
+  },
+  "source_lot": "683cf2a50ff6a23f5e1c1c19349915f98b42c15beb6908b74b7134768ffde727",
+  "resources": "No more than two cores. Frozen before any FOMC execution."
+}

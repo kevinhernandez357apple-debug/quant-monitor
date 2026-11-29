@@ -1,0 +1,85 @@
+{
+  "utc": "2026-11-29T13:28:20.351553+00:00",
+  "timers": {
+    "quant-monitor-active08.timer": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 14:29:02 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 14:28:02 CET",
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "quant-monitor-swing08.timer": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 17:00:10 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 14:27:47 CET",
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "quant-monitor.service": {
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "quant-monitor-db.service": {
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "quant-monitor-gold.service": {
+      "Result": "success",
+      "ExecMainStatus": "0",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "quant-monitor-annaly.timer": {
+      "NextElapseUSecRealtime": "",
+      "LastTriggerUSec": "Sun 2026-11-29 14:28:10 CET",
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "quant-monitor-annaly-replay.timer": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 14:42:00 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 14:12:14 CET",
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "quant-monitor-multi03-forward.timer": {
+      "NextElapseUSecRealtime": "Mon 2026-11-30 01:35:00 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 01:35:15 CET",
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "quant-monitor-multi04-forward.timer": {
+      "NextElapseUSecRealtime": "Mon 2026-11-30 01:45:00 CET",
+      "LastTriggerUSec": "",
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "quant-monitor-tradex04-forward.timer": {
+      "NextElapseUSecRealtime": "Sun 2026-11-29 15:10:00 CET",
+      "LastTriggerUSec": "Sun 2026-11-29 14:10:53 CET",
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    }
+  },
+  "recurring_jobs": [
+    {
+      "name": "Quant Monitor · ricerca swing attiva",
+      "status": "ACTIVE",
+      "rrule": "FREQ=DAILY;BYHOUR=16;BYMINUTE=57"
+    },
+    {
+      "name": "Quant Monitor · intraday e scalping",
+      "status": "ACTIVE",
+      "rrule": "FREQ=HOURLY;INTERVAL=4"
+    }
+  ],
+  "note": "Configurazione delle due ricorrenze verificata. Una futura invocazione con i nuovi prompt avrà la propria ricevuta. I nuovi servizi pubblici sono di sola osservazione e non contattano endpoint di trading."
+}

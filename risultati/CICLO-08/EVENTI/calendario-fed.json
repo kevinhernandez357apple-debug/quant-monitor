@@ -1,0 +1,499 @@
+{
+  "sources": {
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm": "b771d901f1f1e5bc9f25b5fdf64e20669b4a314bacd450a2136d94a852d64bfa",
+    "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm": "15a74302a495bd9ae69309c67f058a2e7cb751af636a931482349338c0b56be3"
+  },
+  "rows": [
+    {
+      "date": "2020-01-29",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200129a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "calendar_label": "January 28-29 Meeting - 2020",
+      "html_sha256": "004056f5cee72c7871edb6853f95ce20dee4a41f6591ad70f52d31b9dfeacc10",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2020-01-29T19:00:00+00:00",
+      "placebo_utc": "2020-01-22T19:00:00+00:00"
+    },
+    {
+      "date": "2020-03-03",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "calendar_label": "March 2 (unscheduled) Meeting - 2020",
+      "excluded": "unscheduled/cancelled/vote"
+    },
+    {
+      "date": "2020-03-15",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "calendar_label": "March 15 (unscheduled) Meeting - 2020",
+      "excluded": "unscheduled/cancelled/vote"
+    },
+    {
+      "date": "2020-03-23",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "calendar_label": "March 23 (notation vote) - 2020",
+      "excluded": "unscheduled/cancelled/vote"
+    },
+    {
+      "date": "2020-04-29",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200429a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "calendar_label": "April 28-29 Meeting - 2020",
+      "html_sha256": "cf78d6bf499171ac6825f70d83da41e04b4062b4a29b7c961a94108785b0b92f",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2020-04-29T18:00:00+00:00",
+      "placebo_utc": "2020-04-22T18:00:00+00:00"
+    },
+    {
+      "date": "2020-06-10",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200610a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "calendar_label": "June 9-10 Meeting - 2020",
+      "html_sha256": "7da664b5885ba39ceb358127d7dbb9ef6743b5765387796fbbf1d8de5f3d0e01",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2020-06-10T18:00:00+00:00",
+      "placebo_utc": "2020-06-03T18:00:00+00:00"
+    },
+    {
+      "date": "2020-07-29",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "calendar_label": "July 28-29 Meeting - 2020",
+      "html_sha256": "8ee5fb9799d678ed84166d393e89a98e65d5140e4fc234097ddd914c39df408d",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2020-07-29T18:00:00+00:00",
+      "placebo_utc": "2020-07-22T18:00:00+00:00"
+    },
+    {
+      "date": "2020-09-16",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "calendar_label": "September 15-16 Meeting - 2020",
+      "html_sha256": "fa140fec71875973b14d14d326091c8d60e25c2c8ec1a3ef6786b2bc6e70eda8",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2020-09-16T18:00:00+00:00",
+      "placebo_utc": "2020-09-09T18:00:00+00:00"
+    },
+    {
+      "date": "2020-11-05",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201105a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "calendar_label": "November 4-5 Meeting - 2020",
+      "html_sha256": "5ad7b3214b923534c195104f851271fa2e975fb90de7a68e548a5dbae1d59246",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2020-11-05T19:00:00+00:00",
+      "placebo_utc": "2020-10-29T18:00:00+00:00"
+    },
+    {
+      "date": "2020-12-16",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201216a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+      "calendar_label": "December 15-16 Meeting - 2020",
+      "html_sha256": "93167893cf694c098b7c3a282aaea28ccc4b5cd03840928a53c3bf006150d1dc",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2020-12-16T19:00:00+00:00",
+      "placebo_utc": "2020-12-09T19:00:00+00:00"
+    },
+    {
+      "date": "2021-01-27",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "January 26-27 ",
+      "html_sha256": "ee70dcf5df427570ff44c537401244fb6d264bbda73bcb3a226023ef3510e639",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2021-01-27T19:00:00+00:00",
+      "placebo_utc": "2021-01-20T19:00:00+00:00"
+    },
+    {
+      "date": "2021-03-17",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210317a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "March 16-17* ",
+      "html_sha256": "3441a4ff9f8db53a5afb2da384b0070b5685e51b4a9552ce8e43d316428c0451",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2021-03-17T18:00:00+00:00",
+      "placebo_utc": "2021-03-10T19:00:00+00:00"
+    },
+    {
+      "date": "2021-04-28",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "April 27-28 ",
+      "html_sha256": "4c19ca9177b7e92bced9cdf649da52605686443440bc7e35605d3e21db601c5a",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2021-04-28T18:00:00+00:00",
+      "placebo_utc": "2021-04-21T18:00:00+00:00"
+    },
+    {
+      "date": "2021-06-16",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "June 15-16* ",
+      "html_sha256": "ed48732563f84f17cf5515d2f94edc1503c730fe4cde48919c174d180f831dfb",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2021-06-16T18:00:00+00:00",
+      "placebo_utc": "2021-06-09T18:00:00+00:00"
+    },
+    {
+      "date": "2021-07-28",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "July 27-28 ",
+      "html_sha256": "9a5430ea4be1a3f2835d6eec5e8d687c428c36bff1e50b81d760a250ea3908c0",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2021-07-28T18:00:00+00:00",
+      "placebo_utc": "2021-07-21T18:00:00+00:00"
+    },
+    {
+      "date": "2021-09-22",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "September 21-22* ",
+      "html_sha256": "4f2a9f26baa3360b4345611cd8bef99a7fa9a6352957f4df0d0554e564eca3a9",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2021-09-22T18:00:00+00:00",
+      "placebo_utc": "2021-09-15T18:00:00+00:00"
+    },
+    {
+      "date": "2021-11-03",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "November 2-3 ",
+      "html_sha256": "7116fd7d55af0a141f42b58b5638098f38eed2e237978ff1c47c96b4c1965fdb",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2021-11-03T18:00:00+00:00",
+      "placebo_utc": "2021-10-27T18:00:00+00:00"
+    },
+    {
+      "date": "2021-12-15",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "December 14-15* ",
+      "html_sha256": "028863e37e69f77496ded67ea0e12b9613c7c0da29a96e2fdc7bbfada1a99f1d",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2021-12-15T19:00:00+00:00",
+      "placebo_utc": "2021-12-08T19:00:00+00:00"
+    },
+    {
+      "date": "2022-01-26",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "January 25-26 ",
+      "html_sha256": "6994722234cfdef83fbfd62817b76b4ef1ad41461a39bd55d6c19dfa1a216ba4",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2022-01-26T19:00:00+00:00",
+      "placebo_utc": "2022-01-19T19:00:00+00:00"
+    },
+    {
+      "date": "2022-03-16",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "March 15-16* ",
+      "html_sha256": "73206ff09cff01d13ed1c97ccd9141502331d8945aa1c4e1688a43ae8c725985",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2022-03-16T18:00:00+00:00",
+      "placebo_utc": "2022-03-09T19:00:00+00:00"
+    },
+    {
+      "date": "2022-05-04",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "May 3-4 ",
+      "html_sha256": "4bbf4e8c991ca3f90520e8052d4d632c8dddab32c470191a853a2a2aa100c515",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2022-05-04T18:00:00+00:00",
+      "placebo_utc": "2022-04-27T18:00:00+00:00"
+    },
+    {
+      "date": "2022-06-15",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "June 14-15* ",
+      "html_sha256": "5551f516f2f1c03e4c63b419c33abe97394ee10720ce8d7e81e0565fb376dfaa",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2022-06-15T18:00:00+00:00",
+      "placebo_utc": "2022-06-08T18:00:00+00:00"
+    },
+    {
+      "date": "2022-07-27",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "July 26-27 ",
+      "html_sha256": "b831e7e88c8d18add764c216d98f24c1488abb6b635f7ab4f88a272d4881ff87",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2022-07-27T18:00:00+00:00",
+      "placebo_utc": "2022-07-20T18:00:00+00:00"
+    },
+    {
+      "date": "2022-09-21",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "September 20-21* ",
+      "html_sha256": "ce74bd50c65ee6df4d23ca966e62a7b1d2975b9bc522d5c566af9abde107de59",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2022-09-21T18:00:00+00:00",
+      "placebo_utc": "2022-09-14T18:00:00+00:00"
+    },
+    {
+      "date": "2022-11-02",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "November 1-2 ",
+      "html_sha256": "436060a6e30533f853983ce14adddcd7c5cf56108e13d2b2dc96e7cd6abe4cf4",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2022-11-02T18:00:00+00:00",
+      "placebo_utc": "2022-10-26T18:00:00+00:00"
+    },
+    {
+      "date": "2022-12-14",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "December 13-14* ",
+      "html_sha256": "b2ab3dc5d615af0430630230172ac51c25e49c2cbf79b5a618dba9f776a75790",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2022-12-14T19:00:00+00:00",
+      "placebo_utc": "2022-12-07T19:00:00+00:00"
+    },
+    {
+      "date": "2023-02-01",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "Jan/Feb 31-1 ",
+      "html_sha256": "bcbcf9164e966b8dc66215c70dedd5fdecf19e0f5c59df34049ff49a372f254a",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2023-02-01T19:00:00+00:00",
+      "placebo_utc": "2023-01-25T19:00:00+00:00"
+    },
+    {
+      "date": "2023-03-22",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "March 21-22* ",
+      "html_sha256": "9b116c68c0d338622534bb2b98e1c87c12d000b939d495498a8919ac3f053272",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2023-03-22T18:00:00+00:00",
+      "placebo_utc": "2023-03-15T18:00:00+00:00"
+    },
+    {
+      "date": "2023-05-03",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "May 2-3 ",
+      "html_sha256": "b4b28a868d7726990db658ad8358b02db5ac4426b9db22bcb0e9c0e7328b7a2c",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2023-05-03T18:00:00+00:00",
+      "placebo_utc": "2023-04-26T18:00:00+00:00"
+    },
+    {
+      "date": "2023-06-14",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "June 13-14* ",
+      "html_sha256": "a15d14ac904a42c35f450421dd71fbe6cf10b42dda14c79f20e295f467de9256",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2023-06-14T18:00:00+00:00",
+      "placebo_utc": "2023-06-07T18:00:00+00:00"
+    },
+    {
+      "date": "2023-07-26",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "July 25-26 ",
+      "html_sha256": "d3fc70ce32a39194a74a8e8c37e6db1f0b63249f087bfdac84380cc33ac48f4a",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2023-07-26T18:00:00+00:00",
+      "placebo_utc": "2023-07-19T18:00:00+00:00"
+    },
+    {
+      "date": "2023-09-20",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "September 19-20* ",
+      "html_sha256": "7e5a8e3f9adfb8416eed122f396d3b615670d1112ef88fb4f29599105677e56a",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2023-09-20T18:00:00+00:00",
+      "placebo_utc": "2023-09-13T18:00:00+00:00"
+    },
+    {
+      "date": "2023-11-01",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "Oct/Nov 31-1 ",
+      "html_sha256": "a31793574166997fbb6fb7b5535530ce2260f08e1354430db37ed7e4eca8c18c",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2023-11-01T18:00:00+00:00",
+      "placebo_utc": "2023-10-25T18:00:00+00:00"
+    },
+    {
+      "date": "2023-12-13",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "December 12-13* ",
+      "html_sha256": "5925785a4c179c06afcf812c7a8d399c2aec13461ba7496f995812da911a8bef",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2023-12-13T19:00:00+00:00",
+      "placebo_utc": "2023-12-06T19:00:00+00:00"
+    },
+    {
+      "date": "2024-01-31",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "January 30-31 ",
+      "html_sha256": "667e8e942d82131cf3313e51c65e3e11f93cefc7168e4460bb59883c346a64cd",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2024-01-31T19:00:00+00:00",
+      "placebo_utc": "2024-01-24T19:00:00+00:00"
+    },
+    {
+      "date": "2024-03-20",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "March 19-20* ",
+      "html_sha256": "c693b0cb645851a9270ec3e44baa0c38c3be0cbb40438100011d346a1e448030",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2024-03-20T18:00:00+00:00",
+      "placebo_utc": "2024-03-13T18:00:00+00:00"
+    },
+    {
+      "date": "2024-05-01",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "Apr/May 30-1 ",
+      "html_sha256": "a4b67818045b704fdcc57e3b17cb97bcd1f70131fcf727e53350194ce54ea713",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2024-05-01T18:00:00+00:00",
+      "placebo_utc": "2024-04-24T18:00:00+00:00"
+    },
+    {
+      "date": "2024-06-12",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "June 11-12* ",
+      "html_sha256": "3d50531d9ea5349bc1293f2b8efb44f8c57fb17a7c50b07aa88a08f40d33c743",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2024-06-12T18:00:00+00:00",
+      "placebo_utc": "2024-06-05T18:00:00+00:00"
+    },
+    {
+      "date": "2024-07-31",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "July 30-31 ",
+      "html_sha256": "79cf05a1e6755e6cf96094d03af0ce3bd8db93289c771a65949d2d85bf7a1567",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2024-07-31T18:00:00+00:00",
+      "placebo_utc": "2024-07-24T18:00:00+00:00"
+    },
+    {
+      "date": "2024-09-18",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "September 17-18* ",
+      "html_sha256": "4d5df7983ec0f90011cb48aeca314ba88668aae263ed54a57e5dccf7efc1eeb5",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2024-09-18T18:00:00+00:00",
+      "placebo_utc": "2024-09-11T18:00:00+00:00"
+    },
+    {
+      "date": "2024-11-07",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "November 6-7 ",
+      "html_sha256": "21c6655149595251ad5ebb0d63a6dbccb2c238a83571757688162ff54e3ff674",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2024-11-07T19:00:00+00:00",
+      "placebo_utc": "2024-10-31T18:00:00+00:00"
+    },
+    {
+      "date": "2024-12-18",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "December 17-18* ",
+      "html_sha256": "ac0f17a19c0065a6ff7d24172ee795ae394dcec09a652c34c3179997b0b3a0ca",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2024-12-18T19:00:00+00:00",
+      "placebo_utc": "2024-12-11T19:00:00+00:00"
+    },
+    {
+      "date": "2025-01-29",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "January 28-29 ",
+      "html_sha256": "a1b0f2be365cd6ca8c468f2e5c9867b7e3e201ac8ef97cb797b268f3ebde53e4",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2025-01-29T19:00:00+00:00",
+      "placebo_utc": "2025-01-22T19:00:00+00:00"
+    },
+    {
+      "date": "2025-03-19",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "March 18-19* ",
+      "html_sha256": "050430d5b8b4e2c308107d29f90f2fd0f373ba7688400f47bcc66772945ad14c",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2025-03-19T18:00:00+00:00",
+      "placebo_utc": "2025-03-12T18:00:00+00:00"
+    },
+    {
+      "date": "2025-05-07",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250507a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "May 6-7 ",
+      "html_sha256": "2ea23136e8126d0b114e79fa9c6f818c1fd250ca522822428dd3278e92372cc5",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2025-05-07T18:00:00+00:00",
+      "placebo_utc": "2025-04-30T18:00:00+00:00"
+    },
+    {
+      "date": "2025-06-18",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "June 17-18* ",
+      "html_sha256": "673318b4dd770bb6eac46cbc414f2cbc1f3aa9cf1bbba47d1183acf60ca09513",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2025-06-18T18:00:00+00:00",
+      "placebo_utc": "2025-06-11T18:00:00+00:00"
+    },
+    {
+      "date": "2025-07-30",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "July 29-30 ",
+      "html_sha256": "79a3a6e6b8575baef29444de10c95d3fc8f9075ec89350b74c99a67e333121a7",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2025-07-30T18:00:00+00:00",
+      "placebo_utc": "2025-07-23T18:00:00+00:00"
+    },
+    {
+      "date": "2025-09-17",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "September 16-17* ",
+      "html_sha256": "0d793933540f922cc2ab74465b3d55318a0a4d2d7e6f48c5e185509600fe51d5",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2025-09-17T18:00:00+00:00",
+      "placebo_utc": "2025-09-10T18:00:00+00:00"
+    },
+    {
+      "date": "2025-10-29",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "October 28-29 ",
+      "html_sha256": "9cafb0428b34b81318bfa6693885dbd5266c2f069146cd95eaf107e306ee47c7",
+      "published_release_time": "For release at 2:00 p.m. EDT",
+      "utc": "2025-10-29T18:00:00+00:00",
+      "placebo_utc": "2025-10-22T18:00:00+00:00"
+    },
+    {
+      "date": "2025-12-10",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+      "meeting_calendar": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "calendar_label": "December 9-10* ",
+      "html_sha256": "6c8de8b24084a73171174f882a15c6210dc7eb71362eb4e0bf0d2c90682e554d",
+      "published_release_time": "For release at 2:00 p.m. EST",
+      "utc": "2025-12-10T19:00:00+00:00",
+      "placebo_utc": "2025-12-03T19:00:00+00:00"
+    }
+  ]
+}

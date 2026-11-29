@@ -1,0 +1,21 @@
+{
+  "id": "SWING08-ETH-H4-BREAK7-OBS-v1",
+  "freeze_utc": "2026-11-29T13:27:32.361707+00:00",
+  "stage": "post-selection on the published 08 historical sample",
+  "model": "ETHUSD spot Kraken BREAK7 H4, target 0/1; no orders, fills, cash account, prices of execution, NAV or P&L in this observational study.",
+  "research_sha": "f974625ad22e07813df191aa3e169cc6b24b6134b4a570d27ed5838c68056015",
+  "historical_recalculation_sha": "b01be89da58313b48cf94c58993f7a1134e95f2f7ff89451576b702e01b93396",
+  "source_sha": "6d6f2c077ca58712e0ebb39206950992146f5862b4b85c870f6d212806eb3102",
+  "rule_sha": "19830fc27347434acd43e3a656219101a908949c4660ff3b0cce3b21b327f5eb",
+  "collector_sha": "c03545e8e5d068ac2445fddedea427cc8c08cbc436a834b794f863255ff7996b",
+  "pair": "XETHZUSD",
+  "endpoint": "https://api.kraken.com/0/public/OHLC?pair=ETHUSD&interval=240",
+  "interval_seconds": 14400,
+  "max_seconds_after_boundary": 180,
+  "data": "Public OHLC collector. First 195 exact consecutive completed positive-volume H4 bars are context, last live bar ignored. Raw HTTP response SHA and compressed decoded body private. Stop if prior observed close changes or if timestamps/quality violate protocol.",
+  "signal": "Enter only on first close above previous 120 closes when preceding close did not also break out. Exit at 7 days target age, or after at least one day if prior close under previous 30 closes. No entry on the same boundary as an exit. Target clock measured on UTC boundary; actual first receipt also recorded separately.",
+  "chronology": "New inception flat. First eligible decision at first H4 boundary strictly later than freeze. For each boundary record at most one first valid receipt within 180s after close; retries may fill same interval. No historical decision backfill. Mark any missed boundary as a gap. If the state was long, the path becomes unresolved and the first newly observed segment starts flat.",
+  "revisions": "Keep the first observed historical close, never revise a prior receipt. If the current 195-bar window conflicts with an already recorded close, do not make a decision. If the window is not restored, gaps persist until data reconcile or the affected bar leaves the window.",
+  "publication": "Only counts, coverage, hash, observation dates and outstanding target. Raw local SQLite rows INSERT only. Immutable simulated observations; future edits start their own protocol.",
+  "cadence": "At service activation plus 10s after minutes 00,01,02,03 of every UTC H4 boundary. 03:10 seals a missed boundary. No return is published."
+}

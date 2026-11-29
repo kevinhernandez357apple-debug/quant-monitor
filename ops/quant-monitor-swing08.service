@@ -1,0 +1,10 @@
+[Unit]
+Description=Quant Monitor osservazione ETH H4 BREAK7 a fine candela
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documenti/ChatGPT/quant-monitor-github
+ExecStart=/usr/bin/python3 -m lean.ciclo08.swing_forward observe
+UMask=0077
+Nice=12
+Environment=OPENBLAS_NUM_THREADS=1
+TimeoutStartSec=25

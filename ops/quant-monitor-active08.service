@@ -1,0 +1,10 @@
+[Unit]
+Description=Quant Monitor C08 osservazione pubblica intraday a un minuto
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documenti/ChatGPT/quant-monitor-github
+ExecStart=/usr/bin/python3 -m lean.ciclo08.forward
+Nice=12
+UMask=0077
+Environment=OPENBLAS_NUM_THREADS=1
+TimeoutStartSec=25

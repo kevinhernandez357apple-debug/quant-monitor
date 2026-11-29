@@ -1,0 +1,278 @@
+{
+  "protocol": "c6fcc4493f8c2c6d41715d289bb256d9394f5d2c6b4e6645cad5e38858106baf",
+  "coverage": {
+    "XAUUSD/HistData-EU": {
+      "coverage": {
+        "common": {
+          "first": "2020-01-01",
+          "last": "2025-12-31",
+          "eligible": 1547,
+          "eligible_with_14utc_quote": 1496
+        },
+        "development": {
+          "first": "2020-01-01",
+          "last": "2022-12-31",
+          "eligible": 773,
+          "eligible_with_14utc_quote": 773
+        },
+        "later": {
+          "first": "2023-01-01",
+          "last": "2025-12-31",
+          "eligible": 774,
+          "eligible_with_14utc_quote": 723
+        },
+        "matched_replica": {
+          "first": "2023-01-01",
+          "last": "2024-12-31",
+          "eligible": 516,
+          "eligible_with_14utc_quote": 465
+        }
+      },
+      "nonfilled": {}
+    },
+    "XAUUSD/Exness": {
+      "coverage": {
+        "common": {
+          "first": "2020-01-01",
+          "last": "2025-12-31",
+          "eligible": 1548,
+          "eligible_with_14utc_quote": 1547
+        },
+        "development": {
+          "first": "2020-01-01",
+          "last": "2022-12-31",
+          "eligible": 774,
+          "eligible_with_14utc_quote": 773
+        },
+        "later": {
+          "first": "2023-01-01",
+          "last": "2025-12-31",
+          "eligible": 774,
+          "eligible_with_14utc_quote": 774
+        },
+        "matched_replica": {
+          "first": "2023-01-01",
+          "last": "2024-12-31",
+          "eligible": 516,
+          "eligible_with_14utc_quote": 516
+        }
+      },
+      "nonfilled": {
+        "MOM60_base_entry_expired": 1,
+        "MOM60_stress_entry_expired": 1
+      }
+    },
+    "EURUSD/HistData": {
+      "coverage": {
+        "common": {
+          "first": "2020-01-01",
+          "last": "2025-12-31",
+          "eligible": 1565,
+          "eligible_with_14utc_quote": 1563
+        },
+        "development": {
+          "first": "2020-01-01",
+          "last": "2022-12-31",
+          "eligible": 782,
+          "eligible_with_14utc_quote": 781
+        },
+        "later": {
+          "first": "2023-01-01",
+          "last": "2025-12-31",
+          "eligible": 783,
+          "eligible_with_14utc_quote": 782
+        },
+        "matched_replica": {
+          "first": "2023-01-01",
+          "last": "2024-12-31",
+          "eligible": 522,
+          "eligible_with_14utc_quote": 521
+        }
+      },
+      "nonfilled": {
+        "MOM60_base_entry_expired": 48,
+        "MOM60_stress_entry_expired": 48
+      }
+    },
+    "EURUSD/Exness": {
+      "coverage": {
+        "matched_replica": {
+          "first": "2023-01-01",
+          "last": "2024-12-31",
+          "eligible": 522,
+          "eligible_with_14utc_quote": 519
+        }
+      },
+      "nonfilled": {
+        "RETEST1_base_entry_expired": 1,
+        "RETEST1_stress_entry_expired": 1
+      }
+    }
+  },
+  "accounts": 546,
+  "active": 390,
+  "curves": 546,
+  "repeated_fill_pairs_checked": 41597,
+  "maximum_usd_residual": 7.003109203651547e-10,
+  "position_paths_with_quote_gap_over_60s": 156,
+  "source_replica": "Independent native indicative Exness data. Same sizing, cost scenarios, clock and signal code. Neither feed demonstrates filled broker volume.",
+  "audit_scope": "Independent wallet starts at each account cash, recomputes fixed-step qty and commissions from published simulated fill prices, checks temporal order and every NAV. Does not independently prove receipt latency or signal selection. HistData-EU vs fixed EST is not an independent venue.",
+  "earlier_control_checks": [
+    {
+      "id": "EURUSD|HistData|ORB5|common|1000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/HistData|EURUSD|ORB5|1000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|HistData|MOM60|common|1000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/HistData|EURUSD|MOM60|1000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|HistData|ORB5|common|10000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/HistData|EURUSD|ORB5|10000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 748
+    },
+    {
+      "id": "EURUSD|HistData|MOM60|common|10000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/HistData|EURUSD|MOM60|10000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 1444
+    },
+    {
+      "id": "EURUSD|HistData|ORB5|common|1000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/HistData|EURUSD|ORB5|1000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|HistData|MOM60|common|1000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/HistData|EURUSD|MOM60|1000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|HistData|ORB5|common|10000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/HistData|EURUSD|ORB5|10000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 748
+    },
+    {
+      "id": "EURUSD|HistData|MOM60|common|10000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/HistData|EURUSD|MOM60|10000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 1444
+    },
+    {
+      "id": "EURUSD|HistData|ORB5|matched_replica|1000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/HistDataMatched|EURUSD|ORB5|1000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|HistData|MOM60|matched_replica|1000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/HistDataMatched|EURUSD|MOM60|1000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|HistData|ORB5|matched_replica|10000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/HistDataMatched|EURUSD|ORB5|10000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 224
+    },
+    {
+      "id": "EURUSD|HistData|MOM60|matched_replica|10000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/HistDataMatched|EURUSD|MOM60|10000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 407
+    },
+    {
+      "id": "EURUSD|HistData|ORB5|matched_replica|1000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/HistDataMatched|EURUSD|ORB5|1000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|HistData|MOM60|matched_replica|1000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/HistDataMatched|EURUSD|MOM60|1000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|HistData|ORB5|matched_replica|10000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/HistDataMatched|EURUSD|ORB5|10000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 224
+    },
+    {
+      "id": "EURUSD|HistData|MOM60|matched_replica|10000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/HistDataMatched|EURUSD|MOM60|10000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 407
+    },
+    {
+      "id": "EURUSD|Exness|ORB5|matched_replica|1000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/Exness|EURUSD|ORB5|1000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|Exness|MOM60|matched_replica|1000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/Exness|EURUSD|MOM60|1000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|Exness|ORB5|matched_replica|10000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/Exness|EURUSD|ORB5|10000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 244
+    },
+    {
+      "id": "EURUSD|Exness|MOM60|matched_replica|10000|base",
+      "prior": "INTRADAY-01::INTRADAY-01/Exness|EURUSD|MOM60|10000|0|base|None",
+      "delta_usd": 0.0,
+      "round_trips": 516
+    },
+    {
+      "id": "EURUSD|Exness|ORB5|matched_replica|1000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/Exness|EURUSD|ORB5|1000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|Exness|MOM60|matched_replica|1000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/Exness|EURUSD|MOM60|1000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 0
+    },
+    {
+      "id": "EURUSD|Exness|ORB5|matched_replica|10000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/Exness|EURUSD|ORB5|10000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 244
+    },
+    {
+      "id": "EURUSD|Exness|MOM60|matched_replica|10000|stress",
+      "prior": "INTRADAY-01::INTRADAY-01/Exness|EURUSD|MOM60|10000|0|stress|None",
+      "delta_usd": 0.0,
+      "round_trips": 516
+    }
+  ],
+  "sha256": {
+    "accounts.json.gz": "8ffef4d9edcead1c9ee83ee6f238208e8504cbf0b58400615866a412e2fec5df",
+    "curves.json.gz": "95771b8cc0c3c7e77d6c0c682aa6e1ce2f38fffec7e8b4fd211b452bcb9e968b",
+    "fills.json.gz": "8b843754c3550110ef73f000b78b66629d4c260791c81b2c65fac02e71837791",
+    "attribuzione-precedente.json": "f6e9c7fe558f43ef73fc4be65e7b79caca56b72bf3b111c2befa97d54ae9d46c"
+  },
+  "program_sha": {
+    "otc_plan.py": "94408d55794e6d1117d6c4e292765ad2decc7001b856e4b11766cb008fea0f20",
+    "otc_report.py": "2c805ddb82adf9a15bb0b5dd294345b2aebb6d56052b2474466766a1e15ea7e9",
+    "otc_run.py": "0bc1dd4d8a91e10c5a40a566b5bde74388359c33eea4ec12f431929911678d73",
+    "otc_ticks.py": "b36a0f9aeb7586a715178558f3f33242e18adecb537648c86d0e087104341569"
+  }
+}

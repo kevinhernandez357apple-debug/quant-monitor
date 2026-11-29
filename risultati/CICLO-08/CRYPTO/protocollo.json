@@ -1,0 +1,41 @@
+{
+  "id": "C08-CBBO-01",
+  "head": "cac73dff185910b7a40d9ff5540b935deb585192",
+  "frozen": "2026-11-29T13:09:38.711797+00:00",
+  "prior": "CICLO07 SCALP-01 and INTRADAY-01 already tested minute-print BTC/ETH sleeves; scalping did not establish a positive candidate. New execution experiment uses bid+ask and displayed size, not a fee re-rating.",
+  "windows": [
+    [
+      "2025-08-01",
+      "2025-08-21"
+    ],
+    [
+      "2026-02-01",
+      "2026-02-21"
+    ]
+  ],
+  "warmup": "Include day before each window and a trailing day for boundary; continuous windows are separate fresh capital accounts. No CAGR. All BTC/ETH quotes within each session in UTC. Prefer calendar gaps to invented fills. If a file is unavailable or archive corrupt, publish dates skipped. Release partial results if archive budget reached, with both products compared only on matched dates.",
+  "data": "Native Bybit Global SPOT archived orderbook.200.BTCUSDT and ETHUSDT ZIP; verify timestamp, type, update ID, sequence and data.s; rebuild two sides from snapshots and incremental changes. Use publish ts, group events with identical ts and preserve chronology. Crossed or invalid intervals unusable until validated snapshot. Never infer maker fills. Bid/ask reference from observed book and own shares of displayed size. Primary USD conversion uses most recently completed Kraken USDT/USD H1 (no depeg par assumption); 20/50bp conversion fee/impact at entry and terminal reserve, one conversion each way; idle USDT earns zero. Reference prices trades not executable FX bid/ask; transfer costs outside model.",
+  "alternatives": "Binance spot bookTicker archive direct test 404; futures data ineligible. Tardis Kraken spot USD first days available without key. First day of Aug2025 and Feb2026 matched with Bybit; process both and add firsts of other months 2025 for diagnostic if accessible. Sparse observations are independent daily account experiments, no annualization and no return through gaps. Other dates available only through subscription.",
+  "rules": {
+    "IMB1": {
+      "tf": "M1",
+      "rule": "At completed 1m close, enter long if top-one bid quantity >=4 times offered quantity (imbalance>=.6) on two consecutive quote bars AND midpoint higher than prior minute. Exit after 5m. Cooldown to next decision after exit."
+    },
+    "BR5": {
+      "tf": "M5",
+      "rule": "Enter after close strictly above highest high of previous six complete bars, exit below prior 3 lows or after 45m."
+    },
+    "FADE15": {
+      "tf": "M15",
+      "rule": "Buy when log midpoint close below mean of prior 12 completed closes minus 1.5 sample SD; sell at or above that prior mean or after 90m."
+    },
+    "PULL60": {
+      "tf": "H1",
+      "rule": "Prior 6h net return positive and latest hourly close-to-close move negative: buy next eligible quote and exit after 3 hours (persistence with pullback)."
+    }
+  },
+  "economic": "IMB1 adapts observable L1 size imbalance as directional adverse selection; size may vanish. BR5 tests momentum after range release. FADE15 tests temporary inventory pressure and suffers trend or adverse selection. PULL60 tests temporary dip in positive near-term drift. BR5/FADE/PULL transfer concepts from Carver Advanced Futures Trading Strategies strategy 21 and Chan Algorithmic Trading ch.3 example 3.2 and ch.6 as consulted in previous frozen protocols; coefficients, cadence and filters are our own. No tuning. Study selection total = 8 primary rule/asset cells; fees/wallet sizes/replicas are scenarios.",
+  "portfolio": "No margin or short. Initially $100/$1000/$10000. Marketable buy spends at most available quote currency, sell only actual holdings; study trade all allocated equity. Bybit 10bp taker on acquired currency (base asset for buys, quote for sells), base/stress 1/4bp extra per side and lag 1s/3s; 10%/2% max per displayed best quantity; partial trades allowed. One IOC per signal; exit partial retry once per subsequent native minute with valid fresh BBO while position remains. No stacking, allow residual below notional until marketable. Terminal valuation at last bid less all sell fees/costs; reserves and dust explicitly reported. Kraken public samples use own native USD, venue 30d previous own volume generic fee table frozen C07, no conversion, market minima and actual quoted size. No account/API, shorting or orders.",
+  "timings": "Clock-bar decision at interval end UTC using only existing BBO updates before boundary, fresh final quote <=10s and nonempty bars since warm-up. At delay choose first valid exchange quote >= due, <=10s wait; never use candle extrema for fills. Hold deadline causal, evaluated at next M1 boundary if exact expiry is between decision bars. All windows shared with exact same passive buy at first eligible minute and retry unfilled passive buy once per subsequent minute, marked on same closing bids/dates. Regime day computed using previous fully observed trading day close/open change with +/-1% thresholds; day1 uses warmup. Late/missing intervals record; no ongoing live observation.",
+  "scope": "2 CPU maximum, cache <=15 GiB compressed. Stage downloads progressively. Publish P&L and derived metrics only. Outright matched crypto USD account versus own PAC, separate quote stability/costs, no estimate of live profitability based on short windows. First window exploratory, second chronological transfer, selection-free in this run; terminal NAV in USD estimated in cost scenarios."
+}

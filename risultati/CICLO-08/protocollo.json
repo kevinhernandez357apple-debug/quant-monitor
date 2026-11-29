@@ -1,0 +1,18 @@
+{
+  "registered_utc": "2026-11-29T13:11:00.190276+00:00",
+  "id": "ATTIVO-08",
+  "base": "cac73dff185910b7a40d9ff5540b935deb585192",
+  "parents": {
+    "risultati/CICLO-07/SCALP-01/soglie.json.gz": "5a955ed2052532073b6c6283bd1fcef81953c48d2bf522b15647e16eb3f37167",
+    "risultati/CICLO-07/INTRADAY-01/accounts.json.gz": "12af710e9f04c78e07c73eebcd94d14fe09be37fa1d00f5f4ae746e03a5464e5",
+    "risultati/CICLO-07/indice.json": "4083d1d0c224e4ffe785a4fabecdadc41c092cc8fa3eb2df1376728deb62af1c"
+  },
+  "priority": [
+    "INTRADAY-SCALP",
+    "SWING-1-10D"
+  ],
+  "execution": "Three simulation lanes + a swing gold CFD audit. Each preregisters data, schedules and formula. 100 / 1000 / 10000 USD, no flows, no forced daily trades. At most two concurrent CPU threads per worker, ≤15 GB additional crypto archive budget. Existing slow research and collectors keep their frozen versions. New active research receives its own continuing worker.",
+  "gate": "Positive realized mean per completed trade, positive marked P&L against cash and outperformance vs matched passive must be reported separately. Frequency is descriptive, not a reason to lower the threshold. Candidates with <30 complete trades insufficient for promotion. Require tested same-rule adverse scenario, positive edge on separate chronological windows, realistic quote and contract, and observations after freeze to claim validity. Already-seen periods exploratory. Contiguous held-outs are chronological replications, not independent new time.",
+  "inference": "One-sided wild cluster bootstrap for matched daily differences of USD P&L (initial-normalized) vs cash and vs own PAC, cluster 14 calendar days, 9999 draws, fixed seed 80511, resample centered cluster sums with independent signs. Minimum 24 nonempty clusters; not evaluable below threshold. Holm FWER for all active comparisons run (asset/rule/capital/cost/venue/sample), plus conservative Bonferroni sensitivity including at least 174 historical C07 paths. Mark selection beyond count. Never use discontinuous samples to annualize a return.",
+  "outputs": "Per-wallet joined CSV, economic and calendar QA, explicit coverage, historical and prospective separate. No brokerage API."
+}

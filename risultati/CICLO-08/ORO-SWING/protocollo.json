@@ -1,0 +1,41 @@
+{
+  "registered_utc": "2026-11-29T13:11:00.190276+00:00",
+  "id": "A08-XAU-SWING",
+  "source": "Carver Advanced Futures Trading Strategies, strategy 21, range breakout forecast on futures; Chan Algorithmic Trading, ch.4 pp.93–95 on stock gap reversion gated by a longer trend. Our binary gold channel and two-down-day dip proxy, holds and cost choices are research adaptations. In a persistent trend breakouts can continue; they whipsaw in ranges. Pullbacks revert if a longer trend resumes; an outright reversal is the failure mode.",
+  "rules": {
+    "BR20": "Daily opportunity at 12 UTC; use last truly closed UTC H4 with a quote in last 15 minutes. Long when the H4 close is strictly above previous 20 H4 highs, short below preceding lows. No duplicate overlapping positions. Hold three eligible noon sessions.",
+    "PULL2": "Last completed trading D1 only. Sign of return over prior 63 eligible sessions. Require last two close-to-close changes against this trend. Enter in trend direction at noon, exit five eligible noon sessions later. Long-only and long/short tested for each."
+  },
+  "money": "Whole multiples of 1 oz JP and 0.1 oz BVI. 1% equity / last known daily ATR20 (arithmetic TR) capped at 1.5x gross notional for active; sizing risk is a volatility budget, no stop-loss. Long/short may not coexist. USD cash held as collateral; 5% opening margin and 2.5% maintenance. Passive same step, 1x NAV initially. No recharge or cash interest. Charge external deposits zero. No immediate reversal on a timeout. Daily economic NAV reserves exit friction. No mark manufactured at holidays.",
+  "quotes": "HistData corrected EU and independent Exness, UTC earliest future bid/ask after noon +1s or +3s stress; admit entry only within 60s. If a pending time exit misses a noon quote, retry at next eligible noon. Bid/ask directly crossed, extra adverse 0.05/0.20 USD per oz plus modeled fee 0.05/0.10 USD per oz/side. Daily prices and margins include intraday M15 quote extrema. Model depth unavailable. During unobserved periods mark previous market quote and continue posted financing. Exit if maintenance potentially breached only after tick-level reconstruction; abort row if sequence unknown.",
+  "funds": "Use signed OANDA BVI daily USD per 10oz and JP annual rates ACT/360 computed with last known quote before 17 NY. Hypothetical cross-provider execution, rules/price venues are not identical. Source entity terms, settlement days, DST, fresh-minimum validity and Japanese funding/FX proxy in GOLD-FUNDING-01. No assumption that broker terms apply to a particular Italian account.",
+  "samples": {
+    "JP": [
+      "2022-08-01/2025-12-31",
+      "2022-08-01/2022-12-31",
+      "2023-01-01/2025-12-31"
+    ],
+    "BVI": [
+      "2025-11-28/2026-11-12",
+      "2025-11-28/2026-05-31",
+      "2026-06-01/2026-11-12"
+    ]
+  },
+  "venues": "JP two feeds over same windows, BVI corrected HistData due to Exness archive cutoff 2025-12.",
+  "capital": [
+    100,
+    1000,
+    10000
+  ],
+  "cost": [
+    "base",
+    "stress"
+  ],
+  "regime": "Prior 63 completed D1 log return above/below +/- one standard deviation of daily log returns over 63 times sqrt(63), else sideways.",
+  "input": {
+    "feed-HistData-EU.json": "3f32b0fbd17ea10d1469e184bed949f175125a43dbfe2b97127a02a71c4f5be5",
+    "feed-Exness.json": "1cb6e663032e2914b102b70b85bc10343f9a122c9ab671e6703abdb03d20fcdf",
+    "coverage-HistData-EU.json": "62e5c66c20fd4dc9c028e920eaf0cf4dc5fe28779bb1f50479c453d0681db6a1",
+    "coverage-Exness.json": "9882c3e0e4c74f5c1a783bad50626e19f4392359554f029c5cfa1fbac12984cf"
+  }
+}

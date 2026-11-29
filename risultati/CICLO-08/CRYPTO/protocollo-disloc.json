@@ -1,0 +1,11 @@
+{
+  "id": "CBBO08-DISLOC-H1",
+  "frozen_at": "2026-11-29T13:17:08.916797+00:00",
+  "reason": "Observed initial 21-day Aug 2025 Bybit base $1,000 outcomes in both assets: frequent trading lost more than either PAC; PULL60 was the least losing of four experimental signals. Historical material elsewhere is previously explored. No other candidate parameter is tried here.",
+  "parent": "PULL60",
+  "dimension": "entry confirmation threshold only",
+  "rule": "Require latest completed H1 close <= .99 * previous completed H1 close in addition to both prior H1 trend and negative latest bar rule of PULL60. Preserve 3h exit, sizing, fees and lag exactly. No leverage.",
+  "economic": "Large countertrend dislocations may contain more reversal than tiny dips after round-trip costs; lost opportunities and few observations are expected. Threshold 1% is an adaptation fixed in advance, roughly five Bybit standard two-way exchange fees, not fitted.",
+  "windows": "All original Bybit contiguous and Kraken/Bybit single-day windows, reset accounts and same parent + PAC at both tariffs and all capitals. Results in 2025\u201326 exploratory. No annualization. Charge the same mixed USD valuation/FX assumption.",
+  "criterion": "Seek positive return above spot passive on both contiguous windows and assess held-time, activity and paired venue replicates. A positive result over a single 21-day or single daily observation will not suffice."
+}

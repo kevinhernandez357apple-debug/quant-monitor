@@ -1,0 +1,395 @@
+{
+  "independent_active_accounts": 96,
+  "repeated_round_trip_matches": 816,
+  "maximum_numeric_gap": 1.0913936421275139e-11,
+  "sources": "Separate native-quote lookup using bisection, three quote-bin tests, independent side selection, order size and cash path for event/placebo, base/stress, all starting capitals and windows. Source, clock convention, marked calendar and fee assumptions shared; compares both independent vendors.",
+  "accounts_sha": "314c6d04ce80f6a528b1495a7e4f5b67352841281bb8ca273a345e4f317ffe68",
+  "calendar_sha": "888cadcbd5e650aab51a1216d6454e463de0e28a967935dbbcd54cbed8e10985",
+  "code_sha": "0555f7d70a2799797c49caf5b530611bf3318b5b0301c7f587127a3681c22c5b",
+  "per_account": [
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|common|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|common|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|common|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|common|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|common|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|common|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|common|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|common|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|common|10000|base",
+      "matches": 42
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|common|10000|base",
+      "matches": 42
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|common|10000|stress",
+      "matches": 42
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|common|10000|stress",
+      "matches": 42
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|development|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|development|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|development|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|development|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|development|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|development|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|development|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|development|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|development|10000|base",
+      "matches": 23
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|development|10000|base",
+      "matches": 23
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|development|10000|stress",
+      "matches": 23
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|development|10000|stress",
+      "matches": 23
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|later|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|later|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|later|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|later|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|later|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|later|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|later|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|later|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|later|10000|base",
+      "matches": 19
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|later|10000|base",
+      "matches": 19
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|later|10000|stress",
+      "matches": 19
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|later|10000|stress",
+      "matches": 19
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|matched_replica|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|matched_replica|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|matched_replica|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|matched_replica|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|matched_replica|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|matched_replica|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|matched_replica|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|matched_replica|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|matched_replica|10000|base",
+      "matches": 11
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|matched_replica|10000|base",
+      "matches": 11
+    },
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|matched_replica|10000|stress",
+      "matches": 11
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|matched_replica|10000|stress",
+      "matches": 11
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|common|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|common|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|common|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|common|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|common|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|common|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|common|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|common|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|common|10000|base",
+      "matches": 47
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|common|10000|base",
+      "matches": 46
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|common|10000|stress",
+      "matches": 47
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|common|10000|stress",
+      "matches": 46
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|development|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|development|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|development|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|development|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|development|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|development|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|development|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|development|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|development|10000|base",
+      "matches": 23
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|development|10000|base",
+      "matches": 22
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|development|10000|stress",
+      "matches": 23
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|development|10000|stress",
+      "matches": 22
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|later|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|later|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|later|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|later|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|later|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|later|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|later|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|later|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|later|10000|base",
+      "matches": 24
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|later|10000|base",
+      "matches": 24
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|later|10000|stress",
+      "matches": 24
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|later|10000|stress",
+      "matches": 24
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|matched_replica|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|matched_replica|100|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|matched_replica|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|matched_replica|100|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|matched_replica|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|matched_replica|1000|base",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|matched_replica|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|matched_replica|1000|stress",
+      "matches": 0
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|matched_replica|10000|base",
+      "matches": 16
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|matched_replica|10000|base",
+      "matches": 16
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|matched_replica|10000|stress",
+      "matches": 16
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|matched_replica|10000|stress",
+      "matches": 16
+    }
+  ]
+}

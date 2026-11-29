@@ -1,0 +1,1701 @@
+{
+  "paired": [
+    {
+      "venue": "HistData-EU",
+      "window": "common",
+      "cost": "base",
+      "pairs": 41,
+      "positive": 19,
+      "mean_event_minus_placebo_usd": 0.14331707317072012,
+      "sum_difference_usd": 5.875999999999525,
+      "descriptive_one_sided_sign_p": 0.7336453723819432
+    },
+    {
+      "venue": "HistData-EU",
+      "window": "common",
+      "cost": "stress",
+      "pairs": 41,
+      "positive": 17,
+      "mean_event_minus_placebo_usd": -0.2938780487805261,
+      "sum_difference_usd": -12.049000000001572,
+      "descriptive_one_sided_sign_p": 0.8944882011955997
+    },
+    {
+      "venue": "HistData-EU",
+      "window": "development",
+      "cost": "base",
+      "pairs": 23,
+      "positive": 9,
+      "mean_event_minus_placebo_usd": -1.2806086956522114,
+      "sum_difference_usd": -29.45400000000086,
+      "descriptive_one_sided_sign_p": 0.8949801921844482
+    },
+    {
+      "venue": "HistData-EU",
+      "window": "development",
+      "cost": "stress",
+      "pairs": 23,
+      "positive": 7,
+      "mean_event_minus_placebo_usd": -1.8156956521740204,
+      "sum_difference_usd": -41.76100000000247,
+      "descriptive_one_sided_sign_p": 0.9826551675796509
+    },
+    {
+      "venue": "HistData-EU",
+      "window": "later",
+      "cost": "base",
+      "pairs": 18,
+      "positive": 10,
+      "mean_event_minus_placebo_usd": 1.962777777777799,
+      "sum_difference_usd": 35.33000000000038,
+      "descriptive_one_sided_sign_p": 0.40726470947265625
+    },
+    {
+      "venue": "HistData-EU",
+      "window": "later",
+      "cost": "stress",
+      "pairs": 18,
+      "positive": 10,
+      "mean_event_minus_placebo_usd": 1.6506666666667167,
+      "sum_difference_usd": 29.7120000000009,
+      "descriptive_one_sided_sign_p": 0.40726470947265625
+    },
+    {
+      "venue": "HistData-EU",
+      "window": "matched_replica",
+      "cost": "base",
+      "pairs": 10,
+      "positive": 5,
+      "mean_event_minus_placebo_usd": 3.5480999999999767,
+      "sum_difference_usd": 35.48099999999977,
+      "descriptive_one_sided_sign_p": 0.623046875
+    },
+    {
+      "venue": "HistData-EU",
+      "window": "matched_replica",
+      "cost": "stress",
+      "pairs": 10,
+      "positive": 6,
+      "mean_event_minus_placebo_usd": 3.2126000000000206,
+      "sum_difference_usd": 32.126000000000204,
+      "descriptive_one_sided_sign_p": 0.376953125
+    },
+    {
+      "venue": "Exness",
+      "window": "common",
+      "cost": "base",
+      "pairs": 46,
+      "positive": 22,
+      "mean_event_minus_placebo_usd": 0.024173913043460237,
+      "sum_difference_usd": 1.111999999999175,
+      "descriptive_one_sided_sign_p": 0.6706309614881718
+    },
+    {
+      "venue": "Exness",
+      "window": "common",
+      "cost": "stress",
+      "pairs": 46,
+      "positive": 22,
+      "mean_event_minus_placebo_usd": 0.10263043478265821,
+      "sum_difference_usd": 4.721000000002276,
+      "descriptive_one_sided_sign_p": 0.6706309614881718
+    },
+    {
+      "venue": "Exness",
+      "window": "development",
+      "cost": "base",
+      "pairs": 22,
+      "positive": 8,
+      "mean_event_minus_placebo_usd": -1.3352272727272934,
+      "sum_difference_usd": -29.37500000000045,
+      "descriptive_one_sided_sign_p": 0.9330997467041016
+    },
+    {
+      "venue": "Exness",
+      "window": "development",
+      "cost": "stress",
+      "pairs": 22,
+      "positive": 9,
+      "mean_event_minus_placebo_usd": -1.3856363636363809,
+      "sum_difference_usd": -30.48400000000038,
+      "descriptive_one_sided_sign_p": 0.8568606376647949
+    },
+    {
+      "venue": "Exness",
+      "window": "later",
+      "cost": "base",
+      "pairs": 24,
+      "positive": 14,
+      "mean_event_minus_placebo_usd": 1.270291666666651,
+      "sum_difference_usd": 30.48699999999963,
+      "descriptive_one_sided_sign_p": 0.27062809467315674
+    },
+    {
+      "venue": "Exness",
+      "window": "later",
+      "cost": "stress",
+      "pairs": 24,
+      "positive": 13,
+      "mean_event_minus_placebo_usd": 1.4668750000001107,
+      "sum_difference_usd": 35.205000000002656,
+      "descriptive_one_sided_sign_p": 0.4194098711013794
+    },
+    {
+      "venue": "Exness",
+      "window": "matched_replica",
+      "cost": "base",
+      "pairs": 16,
+      "positive": 9,
+      "mean_event_minus_placebo_usd": 1.8531249999999773,
+      "sum_difference_usd": 29.649999999999636,
+      "descriptive_one_sided_sign_p": 0.4018096923828125
+    },
+    {
+      "venue": "Exness",
+      "window": "matched_replica",
+      "cost": "stress",
+      "pairs": 16,
+      "positive": 9,
+      "mean_event_minus_placebo_usd": 2.076750000000146,
+      "sum_difference_usd": 33.22800000000234,
+      "descriptive_one_sided_sign_p": 0.4018096923828125
+    }
+  ],
+  "extra_stress": [
+    {
+      "id": "EVENT|HistData-EU|FOMC-1M|common|10000|stress10s",
+      "rule": "FOMC-1M",
+      "cost": "stress10s",
+      "net_usd": -136.62799999999697,
+      "closed": 42,
+      "gross_mid": -11.165499999998701,
+      "charges": 125.46249999999999,
+      "dd": 0.014416799999999785,
+      "mean_trade": -3.253047619047634
+    },
+    {
+      "id": "EVENT|HistData-EU|PLACEBO-7D|common|10000|stress10s",
+      "rule": "PLACEBO-7D",
+      "cost": "stress10s",
+      "net_usd": -127.55599999999504,
+      "closed": 42,
+      "gross_mid": -9.452500000000327,
+      "charges": 118.1035,
+      "dd": 0.012838599999999478,
+      "mean_trade": -3.0370476190476046
+    },
+    {
+      "id": "EVENT|Exness|FOMC-1M|common|10000|stress10s",
+      "rule": "FOMC-1M",
+      "cost": "stress10s",
+      "net_usd": -132.20600000000377,
+      "closed": 47,
+      "gross_mid": -12.625500000000102,
+      "charges": 119.58049999999999,
+      "dd": 0.01404440000000029,
+      "mean_trade": -2.8128936170213574
+    },
+    {
+      "id": "EVENT|Exness|PLACEBO-7D|common|10000|stress10s",
+      "rule": "PLACEBO-7D",
+      "cost": "stress10s",
+      "net_usd": -123.71599999999489,
+      "closed": 46,
+      "gross_mid": -12.667000000000144,
+      "charges": 111.049,
+      "dd": 0.012530899999999345,
+      "mean_trade": -2.6894782608695365
+    }
+  ],
+  "coverage": {
+    "HistData-EU": [
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-01-29",
+        "pair": "2020-01-29",
+        "side": -1,
+        "before_age_ms": 1328,
+        "signal_age_ms": 387
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-01-22",
+        "pair": "2020-01-29",
+        "side": -1,
+        "before_age_ms": 48,
+        "signal_age_ms": 2590
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-04-29",
+        "pair": "2020-04-29",
+        "side": 1,
+        "before_age_ms": 76,
+        "signal_age_ms": 605
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-04-22",
+        "pair": "2020-04-29",
+        "side": 1,
+        "before_age_ms": 35,
+        "signal_age_ms": 554
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-06-10",
+        "pair": "2020-06-10",
+        "side": -1,
+        "before_age_ms": 259,
+        "signal_age_ms": 75
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-06-03",
+        "pair": "2020-06-10",
+        "side": 1,
+        "before_age_ms": 108,
+        "signal_age_ms": 674
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-07-29",
+        "pair": "2020-07-29",
+        "side": 1,
+        "before_age_ms": 3578,
+        "signal_age_ms": 66
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-07-22",
+        "pair": "2020-07-29",
+        "side": -1,
+        "before_age_ms": 216,
+        "signal_age_ms": 190
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-09-16",
+        "pair": "2020-09-16",
+        "side": -1,
+        "before_age_ms": 40,
+        "signal_age_ms": 78
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-09-09",
+        "pair": "2020-09-16",
+        "side": -1,
+        "before_age_ms": 65,
+        "signal_age_ms": 1611
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-10-29",
+        "pair": "2020-11-05",
+        "side": 1,
+        "before_age_ms": 794,
+        "signal_age_ms": 204
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-11-05",
+        "pair": "2020-11-05",
+        "side": 1,
+        "before_age_ms": 109,
+        "signal_age_ms": 217
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-12-16",
+        "pair": "2020-12-16",
+        "side": -1,
+        "before_age_ms": 3435,
+        "signal_age_ms": 232
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-12-09",
+        "pair": "2020-12-16",
+        "side": 1,
+        "before_age_ms": 2,
+        "signal_age_ms": 65
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-01-27",
+        "pair": "2021-01-27",
+        "side": 1,
+        "before_age_ms": 399,
+        "signal_age_ms": 62
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-01-20",
+        "pair": "2021-01-27",
+        "side": -1,
+        "before_age_ms": 13,
+        "signal_age_ms": 22
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-03-17",
+        "pair": "2021-03-17",
+        "side": 1,
+        "before_age_ms": 707,
+        "signal_age_ms": 27
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-03-10",
+        "pair": "2021-03-17",
+        "side": -1,
+        "before_age_ms": 321,
+        "signal_age_ms": 443
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-04-28",
+        "pair": "2021-04-28",
+        "side": -1,
+        "before_age_ms": 409,
+        "signal_age_ms": 89
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-04-21",
+        "pair": "2021-04-28",
+        "side": -1,
+        "before_age_ms": 109,
+        "signal_age_ms": 216
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-06-16",
+        "pair": "2021-06-16",
+        "side": -1,
+        "before_age_ms": 109,
+        "signal_age_ms": 17
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-06-09",
+        "pair": "2021-06-16",
+        "side": 1,
+        "before_age_ms": 141,
+        "signal_age_ms": 1631
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-07-28",
+        "pair": "2021-07-28",
+        "side": -1,
+        "before_age_ms": 104,
+        "signal_age_ms": 37
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-07-21",
+        "pair": "2021-07-28",
+        "side": -1,
+        "before_age_ms": 177,
+        "signal_age_ms": 134
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-09-22",
+        "pair": "2021-09-22",
+        "side": 1,
+        "before_age_ms": 266,
+        "signal_age_ms": 105
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-09-15",
+        "pair": "2021-09-22",
+        "side": -1,
+        "before_age_ms": 2529,
+        "signal_age_ms": 3702
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-10-27",
+        "pair": "2021-11-03",
+        "side": -1,
+        "before_age_ms": 72,
+        "signal_age_ms": 425
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-11-03",
+        "pair": "2021-11-03",
+        "side": 1,
+        "before_age_ms": 89,
+        "signal_age_ms": 139
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-12-15",
+        "pair": "2021-12-15",
+        "side": -1,
+        "before_age_ms": 413,
+        "signal_age_ms": 144
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-12-08",
+        "pair": "2021-12-15",
+        "side": -1,
+        "before_age_ms": 944,
+        "signal_age_ms": 4908
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-01-26",
+        "pair": "2022-01-26",
+        "side": 1,
+        "before_age_ms": 396,
+        "signal_age_ms": 93
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-01-19",
+        "pair": "2022-01-26",
+        "side": -1,
+        "before_age_ms": 397,
+        "signal_age_ms": 312
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-03-16",
+        "pair": "2022-03-16",
+        "side": -1,
+        "before_age_ms": 352,
+        "signal_age_ms": 11
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-03-09",
+        "pair": "2022-03-16",
+        "side": -1,
+        "before_age_ms": 686,
+        "signal_age_ms": 592
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-04-27",
+        "pair": "2022-05-04",
+        "side": 1,
+        "before_age_ms": 597,
+        "signal_age_ms": 512
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-05-04",
+        "pair": "2022-05-04",
+        "side": 1,
+        "before_age_ms": 368,
+        "signal_age_ms": 49
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-06-15",
+        "pair": "2022-06-15",
+        "side": 1,
+        "before_age_ms": 1265,
+        "signal_age_ms": 7
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-06-08",
+        "pair": "2022-06-15",
+        "side": -1,
+        "before_age_ms": 1881,
+        "signal_age_ms": 181
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-07-27",
+        "pair": "2022-07-27",
+        "side": -1,
+        "before_age_ms": 395,
+        "signal_age_ms": 100
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-07-20",
+        "pair": "2022-07-27",
+        "side": 1,
+        "before_age_ms": 333,
+        "signal_age_ms": 178
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-09-21",
+        "pair": "2022-09-21",
+        "side": -1,
+        "before_age_ms": 57,
+        "signal_age_ms": 11
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-09-14",
+        "pair": "2022-09-21",
+        "side": -1,
+        "before_age_ms": 555,
+        "signal_age_ms": 183
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-10-26",
+        "pair": "2022-11-02",
+        "side": 1,
+        "before_age_ms": 4587,
+        "signal_age_ms": 126
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-11-02",
+        "pair": "2022-11-02",
+        "side": 1,
+        "before_age_ms": 351,
+        "signal_age_ms": 77
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-12-14",
+        "pair": "2022-12-14",
+        "side": -1,
+        "before_age_ms": 25,
+        "signal_age_ms": 84
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-12-07",
+        "pair": "2022-12-14",
+        "side": -1,
+        "before_age_ms": 1151,
+        "signal_age_ms": 549
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-01-25",
+        "pair": "2023-02-01",
+        "excluded": "unchanged midpoint"
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-02-01",
+        "pair": "2023-02-01",
+        "side": -1,
+        "before_age_ms": 61,
+        "signal_age_ms": 77
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-03-22",
+        "pair": "2023-03-22",
+        "excluded": "signal quotes missing/stale"
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-03-15",
+        "pair": "2023-03-22",
+        "excluded": "signal quotes missing/stale"
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-04-26",
+        "pair": "2023-05-03",
+        "excluded": "signal quotes missing/stale"
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-05-03",
+        "pair": "2023-05-03",
+        "excluded": "signal quotes missing/stale"
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-06-14",
+        "pair": "2023-06-14",
+        "excluded": "signal quotes missing/stale"
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-06-07",
+        "pair": "2023-06-14",
+        "excluded": "signal quotes missing/stale"
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-07-26",
+        "pair": "2023-07-26",
+        "excluded": "signal quotes missing/stale"
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-07-19",
+        "pair": "2023-07-26",
+        "excluded": "signal quotes missing/stale"
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-09-20",
+        "pair": "2023-09-20",
+        "excluded": "signal quotes missing/stale"
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-09-13",
+        "pair": "2023-09-20",
+        "side": 1,
+        "before_age_ms": 323,
+        "signal_age_ms": 1421
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-10-25",
+        "pair": "2023-11-01",
+        "side": 1,
+        "before_age_ms": 4761,
+        "signal_age_ms": 218
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-11-01",
+        "pair": "2023-11-01",
+        "side": 1,
+        "before_age_ms": 25,
+        "signal_age_ms": 15
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-12-13",
+        "pair": "2023-12-13",
+        "side": 1,
+        "before_age_ms": 358,
+        "signal_age_ms": 39
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-12-06",
+        "pair": "2023-12-13",
+        "side": -1,
+        "before_age_ms": 1670,
+        "signal_age_ms": 581
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-01-31",
+        "pair": "2024-01-31",
+        "side": -1,
+        "before_age_ms": 73,
+        "signal_age_ms": 58
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-01-24",
+        "pair": "2024-01-31",
+        "side": 1,
+        "before_age_ms": 1014,
+        "signal_age_ms": 997
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-03-20",
+        "pair": "2024-03-20",
+        "side": 1,
+        "before_age_ms": 102,
+        "signal_age_ms": 39
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-03-13",
+        "pair": "2024-03-20",
+        "side": -1,
+        "before_age_ms": 2657,
+        "signal_age_ms": 859
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-04-24",
+        "pair": "2024-05-01",
+        "side": -1,
+        "before_age_ms": 667,
+        "signal_age_ms": 41
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-05-01",
+        "pair": "2024-05-01",
+        "side": 1,
+        "before_age_ms": 22,
+        "signal_age_ms": 36
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-06-12",
+        "pair": "2024-06-12",
+        "side": -1,
+        "before_age_ms": 28,
+        "signal_age_ms": 16
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-06-05",
+        "pair": "2024-06-12",
+        "side": -1,
+        "before_age_ms": 418,
+        "signal_age_ms": 77
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-07-31",
+        "pair": "2024-07-31",
+        "side": -1,
+        "before_age_ms": 57,
+        "signal_age_ms": 46
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-07-24",
+        "pair": "2024-07-31",
+        "side": -1,
+        "before_age_ms": 106,
+        "signal_age_ms": 50
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-09-18",
+        "pair": "2024-09-18",
+        "side": 1,
+        "before_age_ms": 205,
+        "signal_age_ms": 96
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-09-11",
+        "pair": "2024-09-18",
+        "side": -1,
+        "before_age_ms": 163,
+        "signal_age_ms": 899
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-10-31",
+        "pair": "2024-11-07",
+        "side": 1,
+        "before_age_ms": 86,
+        "signal_age_ms": 356
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-11-07",
+        "pair": "2024-11-07",
+        "side": -1,
+        "before_age_ms": 129,
+        "signal_age_ms": 40
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-12-18",
+        "pair": "2024-12-18",
+        "side": -1,
+        "before_age_ms": 202,
+        "signal_age_ms": 304
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-12-11",
+        "pair": "2024-12-18",
+        "side": -1,
+        "before_age_ms": 251,
+        "signal_age_ms": 101
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-01-29",
+        "pair": "2025-01-29",
+        "side": -1,
+        "before_age_ms": 108,
+        "signal_age_ms": 18
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-01-22",
+        "pair": "2025-01-29",
+        "side": -1,
+        "before_age_ms": 228,
+        "signal_age_ms": 579
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-03-19",
+        "pair": "2025-03-19",
+        "side": 1,
+        "before_age_ms": 123,
+        "signal_age_ms": 14
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-03-12",
+        "pair": "2025-03-19",
+        "side": -1,
+        "before_age_ms": 239,
+        "signal_age_ms": 1049
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-04-30",
+        "pair": "2025-05-07",
+        "side": 1,
+        "before_age_ms": 147,
+        "signal_age_ms": 738
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-05-07",
+        "pair": "2025-05-07",
+        "side": 1,
+        "before_age_ms": 118,
+        "signal_age_ms": 84
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-06-18",
+        "pair": "2025-06-18",
+        "side": 1,
+        "before_age_ms": 126,
+        "signal_age_ms": 77
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-06-11",
+        "pair": "2025-06-18",
+        "side": -1,
+        "before_age_ms": 343,
+        "signal_age_ms": 1144
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-07-30",
+        "pair": "2025-07-30",
+        "side": 1,
+        "before_age_ms": 99,
+        "signal_age_ms": 775
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-07-23",
+        "pair": "2025-07-30",
+        "side": -1,
+        "before_age_ms": 69,
+        "signal_age_ms": 1667
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-09-17",
+        "pair": "2025-09-17",
+        "side": -1,
+        "before_age_ms": 94,
+        "signal_age_ms": 779
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-09-10",
+        "pair": "2025-09-17",
+        "side": -1,
+        "before_age_ms": 253,
+        "signal_age_ms": 39
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-10-29",
+        "pair": "2025-10-29",
+        "side": -1,
+        "before_age_ms": 164,
+        "signal_age_ms": 118
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-10-22",
+        "pair": "2025-10-29",
+        "side": 1,
+        "before_age_ms": 17,
+        "signal_age_ms": 246
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-12-10",
+        "pair": "2025-12-10",
+        "side": 1,
+        "before_age_ms": 97,
+        "signal_age_ms": 27
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-12-03",
+        "pair": "2025-12-10",
+        "side": 1,
+        "before_age_ms": 8,
+        "signal_age_ms": 12
+      }
+    ],
+    "Exness": [
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-01-29",
+        "pair": "2020-01-29",
+        "side": -1,
+        "before_age_ms": 387,
+        "signal_age_ms": 1044
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-01-22",
+        "pair": "2020-01-29",
+        "side": -1,
+        "before_age_ms": 1377,
+        "signal_age_ms": 1737
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-04-29",
+        "pair": "2020-04-29",
+        "side": 1,
+        "before_age_ms": 69,
+        "signal_age_ms": 585
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-04-22",
+        "pair": "2020-04-29",
+        "side": 1,
+        "before_age_ms": 1611,
+        "signal_age_ms": 658
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-06-10",
+        "pair": "2020-06-10",
+        "side": -1,
+        "before_age_ms": 97,
+        "signal_age_ms": 393
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-06-03",
+        "pair": "2020-06-10",
+        "side": 1,
+        "before_age_ms": 258,
+        "signal_age_ms": 1388
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-07-29",
+        "pair": "2020-07-29",
+        "side": 1,
+        "before_age_ms": 319,
+        "signal_age_ms": 132
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-07-22",
+        "pair": "2020-07-29",
+        "side": -1,
+        "before_age_ms": 949,
+        "signal_age_ms": 286
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-09-16",
+        "pair": "2020-09-16",
+        "side": -1,
+        "before_age_ms": 249,
+        "signal_age_ms": 45
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-09-09",
+        "pair": "2020-09-16",
+        "side": -1,
+        "before_age_ms": 37,
+        "signal_age_ms": 679
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-10-29",
+        "pair": "2020-11-05",
+        "side": 1,
+        "before_age_ms": 699,
+        "signal_age_ms": 273
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-11-05",
+        "pair": "2020-11-05",
+        "side": 1,
+        "before_age_ms": 586,
+        "signal_age_ms": 711
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2020-12-16",
+        "pair": "2020-12-16",
+        "side": -1,
+        "before_age_ms": 528,
+        "signal_age_ms": 370
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2020-12-09",
+        "pair": "2020-12-16",
+        "side": 1,
+        "before_age_ms": 100,
+        "signal_age_ms": 102
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-01-27",
+        "pair": "2021-01-27",
+        "side": 1,
+        "before_age_ms": 944,
+        "signal_age_ms": 124
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-01-20",
+        "pair": "2021-01-27",
+        "side": -1,
+        "before_age_ms": 225,
+        "signal_age_ms": 740
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-03-17",
+        "pair": "2021-03-17",
+        "side": 1,
+        "before_age_ms": 106,
+        "signal_age_ms": 2195
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-03-10",
+        "pair": "2021-03-17",
+        "side": -1,
+        "before_age_ms": 915,
+        "signal_age_ms": 13
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-04-28",
+        "pair": "2021-04-28",
+        "side": -1,
+        "before_age_ms": 1405,
+        "signal_age_ms": 18
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-04-21",
+        "pair": "2021-04-28",
+        "side": -1,
+        "before_age_ms": 695,
+        "signal_age_ms": 743
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-06-16",
+        "pair": "2021-06-16",
+        "side": -1,
+        "before_age_ms": 58,
+        "signal_age_ms": 92
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-06-09",
+        "pair": "2021-06-16",
+        "side": 1,
+        "before_age_ms": 471,
+        "signal_age_ms": 23
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-07-28",
+        "pair": "2021-07-28",
+        "side": -1,
+        "before_age_ms": 261,
+        "signal_age_ms": 37
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-07-21",
+        "pair": "2021-07-28",
+        "side": -1,
+        "before_age_ms": 352,
+        "signal_age_ms": 884
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-09-22",
+        "pair": "2021-09-22",
+        "side": 1,
+        "before_age_ms": 271,
+        "signal_age_ms": 50
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-09-15",
+        "pair": "2021-09-22",
+        "side": -1,
+        "before_age_ms": 1788,
+        "signal_age_ms": 3722
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-10-27",
+        "pair": "2021-11-03",
+        "side": -1,
+        "before_age_ms": 256,
+        "signal_age_ms": 523
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-11-03",
+        "pair": "2021-11-03",
+        "side": 1,
+        "before_age_ms": 256,
+        "signal_age_ms": 124
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2021-12-15",
+        "pair": "2021-12-15",
+        "side": -1,
+        "before_age_ms": 391,
+        "signal_age_ms": 68
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2021-12-08",
+        "pair": "2021-12-15",
+        "side": -1,
+        "before_age_ms": 3494,
+        "signal_age_ms": 2387
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-01-26",
+        "pair": "2022-01-26",
+        "side": 1,
+        "before_age_ms": 434,
+        "signal_age_ms": 96
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-01-19",
+        "pair": "2022-01-26",
+        "excluded": "signal quotes missing/stale"
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-03-16",
+        "pair": "2022-03-16",
+        "side": -1,
+        "before_age_ms": 1,
+        "signal_age_ms": 248
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-03-09",
+        "pair": "2022-03-16",
+        "side": -1,
+        "before_age_ms": 10,
+        "signal_age_ms": 728
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-04-27",
+        "pair": "2022-05-04",
+        "side": 1,
+        "before_age_ms": 1167,
+        "signal_age_ms": 1291
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-05-04",
+        "pair": "2022-05-04",
+        "side": 1,
+        "before_age_ms": 351,
+        "signal_age_ms": 75
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-06-15",
+        "pair": "2022-06-15",
+        "side": 1,
+        "before_age_ms": 199,
+        "signal_age_ms": 255
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-06-08",
+        "pair": "2022-06-15",
+        "side": -1,
+        "before_age_ms": 458,
+        "signal_age_ms": 427
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-07-27",
+        "pair": "2022-07-27",
+        "side": -1,
+        "before_age_ms": 425,
+        "signal_age_ms": 288
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-07-20",
+        "pair": "2022-07-27",
+        "side": 1,
+        "before_age_ms": 1041,
+        "signal_age_ms": 985
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-09-21",
+        "pair": "2022-09-21",
+        "side": -1,
+        "before_age_ms": 668,
+        "signal_age_ms": 56
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-09-14",
+        "pair": "2022-09-21",
+        "side": -1,
+        "before_age_ms": 236,
+        "signal_age_ms": 86
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-10-26",
+        "pair": "2022-11-02",
+        "side": 1,
+        "before_age_ms": 1564,
+        "signal_age_ms": 337
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-11-02",
+        "pair": "2022-11-02",
+        "side": 1,
+        "before_age_ms": 347,
+        "signal_age_ms": 125
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2022-12-14",
+        "pair": "2022-12-14",
+        "side": -1,
+        "before_age_ms": 23,
+        "signal_age_ms": 115
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2022-12-07",
+        "pair": "2022-12-14",
+        "side": -1,
+        "before_age_ms": 157,
+        "signal_age_ms": 90
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-01-25",
+        "pair": "2023-02-01",
+        "side": 1,
+        "before_age_ms": 3029,
+        "signal_age_ms": 847
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-02-01",
+        "pair": "2023-02-01",
+        "side": -1,
+        "before_age_ms": 144,
+        "signal_age_ms": 21
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-03-22",
+        "pair": "2023-03-22",
+        "side": 1,
+        "before_age_ms": 369,
+        "signal_age_ms": 10
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-03-15",
+        "pair": "2023-03-22",
+        "side": -1,
+        "before_age_ms": 282,
+        "signal_age_ms": 157
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-04-26",
+        "pair": "2023-05-03",
+        "side": 1,
+        "before_age_ms": 603,
+        "signal_age_ms": 110
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-05-03",
+        "pair": "2023-05-03",
+        "side": 1,
+        "before_age_ms": 260,
+        "signal_age_ms": 115
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-06-14",
+        "pair": "2023-06-14",
+        "side": -1,
+        "before_age_ms": 178,
+        "signal_age_ms": 287
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-06-07",
+        "pair": "2023-06-14",
+        "side": -1,
+        "before_age_ms": 403,
+        "signal_age_ms": 724
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-07-26",
+        "pair": "2023-07-26",
+        "side": 1,
+        "before_age_ms": 135,
+        "signal_age_ms": 69
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-07-19",
+        "pair": "2023-07-26",
+        "side": 1,
+        "before_age_ms": 166,
+        "signal_age_ms": 839
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-09-20",
+        "pair": "2023-09-20",
+        "side": -1,
+        "before_age_ms": 1134,
+        "signal_age_ms": 38
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-09-13",
+        "pair": "2023-09-20",
+        "side": 1,
+        "before_age_ms": 385,
+        "signal_age_ms": 159
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-10-25",
+        "pair": "2023-11-01",
+        "side": 1,
+        "before_age_ms": 987,
+        "signal_age_ms": 240
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-11-01",
+        "pair": "2023-11-01",
+        "side": 1,
+        "before_age_ms": 418,
+        "signal_age_ms": 77
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2023-12-13",
+        "pair": "2023-12-13",
+        "side": 1,
+        "before_age_ms": 297,
+        "signal_age_ms": 47
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2023-12-06",
+        "pair": "2023-12-13",
+        "side": -1,
+        "before_age_ms": 339,
+        "signal_age_ms": 1152
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-01-31",
+        "pair": "2024-01-31",
+        "side": -1,
+        "before_age_ms": 164,
+        "signal_age_ms": 54
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-01-24",
+        "pair": "2024-01-31",
+        "side": 1,
+        "before_age_ms": 809,
+        "signal_age_ms": 1198
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-03-20",
+        "pair": "2024-03-20",
+        "side": 1,
+        "before_age_ms": 41,
+        "signal_age_ms": 85
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-03-13",
+        "pair": "2024-03-20",
+        "side": -1,
+        "before_age_ms": 649,
+        "signal_age_ms": 923
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-04-24",
+        "pair": "2024-05-01",
+        "side": -1,
+        "before_age_ms": 946,
+        "signal_age_ms": 177
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-05-01",
+        "pair": "2024-05-01",
+        "side": 1,
+        "before_age_ms": 208,
+        "signal_age_ms": 101
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-06-12",
+        "pair": "2024-06-12",
+        "side": -1,
+        "before_age_ms": 52,
+        "signal_age_ms": 158
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-06-05",
+        "pair": "2024-06-12",
+        "side": -1,
+        "before_age_ms": 1198,
+        "signal_age_ms": 346
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-07-31",
+        "pair": "2024-07-31",
+        "side": -1,
+        "before_age_ms": 74,
+        "signal_age_ms": 42
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-07-24",
+        "pair": "2024-07-31",
+        "side": -1,
+        "before_age_ms": 513,
+        "signal_age_ms": 98
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-09-18",
+        "pair": "2024-09-18",
+        "side": 1,
+        "before_age_ms": 282,
+        "signal_age_ms": 29
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-09-11",
+        "pair": "2024-09-18",
+        "side": -1,
+        "before_age_ms": 686,
+        "signal_age_ms": 940
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-10-31",
+        "pair": "2024-11-07",
+        "side": 1,
+        "before_age_ms": 993,
+        "signal_age_ms": 407
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-11-07",
+        "pair": "2024-11-07",
+        "side": -1,
+        "before_age_ms": 398,
+        "signal_age_ms": 174
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2024-12-18",
+        "pair": "2024-12-18",
+        "side": -1,
+        "before_age_ms": 147,
+        "signal_age_ms": 418
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2024-12-11",
+        "pair": "2024-12-18",
+        "side": -1,
+        "before_age_ms": 952,
+        "signal_age_ms": 1001
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-01-29",
+        "pair": "2025-01-29",
+        "side": -1,
+        "before_age_ms": 220,
+        "signal_age_ms": 90
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-01-22",
+        "pair": "2025-01-29",
+        "side": -1,
+        "before_age_ms": 297,
+        "signal_age_ms": 1121
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-03-19",
+        "pair": "2025-03-19",
+        "side": 1,
+        "before_age_ms": 150,
+        "signal_age_ms": 73
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-03-12",
+        "pair": "2025-03-19",
+        "side": -1,
+        "before_age_ms": 748,
+        "signal_age_ms": 1040
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-04-30",
+        "pair": "2025-05-07",
+        "side": 1,
+        "before_age_ms": 151,
+        "signal_age_ms": 712
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-05-07",
+        "pair": "2025-05-07",
+        "side": 1,
+        "before_age_ms": 156,
+        "signal_age_ms": 168
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-06-18",
+        "pair": "2025-06-18",
+        "side": 1,
+        "before_age_ms": 344,
+        "signal_age_ms": 86
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-06-11",
+        "pair": "2025-06-18",
+        "side": -1,
+        "before_age_ms": 388,
+        "signal_age_ms": 1172
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-07-30",
+        "pair": "2025-07-30",
+        "side": 1,
+        "before_age_ms": 153,
+        "signal_age_ms": 493
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-07-23",
+        "pair": "2025-07-30",
+        "side": -1,
+        "before_age_ms": 422,
+        "signal_age_ms": 1122
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-09-17",
+        "pair": "2025-09-17",
+        "side": -1,
+        "before_age_ms": 194,
+        "signal_age_ms": 38
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-09-10",
+        "pair": "2025-09-17",
+        "side": -1,
+        "before_age_ms": 412,
+        "signal_age_ms": 794
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-10-29",
+        "pair": "2025-10-29",
+        "side": -1,
+        "before_age_ms": 31,
+        "signal_age_ms": 87
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-10-22",
+        "pair": "2025-10-29",
+        "side": 1,
+        "before_age_ms": 486,
+        "signal_age_ms": 266
+      },
+      {
+        "arm": "FOMC-1M",
+        "day": "2025-12-10",
+        "pair": "2025-12-10",
+        "side": 1,
+        "before_age_ms": 258,
+        "signal_age_ms": 17
+      },
+      {
+        "arm": "PLACEBO-7D",
+        "day": "2025-12-03",
+        "pair": "2025-12-10",
+        "side": 1,
+        "before_age_ms": 239,
+        "signal_age_ms": 38
+      }
+    ]
+  },
+  "verified_utc": "2026-11-29T13:17:48.699679+00:00",
+  "protocol_sha": "d9c1bb956f730fda20972cec9406f85f45e327b17279fb667d1f5210c4ad45eb",
+  "results_sha": "314c6d04ce80f6a528b1495a7e4f5b67352841281bb8ca273a345e4f317ffe68"
+}

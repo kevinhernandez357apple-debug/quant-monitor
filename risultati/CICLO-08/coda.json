@@ -1,0 +1,54 @@
+{
+  "as_of": "2026-11-29T13:31:28.410672+00:00",
+  "base": "cac73dff185910b7a40d9ff5540b935deb585192",
+  "entries": [
+    {
+      "priority": 1,
+      "lane": "intraday/scalping",
+      "id": "A08-M1-QUEUE",
+      "state": "observing",
+      "spec": "FORWARD/protocollo.json",
+      "receipt": "FORWARD/ricevuta.json",
+      "question": "Lo sbilanciamento del miglior livello sullo spot USD copre entrambe le commissioni e la profondità realmente mostrata a t+1 e t+6?",
+      "spec_sha256": "7754f138fc7f43d37f05a71d2d047a431913e6ed960687434a8560fb4bd67811"
+    },
+    {
+      "priority": 1,
+      "lane": "swing",
+      "id": "ETH-BREAK7-H4-FORWARD",
+      "state": "observing_signals",
+      "spec": "SWING/prospettico-protocollo.json",
+      "receipt": "SWING/prospettico-ricevuta.json",
+      "question": "Le chiusure ETH H4 ricevute dopo il congelamento riproducono entrate, uscite e permanenza obiettivo con copertura completa?",
+      "spec_sha256": "0e84cac4421ccd69c18cc9a4310b6c97893eff06f29a3435ac80ee8ea9e31cf5"
+    },
+    {
+      "priority": 2,
+      "lane": "intraday/scalping",
+      "id": "A09-USD-QUOTE-CONTIG",
+      "state": "data_coverage_gate",
+      "parent": "C08-CBBO-01 / DISLOC60",
+      "question": "Il filtro di shock H1 mantiene un margine positivo dopo spread e taker sulla stessa sede spot USD in due blocchi futuri consecutivi?",
+      "source": "Chan, Algorithmic Trading ch.3 e 7; specifica congelata del genitore CRYPTO/protocollo-disloc.json.",
+      "design": "Replica il genitore senza modifiche, su ETH/USD Kraken nativo e BTC/USD come controllo esterno, con bid/ask e quantità native. Usare due blocchi futuri consecutivi di 28 giorni a partire dal primo 00:00 UTC dopo la preregistrazione e la verifica della disponibilità di un feed continuo di BBO event-by-event. Il monitor REST a frequenza di un minuto non può sostituire il nastro di esecuzione con ritardo di un secondo. Confermare durata, licenza e capacità disco prima della raccolta. Congelare impronte, costi e calendario prima della prima osservazione ammissibile. Nessuna ottimizzazione delle soglie in base ai ricavi osservati."
+    },
+    {
+      "priority": 2,
+      "lane": "swing",
+      "id": "A09-H4-ENTRY-CLOCK",
+      "state": "preregistered_for_next_batch",
+      "parent": "SWING08-VENUE ETH/BTC BREAK7 H4 minimi correnti",
+      "source": "Carver, Advanced Futures Trading Strategies, strategia 21; Pardo, The Evaluation and Optimization of Trading Strategies, cap. 11. Adattamento diagnostico del progetto.",
+      "question": "Il breakout H4 seleziona ingressi migliori di una esposizione temporanea a cadenza comparabile?",
+      "design": "Controllo calendario ex ante: lo stesso codice di uscita BREAK7, budget, minimi e cap del genitore; cambia soltanto il trigger d’ingresso. In assenza di posizione/pending, ingresso alla prima H4 chiusa ogni 28 giorni da 2020-01-01T00:00Z, con fase fissata a zero, niente recupero se manca la barra. ETH primario, BTC replica. Conti 100, 1000 e 10000 senza apporti, scenario base e avverso a 0,25% volume. Periodi 2020–22 e 2023–25 in riavvio separato, già osservati. Rendimenti giornalieri abbinati vs genitore, PAC e liquidità, costi, frequenza, durata, drawdown e delta in tre regimi. Due controlli strumento/regola, 24 conti. Confrontare tempo investito ex post e segnalare differenze, senza calibrare la fase per eguagliare l’esposizione. Misurare l’attribuzione temporale, senza promuovere il calendario per un solo sottocampione positivo."
+    },
+    {
+      "priority": 3,
+      "lane": "swing",
+      "id": "A09-CRYPTO-SHORT",
+      "state": "contract_data_gate",
+      "question": "Uno short H4 può compensare i regimi ribassisti dopo finanziamento, esecuzione e margine realmente accessibili?",
+      "design": "Selezionare il contratto e verificare condizioni applicabili, funding o prestito storico, book, margine di mantenimento e liquidazione. Lo spot posseduto resta long/liquidità; gli esiti long/short sull’oro hanno un contratto distinto. Nessun rendimento crypto short attribuito in questo lotto."
+    }
+  ]
+}

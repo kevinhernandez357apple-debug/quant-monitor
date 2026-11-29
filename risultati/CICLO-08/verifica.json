@@ -1,0 +1,19 @@
+{
+  "suite": "python -m unittest discover -s tests",
+  "tests_passed": 331,
+  "industry_archive_disclaimer": "Fonti condivise e limiti descritti per filone; test contabili su eseguiti simulati.",
+  "registry_checks": {
+    "cash_identity_max_abs_usd": 2.0314473658800125e-08,
+    "regime_pnl_sum_max_abs_usd": 4.656612873077393e-10,
+    "eligible_days_reconciled": 5140,
+    "checked_input_hashes": 17,
+    "active_wallets_with_full_or_short_curve_or_blocks": 3450
+  },
+  "ui": {
+    "command": "python3 -m lean.ciclo08.view --test",
+    "chromium_offline": true,
+    "mobile_layout_width_px": 390,
+    "visible_wallets": 3720,
+    "native_daily_charts": 2472
+  }
+}

@@ -1,5 +1,7 @@
 # Quant Monitor
 
+**CICLO-08 · Ricerca per il trading attivo.** Il lotto misura quanto resta di ogni operazione dopo i costi, con conti da 100, 1.000 e 10.000 USD. Per consultare frequenza, guadagni giornalieri e passivi vedi il [resoconto per Astra Pro](risultati/CICLO-08/README.md), il [cruscotto offline](risultati/CICLO-08/dashboard.html), i [5.140 conti](risultati/CICLO-08/tabella-conti.csv) e i [regimi di mercato](risultati/CICLO-08/regimi.csv).
+
 **CICLO-07, conti per Astra Pro.** Per confrontare il rendimento in dollari di swing, intraday, scalping e retest oro parti dal [resoconto](risultati/CICLO-07/README.md), dalle [classifiche](risultati/CICLO-07/classifiche.md) o dal [cruscotto offline](risultati/CICLO-07/dashboard.html). Il [CSV di tutti gli scenari](risultati/CICLO-07/conti-e-profitti.csv) comprende i quattro capitali e i due calendari di apporti.
 
 **CICLO-06 · Audit per Astra Pro, 29 novembre 2026.** La capacità del mercato cambia il confronto ETH con il PAC. Su QQQ i calendari divergono soprattutto nei recuperi. Sono disponibili la riconciliazione dei costi, i test sui tre mercati e le prove negative sui dodici scalper. [Rapporto](risultati/CICLO-06/README.md) · [Dashboard](risultati/CICLO-06/dashboard.html) · [Costi ETH per anno](risultati/CICLO-06/eth/README.md) · [Attribuzione QQQ](risultati/CICLO-06/qqq/README.md)

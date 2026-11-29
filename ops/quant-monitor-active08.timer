@@ -1,0 +1,8 @@
+[Unit]
+Description=Quant Monitor C08 raccolta prospettica intraday
+[Timer]
+OnCalendar=*-*-* *:*:02 UTC
+AccuracySec=1s
+Persistent=true
+[Install]
+WantedBy=timers.target
