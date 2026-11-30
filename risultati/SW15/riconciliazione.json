@@ -1,0 +1,55 @@
+{
+  "ETH": {
+    "round_trips": 44,
+    "closed_on_paid": {
+      "win": 19,
+      "loss": 25,
+      "mean_win_pct": 32.19141100077761,
+      "mean_loss_pct": -7.131266270263847,
+      "ratio": 4.514122707072411,
+      "mean_pct": 9.84898073314042
+    },
+    "closed_on_starting_equity": {
+      "win": 19,
+      "loss": 25,
+      "mean_win_pct": 32.19137404251391,
+      "mean_loss_pct": -6.694553015770566,
+      "ratio": 4.808591995115983,
+      "mean_pct": 10.097097304852278
+    },
+    "absolute_payoff": 2.2559492066010867,
+    "event_count": 101,
+    "event_counts": {
+      "new_cycle": 44,
+      "earlier_signal_still_active": 57
+    },
+    "tickets_on_paid": {
+      "win": 45,
+      "loss": 56,
+      "mean_win_pct": 24.750898208076237,
+      "mean_loss_pct": -8.82701416333859,
+      "ratio": 2.8039943915434757,
+      "mean_pct": 6.133441843727421
+    }
+  },
+  "BTC": {
+    "round_trips": 9,
+    "closed_on_paid": {
+      "win": 6,
+      "loss": 3,
+      "mean_win_pct": 90.06748338019243,
+      "mean_loss_pct": -5.8447129005853435,
+      "ratio": 15.410078289931441,
+      "mean_pct": 58.09675128659983
+    },
+    "closed_on_starting_equity": {
+      "win": 6,
+      "loss": 3,
+      "mean_win_pct": 90.0667862025165,
+      "mean_loss_pct": -5.844708466194984,
+      "ratio": 15.409970698016986,
+      "mean_pct": 58.09628797961268
+    },
+    "absolute_payoff": 29.657188534610633
+  }
+}

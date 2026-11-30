@@ -1,0 +1,36 @@
+{
+  "time_utc": "2026-11-29T14:00:29.482933+00:00",
+  "url": "https://api.kraken.com/0/public/AssetPairs?pair=XBTUSD,ETHUSD&country_code=IT",
+  "sha256": "d8cda3a2d1c00acc8647e07501df7fd5a946870c0b792ae3666e53541421cdec",
+  "market": {
+    "XETHZUSD": {
+      "altname": "ETHUSD",
+      "wsname": "ETH/USD",
+      "ordermin": "0.002",
+      "costmin": "0.5",
+      "tick_size": "0.01",
+      "lot_decimals": 8,
+      "status": "online",
+      "fees": [],
+      "fee_volume_currency": "ZUSD"
+    },
+    "XXBTZUSD": {
+      "altname": "XBTUSD",
+      "wsname": "XBT/USD",
+      "ordermin": "0.00006",
+      "costmin": "0.5",
+      "tick_size": "0.1",
+      "lot_decimals": 8,
+      "status": "online",
+      "fees": [],
+      "fee_volume_currency": "ZUSD"
+    }
+  },
+  "product": "spot, USD already funded, no margin or external account access",
+  "documentation": [
+    "https://docs.kraken.com/api-reference/market-data/get-tradable-asset-pairs",
+    "https://support.kraken.com/it/articles/where-is-kraken-licensed-or-regulated",
+    "https://www.kraken.com/pro/fees",
+    "https://support.kraken.com/it/articles/kraken-markets"
+  ]
+}

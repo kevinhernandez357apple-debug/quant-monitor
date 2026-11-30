@@ -1,0 +1,38 @@
+{
+  "BTC": {
+    "children": 10160,
+    "matched_children": 10085,
+    "missing_children": 75,
+    "expected_bars": 2192,
+    "kraken_native_bars": 2192,
+    "coinbase_native_bars": 2192,
+    "common_native_bars": 2192,
+    "matching_targets": 2192,
+    "kraken_entries": 9,
+    "coinbase_entries": 9,
+    "same_start": 9,
+    "matched_full_cycles": 8,
+    "same_sign_cycles": 8,
+    "abs_close_gap_median_bp": 2.431756687331088,
+    "abs_close_gap_p99_bp": 11.117665887874482,
+    "min_cash_if_imported_quantities": null
+  },
+  "ETH": {
+    "children": 177264,
+    "matched_children": 177163,
+    "missing_children": 101,
+    "expected_bars": 13152,
+    "kraken_native_bars": 13149,
+    "coinbase_native_bars": 13151,
+    "common_native_bars": 13148,
+    "matching_targets": 13100,
+    "kraken_entries": 44,
+    "coinbase_entries": 46,
+    "same_start": 42,
+    "matched_full_cycles": 35,
+    "same_sign_cycles": 35,
+    "abs_close_gap_median_bp": 2.6296145494031364,
+    "abs_close_gap_p99_bp": 14.045715213707043,
+    "min_cash_if_imported_quantities": null
+  }
+}

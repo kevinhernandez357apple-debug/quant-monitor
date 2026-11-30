@@ -1,0 +1,32 @@
+[
+  {
+    "asset": "ETH",
+    "children": 177264,
+    "exact": 177163,
+    "exact_notional_share": 0.9998812881792623,
+    "checked_both_native_volumes": 177144,
+    "within_coinbase_cap": 166822,
+    "exceed_coinbase_cap": 10322,
+    "unknown_coinbase_cap": 120,
+    "hour_coverage": 52600,
+    "expected_hours": 52608,
+    "incomplete_4hour_blocks": 5,
+    "all_cycle_signs_supported": 44,
+    "partial_interval_bounds_are_prices_only": true
+  },
+  {
+    "asset": "BTC",
+    "children": 10160,
+    "exact": 10085,
+    "exact_notional_share": 0.9979586511092308,
+    "checked_both_native_volumes": 10072,
+    "within_coinbase_cap": 9316,
+    "exceed_coinbase_cap": 756,
+    "unknown_coinbase_cap": 88,
+    "hour_coverage": 52597,
+    "expected_hours": 52608,
+    "incomplete_4hour_blocks": 7,
+    "all_cycle_signs_supported": 9,
+    "partial_interval_bounds_are_prices_only": true
+  }
+]

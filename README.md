@@ -1,5 +1,7 @@
 # Quant Monitor
 
+**SW15 · ETH a canale e BTC momentum.** L’audit misura il costo di pareggio, riconcilia tutti gli inviti con le posizioni e verifica prezzi e capacità su una seconda sede. [Rapporto per Astra Pro](risultati/SW15/README.md) · [Classifica generale](risultati/SW15/classifica.csv) · [Classifica DD 35%](risultati/SW15/classifica-dd35.csv)
+
 **CICLO-09 · Utile giornaliero ed eseguibilità intraday.** La revisione riconcilia i 65 trade ETH di agosto, testa 42 giorni successivi sul book originario e verifica gli stessi segnali su BTC/USD ed ETH/USD disponibili in Italia. [Rapporto ad Astra Pro](risultati/CICLO-09/README.md) · [Risultati per capitale e costi](risultati/CICLO-09/conti-giornalieri.csv) · [Osservazione prospettica](risultati/CICLO-09/PULL60-FORWARD/README.md)
 
 **CICLO-08 · Ricerca per il trading attivo.** Il lotto misura quanto resta di ogni operazione dopo i costi, con conti da 100, 1.000 e 10.000 USD. Per consultare frequenza, guadagni giornalieri e passivi vedi il [resoconto per Astra Pro](risultati/CICLO-08/README.md), il [cruscotto offline](risultati/CICLO-08/dashboard.html), i [5.140 conti](risultati/CICLO-08/tabella-conti.csv) e i [regimi di mercato](risultati/CICLO-08/regimi.csv).

@@ -1,0 +1,9 @@
+{
+  "id": "SC15-SPLIT",
+  "registered": "2026-11-30T01:37:29.590927+00:00",
+  "source": "Almgren e Chriss, Optimal Execution of Portfolio Transactions, abstract e modello del costo atteso, https://doi.org/10.21314/JOR.2001.041",
+  "thesis": "Dividere il medesimo acquisto per ridurre l'impatto può esporre al movimento nel minuto intermedio.",
+  "scope": "BTC/USD ed ETH/USD Kraken, tutti gli eventi già risolti prima del freeze, più osservazione futura separata sul collector esistente. 100, 1000, 10000 USD. Parametri unici, due strumenti.",
+  "rule": "Quantità raggiunta dall'acquisto originale al minuto +1. Metà arrotondata per difetto allo stesso minuto, resto a +2. Uscita identica a +6. Ogni ordine deve raggiungere i minimi e stare nel budget. Cap 10% di ogni livello; nel secondo snapshot sottrarre quantità già utilizzata sul medesimo livello quando il timestamp della quota non è avanzato. Conservare tutti gli esclusi. Medie solo per coppie prezzabili in entrambi i bracci. Fee 0,8% su ciascun controvalore. Principale: P&L netto e differenza rispetto al genitore sullo stesso volume. Nessuna modifica del monitor.",
+  "gate": "Campione già osservato esplorativo; per nuovi dati almeno 14 giorni, 200 coppie, costi avversi e aspettativa positiva, nessuna promozione attuale."
+}

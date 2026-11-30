@@ -1,0 +1,43 @@
+[
+  {
+    "id": "SW14-EXIT",
+    "status": "frozen_before_SW15",
+    "distinct_exit_configurations": 20,
+    "decision": "Conservare le due candidate come ricerca; storico selezionato."
+  },
+  {
+    "id": "SW15-EXIT-EXEC",
+    "status": "completed_historical_forward_window_pending",
+    "new_signal_rules": 0,
+    "rank_rows": 161,
+    "cost_cap_delay_scenarios": 100,
+    "reconciled_accounts": 34,
+    "reconciled_eth_invitations": 101,
+    "decision": "Monitorare BTC e ETH secondo regole congelate. Rivalutare su quantità e book disponibili."
+  },
+  {
+    "id": "SC14-QI-TAIL",
+    "status": "ongoing_original_collector",
+    "new_signal_rules": 0,
+    "decision": "Conservare gli eventi positivi, negativi e non prezzabili."
+  },
+  {
+    "id": "SC15-SPLIT",
+    "status": "completed_exploratory_forward_accumulating",
+    "new_execution_hypotheses": 1,
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "decision": "Il frazionamento resta negativo e le coppie complete escludono rialzi che superano il budget. Conservare il campione successivo separato."
+  },
+  {
+    "id": "SW15-FWD-WEEK01",
+    "status": "scheduled",
+    "period": [
+      "2026-12-07",
+      "2026-12-14"
+    ],
+    "decision": "Riconciliare tutte le decisioni dal primo ricevimento H4 fino ai primi book idonei e relativi volumi M1. Confrontare esposizione, cassa e quote prime, mancanti e utilizzabili. Riportare anche zero segnali."
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "freeze_utc": "2026-11-30T01:34:29Z",
+  "source_commit": "c7ac611f60e414cb5eadfcaba14b2cfbe9104962",
+  "previous_rules_sha256": "ef7239e4cb17aeaeb0ca0a3264a08aa3df020fe42b432941d6db04cf6751cc04",
+  "future_gate_sha256": "d54d2cfdac4454080c6719406a0416a5abf9696d73515a6dc336c20bd307afdf",
+  "inputs": [
+    {
+      "file": "m1-32c972ca99523a18.npy",
+      "sha256": "6607262ca262d896601a6b770eecfe4c82e5c96ac6b687e52dc3b9e9b9ef1f7b"
+    },
+    {
+      "file": "4e4f3fea9de2655e8da4751efbbf72c4c319447c337adf079c1bcd70a0c91e17.npy",
+      "sha256": "856a92044f1f3d78666aad81aadc04c3aad01689e6ec42b2964ca7d30b6e9ec4"
+    },
+    {
+      "file": "swing_tier_full.cpp",
+      "sha256": "80c50bf2337831478d8b7cc46b729ff787ee6ee8cb53706fae47058655dde746"
+    },
+    {
+      "file": "swing_minimi.py",
+      "sha256": "5be39257ef963594c6d74a8829a7a53637ff2e808b492df37a4f233f6412c3ec"
+    },
+    {
+      "file": "swing_rules.py",
+      "sha256": "19830fc27347434acd43e3a656219101a908949c4660ff3b0cce3b21b327f5eb"
+    },
+    {
+      "file": "swing_rules.py",
+      "sha256": "c17a742d1eb21048a56511fb76d352dd0b3eb2518b6ebb51eb346641d6b683e9"
+    },
+    {
+      "file": "engine.py",
+      "sha256": "f56a4612923c8a2fd7a1735953a8f0f55e51dda01fde1cb15bdd49d29941e316"
+    },
+    {
+      "file": "prereg.json",
+      "sha256": "f974625ad22e07813df191aa3e169cc6b24b6134b4a570d27ed5838c68056015"
+    },
+    {
+      "file": "minimi-protocollo.json",
+      "sha256": "a6a8b25645efa7d970fb40fc077557ea32d6195e1a8cf7bfe8987c9f62a11603"
+    },
+    {
+      "file": "minimi-accounts.json.gz",
+      "sha256": "926eebcd83805b5c0e1d21a265c4176cf59f6e4a25c192f0f7d54db3aac354b9"
+    },
+    {
+      "file": "etf-VT-yahoo.raw",
+      "sha256": "bf4dda0dd8e4170970c97b433d8bdc8840562e9cfe49fafdcf6794b1a6fc9124"
+    }
+  ],
+  "coinbase_responses": 2331,
+  "coinbase_inventory_digest": "0f96d92976a224ceb5486176c05e230f8233d622b6b88c976154a220dc544a29",
+  "inventory_algorithm": "sha256 of lines 'basename sha256hex' followed by LF, sorted lexically by basename; includes H1, D1 and M1 query responses",
+  "reconciled_sw14_primary": 34,
+  "max_error_usd": 0.0,
+  "reconciled_tickets": 101,
+  "max_ticket_error_usd": 1.1368683772161603e-13,
+  "source_code_input_hashes": {
+    "lean/ciclo07/swing_books.py": "9bafe64e1bf123f248cfdbd65b6e3a29e2f8d6c30f9ca4d2950d963c2a709c2b",
+    "lean/ciclo07/swing_data.py": "c13b11f7c983eba3256bd6b9c0d38ced344e9bc779dbe2f39f1ff562bf15f9d4",
+    "lean/multi04/longcash.py": "73469914d9303c93f11a16aaa7b9f957a68e582dbb3c96dc9d66f63ac52ac432",
+    "lean/ciclo07/etf.py": "6412285d803b52d338e6114128773e969de5a8ed2d587660643757e02deae22f",
+    "lean/ciclo08/forward.py": "e3255f1cb1ff4e98ba6f2edcd0a9ecb53e0606518791e1672746d80a890ba6ed"
+  },
+  "package_code_sha256": {
+    "annual.py": "0a5bf2a17e217a24d0022541143f4a3e9e501f98bc167a263f811e0a7209e318",
+    "capital.py": "efe4ee688371343ff0defd490cbd0b86f504c8edc153c2f47476b8497c3fd4c3",
+    "coinbase_feed.py": "e2a07fbc50670a90ba41fa9ae407806964057f7c10d1cf6c89955baaf26b9b7c",
+    "coinbase_sequence.py": "e34275f3ead14670cc4aff4fb6c8c7724700538efccac09e0f80c35f24b3ea5f",
+    "coverage.py": "c859ab5c758586917c2f76b8cad6cced18824e2bd57fc04350a9e1892565db09",
+    "ledger.py": "b3098a30295919dcfb58e1697776f9e86905387fbb0405d0d9c5eac8aaaa4a01",
+    "matrix.py": "f51cc562c0b46620fa762a0acd148094ae3e12d0324799e7759531ff15660d8c",
+    "model.py": "446529ae1edd7381c510814d04cc577247de443e2ad1bdac7b17dcaaf7952afd",
+    "observe.py": "dbcb88580b8b2a85472d3e7d84616344ca248301da8e78823c65b8c21c973532",
+    "scalp.py": "4d610b91ee19e70a07a2cfd9923fa1d9cb95902e6671fdcc24bd450878dd3faf",
+    "threshold.py": "674e19beda474e8d4f5ea3e010012498fa877d4a1b117d86c4f5fc39152716a7",
+    "verify.py": "ca81ea2f6555d3670c16313d0d1b21dff5bb967fd5554fc87161f7e9724fc99b",
+    "wallet.cpp": "0658f8d80d4ed3524f92f18e7205209a9eae6de1de2127f536ef1ea41398a2ba"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "asset": "ETH",
+    "mode": "tier_plus_execution",
+    "positive_bp": 15.41015625,
+    "nonpositive_bp": 15.4140625,
+    "grid_step_bp": 1.0,
+    "roundtrip_convention": "sum of rates on equal notionals on entry and exit",
+    "active_buy_fee_and_drag_bp": 41.372377080028144,
+    "active_sell_fee_and_drag_bp": 40.403104889124236,
+    "active_final": 220696.3513908291,
+    "active_fee_usd": 31862.85504861306,
+    "active_allowance_usd": 19287.816822305318,
+    "passive_buy_fee_and_drag_bp": 80.47342787741748,
+    "passive_sell_fee_and_drag_bp": null,
+    "passive_final": 220696.5602612608,
+    "passive_fee_usd": 64.53998995468034,
+    "passive_allowance_usd": 15.291010496947202
+  },
+  {
+    "asset": "ETH",
+    "mode": "flat_all_in",
+    "positive_bp": 42.72265625,
+    "nonpositive_bp": 42.7265625,
+    "grid_step_bp": 1.0,
+    "roundtrip_convention": "sum of rates on equal notionals on entry and exit",
+    "active_buy_fee_and_drag_bp": 42.72656250000011,
+    "active_sell_fee_and_drag_bp": 42.726562499998494,
+    "active_final": 222660.8206230076,
+    "active_fee_usd": 54359.66087753473,
+    "active_allowance_usd": 0.0,
+    "passive_buy_fee_and_drag_bp": 42.72656250000003,
+    "passive_sell_fee_and_drag_bp": null,
+    "passive_final": 222665.94641739747,
+    "passive_fee_usd": 42.54474942882883,
+    "passive_allowance_usd": 0.0
+  }
+]
