@@ -1,5 +1,7 @@
 # Quant Monitor
 
+**TradeX · settimana del 30 novembre.** Riconciliazione di cinque sale, gestione degli iscritti e 84 conti simulati su input congelati. [Rapporto per Astra Pro](risultati/TRADEX-WEEK-20261130/README.md) · [Risultati per conto](risultati/TRADEX-WEEK-20261130/simulazioni.csv)
+
 **SW15 · ETH a canale e BTC momentum.** L’audit misura il costo di pareggio, riconcilia tutti gli inviti con le posizioni e verifica prezzi e capacità su una seconda sede. [Rapporto per Astra Pro](risultati/SW15/README.md) · [Classifica generale](risultati/SW15/classifica.csv) · [Classifica DD 35%](risultati/SW15/classifica-dd35.csv)
 
 **CICLO-09 · Utile giornaliero ed eseguibilità intraday.** La revisione riconcilia i 65 trade ETH di agosto, testa 42 giorni successivi sul book originario e verifica gli stessi segnali su BTC/USD ed ETH/USD disponibili in Italia. [Rapporto ad Astra Pro](risultati/CICLO-09/README.md) · [Risultati per capitale e costi](risultati/CICLO-09/conti-giornalieri.csv) · [Osservazione prospettica](risultati/CICLO-09/PULL60-FORWARD/README.md)

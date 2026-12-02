@@ -1,0 +1,67 @@
+[
+  {
+    "room": "TITAN",
+    "primary_ideas": 0,
+    "supplemental_zones": 0,
+    "no_initial_numeric_stop": 0,
+    "first_complete": 0,
+    "first_target_announced_before_or_without_valid_spec": 0,
+    "direct_replies": 0,
+    "visible_messages": 1,
+    "archived_messages": 1,
+    "received_edits": 0,
+    "edits_with_text_changes": 0
+  },
+  {
+    "room": "AURUM",
+    "primary_ideas": 2,
+    "supplemental_zones": 2,
+    "no_initial_numeric_stop": 2,
+    "first_complete": 1,
+    "first_target_announced_before_or_without_valid_spec": 1,
+    "direct_replies": 0,
+    "visible_messages": 16,
+    "archived_messages": 16,
+    "received_edits": 3,
+    "edits_with_text_changes": 3
+  },
+  {
+    "room": "SNIPER",
+    "primary_ideas": 7,
+    "supplemental_zones": 0,
+    "no_initial_numeric_stop": 1,
+    "first_complete": 7,
+    "first_target_announced_before_or_without_valid_spec": 0,
+    "direct_replies": 0,
+    "visible_messages": 51,
+    "archived_messages": 51,
+    "received_edits": 9,
+    "edits_with_text_changes": 0
+  },
+  {
+    "room": "APEX",
+    "primary_ideas": 12,
+    "supplemental_zones": 0,
+    "no_initial_numeric_stop": 11,
+    "first_complete": 11,
+    "first_target_announced_before_or_without_valid_spec": 2,
+    "direct_replies": 63,
+    "visible_messages": 81,
+    "archived_messages": 81,
+    "received_edits": 71,
+    "edits_with_text_changes": 66
+  },
+  {
+    "room": "NINJA",
+    "primary_ideas": 60,
+    "supplemental_zones": 0,
+    "no_initial_numeric_stop": 60,
+    "first_complete": 58,
+    "first_target_announced_before_or_without_valid_spec": 5,
+    "direct_replies": 196,
+    "visible_messages": 281,
+    "archived_messages": 284,
+    "received_edits": 235,
+    "edits_with_text_changes": 202
+  }
+]

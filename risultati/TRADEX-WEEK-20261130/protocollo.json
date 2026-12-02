@@ -1,0 +1,17 @@
+{
+  "window_utc": [
+    "2026-11-29T23:00:00+00:00",
+    "2026-12-02T00:07:00+00:00"
+  ],
+  "population": "Signals first published inside window, initial account flat; replay all versions received by cutoff; retain timely later-described levels only at receipt + 1 second. Separately report inherited pre-week ideas and incomplete claims.",
+  "books": "USD 1000 per room, shared USD 1000 and USD 5000. XAU 1 oz step, 0.05 USD/oz slippage on entry & market exits, resting limit at TP, bid/ask tick side, 5% margin, 1% equity per ticket, 3% concurrent stop exposure, estimated 8% annual rollover. No deposits, bonuses, commissions or withdrawals. Research account, no personal fills.",
+  "versions": [
+    "S1-zone unchanged managed and static TP1 only",
+    "E1 immediate NOW only when stop and target already known; same prices and events; channel range remains a separate interpretation",
+    "symbol_context: carry recent explicit gold instrument in NINJA for NOW headers lacking an instrument, only when last explicit gold signal within one hour and no other instrument intervened; separately identified, no inference for pending incomplete geometry",
+    "message_management: only manually substantiated contextual associations, sizing hints actionable before fill, avoid duplicate partials and late decisions; not a claim about a follower's capital",
+    "risk_at_stop: include simulated market stop slippage in available 1% and 3% risk; otherwise leave fills and positions unchanged"
+  ],
+  "period_end": "UTC cutoff; do not drop missing price histories silently; report unresolved roots. Week P&L on a fresh balance is distinct from a continuing balance founded earlier. No outcome messages as fill instructions.",
+  "sensitivity_addendum": "After the independent text inventory identified four completed setups missing an explicit symbol, rerun with the 1h and 4h instrument carry first against the unchanged zone entry. Results had already been seen under S1 and the 1h scope. The 4h scope is a post-audit diagnostic. Use identical receipts, prices, budget and dates for zone vs NOW. Show the post-hoc manual links and half-size examples separately and together. Re-run risk both at 1h and 4h. No optimization or prospective result."
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "symbol": "XAUUSD",
+    "day": "2026-11-29",
+    "usable_ticks": 0,
+    "first_ms": null,
+    "last_ms": null,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": "unavailable_or_empty_archive"
+  },
+  {
+    "symbol": "XAUUSD",
+    "day": "2026-11-30",
+    "usable_ticks": 403082,
+    "first_ms": 1795996800044,
+    "last_ms": 1796083199999,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "464922e60edc3b79e179b00d8abcd3a4b09d78091ae0d842a906474c9893e5ca",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/30/Exness_XAUUSD_2026_11_30.zip",
+      "sha256": "de1e79e9dc110a0d7f28629b1e77d0c9648a04a9a62995d2e5c228d699c12e31"
+    }
+  },
+  {
+    "symbol": "XAUUSD",
+    "day": "2026-12-01",
+    "usable_ticks": 373648,
+    "first_ms": 1796083200044,
+    "last_ms": 1796168765247,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "3054dcee49417a50ed93629d47989574b3aaa0931c4742e7fa8ddfbd46a89da7",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/12/01/Exness_XAUUSD_2026_12_01.zip",
+      "sha256": "e74695b6a29d04a757f7b548d80991b34f2556d2b5ccf89a2adaeed0acbdbb35"
+    }
+  },
+  {
+    "symbol": "XAUUSD",
+    "day": "2026-12-02",
+    "usable_ticks": 325,
+    "first_ms": 1796169600041,
+    "last_ms": 1796169658425,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "1a4e834e91997140e51583c1754b2a724140154287ea30d85c61908d4f6960a6",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/12/02/Exness_XAUUSD_2026_12_02.zip",
+      "sha256": "4ad9a15e3081defe81f8e753f66637e84e63a171112977a71bc07d5e8f56cf43"
+    }
+  }
+]

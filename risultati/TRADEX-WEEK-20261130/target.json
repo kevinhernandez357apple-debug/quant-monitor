@@ -1,0 +1,18 @@
+{
+  "APEX": {
+    "not_seen_by_receipt": 10,
+    "touched": 12
+  },
+  "AURUM": {
+    "not_seen_by_receipt": 2,
+    "touched": 3
+  },
+  "NINJA": {
+    "not_seen_by_receipt": 19,
+    "touched": 83
+  },
+  "SNIPER": {
+    "not_seen_by_receipt": 4,
+    "touched": 4
+  }
+}
