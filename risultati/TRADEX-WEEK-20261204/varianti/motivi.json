@@ -1,0 +1,1217 @@
+{
+  "zone_s1_gap_exit": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 7,
+        "ticket_risk": 12
+      },
+      "paths_without_entry": {
+        "no_entry": 1
+      },
+      "partials_eligible_requested": 3,
+      "partials_rounded_zero": 3,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "admitted": 78,
+        "ticket_risk": 9
+      },
+      "paths_without_entry": {
+        "no_entry": 7
+      },
+      "partials_eligible_requested": 12,
+      "partials_rounded_zero": 11,
+      "partials_executed": 1,
+      "closed_net_winners": 55,
+      "funded_positions_closed_at_tp1": 52,
+      "priced_paths_touched_tp1": 58
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 10
+      },
+      "paths_without_entry": {
+        "no_entry": 2
+      },
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 6
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "admitted": 91,
+        "ticket_risk": 28,
+        "portfolio_risk": 1,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "no_entry": 10
+      },
+      "partials_eligible_requested": 17,
+      "partials_rounded_zero": 16,
+      "partials_executed": 1,
+      "closed_net_winners": 59,
+      "funded_positions_closed_at_tp1": 56,
+      "priced_paths_touched_tp1": 76
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 119,
+        "portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "no_entry": 10
+      },
+      "partials_eligible_requested": 21,
+      "partials_rounded_zero": 0,
+      "partials_executed": 21,
+      "closed_net_winners": 78,
+      "funded_positions_closed_at_tp1": 74,
+      "priced_paths_touched_tp1": 76
+    }
+  },
+  "zone_s1_observed": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 7,
+        "ticket_risk": 12
+      },
+      "paths_without_entry": {
+        "no_entry": 1
+      },
+      "partials_eligible_requested": 3,
+      "partials_rounded_zero": 3,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "admitted": 78,
+        "ticket_risk": 9
+      },
+      "paths_without_entry": {
+        "no_entry": 7
+      },
+      "partials_eligible_requested": 12,
+      "partials_rounded_zero": 11,
+      "partials_executed": 1,
+      "closed_net_winners": 55,
+      "funded_positions_closed_at_tp1": 52,
+      "priced_paths_touched_tp1": 58
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 10
+      },
+      "paths_without_entry": {
+        "no_entry": 2
+      },
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 6
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "admitted": 91,
+        "ticket_risk": 28,
+        "portfolio_risk": 1,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "no_entry": 10
+      },
+      "partials_eligible_requested": 17,
+      "partials_rounded_zero": 16,
+      "partials_executed": 1,
+      "closed_net_winners": 59,
+      "funded_positions_closed_at_tp1": 56,
+      "priced_paths_touched_tp1": 76
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 119,
+        "portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "no_entry": 10
+      },
+      "partials_eligible_requested": 21,
+      "partials_rounded_zero": 0,
+      "partials_executed": 21,
+      "closed_net_winners": 78,
+      "funded_positions_closed_at_tp1": 74,
+      "priced_paths_touched_tp1": 76
+    }
+  },
+  "now_risk_gap_exit": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 5,
+        "ticket_risk": 14
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 1
+      },
+      "partials_eligible_requested": 2,
+      "partials_rounded_zero": 2,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "ticket_risk": 18,
+        "admitted": 72,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 9
+      },
+      "partials_eligible_requested": 11,
+      "partials_rounded_zero": 11,
+      "partials_executed": 0,
+      "closed_net_winners": 48,
+      "funded_positions_closed_at_tp1": 47,
+      "priced_paths_touched_tp1": 62
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 11,
+        "admitted": 1
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 7
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "ticket_risk": 44,
+        "admitted": 81,
+        "ticket_risk+portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 13,
+      "partials_rounded_zero": 13,
+      "partials_executed": 0,
+      "closed_net_winners": 51,
+      "funded_positions_closed_at_tp1": 50,
+      "priced_paths_touched_tp1": 81
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 126,
+        "ticket_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 24,
+      "partials_rounded_zero": 0,
+      "partials_executed": 24,
+      "closed_net_winners": 81,
+      "funded_positions_closed_at_tp1": 80,
+      "priced_paths_touched_tp1": 81
+    }
+  },
+  "now_risk_observed": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 5,
+        "ticket_risk": 14
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 1
+      },
+      "partials_eligible_requested": 2,
+      "partials_rounded_zero": 2,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "ticket_risk": 18,
+        "admitted": 72,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 9
+      },
+      "partials_eligible_requested": 11,
+      "partials_rounded_zero": 11,
+      "partials_executed": 0,
+      "closed_net_winners": 48,
+      "funded_positions_closed_at_tp1": 47,
+      "priced_paths_touched_tp1": 62
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 11,
+        "admitted": 1
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 7
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "ticket_risk": 44,
+        "admitted": 81,
+        "ticket_risk+portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 13,
+      "partials_rounded_zero": 13,
+      "partials_executed": 0,
+      "closed_net_winners": 51,
+      "funded_positions_closed_at_tp1": 50,
+      "priced_paths_touched_tp1": 81
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 126,
+        "ticket_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 24,
+      "partials_rounded_zero": 0,
+      "partials_executed": 24,
+      "closed_net_winners": 81,
+      "funded_positions_closed_at_tp1": 80,
+      "priced_paths_touched_tp1": 81
+    }
+  },
+  "now_risk_stop_gap_exit": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 5,
+        "ticket_risk": 14
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 1
+      },
+      "partials_eligible_requested": 2,
+      "partials_rounded_zero": 2,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "ticket_risk": 18,
+        "admitted": 72,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 9
+      },
+      "partials_eligible_requested": 11,
+      "partials_rounded_zero": 11,
+      "partials_executed": 0,
+      "closed_net_winners": 48,
+      "funded_positions_closed_at_tp1": 47,
+      "priced_paths_touched_tp1": 62
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 11,
+        "admitted": 1
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 7
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "ticket_risk": 45,
+        "admitted": 80,
+        "ticket_risk+portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 13,
+      "partials_rounded_zero": 13,
+      "partials_executed": 0,
+      "closed_net_winners": 50,
+      "funded_positions_closed_at_tp1": 49,
+      "priced_paths_touched_tp1": 81
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 126,
+        "ticket_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 24,
+      "partials_rounded_zero": 0,
+      "partials_executed": 24,
+      "closed_net_winners": 81,
+      "funded_positions_closed_at_tp1": 80,
+      "priced_paths_touched_tp1": 81
+    }
+  },
+  "now_risk_size_gap_exit": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 5,
+        "ticket_risk": 14
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 1
+      },
+      "partials_eligible_requested": 2,
+      "partials_rounded_zero": 2,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "ticket_risk": 18,
+        "admitted": 72,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 9
+      },
+      "partials_eligible_requested": 11,
+      "partials_rounded_zero": 11,
+      "partials_executed": 0,
+      "closed_net_winners": 48,
+      "funded_positions_closed_at_tp1": 47,
+      "priced_paths_touched_tp1": 62
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 11,
+        "admitted": 1
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 7
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "ticket_risk": 44,
+        "admitted": 81,
+        "ticket_risk+portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 13,
+      "partials_rounded_zero": 13,
+      "partials_executed": 0,
+      "closed_net_winners": 51,
+      "funded_positions_closed_at_tp1": 50,
+      "priced_paths_touched_tp1": 81
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 126,
+        "ticket_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 24,
+      "partials_rounded_zero": 0,
+      "partials_executed": 24,
+      "closed_net_winners": 81,
+      "funded_positions_closed_at_tp1": 80,
+      "priced_paths_touched_tp1": 81
+    }
+  },
+  "now_risk_all_gap_exit": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 5,
+        "ticket_risk": 14
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 1
+      },
+      "partials_eligible_requested": 2,
+      "partials_rounded_zero": 2,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "ticket_risk": 18,
+        "admitted": 72,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 9
+      },
+      "partials_eligible_requested": 11,
+      "partials_rounded_zero": 11,
+      "partials_executed": 0,
+      "closed_net_winners": 48,
+      "funded_positions_closed_at_tp1": 47,
+      "priced_paths_touched_tp1": 62
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 11,
+        "admitted": 1
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 7
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "ticket_risk": 45,
+        "admitted": 80,
+        "ticket_risk+portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 13,
+      "partials_rounded_zero": 13,
+      "partials_executed": 0,
+      "closed_net_winners": 50,
+      "funded_positions_closed_at_tp1": 49,
+      "priced_paths_touched_tp1": 81
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 126,
+        "ticket_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 24,
+      "partials_rounded_zero": 0,
+      "partials_executed": 24,
+      "closed_net_winners": 81,
+      "funded_positions_closed_at_tp1": 80,
+      "priced_paths_touched_tp1": 81
+    }
+  },
+  "now_risk_all_observed": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 5,
+        "ticket_risk": 14
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 1
+      },
+      "partials_eligible_requested": 2,
+      "partials_rounded_zero": 2,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "ticket_risk": 18,
+        "admitted": 72,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 9
+      },
+      "partials_eligible_requested": 11,
+      "partials_rounded_zero": 11,
+      "partials_executed": 0,
+      "closed_net_winners": 48,
+      "funded_positions_closed_at_tp1": 47,
+      "priced_paths_touched_tp1": 62
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 11,
+        "admitted": 1
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 7
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "ticket_risk": 45,
+        "admitted": 80,
+        "ticket_risk+portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 13,
+      "partials_rounded_zero": 13,
+      "partials_executed": 0,
+      "closed_net_winners": 50,
+      "funded_positions_closed_at_tp1": 49,
+      "priced_paths_touched_tp1": 81
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 126,
+        "ticket_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 24,
+      "partials_rounded_zero": 0,
+      "partials_executed": 24,
+      "closed_net_winners": 81,
+      "funded_positions_closed_at_tp1": 80,
+      "priced_paths_touched_tp1": 81
+    }
+  },
+  "zone_s1_full_gap_exit": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 7,
+        "ticket_risk": 12
+      },
+      "paths_without_entry": {
+        "no_entry": 1
+      },
+      "partials_eligible_requested": 3,
+      "partials_rounded_zero": 3,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "admitted": 78,
+        "ticket_risk": 9
+      },
+      "paths_without_entry": {
+        "no_entry": 7
+      },
+      "partials_eligible_requested": 12,
+      "partials_rounded_zero": 11,
+      "partials_executed": 1,
+      "closed_net_winners": 55,
+      "funded_positions_closed_at_tp1": 52,
+      "priced_paths_touched_tp1": 58
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 10
+      },
+      "paths_without_entry": {
+        "no_entry": 2
+      },
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 6
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "admitted": 91,
+        "ticket_risk": 28,
+        "portfolio_risk": 1,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "no_entry": 10
+      },
+      "partials_eligible_requested": 17,
+      "partials_rounded_zero": 16,
+      "partials_executed": 1,
+      "closed_net_winners": 59,
+      "funded_positions_closed_at_tp1": 56,
+      "priced_paths_touched_tp1": 76
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 119,
+        "portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "no_entry": 10
+      },
+      "partials_eligible_requested": 21,
+      "partials_rounded_zero": 0,
+      "partials_executed": 21,
+      "closed_net_winners": 78,
+      "funded_positions_closed_at_tp1": 74,
+      "priced_paths_touched_tp1": 76
+    }
+  },
+  "now_risk_full_gap_exit": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 5,
+        "ticket_risk": 14
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 1
+      },
+      "partials_eligible_requested": 2,
+      "partials_rounded_zero": 2,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "ticket_risk": 18,
+        "admitted": 72,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 9
+      },
+      "partials_eligible_requested": 11,
+      "partials_rounded_zero": 11,
+      "partials_executed": 0,
+      "closed_net_winners": 48,
+      "funded_positions_closed_at_tp1": 47,
+      "priced_paths_touched_tp1": 62
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 11,
+        "admitted": 1
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 7
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "ticket_risk": 45,
+        "admitted": 80,
+        "ticket_risk+portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 13,
+      "partials_rounded_zero": 13,
+      "partials_executed": 0,
+      "closed_net_winners": 50,
+      "funded_positions_closed_at_tp1": 49,
+      "priced_paths_touched_tp1": 81
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 126,
+        "ticket_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 24,
+      "partials_rounded_zero": 0,
+      "partials_executed": 24,
+      "closed_net_winners": 81,
+      "funded_positions_closed_at_tp1": 80,
+      "priced_paths_touched_tp1": 81
+    }
+  },
+  "now_risk_complete_gap_exit": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 5,
+        "ticket_risk": 14
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 1
+      },
+      "partials_eligible_requested": 2,
+      "partials_rounded_zero": 2,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "ticket_risk": 18,
+        "admitted": 72,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 9
+      },
+      "partials_eligible_requested": 11,
+      "partials_rounded_zero": 11,
+      "partials_executed": 0,
+      "closed_net_winners": 48,
+      "funded_positions_closed_at_tp1": 47,
+      "priced_paths_touched_tp1": 62
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 11,
+        "admitted": 1
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 7
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "ticket_risk": 45,
+        "admitted": 80,
+        "ticket_risk+portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 13,
+      "partials_rounded_zero": 13,
+      "partials_executed": 0,
+      "closed_net_winners": 50,
+      "funded_positions_closed_at_tp1": 49,
+      "priced_paths_touched_tp1": 81
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 126,
+        "ticket_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 24,
+      "partials_rounded_zero": 0,
+      "partials_executed": 24,
+      "closed_net_winners": 81,
+      "funded_positions_closed_at_tp1": 80,
+      "priced_paths_touched_tp1": 81
+    }
+  },
+  "now_risk_complete_observed": {
+    "APEX": {
+      "at_executable_price": {
+        "admitted": 5,
+        "ticket_risk": 14
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 1
+      },
+      "partials_eligible_requested": 2,
+      "partials_rounded_zero": 2,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "AURUM": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "NINJA": {
+      "at_executable_price": {
+        "ticket_risk": 18,
+        "admitted": 72,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 9
+      },
+      "partials_eligible_requested": 11,
+      "partials_rounded_zero": 11,
+      "partials_executed": 0,
+      "closed_net_winners": 48,
+      "funded_positions_closed_at_tp1": 47,
+      "priced_paths_touched_tp1": 62
+    },
+    "SNIPER": {
+      "at_executable_price": {
+        "ticket_risk": 11,
+        "admitted": 1
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 7
+    },
+    "TITAN": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "shared1000": {
+      "at_executable_price": {
+        "ticket_risk": 45,
+        "admitted": 80,
+        "ticket_risk+portfolio_risk": 2
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 13,
+      "partials_rounded_zero": 13,
+      "partials_executed": 0,
+      "closed_net_winners": 50,
+      "funded_positions_closed_at_tp1": 49,
+      "priced_paths_touched_tp1": 81
+    },
+    "shared5000": {
+      "at_executable_price": {
+        "admitted": 126,
+        "ticket_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 10
+      },
+      "partials_eligible_requested": 24,
+      "partials_rounded_zero": 0,
+      "partials_executed": 24,
+      "closed_net_winners": 81,
+      "funded_positions_closed_at_tp1": 80,
+      "priced_paths_touched_tp1": 81
+    }
+  }
+}

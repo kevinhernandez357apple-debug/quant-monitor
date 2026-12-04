@@ -1,0 +1,42 @@
+{
+  "attempts": [
+    [
+      "Dukascopy",
+      "https://datafeed.dukascopy.com/datafeed/GBPUSD/2026/11/03/21h_ticks.bi5",
+      "URLError"
+    ],
+    [
+      "Dukascopy",
+      "https://datafeed.dukascopy.com/datafeed/GBPUSD/2026/11/03/12h_ticks.bi5",
+      "URLError"
+    ],
+    [
+      "Exness",
+      "https://ticks.ex2archive.com/ticks/GBPUSDm/2026/12/03/Exness_GBPUSDm_2026_12_03.zip",
+      200,
+      452873,
+      "6cbe19fe9d46e85ccd88d04a28dade68e8f95021320424f22da9396628e5cff3"
+    ],
+    [
+      "Exness",
+      "https://ticks.ex2archive.com/ticks/XAUUSD/2026/12/04/18/Exness_XAUUSD_2026_12_04_18.zip",
+      404
+    ]
+  ],
+  "dec3_parallel_same_provider": {
+    "archive": "GBPUSDm",
+    "first_default_gap_utc": [
+      "2026-12-03T21:20:30.966+00:00",
+      "2026-12-03T21:21:37.200+00:00"
+    ],
+    "secondary_ticks_strictly_inside": 0,
+    "independent_feed": false
+  },
+  "dec4_parallel_same_provider": {
+    "url": "https://ticks.ex2archive.com/ticks/GBPUSDm/2026/12/04/Exness_GBPUSDm_2026_12_04.zip",
+    "http": 200,
+    "sha256": "f9518feb5d9e137eb8fa39f23a9e0299e26d568e1d1ffb80aaece1413c84dd1f",
+    "status": "truncated_zip_central_directory_missing",
+    "usage": "excluded"
+  }
+}

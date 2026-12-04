@@ -12,17 +12,31 @@ from lean.tradex03.independent_compare import check_book
 from lean.tradex03.independent_quotes import QuoteBook
 from lean.tradex03.independent_run import serialize
 from lean.tradex04.forward import prefix
+from lean.tradex_audit.parser import ms
 
-from .week import END, dumps
+from .week import dumps
 
 
 class Tape(QuoteBook):
-    def __init__(self, dir):
-        segments = [np.memmap(p, DT, "r") for p in sorted(dir.glob("20*.ticks"))]
-        gold = np.concatenate(segments)
-        gold = gold[gold["ms"] <= END]
-        self.raw = {"XAUUSD": gold}
-        self.times = {"XAUUSD": gold["ms"]}
+    def __init__(self, quote_root, cutoff):
+        self.raw, self.times = {}, {}
+        for folder in sorted(quote_root.iterdir()):
+            if not folder.is_dir():
+                continue
+            segments = [np.memmap(p, DT, "r") for p in sorted(folder.glob("20*.ticks"))]
+            if not segments:
+                continue
+            quotes = np.concatenate(segments)
+            if np.any(np.diff(quotes["ms"]) < 0):
+                raise ValueError(f"Unordered tape for {folder.name}")
+            quotes = quotes[: quotes["ms"].searchsorted(cutoff, side="right")]
+            self.raw[folder.name] = quotes
+            self.times[folder.name] = quotes["ms"]
+
+    @classmethod
+    def from_run(cls, directory):
+        manifest = json.loads((directory / "public/input-manifest.json").read_text())
+        return cls(directory / "private/quotes", ms(manifest["cutoff_utc"]))
 
     def recovery(self, p, terminal):
         if p["status"] == "open_at_barrier":
@@ -46,7 +60,7 @@ class Risk(Account):
 
 
 def run(d):
-    tapes = Tape(d / "private/quotes/XAUUSD")
+    tapes = Tape.from_run(d)
     raw = json.loads((d / "private/paths.json").read_text())
     ledger = json.loads((d / "private/ledger.json").read_text())
     stats = json.loads((d / "public/conti.json").read_text())

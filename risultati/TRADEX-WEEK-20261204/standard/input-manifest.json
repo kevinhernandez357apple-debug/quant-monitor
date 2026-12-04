@@ -1,0 +1,8 @@
+{
+  "receipt_rows_through_cutoff": 1870,
+  "receipt_rows_sha256": "c9d1421931c700d7fd9e5f99007339da41f88940231c3806c0b260336eaedeee",
+  "manual_links_private_sha256": "11b7c40149b5be99731540b3653b48478e77104f8fd76752adfcebe91b02a135",
+  "rules_origin": "c7ac611",
+  "start_utc": "2026-11-29T23:00:00+00:00",
+  "cutoff_utc": "2026-12-04T19:07:00+00:00"
+}

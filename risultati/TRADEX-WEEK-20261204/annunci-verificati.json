@@ -1,0 +1,34 @@
+{
+  "actual_vs_independent_records": {
+    "matched": 236,
+    "mismatch": 0
+  },
+  "symbols": {
+    "XAUUSD": 235,
+    "GBPUSD": 1
+  },
+  "statuses": {
+    "touched": 192,
+    "not_seen_by_receipt": 43,
+    "no_level": 1
+  },
+  "old_positional_xauusd": {
+    "touched": 102,
+    "not_seen_by_receipt": 35,
+    "checked_via_previous_frozen_ideas": true
+  },
+  "titan_fx_case": {
+    "instrument": "GBPUSD",
+    "side": "long",
+    "exit_side": "bid",
+    "target": 1.3033,
+    "first_bid_at_or_above_target": 1.3033000000000001,
+    "first_ask_at_that_tick": 1.30337,
+    "first_cross_utc": "2026-12-02T11:27:36.589000+00:00",
+    "last_tick_allowed_utc": "2026-12-02T11:32:08.441000+00:00",
+    "maximum_bid_before_claim": 1.30338,
+    "quotes_in_interval": 7259,
+    "binary_quote_tape_sha256": "281d4a3682fdb1aa18d336a1b4f52c48ca24f9285eb57c96953e99044c4c34f7"
+  },
+  "code_sha256": "a7aefaa4b859fd174fbf9720135fd0c1b6cd7bb66dce7e84f095782d3c4c8107"
+}

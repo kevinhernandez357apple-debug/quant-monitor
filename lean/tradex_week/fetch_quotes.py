@@ -12,13 +12,13 @@ from lean.tradex_audit.history import ROOT
 from lean.tradex_audit.parser import ms
 
 
-def snapshot(out, start, end):
+def snapshot(out, start, end, symbols=("XAUUSD",)):
     (out / "public").mkdir(mode=0o700, parents=True, exist_ok=True)
     qdir = out / "private" / "quotes"
     seed = ROOT.parent / "tradex-04/forward/quotes"
     first = datetime.fromisoformat(start).date()
     last = datetime.fromisoformat(end).date()
-    for symbol in ["XAUUSD"]:
+    for symbol in symbols:
         dest = qdir / symbol
         dest.mkdir(mode=0o700, parents=True, exist_ok=True)
         for i in range((last - first).days + 1):
@@ -31,7 +31,8 @@ def snapshot(out, start, end):
                     if p.is_file():
                         shutil.copyfile(p, dest / p.name)
     market = ForwardMarket(qdir, seed, ms(end))
-    market.prepare("XAUUSD", ms(start), ms(end))
+    for symbol in symbols:
+        market.prepare(symbol, ms(start), ms(end))
     cov = market.coverage()
     for item in cov:
         p = qdir / item["symbol"] / (item["day"] + ".ticks")
@@ -48,5 +49,6 @@ if __name__ == "__main__":
     p.add_argument("out", type=Path)
     p.add_argument("start")
     p.add_argument("end")
+    p.add_argument("--symbols", nargs="+", default=["XAUUSD"])
     a = p.parse_args()
-    snapshot(a.out, a.start, a.end)
+    snapshot(a.out, a.start, a.end, a.symbols)

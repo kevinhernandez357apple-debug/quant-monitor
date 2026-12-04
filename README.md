@@ -1,5 +1,7 @@
 # Quant Monitor
 
+**TradeX · aggiornamento al 4 dicembre.** Cinque sale, gestione documentata degli iscritti, errori del parser e limite della copertura del venerdì. [Rapporto e confronti a parità di istante](risultati/TRADEX-WEEK-20261204/README.md) · [168 conti-scenario verificati](risultati/TRADEX-WEEK-20261204/varianti/verifiche-conti.json)
+
 **TradeX · settimana del 30 novembre.** Riconciliazione di cinque sale, gestione degli iscritti e 84 conti simulati su input congelati. [Rapporto per Astra Pro](risultati/TRADEX-WEEK-20261130/README.md) · [Risultati per conto](risultati/TRADEX-WEEK-20261130/simulazioni.csv)
 
 **SW15 · ETH a canale e BTC momentum.** L’audit misura il costo di pareggio, riconcilia tutti gli inviti con le posizioni e verifica prezzi e capacità su una seconda sede. [Rapporto per Astra Pro](risultati/SW15/README.md) · [Classifica generale](risultati/SW15/classifica.csv) · [Classifica DD 35%](risultati/SW15/classifica-dd35.csv)

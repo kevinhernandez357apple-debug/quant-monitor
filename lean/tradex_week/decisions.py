@@ -105,7 +105,7 @@ def save_csv(path, rows):
 
 
 def run(directory):
-    tapes = Tape(directory / "private/quotes/XAUUSD")
+    tapes = Tape.from_run(directory)
     encoded = json.loads((directory / "private/paths.json").read_text())
     backtest = json.loads((directory / "public/conti.json").read_text())
     all_orders, fractional_orders, stats = [], [], {}

@@ -1,0 +1,345 @@
+{
+  "window_utc": [
+    "2026-11-29T23:00:00+00:00",
+    "2026-12-04T19:07:00+00:00"
+  ],
+  "last_successful_poll_utc": "2026-12-03T23:59:32.302893+00:00",
+  "first_failed_poll_utc": "2026-12-04T00:04:33.155379+00:00",
+  "last_failed_poll_utc": "2026-12-04T19:06:55.765182+00:00",
+  "poll_counts": {
+    "complete": 1156,
+    "incomplete": 227
+  },
+  "seconds_without_confirmed_coverage_to_cut": 68847.697107,
+  "direct_checks": {
+    "owner_verified": true,
+    "previously_registered_rooms": 5,
+    "surface": "authenticated MTProto main, archived, registered folder filter",
+    "rooms_currently_readable": 0,
+    "history_errors": {
+      "ChannelPrivateError": 5
+    },
+    "pin_info_errors": {
+      "ChannelPrivateError": 5
+    },
+    "initial_observed_as_new_unedited_for_received_posts": true
+  },
+  "room_reasons": {
+    "AURUM": "Due acquisti non hanno uno stop long coerente. Istruzioni di piccola size e di presa profitto senza quantità.",
+    "TITAN": "Tre segnali valutari sono completi. In due i target sono ricevuti dopo il messaggio iniziale.",
+    "SNIPER": "Dodici schede complete. Rientri espliciti, indicazioni di dimezzare in momenti diversi, chiusure manuali e annunci successivi rivolti ai soli follower ancora esposti.",
+    "APEX": "Uno dei 21 ingressi ha solo livelli etichettati TP. Chiusura delle prime entrate prima dello stop su un altro. Alcuni esiti successivi sono privi di riferimento univoco.",
+    "NINJA": "100 su 104 idee hanno una geometria completa; in sei il simbolo è implicito. Zone incongruenti, assenza di stop/target e prese profitto discrezionali riducono le idee riproducibili."
+  },
+  "people_economics": "Questa verifica non dispone di quantità o eseguiti confermati per un individuo. I conti personali e le prove WhatsApp sono riconciliati autonomamente nel filone dedicato.",
+  "data_source": "Ricevute native del monitor per testo/gestione; quotazioni tick bid/ask Exness. Gli annunci sono un sottoinsieme predefinito dei messaggi con prefisso TP numerato/Hit TP. Per segnali con simbolo implicitamente oro la verifica prezzo è condizionata a tale interpretazione.",
+  "rooms": {
+    "TITAN": {
+      "messages": 12,
+      "revisions_including_new": 15,
+      "textual_changes": 3,
+      "unknown_initial_text": 0,
+      "carry_from_older_post": 0,
+      "latest_published_utc": "2026-12-03T10:51:56+00:00",
+      "last_receipt": "2026-12-03T10:54:32.429594+00:00",
+      "primary_ideas": 3,
+      "complete_geometry": 3,
+      "no_numeric_sl_on_initial": 0,
+      "reports_tp1_before_complete_or_never": 0,
+      "association_methods": {
+        "nessun_legame_operativo": 3,
+        "contestuale": 4,
+        "radice": 3,
+        "reply_nativo": 2
+      },
+      "media_metadata": 0,
+      "previously_visually_verified": 0,
+      "explicitly_parseable": 3,
+      "additional_incomplete_zones": 0,
+      "ideas_by_local_day": {
+        "2026-12-02": 1,
+        "2026-12-03": 2
+      },
+      "numbered_target_announcements": 1,
+      "ideas_with_these_announcements": 1,
+      "quote_checks": {
+        "compatibile_con_quotazione": 1
+      },
+      "subsequent_cross_within_seconds": {
+        "1": 0,
+        "5": 0,
+        "60": 0,
+        "300": 0
+      }
+    },
+    "AURUM": {
+      "messages": 37,
+      "revisions_including_new": 43,
+      "textual_changes": 6,
+      "unknown_initial_text": 0,
+      "carry_from_older_post": 0,
+      "latest_published_utc": "2026-12-03T15:02:43+00:00",
+      "last_receipt": "2026-12-03T15:02:44.120581+00:00",
+      "primary_ideas": 4,
+      "complete_geometry": 2,
+      "no_numeric_sl_on_initial": 4,
+      "reports_tp1_before_complete_or_never": 2,
+      "association_methods": {
+        "nessun_legame_operativo": 5,
+        "radice": 4,
+        "contestuale": 20,
+        "contestuale_non_univoco_o_scenario": 8
+      },
+      "media_metadata": 0,
+      "previously_visually_verified": 0,
+      "explicitly_parseable": 2,
+      "additional_incomplete_zones": 2,
+      "ideas_by_local_day": {
+        "2026-11-30": 1,
+        "2026-12-01": 1,
+        "2026-12-02": 1,
+        "2026-12-03": 1
+      },
+      "numbered_target_announcements": 10,
+      "ideas_with_these_announcements": 4,
+      "quote_checks": {
+        "compatibile_con_quotazione": 8,
+        "livello_non_osservato_sul_feed": 2
+      },
+      "subsequent_cross_within_seconds": {
+        "1": 0,
+        "5": 0,
+        "60": 0,
+        "300": 1
+      }
+    },
+    "SNIPER": {
+      "messages": 106,
+      "revisions_including_new": 128,
+      "textual_changes": 0,
+      "unknown_initial_text": 0,
+      "carry_from_older_post": 0,
+      "latest_published_utc": "2026-12-03T13:53:33+00:00",
+      "last_receipt": "2026-12-03T13:54:00.684295+00:00",
+      "primary_ideas": 12,
+      "complete_geometry": 12,
+      "no_numeric_sl_on_initial": 2,
+      "reports_tp1_before_complete_or_never": 0,
+      "association_methods": {
+        "nessun_legame_operativo": 11,
+        "media_da_esaminare": 2,
+        "contestuale_non_univoco_o_scenario": 16,
+        "contestuale": 65,
+        "radice": 12
+      },
+      "media_metadata": 6,
+      "previously_visually_verified": 2,
+      "explicitly_parseable": 12,
+      "additional_incomplete_zones": 0,
+      "ideas_by_local_day": {
+        "2026-11-30": 2,
+        "2026-12-01": 5,
+        "2026-12-02": 2,
+        "2026-12-03": 3
+      },
+      "numbered_target_announcements": 18,
+      "ideas_with_these_announcements": 7,
+      "quote_checks": {
+        "livello_non_osservato_sul_feed": 5,
+        "compatibile_con_quotazione": 13
+      },
+      "subsequent_cross_within_seconds": {
+        "1": 1,
+        "5": 1,
+        "60": 1,
+        "300": 3
+      }
+    },
+    "APEX": {
+      "messages": 150,
+      "revisions_including_new": 267,
+      "textual_changes": 110,
+      "unknown_initial_text": 0,
+      "carry_from_older_post": 0,
+      "latest_published_utc": "2026-12-03T16:59:48+00:00",
+      "last_receipt": "2026-12-03T16:59:48.837797+00:00",
+      "primary_ideas": 21,
+      "complete_geometry": 20,
+      "no_numeric_sl_on_initial": 20,
+      "reports_tp1_before_complete_or_never": 2,
+      "association_methods": {
+        "radice": 21,
+        "reply_nativo": 113,
+        "nessun_legame_operativo": 2,
+        "contestuale_non_univoco_o_scenario": 9,
+        "reply_altro": 1,
+        "incerto": 1,
+        "contestuale": 3
+      },
+      "media_metadata": 0,
+      "previously_visually_verified": 0,
+      "explicitly_parseable": 20,
+      "additional_incomplete_zones": 0,
+      "ideas_by_local_day": {
+        "2026-11-30": 7,
+        "2026-12-01": 5,
+        "2026-12-02": 3,
+        "2026-12-03": 6
+      },
+      "numbered_target_announcements": 32,
+      "ideas_with_these_announcements": 13,
+      "quote_checks": {
+        "compatibile_con_quotazione": 21,
+        "livello_non_osservato_sul_feed": 11
+      },
+      "subsequent_cross_within_seconds": {
+        "1": 0,
+        "5": 1,
+        "60": 4,
+        "300": 10
+      }
+    },
+    "NINJA": {
+      "messages": 504,
+      "revisions_including_new": 896,
+      "textual_changes": 352,
+      "unknown_initial_text": 0,
+      "carry_from_older_post": 1,
+      "latest_published_utc": "2026-12-03T21:09:21+00:00",
+      "last_receipt": "2026-12-03T21:09:21.588687+00:00",
+      "primary_ideas": 104,
+      "complete_geometry": 100,
+      "no_numeric_sl_on_initial": 104,
+      "reports_tp1_before_complete_or_never": 11,
+      "association_methods": {
+        "reply_a_periodo_precedente": 3,
+        "radice": 104,
+        "reply_nativo": 347,
+        "nessun_legame_operativo": 7,
+        "contestuale_non_univoco_o_scenario": 11,
+        "contestuale": 15,
+        "riepilogo_o_annuncio": 4,
+        "incerto": 9,
+        "reply_nativo_secondo_livello": 3,
+        "reply_altro": 1
+      },
+      "media_metadata": 0,
+      "previously_visually_verified": 0,
+      "explicitly_parseable": 94,
+      "additional_incomplete_zones": 1,
+      "ideas_by_local_day": {
+        "2026-11-30": 29,
+        "2026-12-01": 31,
+        "2026-12-02": 20,
+        "2026-12-03": 24
+      },
+      "numbered_target_announcements": 175,
+      "ideas_with_these_announcements": 84,
+      "quote_checks": {
+        "compatibile_con_quotazione": 149,
+        "livello_non_osservato_sul_feed": 25,
+        "livello_non_pubblicato_in_quella_versione": 1
+      },
+      "subsequent_cross_within_seconds": {
+        "1": 0,
+        "5": 2,
+        "60": 11,
+        "300": 16
+      }
+    }
+  },
+  "unanchored_categories": {
+    "promozione_referral": 10,
+    "scenario_o_watchlist": 17,
+    "avviso_macro": 2,
+    "gestione_non_attribuibile": 5,
+    "risultato_scenario": 5,
+    "gestione_o_esito_con_associazione_incerta": 10,
+    "saluto": 7,
+    "zona_alternativa": 2,
+    "risultato_zona_alternativa": 2,
+    "riepilogo_cumulativo": 8,
+    "gestione_carry_in": 3,
+    "risultato_collettivo": 2,
+    "configurazione_tecnica": 3,
+    "commento": 7,
+    "grafico_analitico": 2,
+    "preavviso_con_orario_incompatibile": 1,
+    "fine_sessione": 1,
+    "immagine_non_verificabile": 4,
+    "richiesta_testimonianze": 2
+  },
+  "recaps_ninja": [
+    {
+      "received": "2026-11-30T12:46:35.970105+00:00",
+      "author_claims": {
+        "signals": 20,
+        "wins": 20
+      },
+      "new_idea_count": 20,
+      "roots_with_direct_tp1": 17,
+      "roots_with_any_direct_tp": 17,
+      "roots_with_direct_stop": 0
+    },
+    {
+      "received": "2026-11-30T18:16:02.977718+00:00",
+      "author_claims": {
+        "signals": 28,
+        "wins": 26,
+        "losses": 2,
+        "pips": 1640
+      },
+      "new_idea_count": 29,
+      "roots_with_direct_tp1": 23,
+      "roots_with_any_direct_tp": 25,
+      "roots_with_direct_stop": 2
+    },
+    {
+      "received": "2026-12-01T12:52:57.276057+00:00",
+      "author_claims": {
+        "signals": 16,
+        "wins": 15,
+        "breakeven": 1
+      },
+      "new_idea_count": 15,
+      "roots_with_direct_tp1": 13,
+      "roots_with_any_direct_tp": 13,
+      "roots_with_direct_stop": 0
+    },
+    {
+      "received": "2026-12-03T03:59:06.345005+00:00",
+      "author_claims": {
+        "signals": 20,
+        "wins": 17,
+        "losses": 3,
+        "claimed_units": 960
+      },
+      "new_idea_count": 20,
+      "roots_with_direct_tp1": 15,
+      "roots_with_any_direct_tp": 15,
+      "roots_with_direct_stop": 1
+    },
+    {
+      "received": "2026-12-03T21:09:21.588687+00:00",
+      "author_claims": {
+        "signals": 23,
+        "wins": 21,
+        "losses": 2,
+        "claimed_units": 1210
+      },
+      "new_idea_count": 24,
+      "roots_with_direct_tp1": 17,
+      "roots_with_any_direct_tp": 18,
+      "roots_with_direct_stop": 1
+    }
+  ],
+  "definitions": {
+    "primary": "chiamata iniziale/direzione; preavvisi e scheda conseguente accorpati se stessa idea; rientri espressi distinti",
+    "coherent_geometry": "entro la barriera, almeno una versione con entry, primo target e stop geometricamente coerenti per la zona",
+    "direct": "reply native a una radice; i tre casi a due salti vengono contati a parte",
+    "contextual": "associazione interpretata sulla sequenza e il contenuto, non identificativo nativo del ticket",
+    "cash_profit": "non identificabile da un semplice tocco del target o da pips dichiarati",
+    "days": "nuove idee per giorno di calendario Europe/Rome; il 4 dicembre ha copertura incompleta",
+    "quote_status": "bid per chiudere buy, ask per chiudere sell, target effettivamente noto precedentemente e senza modifiche, fino al timestamp di ricezione; il successivo tocco non conferma la dichiarazione precedente"
+  }
+}

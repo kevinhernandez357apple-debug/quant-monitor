@@ -1,0 +1,61 @@
+{
+  "cutoff": "2026-12-04T19:07:00Z",
+  "photo_records": 49,
+  "gold": [
+    {
+      "group": "frozen",
+      "n": 44,
+      "threshold_0_25": 42,
+      "threshold_1": 44,
+      "max_distance": 0.379,
+      "median_distance": 0.011,
+      "by_offset_hours": {
+        "0": 44
+      },
+      "observed_close_day_UTC": {
+        "2026-11-30": 23,
+        "2026-12-01": 21
+      },
+      "n_effective_timestamps": 38
+    },
+    {
+      "group": "additional",
+      "n": 94,
+      "threshold_0_25": 90,
+      "threshold_1": 90,
+      "max_distance": 3.436,
+      "median_distance": 0.011,
+      "by_offset_hours": {
+        "2": 10,
+        "0": 84
+      },
+      "observed_close_day_UTC": {
+        "2026-11-30": 7,
+        "2026-12-01": 4,
+        "2026-12-02": 69,
+        "2026-12-03": 14
+      },
+      "n_effective_timestamps": 57
+    },
+    {
+      "group": "combined",
+      "n": 138,
+      "threshold_0_25": 132,
+      "threshold_1": 134,
+      "max_distance": 3.436,
+      "median_distance": 0.011,
+      "by_offset_hours": {
+        "0": 128,
+        "2": 10
+      },
+      "observed_close_day_UTC": {
+        "2026-11-30": 30,
+        "2026-12-01": 25,
+        "2026-12-02": 69,
+        "2026-12-03": 14
+      },
+      "n_effective_timestamps": 95
+    }
+  ],
+  "clocks": "UTC0 per il gruppo principale; terminale UTC+2 per due fonti i cui nomi strumento/schermata differiscono. Esposizioni nella stessa idea, stesso istante e conti con conversione diversa non sono trade indipendenti."
+}

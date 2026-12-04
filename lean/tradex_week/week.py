@@ -40,13 +40,13 @@ def wall(t):
     return datetime.fromtimestamp(t / 1000, UTC).isoformat()
 
 
-def data(datafile):
+def data(datafile, end=END):
     with sqlite3.connect(datafile.as_uri() + "?mode=ro", uri=True) as db:
         db.row_factory = sqlite3.Row
         return [
             dict(r)
             for r in db.execute(
-                "select * from revisions where received<=? order by seq", (wall(END),)
+                "select * from revisions where received<=? order by seq", (wall(end),)
             )
         ]
 
@@ -99,20 +99,20 @@ def context(rows, lookback_hours=1):
     return out, assigned
 
 
-def weekly(rows):
+def weekly(rows, end=END):
     roots, up, counts = assemble(rows, STOP_REPLY_V4_MS, apply_stop_v4=True)
     return (
         {
             k: v
             for k, v in roots.items()
-            if START <= v["published"] <= END and v["known"] <= END
+            if START <= v["published"] <= end and v["known"] <= end
         },
         up,
         counts,
     )
 
 
-def linked_controls(rows, roots, up, links):
+def linked_controls(rows, roots, up, links, end=END):
     # Quantity never uses a price that has not yet been received: annotate half-size only on paths whose entry occurs later.
     up = {k: [dict(x, ops=list(x["ops"])) for x in ops] for k, ops in up.items()}
     hints = {}
@@ -127,7 +127,7 @@ def linked_controls(rows, roots, up, links):
         d = json.loads(row["payload"])
         ("SNIPER", d["id"])
         at = ms(row["received"]) + 1000
-        if row["room"] != "SNIPER" or at > END or ms(d["date"]) < START:
+        if row["room"] != "SNIPER" or at > end or ms(d["date"]) < START:
             continue
         if not (d["post"] and not d["forward"] and not d["cross_reply"]):
             continue
@@ -169,7 +169,7 @@ def linked_controls(rows, roots, up, links):
                 or abs(ms(d["date"]) - r["published"]) > 90000
             ):
                 continue
-            hints[k] = min(hints.get(k, END + 1), ms(row["received"]) + 1000)
+            hints[k] = min(hints.get(k, end + 1), ms(row["received"]) + 1000)
     return up, hints, dict(new_ops)
 
 
@@ -230,21 +230,21 @@ def account_detail(paths, market, initial, finance):
     return summary, details, b
 
 
-def execute(directory):
+def execute(directory, end=END, manual_path=None):
     (directory / "public").mkdir(mode=0o700, parents=True, exist_ok=True)
     (directory / "private").mkdir(mode=0o700, parents=True, exist_ok=True)
-    rows = data(ROOT / "arrivi.sqlite3")
+    rows = data(ROOT / "arrivi.sqlite3", end)
     qdir = directory / "private/quotes"
-    market = forward.ForwardMarket(qdir, qdir, END, fetch=lambda *args: None)
-    old, up, _count = weekly(rows)
+    market = forward.ForwardMarket(qdir, qdir, end, fetch=lambda *args: None)
+    old, up, _count = weekly(rows, end)
     r2, _keys = context(rows)
-    aug, up2, _ = weekly(r2)
+    aug, up2, _ = weekly(r2, end)
     r4, _ks = context(rows, 4)
-    wide, up4, _ = weekly(r4)
-    manual_path = directory.parent / "independent/associazioni.json"
+    wide, up4, _ = weekly(r4, end)
+    manual_path = manual_path or directory.parent / "independent/associazioni.json"
     associations = json.loads(manual_path.read_text())
-    mgmt, hints, adds = linked_controls(rows, aug, up2, associations)
-    mgmt4, _hints4, _adds4 = linked_controls(rows, wide, up4, associations)
+    mgmt, hints, adds = linked_controls(rows, aug, up2, associations, end)
+    mgmt4, _hints4, _adds4 = linked_controls(rows, wide, up4, associations, end)
     out, trace, privpaths = {}, {}, {}
     for config, root_map, updates, model, method, custom, half in [
         ("zone_static", old, up, "static", "zone", False, False),
@@ -361,7 +361,7 @@ def execute(directory):
             ).hexdigest(),
             "rules_origin": "c7ac611",
             "start_utc": wall(START),
-            "cutoff_utc": wall(END),
+            "cutoff_utc": wall(end),
         },
     )
     for v, books in out.items():
@@ -381,4 +381,12 @@ def execute(directory):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("directory", type=Path)
-    execute(p.parse_args().directory)
+    p.add_argument(
+        "--until",
+        type=ms,
+        default=END,
+        help="Receipt and price cutoff, ISO 8601 with offset",
+    )
+    p.add_argument("--links", type=Path, help="Frozen private manual associations")
+    a = p.parse_args()
+    execute(a.directory, a.until, a.links)

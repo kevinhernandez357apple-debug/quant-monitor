@@ -1,0 +1,7 @@
+{
+  "conti.json": true,
+  "motivi.json": true,
+  "independent-ledgers.json": true,
+  "changes.json": true,
+  "input-manifest.json": true
+}

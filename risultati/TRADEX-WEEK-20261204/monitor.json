@@ -1,0 +1,44 @@
+{
+  "asof_utc": "2026-12-04T19:04:29.130141+00:00",
+  "sc26": {
+    "expected_slots": 4024,
+    "received": {
+      "BTC": 4024,
+      "ETH": 4024
+    },
+    "accepted": {
+      "BTC": 4012,
+      "ETH": 4019
+    },
+    "joint_slots": 4007,
+    "coverage": 0.9957753479125249,
+    "expected_windows": 4019,
+    "six_synchronous": 3918
+  },
+  "sc26_final_gate": null,
+  "sc26_historical_entries": 0,
+  "sw15_eth_starts": "2026-12-07T00:00:00+00:00",
+  "sw15_eth_observed_decisions": 0,
+  "sw15_btc_source": "2026-12-04T00:00:00+00:00",
+  "sw15_btc_account": {
+    "cash": 10000.0,
+    "qty": 0.0,
+    "orders": 0,
+    "fees": 0.0
+  },
+  "collector": {
+    "BTC": {
+      "expected": 7553,
+      "received": 7553,
+      "usable": 7532,
+      "missed": 0
+    },
+    "ETH": {
+      "expected": 7553,
+      "received": 7553,
+      "usable": 7544,
+      "missed": 0
+    }
+  },
+  "met27": "Replica conclusa il 2 dicembre. 77 sedute comuni idonee nel 2024. Importi in stress su 10.000 USD: Exness -429,73 e HistData -600,33. Copertura del controllo temporale 28,83% sulle 503 sedute totali. Regola archiviata."
+}

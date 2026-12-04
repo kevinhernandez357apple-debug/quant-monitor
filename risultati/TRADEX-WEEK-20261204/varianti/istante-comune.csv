@@ -1,0 +1,15 @@
+scenario,account,asof,initial_usd,closed,open,cash_usd,realized_usd,floating_usd,nav_usd,oldest_mark_ms
+now_risk_complete_gap_exit,APEX,2026-12-03T10:54:33.428+00:00,1000,4,0,985.491,-14.509,0.0,985.491,
+now_risk_complete_gap_exit,AURUM,2026-12-03T10:54:33.428+00:00,1000,0,0,1000,0,0.0,1000.0,
+now_risk_complete_gap_exit,NINJA,2026-12-03T10:54:33.428+00:00,1000,65,0,985.277,-14.723,0.0,985.277,
+now_risk_complete_gap_exit,SNIPER,2026-12-03T10:54:33.428+00:00,1000,1,0,1005.072,5.072,0.0,1005.072,
+now_risk_complete_gap_exit,TITAN,2026-12-03T10:54:33.428+00:00,1000,1,1,1008.64,8.64,-1.05,1007.59,2517
+now_risk_complete_gap_exit,shared1000,2026-12-03T10:54:33.428+00:00,1000,71,1,984.48,-15.52,-1.05,983.43,2517
+now_risk_complete_gap_exit,shared5000,2026-12-03T10:54:33.428+00:00,5000,105,1,4626.565,-373.435,-5.95,4620.615,2517
+now_risk_complete_observed,APEX,2026-12-03T10:54:33.428+00:00,1000,4,0,985.491,-14.509,0.0,985.491,
+now_risk_complete_observed,AURUM,2026-12-03T10:54:33.428+00:00,1000,0,0,1000,0,0.0,1000.0,
+now_risk_complete_observed,NINJA,2026-12-03T10:54:33.428+00:00,1000,65,0,985.277,-14.723,0.0,985.277,
+now_risk_complete_observed,SNIPER,2026-12-03T10:54:33.428+00:00,1000,1,0,1005.072,5.072,0.0,1005.072,
+now_risk_complete_observed,TITAN,2026-12-03T10:54:33.428+00:00,1000,1,1,1008.64,8.64,-1.05,1007.59,2517
+now_risk_complete_observed,shared1000,2026-12-03T10:54:33.428+00:00,1000,71,1,984.48,-15.52,-1.05,983.43,2517
+now_risk_complete_observed,shared5000,2026-12-03T10:54:33.428+00:00,5000,105,1,4626.565,-373.435,-5.95,4620.615,2517

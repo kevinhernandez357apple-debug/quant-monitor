@@ -1,0 +1,24 @@
+{
+  "congelati": {
+    "conti": 84,
+    "scarto_massimo_cassa_usd": 0.0,
+    "scarto_massimo_nav_ai_mark_usd": 9.094947017729282e-13,
+    "scarto_massimo_nav_finale_usd": 0.0,
+    "scarto_massimo_margine_usd": 0.0,
+    "scarto_massimo_rischio_usd": 0.0,
+    "scarto_drawdown_massimo": 0.0,
+    "ordini_e_quantita_concordanti": true,
+    "input_comuni": "Percorsi di ordini e revisioni interpretati, stessi tick Exness, stessi orari. Secondo motore indipendente per liquidit\u00e0, margine, rischio, quantit\u00e0, ordini, finanziamento e valutazioni."
+  },
+  "sensibilita": {
+    "conti": 84,
+    "scarto_massimo_cassa_usd": 0.0,
+    "scarto_massimo_nav_ai_mark_usd": 9.094947017729282e-13,
+    "scarto_massimo_nav_finale_usd": 0.0,
+    "scarto_massimo_margine_usd": 0.0,
+    "scarto_massimo_rischio_usd": 0.0,
+    "scarto_drawdown_massimo": 1.1102230246251565e-16,
+    "ordini_e_quantita_concordanti": true,
+    "input_comuni": "Percorsi di ordini e revisioni interpretati, stessi tick Exness, stessi orari. Secondo motore indipendente per liquidit\u00e0, margine, rischio, quantit\u00e0, ordini, finanziamento e valutazioni."
+  }
+}

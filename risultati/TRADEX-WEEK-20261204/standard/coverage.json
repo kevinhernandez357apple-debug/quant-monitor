@@ -1,0 +1,247 @@
+[
+  {
+    "symbol": "EURUSD",
+    "day": "2026-11-29",
+    "usable_ticks": 0,
+    "first_ms": null,
+    "last_ms": null,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": "unavailable_or_empty_archive"
+  },
+  {
+    "symbol": "EURUSD",
+    "day": "2026-11-30",
+    "usable_ticks": 0,
+    "first_ms": null,
+    "last_ms": null,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": "unavailable_or_empty_archive"
+  },
+  {
+    "symbol": "EURUSD",
+    "day": "2026-12-01",
+    "usable_ticks": 46227,
+    "first_ms": 1796083200078,
+    "last_ms": 1796169589022,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "9339acfb403c14d0bb629fdb777af58b4cc6163658e88fa04f619c7351b547c2",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/12/01/Exness_EURUSD_2026_12_01.zip",
+      "sha256": "01acb3e3bcb0f49a9dd9c46abec66a3335b39acef6e5f09b21cde2f2fe022d60"
+    }
+  },
+  {
+    "symbol": "EURUSD",
+    "day": "2026-12-02",
+    "usable_ticks": 42921,
+    "first_ms": 1796169600372,
+    "last_ms": 1796255994395,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "2601d91f0ad22017143f3b15d45c5e809fe33dd7ad1e74a21331e15b5f5bd919",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/12/02/Exness_EURUSD_2026_12_02.zip",
+      "sha256": "84b87725052029083a7d9527fc6a2b94c23d8e770879c38c57d5101cb62b6fca"
+    }
+  },
+  {
+    "symbol": "EURUSD",
+    "day": "2026-12-03",
+    "usable_ticks": 48729,
+    "first_ms": 1796256000109,
+    "last_ms": 1796342397753,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "994944071d353f1db624ba0c50c38d096ddc37380cd25e42d04cfc8f5af5de49",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/12/03/Exness_EURUSD_2026_12_03.zip",
+      "sha256": "c2bded3ca76d05249a6877e57b157458aa616f74e5110df2f4f95d6628e050e4"
+    }
+  },
+  {
+    "symbol": "EURUSD",
+    "day": "2026-12-04",
+    "usable_ticks": 59579,
+    "first_ms": 1796342400011,
+    "last_ms": 1796409040152,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "97834e47624c93d1d7a69f56f7babe4e5a44b7deda9baf612acd7fa4fa0d6428",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/EURUSD/2026/12/04/Exness_EURUSD_2026_12_04.zip",
+      "sha256": "684a5b17f163591722ca9d56817815610681aa1ffd78b2d0db9ba7828e630bc4"
+    }
+  },
+  {
+    "symbol": "GBPUSD",
+    "day": "2026-11-29",
+    "usable_ticks": 0,
+    "first_ms": null,
+    "last_ms": null,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": "unavailable_or_empty_archive"
+  },
+  {
+    "symbol": "GBPUSD",
+    "day": "2026-11-30",
+    "usable_ticks": 0,
+    "first_ms": null,
+    "last_ms": null,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": "unavailable_or_empty_archive"
+  },
+  {
+    "symbol": "GBPUSD",
+    "day": "2026-12-01",
+    "usable_ticks": 61173,
+    "first_ms": 1796083201887,
+    "last_ms": 1796169580827,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "2d5d9b4419d294dfe2be797404cd5ed177aeb271cf1f9a69125e4e3928d2b043",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/12/01/Exness_GBPUSD_2026_12_01.zip",
+      "sha256": "e012ccb521386f823b987f70bdf36fc23818872341b6fb9eac0ecd839f211935"
+    }
+  },
+  {
+    "symbol": "GBPUSD",
+    "day": "2026-12-02",
+    "usable_ticks": 51307,
+    "first_ms": 1796169600539,
+    "last_ms": 1796255999949,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "281d4a3682fdb1aa18d336a1b4f52c48ca24f9285eb57c96953e99044c4c34f7",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/12/02/Exness_GBPUSD_2026_12_02.zip",
+      "sha256": "841490129f2d878303a086e58d7202c90f93bbc6891b43dce925775a26f276b4"
+    }
+  },
+  {
+    "symbol": "GBPUSD",
+    "day": "2026-12-03",
+    "usable_ticks": 68016,
+    "first_ms": 1796256000120,
+    "last_ms": 1796342399907,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "7650265aa93500e634f9617c682ce6531abbd973943304daad67de19f10bc06e",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/12/03/Exness_GBPUSD_2026_12_03.zip",
+      "sha256": "2cd4f89184ab57894c512cae8d7e4327ee0818d589bd5e9cae2928545393be67"
+    }
+  },
+  {
+    "symbol": "GBPUSD",
+    "day": "2026-12-04",
+    "usable_ticks": 71298,
+    "first_ms": 1796342400155,
+    "last_ms": 1796409058177,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "cb107d23428d0327a3060954beaecb79383c2ac074b14b7a860ccf7540e38d04",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/GBPUSD/2026/12/04/Exness_GBPUSD_2026_12_04.zip",
+      "sha256": "5fe1480a6359f9402138457938d62424da92aa5577061271624b7266dc4b2791"
+    }
+  },
+  {
+    "symbol": "XAUUSD",
+    "day": "2026-11-29",
+    "usable_ticks": 0,
+    "first_ms": null,
+    "last_ms": null,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": "unavailable_or_empty_archive"
+  },
+  {
+    "symbol": "XAUUSD",
+    "day": "2026-11-30",
+    "usable_ticks": 403082,
+    "first_ms": 1795996800044,
+    "last_ms": 1796083199999,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "464922e60edc3b79e179b00d8abcd3a4b09d78091ae0d842a906474c9893e5ca",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/11/30/Exness_XAUUSD_2026_11_30.zip",
+      "sha256": "de1e79e9dc110a0d7f28629b1e77d0c9648a04a9a62995d2e5c228d699c12e31"
+    }
+  },
+  {
+    "symbol": "XAUUSD",
+    "day": "2026-12-01",
+    "usable_ticks": 374916,
+    "first_ms": 1796083200044,
+    "last_ms": 1796169599236,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "bb97ef5fac30dac60530b0aad07a9dac28f3bb80032467916b899a0e7a8db214",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/12/01/Exness_XAUUSD_2026_12_01.zip",
+      "sha256": "ae90ff99b2d92fc0703609b9ae75cf244c5a0f015a26f835b56b08dee15d7269"
+    }
+  },
+  {
+    "symbol": "XAUUSD",
+    "day": "2026-12-02",
+    "usable_ticks": 327422,
+    "first_ms": 1796169600041,
+    "last_ms": 1796255999702,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "c37295f3738829603b1b9c13153b33e9f9bfd36c29f900ddab199381df41442a",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/12/02/Exness_XAUUSD_2026_12_02.zip",
+      "sha256": "1abb70d6b5079a48eb8e64b99c63ac77062e65f8b5261a420d38697cc8bf6f8c"
+    }
+  },
+  {
+    "symbol": "XAUUSD",
+    "day": "2026-12-03",
+    "usable_ticks": 520802,
+    "first_ms": 1796256000029,
+    "last_ms": 1796342399887,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "a1369747e658811ab266aa3b203c41f551fc4258caba8ea93ccfc22a475ebb82",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/12/03/Exness_XAUUSD_2026_12_03.zip",
+      "sha256": "95d0477b756685b0d0d85ed89635c147d3de7f2a5743c59a5dd4c6e2a8b42d2e"
+    }
+  },
+  {
+    "symbol": "XAUUSD",
+    "day": "2026-12-04",
+    "usable_ticks": 398049,
+    "first_ms": 1796342400060,
+    "last_ms": 1796409045869,
+    "later_ticks_withheld": 0,
+    "quarantined": false,
+    "acquisition": null,
+    "binary_sha256": "ec05e8c03556e5291a7e8fdebf3a0992a9b7265507e2bef9a7023524b46cff1a",
+    "provider_receipt": {
+      "url": "https://ticks.ex2archive.com/ticks/XAUUSD/2026/12/04/Exness_XAUUSD_2026_12_04.zip",
+      "sha256": "39aa1f4d0279505a50fdcbe3dd5cac83a4b888aa9854b1a4e83c28e30999a0f1"
+    }
+  }
+]
