@@ -1,0 +1,180 @@
+[
+  {
+    "sala": "TITAN",
+    "post": 12,
+    "ricevute": 15,
+    "ultima_pubblicazione_utc": "2026-12-03T10:51:56+00:00",
+    "idee": 3,
+    "schede_coerenti": 3,
+    "iniziali_senza_stop": 0,
+    "associazioni": {
+      "nessun_legame_operativo": 3,
+      "contestuale": 4,
+      "radice": 3,
+      "reply_nativo": 2
+    },
+    "esecuzione_tratto_acquisito": {
+      "at_executable_price": {
+        "admitted": 3
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 1
+    },
+    "istante_conto_utc": "2026-12-03T10:54:33.428+00:00",
+    "nav_zona_usd": 1007.59,
+    "nav_now_usd": 1007.59,
+    "chiuse_now_al_taglio": 1,
+    "aperte_now_al_taglio": 1
+  },
+  {
+    "sala": "AURUM",
+    "post": 37,
+    "ricevute": 43,
+    "ultima_pubblicazione_utc": "2026-12-03T15:02:43+00:00",
+    "idee": 4,
+    "schede_coerenti": 2,
+    "iniziali_senza_stop": 4,
+    "associazioni": {
+      "nessun_legame_operativo": 5,
+      "radice": 4,
+      "contestuale": 20,
+      "contestuale_non_univoco_o_scenario": 8
+    },
+    "esecuzione_tratto_acquisito": {
+      "at_executable_price": {
+        "ticket_risk": 2
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 0,
+      "funded_positions_closed_at_tp1": 0,
+      "priced_paths_touched_tp1": 2
+    },
+    "istante_conto_utc": "2026-12-03T10:54:33.428+00:00",
+    "nav_zona_usd": 1000.0,
+    "nav_now_usd": 1000.0,
+    "chiuse_now_al_taglio": 0,
+    "aperte_now_al_taglio": 0
+  },
+  {
+    "sala": "SNIPER",
+    "post": 106,
+    "ricevute": 128,
+    "ultima_pubblicazione_utc": "2026-12-03T13:53:33+00:00",
+    "idee": 12,
+    "schede_coerenti": 12,
+    "iniziali_senza_stop": 2,
+    "associazioni": {
+      "nessun_legame_operativo": 11,
+      "media_da_esaminare": 2,
+      "contestuale_non_univoco_o_scenario": 16,
+      "contestuale": 65,
+      "radice": 12
+    },
+    "esecuzione_tratto_acquisito": {
+      "at_executable_price": {
+        "ticket_risk": 11,
+        "admitted": 1
+      },
+      "paths_without_entry": {},
+      "partials_eligible_requested": 0,
+      "partials_rounded_zero": 0,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 7
+    },
+    "istante_conto_utc": "2026-12-03T10:54:33.428+00:00",
+    "nav_zona_usd": 1000.0,
+    "nav_now_usd": 1005.072,
+    "chiuse_now_al_taglio": 1,
+    "aperte_now_al_taglio": 0
+  },
+  {
+    "sala": "APEX",
+    "post": 150,
+    "ricevute": 267,
+    "ultima_pubblicazione_utc": "2026-12-03T16:59:48+00:00",
+    "idee": 21,
+    "schede_coerenti": 20,
+    "iniziali_senza_stop": 20,
+    "associazioni": {
+      "radice": 21,
+      "reply_nativo": 113,
+      "nessun_legame_operativo": 2,
+      "contestuale_non_univoco_o_scenario": 9,
+      "reply_altro": 1,
+      "incerto": 1,
+      "contestuale": 3
+    },
+    "esecuzione_tratto_acquisito": {
+      "at_executable_price": {
+        "admitted": 5,
+        "ticket_risk": 14
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 1
+      },
+      "partials_eligible_requested": 2,
+      "partials_rounded_zero": 2,
+      "partials_executed": 0,
+      "closed_net_winners": 1,
+      "funded_positions_closed_at_tp1": 1,
+      "priced_paths_touched_tp1": 9
+    },
+    "istante_conto_utc": "2026-12-03T10:54:33.428+00:00",
+    "nav_zona_usd": 967.472,
+    "nav_now_usd": 985.491,
+    "chiuse_now_al_taglio": 4,
+    "aperte_now_al_taglio": 0
+  },
+  {
+    "sala": "NINJA",
+    "post": 504,
+    "ricevute": 896,
+    "ultima_pubblicazione_utc": "2026-12-03T21:09:21+00:00",
+    "idee": 104,
+    "schede_coerenti": 100,
+    "iniziali_senza_stop": 104,
+    "associazioni": {
+      "reply_a_periodo_precedente": 3,
+      "radice": 104,
+      "reply_nativo": 347,
+      "nessun_legame_operativo": 7,
+      "contestuale_non_univoco_o_scenario": 11,
+      "contestuale": 15,
+      "riepilogo_o_annuncio": 4,
+      "incerto": 9,
+      "reply_nativo_secondo_livello": 3,
+      "reply_altro": 1
+    },
+    "esecuzione_tratto_acquisito": {
+      "at_executable_price": {
+        "ticket_risk": 18,
+        "admitted": 72,
+        "ticket_risk+portfolio_risk": 1
+      },
+      "paths_without_entry": {
+        "market_outside_bracket": 9
+      },
+      "partials_eligible_requested": 11,
+      "partials_rounded_zero": 11,
+      "partials_executed": 0,
+      "closed_net_winners": 48,
+      "funded_positions_closed_at_tp1": 47,
+      "priced_paths_touched_tp1": 62
+    },
+    "istante_conto_utc": "2026-12-03T10:54:33.428+00:00",
+    "nav_zona_usd": 1001.504,
+    "nav_now_usd": 985.277,
+    "chiuse_now_al_taglio": 65,
+    "aperte_now_al_taglio": 0
+  }
+]
